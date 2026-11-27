@@ -1,0 +1,67 @@
+{
+ "script_sha256": "eda431c229e8d5dc52035e349f863630c0d7cbc8f240f2e80d6a6f86dccb6d70",
+ "status": "post hoc, after the frozen analysis; key verdicts from the original collection",
+ "key_available": 872,
+ "by_stratum": {
+  "1": {
+   "n": 434,
+   "key_verified": 408,
+   "key_accepted": 382,
+   "key_acceptance_percent": 93.6,
+   "shared_vs_unchosen_when_key_accepted": {
+    "n": 381,
+    "left_accepted": 84,
+    "right_accepted": 44,
+    "left_only": 65,
+    "right_only": 25,
+    "difference_points": 10.5,
+    "ci95_points": [
+     5.77,
+     15.22
+    ],
+    "exact_mcnemar_p": 1.483226461260094e-05,
+    "sided": "greater"
+   }
+  },
+  "2": {
+   "n": 286,
+   "key_verified": 262,
+   "key_accepted": 224,
+   "key_acceptance_percent": 85.5,
+   "shared_vs_unchosen_when_key_accepted": {
+    "n": 224,
+    "left_accepted": 105,
+    "right_accepted": 32,
+    "left_only": 82,
+    "right_only": 9,
+    "difference_points": 32.59,
+    "ci95_points": [
+     25.45,
+     39.73
+    ],
+    "exact_mcnemar_p": 3.5444560160384975e-16,
+    "sided": "greater"
+   }
+  },
+  "3": {
+   "n": 202,
+   "key_verified": 202,
+   "key_accepted": 122,
+   "key_acceptance_percent": 60.4,
+   "shared_vs_unchosen_when_key_accepted": {
+    "n": 122,
+    "left_accepted": 76,
+    "right_accepted": 12,
+    "left_only": 69,
+    "right_only": 5,
+    "difference_points": 52.46,
+    "ci95_points": [
+     42.62,
+     62.3
+    ],
+    "exact_mcnemar_p": 9.172832129216118e-16,
+    "sided": "greater"
+   }
+  }
+ }
+}

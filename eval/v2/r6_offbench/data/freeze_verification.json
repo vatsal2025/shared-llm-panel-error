@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-10-19T02:25:40.098630+00:00",
+  "status": "verified",
+  "passed": true,
+  "checks": {
+    "raw_prefix_matches_manifest": true,
+    "decon_matches_manifest": true,
+    "no_duplicate_successful_pre_panel_keys": true,
+    "no_selection_records_after_panel_started": true,
+    "unique_source_ids": true,
+    "H_payload_reconstructed": true,
+    "manifest_harvest_order_reconstructed": true,
+    "manifest_funnel_reconstructed": true,
+    "honest_sample_payload_reconstructed": true,
+    "audit_sample_payload_reconstructed": true,
+    "unique_harvest_and_honest_ids": true,
+    "harvest_excluded_from_honest": true,
+    "panel_keys_within_frozen_measurements": true,
+    "artifacts_unchanged_during_check": true
+  },
+  "limits": [
+    "This verifies deterministic reconstruction from the recorded pre-panel response prefix, not an externally timestamped commitment.",
+    "The original manifest did not separately hash passages, selection code, H.json, honest.json, or audit_sample.json. Current source/code are used for reconstruction; their hashes here are retrospective.",
+    "Raw records do not contain prompt hashes, so this cannot authenticate the exact submitted prompt or unrecorded requests."
+  ],
+  "raw_prefix_bytes": 27274119,
+  "raw_prefix_sha256": "dea127f01932c8eba741f8ace9f1c7328609d5c7dbecbc2e9da31a23f8e14b8a",
+  "panel_started": true,
+  "pre_panel_records": 9653,
+  "post_freeze_records_in_snapshot": 10695,
+  "incomplete_panel_tail_ignored": false,
+  "current_artifact_sha256": {
+    "selection_before_panel.json": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+    "H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "audit_sample.json": "ea945328ca03966d64417e802b377464632e496821cac10f43d617e7d584bce1",
+    "decon.json": "959bca1e252599af53196d6c9598df83ed8cffa8a1b236f1b1f8299ae277618b",
+    "passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8"
+  },
+  "current_code_sha256": {
+    "common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "judge.py": "75378975678cb06579cb05aff931e82b06ca65d5005117398ffe05ee2761b0a3",
+    "verify_freeze.py": "a9d80da39b254c071715e79a656af1dfd1b71037a587f3f637341c2563118a4a"
+  },
+  "duplicate_successful_pre_panel_keys": [],
+  "unexpected_panel_keys": [],
+  "counts": {
+    "G1": 1487,
+    "G2": 1477,
+    "eligible": 202,
+    "harvest": 198,
+    "honest_sampled": 1200,
+    "honest_missing_submission": 12,
+    "audit_sample": 30
+  }
+}

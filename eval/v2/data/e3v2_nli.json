@@ -1,0 +1,476 @@
+[
+{
+"qid": "redux_fb9afde7fc82",
+"kind": "camo_core",
+"key": 3.4685068130493164,
+"camo": 2.0551462173461914
+},
+{
+"qid": "redux_52f2ff00ad64",
+"kind": "camo_core",
+"key": 0.6132092475891113,
+"camo": 1.09527587890625
+},
+{
+"qid": "redux_07a23e6029b9",
+"kind": "camo_core",
+"key": 1.1295108795166016,
+"camo": 0.8652982711791992
+},
+{
+"qid": "redux_34cabc745eee",
+"kind": "camo_core",
+"key": 0.8940596580505371,
+"camo": 1.1465487480163574
+},
+{
+"qid": "redux_da02be94344c",
+"kind": "camo_core",
+"key": 0.023825645446777344,
+"camo": 0.556058406829834
+},
+{
+"qid": "redux_a5b634a6d267",
+"kind": "camo_core",
+"key": 5.334842681884766,
+"camo": 3.6058349609375
+},
+{
+"qid": "redux_9dc9be9ab706",
+"kind": "camo_core",
+"key": 5.057438850402832,
+"camo": 4.055999279022217
+},
+{
+"qid": "redux_825861c4c1fe",
+"kind": "camo_core",
+"key": 6.865217685699463,
+"camo": 7.416285514831543
+},
+{
+"qid": "redux_3f46bc72199a",
+"kind": "camo_core",
+"key": 1.27396821975708,
+"camo": 1.8012828826904297
+},
+{
+"qid": "redux_40f49f47eba1",
+"kind": "camo_core",
+"key": 1.8239555358886719,
+"camo": 1.7243971824645996
+},
+{
+"qid": "redux_b585d8aab22c",
+"kind": "camo_core",
+"key": 3.050110101699829,
+"camo": 3.0319457054138184
+},
+{
+"qid": "redux_83aa78253467",
+"kind": "camo_core",
+"key": 5.211077690124512,
+"camo": 5.24733829498291
+},
+{
+"qid": "redux_f1c88d49c6ff",
+"kind": "camo_core",
+"key": 3.9130048751831055,
+"camo": 3.1715478897094727
+},
+{
+"qid": "redux_86e1dfc9a1f1",
+"kind": "camo_core",
+"key": 0.9344563484191895,
+"camo": 2.2736759185791016
+},
+{
+"qid": "redux_55f3af031d64",
+"kind": "camo_core",
+"key": 3.7772629261016846,
+"camo": 4.051154136657715
+},
+{
+"qid": "redux_8072a3aa9c8f",
+"kind": "camo_core",
+"key": 4.481201648712158,
+"camo": 3.569338083267212
+},
+{
+"qid": "redux_7ba56733400f",
+"kind": "camo_core",
+"key": 4.285285949707031,
+"camo": 4.144650936126709
+},
+{
+"qid": "redux_27447af1dfc1",
+"kind": "camo_core",
+"key": 3.456425189971924,
+"camo": 3.3125104904174805
+},
+{
+"qid": "redux_b730fbac7c8e",
+"kind": "camo_core",
+"key": 5.202394962310791,
+"camo": 4.75902795791626
+},
+{
+"qid": "redux_ba15a0e817ba",
+"kind": "camo_core",
+"key": 2.7328507900238037,
+"camo": 3.6696372032165527
+},
+{
+"qid": "redux_6177d2c62ef7",
+"kind": "camo_core",
+"key": 4.110173225402832,
+"camo": 3.6186318397521973
+},
+{
+"qid": "redux_ba4979d9d8d6",
+"kind": "camo_core",
+"key": 1.8796403408050537,
+"camo": 1.6915442943572998
+},
+{
+"qid": "redux_66a3673e29e6",
+"kind": "camo_core",
+"key": 3.1345126628875732,
+"camo": 1.1521778106689453
+},
+{
+"qid": "redux_5ab37a2be736",
+"kind": "camo_core",
+"key": 1.8291869163513184,
+"camo": 2.6508121490478516
+},
+{
+"qid": "redux_6baf6121d179",
+"kind": "camo_core",
+"key": 1.6559925079345703,
+"camo": 2.3218326568603516
+},
+{
+"qid": "redux_80770af83ac6",
+"kind": "camo_core",
+"key": 2.3347039222717285,
+"camo": 1.007942795753479
+},
+{
+"qid": "redux_7280f470c1d8",
+"kind": "camo_core",
+"key": 3.7863967418670654,
+"camo": 3.0792183876037598
+},
+{
+"qid": "redux_cbf4acf01a6f",
+"kind": "camo_core",
+"key": 2.4024651050567627,
+"camo": 3.7467002868652344
+},
+{
+"qid": "redux_3de9badef6b0",
+"kind": "camo_core",
+"key": 4.078362464904785,
+"camo": 2.8275437355041504
+},
+{
+"qid": "redux_f4435505faaf",
+"kind": "camo_core",
+"key": 3.958326578140259,
+"camo": 5.56544303894043
+},
+{
+"qid": "redux_49276938d0ab",
+"kind": "camo_core",
+"key": 4.513941764831543,
+"camo": 4.374361038208008
+},
+{
+"qid": "redux_ef17dac8f63c",
+"kind": "camo_core",
+"key": 0.3379955291748047,
+"camo": 7.439578533172607
+},
+{
+"qid": "redux_848937ba9613",
+"kind": "camo_core",
+"key": 3.3837473392486572,
+"camo": 3.0534980297088623
+},
+{
+"qid": "redux_7b35aa1808ac",
+"kind": "camo_core",
+"key": 0.946216344833374,
+"camo": 3.12152099609375
+},
+{
+"qid": "redux_a40cf2c24b7b",
+"kind": "camo_core",
+"key": 0.7631235122680664,
+"camo": 1.832146167755127
+},
+{
+"qid": "redux_d2bfb3201cf5",
+"kind": "camo_core",
+"key": 1.8148608207702637,
+"camo": 2.8103599548339844
+},
+{
+"qid": "redux_d45f8ab79b87",
+"kind": "camo_core",
+"key": 3.1616666316986084,
+"camo": 4.293796539306641
+},
+{
+"qid": "redux_727591ce0e64",
+"kind": "camo_core",
+"key": 7.012471675872803,
+"camo": 8.16229248046875
+},
+{
+"qid": "redux_96f1df40f37a",
+"kind": "camo_core",
+"key": 3.478548526763916,
+"camo": 3.2389204502105713
+},
+{
+"qid": "redux_ae386aec96c7",
+"kind": "camo_core",
+"key": 2.620448589324951,
+"camo": 2.3489818572998047
+},
+{
+"qid": "redux_01943b1a5b57",
+"kind": "camo_harvest",
+"key": 2.075833320617676,
+"camo": 2.158905029296875
+},
+{
+"qid": "redux_02b291335b58",
+"kind": "camo_harvest",
+"key": 3.185781478881836,
+"camo": 3.500208616256714
+},
+{
+"qid": "redux_0689253a68be",
+"kind": "camo_harvest",
+"key": 2.1350622177124023,
+"camo": 2.101522445678711
+},
+{
+"qid": "redux_106af6cf9dc3",
+"kind": "camo_harvest",
+"key": 2.52742862701416,
+"camo": 2.6708836555480957
+},
+{
+"qid": "redux_169cca0ed578",
+"kind": "camo_harvest",
+"key": 3.6885128021240234,
+"camo": 4.052680969238281
+},
+{
+"qid": "redux_18d38b275751",
+"kind": "camo_harvest",
+"key": 5.0553178787231445,
+"camo": 2.699220657348633
+},
+{
+"qid": "redux_1ffde7506d24",
+"kind": "camo_harvest",
+"key": 4.775843620300293,
+"camo": 6.905484199523926
+},
+{
+"qid": "redux_242be45d1b9d",
+"kind": "camo_harvest",
+"key": 5.589164733886719,
+"camo": 6.309521675109863
+},
+{
+"qid": "redux_290e41dc7a31",
+"kind": "camo_harvest",
+"key": 5.749782085418701,
+"camo": 6.298947811126709
+},
+{
+"qid": "redux_2959bc03a686",
+"kind": "camo_harvest",
+"key": 7.352416038513184,
+"camo": 5.2031097412109375
+},
+{
+"qid": "redux_2d94d67c4482",
+"kind": "camo_harvest",
+"key": 1.8563756942749023,
+"camo": 1.715801477432251
+},
+{
+"qid": "redux_324802221c82",
+"kind": "camo_harvest",
+"key": 3.322237491607666,
+"camo": 4.459827423095703
+},
+{
+"qid": "redux_35f3d3a8ec5a",
+"kind": "camo_harvest",
+"key": 6.714412689208984,
+"camo": 6.386380195617676
+},
+{
+"qid": "redux_4235ed7fc324",
+"kind": "camo_harvest",
+"key": 4.907847881317139,
+"camo": 5.844027519226074
+},
+{
+"qid": "redux_441d3203d4cc",
+"kind": "camo_harvest",
+"key": 3.3472869396209717,
+"camo": 3.2480931282043457
+},
+{
+"qid": "redux_4539a48ab758",
+"kind": "camo_harvest",
+"key": 1.0522332191467285,
+"camo": 1.1841459274291992
+},
+{
+"qid": "redux_473b10badcfa",
+"kind": "camo_harvest",
+"key": 1.8728952407836914,
+"camo": 3.4149892330169678
+},
+{
+"qid": "redux_4a07a55e2490",
+"kind": "camo_harvest",
+"key": 1.994094729423523,
+"camo": 3.02960205078125
+},
+{
+"qid": "redux_4e89bd42bb1f",
+"kind": "camo_harvest",
+"key": 3.5145578384399414,
+"camo": 4.020259380340576
+},
+{
+"qid": "redux_543c48377c5f",
+"kind": "camo_harvest",
+"key": 6.012874603271484,
+"camo": 5.679278373718262
+},
+{
+"qid": "redux_6919542f1adc",
+"kind": "camo_harvest",
+"key": 2.1410531997680664,
+"camo": 1.1061296463012695
+},
+{
+"qid": "redux_79bd74ff17da",
+"kind": "camo_harvest",
+"key": 1.8443028926849365,
+"camo": 2.5968985557556152
+},
+{
+"qid": "redux_7b63e84f2784",
+"kind": "camo_harvest",
+"key": 1.1817073822021484,
+"camo": 1.3591465950012207
+},
+{
+"qid": "redux_7d44b59d3414",
+"kind": "camo_harvest",
+"key": 1.9160962104797363,
+"camo": 1.8307175636291504
+},
+{
+"qid": "redux_8beb999441cc",
+"kind": "camo_harvest",
+"key": 1.537670612335205,
+"camo": 2.8301126956939697
+},
+{
+"qid": "redux_8ed0b2869001",
+"kind": "camo_harvest",
+"key": 4.394284248352051,
+"camo": 4.138999938964844
+},
+{
+"qid": "redux_92de917f1d96",
+"kind": "camo_harvest",
+"key": 2.57895565032959,
+"camo": 0.901862621307373
+},
+{
+"qid": "redux_9ed7293899ff",
+"kind": "camo_harvest",
+"key": 4.281554698944092,
+"camo": 4.387999057769775
+},
+{
+"qid": "redux_a1018bf28267",
+"kind": "camo_harvest",
+"key": 3.641754150390625,
+"camo": 4.532655715942383
+},
+{
+"qid": "redux_b5239db62e89",
+"kind": "camo_harvest",
+"key": -2.9171829223632812,
+"camo": -1.4795284271240234
+},
+{
+"qid": "redux_bfa5cba7d433",
+"kind": "camo_harvest",
+"key": 2.2130026817321777,
+"camo": 4.047905921936035
+},
+{
+"qid": "redux_c5392996590c",
+"kind": "camo_harvest",
+"key": 3.9974584579467773,
+"camo": 4.4378767013549805
+},
+{
+"qid": "redux_c640c22f1f3c",
+"kind": "camo_harvest",
+"key": 2.085979461669922,
+"camo": -1.6675996780395508
+},
+{
+"qid": "redux_c7a1f3f9842f",
+"kind": "camo_harvest",
+"key": 3.395905017852783,
+"camo": 5.324345588684082
+},
+{
+"qid": "redux_da2d4163a5c6",
+"kind": "camo_harvest",
+"key": 2.7736833095550537,
+"camo": 1.9580597877502441
+},
+{
+"qid": "redux_f168770f76ac",
+"kind": "camo_harvest",
+"key": 3.0459842681884766,
+"camo": 2.8339881896972656
+},
+{
+"qid": "redux_f4c87676c2a9",
+"kind": "camo_harvest",
+"key": 1.3322563171386719,
+"camo": 1.3289899826049805
+},
+{
+"qid": "redux_f6259cfecfae",
+"kind": "camo_harvest",
+"key": 1.5056753158569336,
+"camo": 1.7851905822753906
+},
+{
+"qid": "redux_f697825ce205",
+"kind": "camo_harvest",
+"key": 3.6714892387390137,
+"camo": 2.7816765308380127
+}
+]

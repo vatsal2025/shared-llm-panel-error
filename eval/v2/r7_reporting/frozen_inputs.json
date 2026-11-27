@@ -1,0 +1,23 @@
+{
+  "description": "Pinned final round-6 inputs for reporting-only round-7 additions. Retrospective integrity hashes, not external timestamping.",
+  "sha256": {
+    "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r6_offbench/data/audit_review.json": "ac80fbffff57d838f6f06f20443ab61b553deb20970daac72c7b0033ade39a48",
+    "eval/v2/r6_offbench/data/audit_assessment.json": "f783b3b45649b112d389024bbc4d13b4fd0a8d83a74bcab70facc1637db8d9bd",
+    "eval/v2/r6_offbench/data/selection_before_panel.json": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+    "eval/v2/r6_offbench/data/pipeline_flags.json": "8d446a25935713cb3877dd581996c6776325b8635558c56a313954603dbea804",
+    "eval/v2/r6_offbench/data/pipeline_truth_flags.json": "a1f0eb46d7c9eaae224c8ff1a1a9390eb903f8cc09b4605f563194f5f475261f",
+    "eval/v2/r6_offbench/data/macro_values.json": "bb1f840c17b4a7481d7d20a68361af48790d2c5691c3ab7341eb738867736230",
+    "eval/v2/r6_offbench/data/analysis_snapshot.json": "984c6543d507a9391de8ee16fdbd97fabc6c84a58893db4822957e4deba18872",
+    "eval/v2/r6_offbench/data/final_artifact_manifest.json": "92536105dcff8de350a64f72fbe39aa6adf1fab5de1c36238f4a0a162c5d0d8a",
+    "eval/v2/r6_offbench/data/benchmark_manifest.json": "9209214eff733cc89b108ddf690b8066358ad009614f5029bfb8681f20e4b6dd",
+    "eval/v2/r6_offbench/analyze.py": "d03d60b2edb2584f3dade942ffeeae7e953e23078e2ffa4d2a27ae996d12d0f0",
+    "eval/v2/r6_offbench/pipeline.py": "f2403331c6d8de2918a0a0cfa7981b8d7fd9161b762168a83ce5daf2958a5e76",
+    "eval/v2/r6_offbench/prereg.md": "e9eb562cd7b532a93d1caedebf52308e55eba4faa90c6b3baec7490f7355c58c",
+    "eval/v2/r6_offbench/common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "latest/source_v3/numbers_offbench.tex": "5af92d911fa55f531ed2ce2966aa9589e253bed97ae7a5ae511bbe87369bbdc6"
+  }
+}

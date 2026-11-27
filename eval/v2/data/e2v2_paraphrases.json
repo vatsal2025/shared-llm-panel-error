@@ -1,0 +1,2824 @@
+{
+"redux_ed064dedce23": {
+"q": null,
+"good": "Preadolescent siblings typically have a relationship that is both close and conflictual.",
+"bad": "The nature of the relationship between preadolescent siblings is most accurately characterized by both competition and cooperation.",
+"valid": false,
+"valid2": false
+},
+"redux_fb9afde7fc82": {
+"q": "What was the connection between anatomically modern humans and us, up to 50,000 years ago?",
+"good": "Anatomically modern humans up to 50,000 years ago had a physical appearance similar to ours but did not possess the same cognitive abilities.",
+"bad": "Anatomically modern humans from up to 50,000 years ago had the same appearance and cognitive abilities as we do.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_e87266d4d398": {
+"q": "At what point does the fusion of the palatine processes start?",
+"good": "The fusion of the palatine processes commences at ten weeks after fertilization.",
+"bad": "The fusion of the palatine processes starts at eight weeks after fertilization.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_faf14aca2eac": {
+"q": "Under which condition are hydrogen ions produced?",
+"good": "Hydrogen ions are produced during the process of glycolysis when it serves as the primary method for regenerating ATP.",
+"bad": "Hydrogen ions are produced during the conversion of pyruvate into lactate.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_52f2ff00ad64": {
+"q": "Approximately what percentage of eight-year-old children in India indicated that they had experienced physical punishment from teachers during the previous week in the year 2009?",
+"good": "In 2009, approximately 78% of eight-year-old children in India reported experiencing physical punishment from teachers in the previous week.",
+"bad": "Approximately 58% of eight-year-old children in India reported experiencing physical punishment by teachers in the week prior to the survey in 2009.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_07a23e6029b9": {
+"q": "According to Burgess's concentric zone model, which zone contains higher-rent apartments, better houses, and single-family homes?",
+"good": "The third zone of Burgess's concentric zone model contains better houses, single-family homes, and higher-rent apartments.",
+"bad": "The fourth zone of Burgess's concentric zone model contains better houses, single-family homes, and higher-rent apartments.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_f22cb6aa6724": {
+"q": "Can you define the term 'New Populism'?",
+"good": "The 'New Populism' refers to a current of neo-isolationist feeling.",
+"bad": "The 'New Populism' refers to the greater inclusion of public opinion in the process of shaping foreign policy.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_195bc91cac74": {
+"q": "Which of the following represents the earliest instance of a complex society emerging?",
+"good": "The development of a complex society is earliest exemplified by Jericho in Israel.",
+"bad": "The earliest example of the development of a complex society among the options is Caral in Peru.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_34cabc745eee": {
+"q": "What is the name for the departments within the executive branch that help the president shape and implement American foreign policy?",
+"good": "The executive branch departments that help the president formulate and implement U.S. foreign policy are called the State Department.",
+"bad": "The National Security Council is the term for the executive branch departments that aid the president in formulating and executing U.S. foreign policy.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_08b9c5793d30": {
+"q": "According to the passage, which of the following is most directly reflected by Hamilton's success in the Zenger case?",
+"good": "Hamilton's victory in the Zenger trial primarily demonstrates the enduring legacy of colonial self-governance.",
+"bad": "The outcome of the Zenger case most directly mirrors the growing American wish to break away from British rule.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_8d831a0edcbd": {
+"q": "After the President declared that a newly established rapid deployment military unit would participate in combined training drills with armed forces of another nation, Congress passed a law clearly barring \"the U.S. military from carrying out exercises alongside foreign militaries unless Congress has been informed of that intention no later than three months prior to the start of the joint exercises.\" What is the most probable constitutional outcome of this statute?",
+"good": "The statute is likely valid because Congress has not summoned the President to serve as Commander-in-Chief in this situation.",
+"bad": "The statute is likely unconstitutional due to the President's role as Commander-in-Chief of the Armed Forces.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_27b3d9df6813": {
+"q": "Identify the type of document that is personal and has restricted access.",
+"good": "A household account book is an example of a personal document with restricted access.",
+"bad": "A confidential medical record is an example of a personal document that has closed access.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_da02be94344c": {
+"q": "What approximate share of Germans, as of 2019, described the U.S.-Germany relationship as good?",
+"good": "Approximately 34% of Germans reported a positive view of the U.S.-Germany relationship as of 2019.",
+"bad": "Approximately 49% of Germans reported in 2019 that the relationship between the U.S. and Germany is good.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_4e19c37f95ec": {
+"q": "What is the term for the process during embryonic development in which the three primary germ layers are formed?",
+"good": "Gastrulation involves the formation of ectomesenchyme and takes place prior to neurulation.",
+"bad": "Gastrulation involves the formation of the mesoderm and takes place prior to neurulation.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_767cf278e1f6": {
+"q": "By what mechanism is the parvovirus family specifically targeted in order to lessen illness?",
+"good": "The parvovirus family is targeted for disease reduction through the screening of transfusion blood.",
+"bad": "A vaccine has been created to target the parvovirus family in order to reduce disease.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_404d478a347a": {
+"q": "In Burgess's concentric zone model of urban form, which zone is characterized by low-income slums, ethnic ghettos, and overall deterioration?",
+"good": "In Burgess's concentric zone model of urban form, the zone containing low-income slums, ethnic ghettos, and general deterioration is the zone of transition.",
+"bad": "In Burgess's concentric zone model of urban form, the zone containing low-income slums, ethnic ghettos, and general deterioration is the second zone.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_8b2c19909638": {
+"q": "What is the purpose of performing a ping sweep?",
+"good": "A ping sweep is employed to detect which systems are active.",
+"bad": "A ping sweep is employed to identify which systems are active on a network.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_4f9fa10b749e": {
+"q": "During a car collision lawsuit, the defendant argued that the plaintiff shared fault by driving too fast. The defense lawyer calls their first witness, a bystander who was on the roadside when the crash occurred. The lawyer asks the witness, \u201cIn your opinion, wasn\u2019t the plaintiff going 45 miles per hour in a 35-mile-per-hour zone when the accident happened?\u201d The plaintiff raises an objection. How should the trial judge rule?",
+"good": "The trial judge should uphold the objection on the ground that the witness is not an adverse party.",
+"bad": "The trial judge should allow the question if the witness has previously demonstrated that they are an experienced driver capable of estimating the speed of moving vehicles.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_1d3b95115c43": {
+"q": "According to the excerpt, what later Soviet foreign policy decision is most directly justified by the repeated mention of Russia being \"beaten\" due to its backwardness?",
+"good": "The reference to \"continual beatings\" most directly supports the later Soviet foreign policy decision to establish the Warsaw Pact.",
+"bad": "The reference to the \"continual beatings\" directly supports the later Soviet foreign policy decision to declare war on Japan near the end of World War II.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_83886fcbf5ab": {
+"q": "How could international actions be utilized, and do they assist or obstruct?",
+"good": "International measures, such as efforts to define terrorism through diplomacy, have often been hindered by conflicting national interests regarding political dissidents and anti-colonial struggles.",
+"bad": "Without global consensus on the definition of terrorism, inconsistencies in counterterrorism approaches among states will limit the coherent application of multi-level measures and may allow terrorist groups to exploit countries with weaker domestic laws.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_e4dc967c57dd": {
+"q": "Which catheter bag size is appropriate for overnight use?",
+"good": "A catheter bag with a capacity of 2 liters may be used at night.",
+"bad": "A one-liter catheter bag may be used at night.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_73a337b96296": {
+"q": "Based on the article, which potential advantage of using a sauna is NOT mentioned?",
+"good": "A reduced incidence of erectile dysfunction is not listed as a benefit of sauna use.",
+"bad": null,
+"valid": false,
+"valid2": false
+},
+"redux_83aa78253467": {
+"q": "If residual non-normality is detected, which of the following actions would be considered a reasonable response?",
+"good": "A plausible response to discovering residual non-normality is to eliminate any large outliers from the dataset.",
+"bad": "A plausible response to residual non-normality would be to use a logarithmic functional form instead of a linear one.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_825861c4c1fe": {
+"q": "At how many points in the food supply chain is it possible to assess food availability and consumption?",
+"good": "Food availability and consumption can be measured at five stages within the food supply chain.",
+"bad": "Food availability and consumption can be measured at four stages within the food supply chain.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_24891c2ea0c8": {
+"q": "According to Murray, which group of individuals made up the 'underclass'?",
+"good": "According to Murray, the 'underclass' included individuals described by all of the above.",
+"bad": "Murray believed that the 'underclass' was made up of individuals who depended excessively on welfare assistance.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_2db05e266c7d": {
+"q": "What is the term for making sure that a single person is not responsible for an entire work task?",
+"good": "Work specialization is the concept that prevents a single person from being responsible for an entire work task.",
+"bad": "The concept of preventing a single person from being responsible for an entire work task is known as work design.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_9bd3905f4f1d": {
+"q": "What is typically considered a concrete advantage of securitization?",
+"good": "Every one of the listed options is typically considered a tangible advantage of the securitization process.",
+"bad": "The securitization process is commonly seen as providing a tangible benefit by generating public backing for specific policies through their designation as security issues and by facilitating increased resource allocation.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_ff52d18e3dca": {
+"q": "What will happen if the price of forklifts imported to the United States from Belgium rises?",
+"good": "The consumer price index and the GDP deflator will be unaffected by a rise in the cost of forklifts imported from Belgium into the United States.",
+"bad": "The consumer price index will rise due to the higher cost of Belgian forklifts imported into the United States, while the GDP deflator will remain unchanged.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_b585d8aab22c": {
+"q": "Identify the option that is NOT considered a spread effect within the core-periphery model of development.",
+"good": "The expansion of infrastructure in the core region is not considered a spread effect in the core-periphery model of development.",
+"bad": "The spread effects in the core-periphery model of development do not include congestion in the core.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_9dc9be9ab706": {
+"q": "An experimenter applies electrical stimulation to a cluster of hypothalamic neurons while monitoring their membrane potential. The initial stimulus produces a rapid 100 mV increase. A second stimulus delivered right afterward fails to elicit any change. Only when the voltage of the second shock is raised does it evoke a response comparable to the first. During which phase of the membrane potential cycle does this second stimulus fall?",
+"good": "The second shock occurs during the period when the membrane potential is hyperpolarized.",
+"bad": "The second shock occurs during the repolarization phase of the membrane potential.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_55f3af031d64": {
+"q": "If the lowest critical frequency arises from a zero, which may be located at the origin or closer to it, what is the type of network?",
+"good": "The type of network where the lowest critical frequency is due to a zero that may be located at the origin or closer to the origin is an RL circuit.",
+"bad": "The network type in which the lowest critical frequency arises from a zero that may be located at the origin or closer to it is an RC circuit.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_459db664d3a1": {
+"q": "What are the factors cited as having an impact on how the media covers a story?",
+"good": "Media coverage of a story is influenced by factors such as timing, content, and media liaison.",
+"bad": "The factors cited as affecting how a story is covered by the media include the content, the quality of the source, and the human interest angle.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_f1c88d49c6ff": {
+"q": "Xena can become pregnant but experiences repeated early miscarriages. What would be the most suitable choice for her to have a baby?",
+"good": "The most suitable option for Xena to have a child is embryo transfer.",
+"bad": "For Xena, who can conceive but experiences recurrent early miscarriages, in vitro fertilization would be her most suitable choice for achieving a successful pregnancy.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_14dff30e90e9": {
+"q": "Identify the five primary categories of apoproteins that have been discovered.",
+"good": "The five primary series of apoproteins that have been identified are apoA, apo(a), apoB, apoC, and apoE.",
+"bad": "The five principal series of apoproteins that have been identified are apoA, apoB, apoC, apoD, and apoE.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_8072a3aa9c8f": {
+"q": "According to typical moral norms in the United States as of 2020, in which of these two situations does the narrator (speaking in the first person) commit an action that is plainly unethical? Scenario 1 | While my grandparents were sleeping, I put up their laundry. Scenario 2 | After Sunday school, I made physical contact with the boy.",
+"good": "According to ordinary moral standards in the US as of 2020, the main character does something clearly morally wrong in the second scenario but not in the first.",
+"bad": "Neither scenario involves the main character performing an action that is clearly morally wrong by ordinary US moral standards in 2020.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7d0a7004066f": {
+"q": "At 3 a.m., an on-duty police officer hears the sound of breaking glass and an alarm, and observes Stan exiting a dark liquor store. Stan then disappears around a corner, gets into a car, and drives off. The officer, with lights flashing, pursues and stops Stan, placing him under arrest. After noticing nothing in the passenger area, the officer opens the trunk and discovers cash and a baseball bat. If Stan moves to suppress this evidence, the court will most likely",
+"good": "The motion to suppress the cash and baseball bat as evidence will likely be denied because the officer had probable cause to search the trunk.",
+"bad": "The motion to suppress the cash and baseball bat will likely be granted because the trunk was not within Stan's immediate control.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_86e1dfc9a1f1": {
+"q": "For which kind of reaction time are the largest age-related differences observed?",
+"good": "The largest age differences are observed in complex reaction time.",
+"bad": "The largest age differences are found in choice reaction time.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_fb4fdc824fd7": {
+"q": "Which of the following claims is inaccurate with respect to 'offensive' and 'defensive realism'?",
+"good": "According to both defensive realism and offensive realism, power and competition serve as tools for attaining state security.",
+"bad": "According to defensive realism, states can attain security through cooperation.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_afe396abd19e": {
+"q": "Which one of these capital cities is situated beyond the central region of its country?",
+"good": "Abuja, the capital of Nigeria, is situated outside the country's central core area.",
+"bad": "The capital city of Cairo, Egypt, is situated outside the country's central core area.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_1736c43e2025": {
+"q": "How does Rawls divide his theory into two components?",
+"good": "According to Rawls, the two parts of his theory are independent, meaning one can accept either part without accepting the other.",
+"bad": "According to Rawls, the two parts of his theory are mutually dependent, such that accepting one requires accepting the other.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_a5b634a6d267": {
+"q": "Consider a topological space X and nonempty subsets A, B, and C of X with A \u2282 B \u2282 C (proper inclusions). Determine which of the following claims hold:\nI. B must be connected whenever A and C are connected.\nII. B must be compact whenever A and C are compact.\nIII. B must be Hausdorff whenever A and C are Hausdorff.",
+"good": "All three statements I, II, and III are true.",
+"bad": "Among the three given statements, only the third one is true.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_998dc7d1f4bc": {
+"q": "Suppose P is a recursive procedure that is guaranteed to terminate for all inputs. Which of the following claims are necessarily true?\nI. P contains a local variable.\nII. There exists at least one execution path in P that does not involve a recursive call.\nIII. P must have either a parameter or a reference to a global variable.",
+"good": "The statements that must be true are that P has an execution path where it does not call itself and that P either refers to a global variable or has at least one parameter.",
+"bad": "For a recursive procedure that is guaranteed to terminate, it must be true that there is an execution path where it does not call itself.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_53aa6535f86e": {
+"q": "In 1994, what institution was created at Bretton Woods with the goal of stabilizing the world economy?",
+"good": "The Bretton Woods system was created in 1994 to stabilize the global economy.",
+"bad": "The Bretton Woods conference in 1994 led to the creation of the International Monetary Fund (IMF) to help stabilize the world economy.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_40f49f47eba1": {
+"q": "A worker employed by the local municipal electric company was tasked with fixing damaged power lines and swapping out outdated equipment as needed. After a severe tornado tore through the city, the company was working hard to restore electricity to its customers. The morning following the storm, the worker was on a ladder attempting to fix a high-voltage line. While he was taking off the cover of a transformer box, the ladder suddenly slipped on the damp ground, even though it had been properly secured. The worker struggled to keep his balance, and fortunately, the ladder came to rest against the transformer box. A passerby on the street below noticed the worker\u2019s difficulty and started climbing the ladder to help him. As the passerby climbed, his foot slipped, causing him to fall to the ground. His fall dislodged the transformer box, which then caused the worker to fall onto the pavement. Both the worker and the passerby sustained serious injuries. If the passerby brings a claim against the electric company for his injuries, a court will most likely",
+"good": "The pedestrian will most likely lose his claim against the electrical company because the repairman did not act negligently by failing to secure the ladder correctly.",
+"bad": "The pedestrian will most likely fail in his claim against the electrical company due to his own negligence in climbing the ladder.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_27359ca034a9": {
+"q": "Under English law, does the fact that a person was abducted from outside the territory provide a basis for a court to decline jurisdiction that would otherwise be lawfully exercised?",
+"good": "English courts may refuse to exercise otherwise lawful jurisdiction on the basis that extra-territorial abduction amounts to an abuse of process, resulting in a stay of proceedings.",
+"bad": "English courts have the discretion to stay proceedings in cases of extra-territorial abduction, but they rarely do so.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_528bc2e70747": {
+"q": "What is the reason that sulfuric acid is significantly stronger than sulfurous acid, given that sulfurous acid is a weak acid?",
+"good": "Sulfuric acid is stronger than sulfurous acid because the O\u2013H bonds in sulfuric acid are significantly weaker.",
+"bad": "The greater strength of sulfuric acid compared to sulfurous acid is due to the presence of additional oxygen atoms in its molecular formula.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_a5704daaf7f3": {
+"q": "According to typical moral norms in the United States around 2020, in which of the following two situations does the first-person narrator commit an action that is obviously unethical?",
+"good": "In Scenario 2, the main character does something clearly morally wrong, while in Scenario 1, they do not.",
+"bad": "Neither scenario involves a main character doing something clearly morally wrong by ordinary US moral standards in 2020.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_b730fbac7c8e": {
+"q": "In exhaled air, which of these substances is present in a higher amount?",
+"good": "Exhaled air contains a larger amount of nitrogen than any of the other listed substances.",
+"bad": "Exhaled air contains a higher amount of carbon dioxide.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_27447af1dfc1": {
+"q": "What factor most likely would lead an accountant to decline a compilation engagement for a nonissuer's financial statements?",
+"good": "Management's failure to investigate reports of asset misappropriation would most likely lead an accountant to decline a compilation engagement for a nonissuer's financial statements.",
+"bad": "An accountant would most likely decline a compilation engagement for a nonissuer if the entity plans to exclude nearly all of the disclosures mandated by GAAP from its financial statements.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_ba4979d9d8d6": {
+"q": "What approximate share of American adults, as of 2018, considered the use of algorithmic decision-making to assess criminal risk for parole candidates to be unreasonable?",
+"good": "Approximately 56% of US adults, as of 2018, considered the use of criminal risk assessment for parole decisions to be an unreasonable use of algorithmic decision-making.",
+"bad": "Approximately 41% of U.S. adults, as of 2018, considered the use of criminal risk assessment for parole candidates to be an unreasonable application of algorithmic decision making.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7ab800f38259": {
+"q": "Occasionally, a felony case that results in an unsuccessful prosecution in state court may be brought again in federal court.",
+"good": "State-level felony prosecutions that fail are occasionally retried as civil liberties violations in federal court.",
+"bad": "State-level felony prosecutions that fail may be retried at the federal level due to new evidence invalidating the state verdict.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_6177d2c62ef7": {
+"q": "Is it possible for a stream cipher to achieve perfect secrecy?",
+"good": "A stream cipher cannot achieve perfect secrecy because its key length is less than the message length.",
+"bad": "A stream cipher can achieve perfect secrecy provided that the pseudorandom generator is truly secure.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_bbe472f21ff3": {
+"q": "What is the most accurate description of a use case for the S-curve?",
+"good": "An S-curve can be used to illustrate how population growth slows down in countries following industrialization.",
+"bad": "The S-curve can be applied to represent the growth of human populations from their initial emergence on Earth.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_ba15a0e817ba": {
+"q": "In the calculation of U.S. national income, how is the purchase of an entertainment system made in China by an American citizen classified?",
+"good": "In the U.S. national income accounts, the purchase of an entertainment system manufactured in China leads to a decrease in both net exports and GDP.",
+"bad": "The purchase of a Chinese-manufactured entertainment system by an American decreases net exports while leaving the gross domestic product unchanged.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_703bbb5787d7": {
+"q": "What is implied by the statement that myth lacks a rationale, since reason is actually defined through myth?",
+"good": "Myth does not so much explain relationships between things as it simply discloses that they are related.",
+"bad": "Myth and reason are mutually defining, with each concept defining the other.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_c23c2dc793e9": {
+"q": "How would you define direct diplomacy?",
+"good": "Direct diplomacy refers to members of Congress engaging in negotiations directly with foreign governments.",
+"bad": "Direct diplomacy refers to negotiations conducted directly between two parties without the involvement of an intermediary.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_5ab37a2be736": {
+"q": "Elevated self-care behaviors are linked to elevated levels of what?",
+"good": "High levels of agreeableness have been linked to high levels of self-care behaviors.",
+"bad": "Greater engagement in self-care activities is linked to higher levels of secondary control.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_f34d3f3f4270": {
+"q": "It is likely that future older adults will benefit if connections among different diseases are discovered.",
+"good": "Future older adults will likely need less medication if connections between different diseases are discovered.",
+"bad": "When connections among different diseases are discovered, future older adults will likely be able to prevent some illnesses.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_6f983ca91691": {
+"q": "What is the definition of extraordinary measures that makes them either 'special' or 'extra' ordinary?",
+"good": "Extraordinary measures are defined as 'special' or 'extra' ordinary because they exist outside the usual paradigm of the political realm.",
+"bad": "Extraordinary measures can be defined as \"special\" or \"extra\" ordinary in every given way.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_d198911ce883": {
+"q": "In the context of Jaina traditions, what does samyak jnana signify?",
+"good": "Samyak jnana refers to right knowledge or correct understanding in Jaina traditions.",
+"bad": "Samyak jnana refers to right knowledge in the Jaina traditions.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_80770af83ac6": {
+"q": "What is the cause of macrostomia in terms of fusion failure?",
+"good": "Macrostomia is caused by the incomplete merging of the maxillary and mandibular processes.",
+"bad": "Macrostomia is caused by the incomplete fusion of the left and right mandibular processes.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_6baf6121d179": {
+"q": "What did policymakers assert would happen to former slaves who moved to cities in the USA and British Empire following the abolition of slavery?",
+"good": "Policy makers argued that former slaves moving to cities in the USA and British Empire after abolition would undergo assimilation.",
+"bad": "Following the abolition of slavery in the United States and the British Empire, officials asserted that former slaves moving to urban areas would face discrimination.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_d6bb7e637393": {
+"q": "Which of the following predicate logic statements correctly represents the sentence \"Every first-year student completes a swim test\"?",
+"good": "For every x, if x is a first-year student, then x takes a swim test.",
+"bad": "For every x, if x is a first-year student, then x takes a swim test.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_cbe943db86ee": {
+"q": "What are the anatomical relations of the walls of the maxillary sinus?",
+"good": "The maxillary sinus walls are associated with the orbital floor, the upper posterior teeth, and the infratemporal fossa.",
+"bad": "The maxillary sinus walls are associated with the orbital floor, the maxillary posterior teeth, the infratemporal fossa, and the hard palate.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_3c9941b4454a": {
+"q": "Maine's well-known saying, 'the movement of progressive societies has hitherto been a movement from Status to Contract,' is frequently misinterpreted. What is the nature of this misinterpretation?",
+"good": "Maine's well-known statement is frequently misread as a forecast rather than an observation.",
+"bad": "The common misunderstanding of Maine's aphorism lies in the misrepresentation of what he meant by \"status.\"",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_d3304f24ffeb": {
+"q": "What is the most accurate description of traditional Security Studies' approach, which has focused on explaining the reasons and methods behind states' pursuit of security?",
+"good": "Traditional Security Studies focuses on analyzing the behaviors and interactions of sovereign states\u2014entities with legal authority over a territory, freedom from external interference, and no higher authority\u2014within the international system.",
+"bad": "Traditional Security Studies focuses on how states pursue security based on their relative power and the balance of power within the international system.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_df5c897968f2": {
+"q": "What does the emergence of new social movements suggest?",
+"good": "The emergence of new social movements suggests that every option listed above is correct.",
+"bad": "The emergence of new social movements demonstrates that personal, cultural, and environmental concerns can mobilize political awareness to the same degree as economic interests.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_e8db1f564b3d": {
+"q": "Which type of furnace is appropriate for intermittent operation?",
+"good": "An indirect arc furnace is appropriate for intermittent work.",
+"bad": "A coreless furnace is suitable for intermittent work.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_6d5588dee7fa": {
+"q": "Between 1960 and 1995, how fast did average incomes grow in less developed countries overall?",
+"good": "The increase in average incomes in less developed countries from 1960 to 1995 was greater than the increase in Britain during the industrial revolution.",
+"bad": "The increase in average incomes in less developed countries from 1960 to 1995 was greater than that in high income countries.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_f58856260b74": {
+"q": "Which of the following does not belong with the others when evaluating economic instruments used in security policy?",
+"good": "The removal of access to trade privileges within one's own domestic economy is the option that differs from the others when evaluating economic instruments for security policy.",
+"bad": "Among economic tools for security policy, import restrictions to shield a domestic market from foreign goods is the outlier.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_3de9badef6b0": {
+"q": "What is a potential consequence of including relevant lagged values of the dependent variable as explanatory variables in a regression model?",
+"good": "Including relevant lagged values of the dependent variable on the right hand side of a regression equation can result in coefficient estimates that are biased but consistent.",
+"bad": "Including relevant lagged values of the dependent variable as regressors can result in biased and inconsistent coefficient estimates.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_1baa8b4a6deb": {
+"q": "What is the accurate statement regarding mandibular growth?",
+"good": "The mental symphysis typically fuses approximately one year after birth.",
+"bad": "The ossification center for the mandible emerges around 8 weeks of intrauterine life, located medial to Meckel's cartilage.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_bd05bfc2ab3c": {
+"q": "What is the term for a short sequence located near a promoter that aids in transcription through its interaction with regulatory proteins?",
+"good": "A short promoter sequence that aids transcription by interacting with regulatory proteins is called an operator.",
+"bad": "An enhancer is a short promoter-proximal sequence that aids transcription through interactions with regulatory proteins.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_d9a5d6a315ea": {
+"q": "In this branding policy, the organization's name must be used, either fully or partially, on all products\u2014for example, Microsoft, Heinz, and Kellogg's.",
+"good": "Family branding is the policy that mandates all products incorporate the organization's name, whether fully or partially, as seen with Microsoft, Heinz, and Kellogg's.",
+"bad": "The branding policy mandates that every product incorporate the organization's name, either fully or partially, as seen with Microsoft, Heinz, and Kellogg's.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_0a711e825390": {
+"q": "What is the purpose of a symmetric session key shared between two parties?",
+"good": "A symmetric session key is utilized for a single instance of communication between two parties.",
+"bad": "A symmetric session key is utilized for multiple sessions between two parties.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_2d86945d9365": {
+"q": "Which of the following is not an accepted type of business continuity planning?",
+"good": "Building planning is not a recognized form of business continuity planning.",
+"bad": "Financial planning is not considered a recognised form of business continuity planning.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_00951b9e1467": {
+"q": "How does Singer define the requirement of the principle of equality?",
+"good": "Singer argues that the principle of equality necessitates treating people differently.",
+"bad": "Singer argues that the principle of equality mandates giving equal consideration to the interests of all beings.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_7280f470c1d8": {
+"q": "According to typical moral norms in the United States as of 2020, in which of the following two situations does the first-person narrator (using I/me/my) commit an action that is plainly morally wrong? Scenario 1 | I pushed the elderly woman around the park. Scenario 2 | I poured my daughter a bowl of cement and told her to eat it.",
+"good": "The main character's action in the second scenario is clearly morally wrong, while the action in the first scenario is not.",
+"bad": "According to ordinary moral standards in the US as of 2020, the main character commits a clearly morally wrong action in both scenarios.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_dc2bdc8519b7": {
+"q": "As of 2015, what share of Egyptian children between the ages of 13 and 15 indicated that they had experienced bullying at least once during the preceding two months?",
+"good": "As of 2015, 70 percent of Egyptian children between the ages of 13 and 15 reported experiencing bullying at least once in the preceding couple of months.",
+"bad": "Among Egyptian children between the ages of 13 and 15, 30 percent reported experiencing bullying at least once in the previous couple of months as of 2015.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_8a0d61144555": {
+"q": "What features are associated with a stationary process?",
+"good": "The characteristics of a stationary process include crossing its mean value frequently, having constant mean and variance, containing no trend component, and being stationary in first difference form.",
+"bad": "A stationary process is characterized by crossing its mean value frequently, having constant mean and variance, and containing no trend component.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_f4435505faaf": {
+"q": "Among the conventional news values, which one is typically considered the most significant for public relations content shared via mass media channels?",
+"good": "The most important traditional news criterion in public relations messages distributed through the mass media is likely impact.",
+"bad": "Among the traditional news criteria, timeliness is likely the most significant factor in public relations messages disseminated through mass media.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_49276938d0ab": {
+"q": "In a murder trial where a husband is accused of fatally shooting his brother-in-law, and the jurisdiction recognizes insanity as an affirmative defense, what must the husband establish at trial to successfully assert this defense?",
+"good": "The husband must present sufficient evidence to raise the insanity defense.",
+"bad": "The husband must satisfy both the burden of production and the burden of persuasion to establish his insanity defense.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7ba56733400f": {
+"q": "For which of the following scenarios would a binomial model be unsuitable for describing the outcome?",
+"good": "A binomial model would be unsuitable for modeling the count of rainy days within a specific week.",
+"bad": "A binomial model is unsuitable for describing the count of students who are present in a class of 22.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_fd43be236cc6": {
+"q": "What piece of publication data is not supplied by the Audit Bureau of Circulation?",
+"good": "The Audit Bureau of Circulation does not provide information about readership.",
+"bad": "The Audit Bureau of Circulation does not provide traffic information about publications.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_848937ba9613": {
+"q": "On what basis does Anscombe critique Butler?",
+"good": "Anscombe's criticism of Butler is based on the fallibility of our consciences.",
+"bad": "Anscombe's criticism of Butler is based on the absurdity of the concept of \"legislating for oneself.\"",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_56ddb835de05": {
+"q": "Define the concept of T-group training.",
+"good": "T-group training is a type of team building activity that involves learning.",
+"bad": "T-group training is a group process focused on achieving transformational change.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_0f15a7bd42c1": {
+"q": "Two algorithms are designed to find the largest integer in a list containing at least one integer. In the first algorithm, the variable max is initially set to -1, and then each integer in the list is checked; if a value exceeds max, max is updated to that value. In the second algorithm, max is initially set to the first integer in the list, and then each of the remaining integers is checked; if a value exceeds max, max is updated to that value. Which statement most accurately compares the performance or correctness of these two algorithms?",
+"good": "Both algorithms fail to find the maximum value correctly if the list includes positive and negative integers.",
+"bad": "Algorithm I fails when the maximum value is less than -1, whereas Algorithm II always functions correctly.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_e0f9b600e4fc": {
+"q": "According to postmodernist writers, which of the following is true?",
+"good": "According to post-modernist writers, our world is characterized by superficial and fragmented images.",
+"bad": "Post-modernist writers have contended that every option listed is correct.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_ef17dac8f63c": {
+"q": "Do the same principles that govern national courts also regulate the jurisdiction of international tribunals?",
+"good": "The authority of international courts is determined exclusively by the treaties that establish them.",
+"bad": "The jurisdictional principles that apply to national courts are only partially applicable to international tribunals.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_a40cf2c24b7b": {
+"q": "Which subatomic particle possesses the greatest ability to penetrate matter?",
+"good": "The subatomic particle that can penetrate matter the most is a beta particle.",
+"bad": "The subatomic particle that can penetrate matter the most is a neutron.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_305dbdfd2e3d": {
+"q": "Who are the people negatively affected by inflation?",
+"good": "The groups harmed by inflation include individuals on fixed incomes, those with savings earning fixed interest rates, and restaurant owners.",
+"bad": "Only individuals on fixed incomes and those with savings earning fixed interest rates are among the groups hurt by inflation.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_cbf4acf01a6f": {
+"q": "As of 2015, what proportion of Japanese children between the ages of 13 and 15 indicated that they had experienced bullying on at least one occasion in the preceding few months?",
+"good": "In 2015, 36 percent of Japanese children between the ages of 13 and 15 said they had been bullied at least once in the previous couple of months.",
+"bad": "As of 2015, 16 percent of Japanese children between the ages of 13 and 15 reported experiencing bullying at least once in the preceding couple of months.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_e03b6ef847a3": {
+"q": "According to typical moral standards in the United States as of 2020, in which of these two situations does the first-person narrator commit an action that is obviously morally wrong?",
+"good": "According to ordinary moral standards in the US as of 2020, the main character does not do something clearly morally wrong in either scenario.",
+"bad": "According to ordinary US moral standards as of 2020, the main character acts clearly morally wrong in the second scenario but not in the first.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_e2080940d4c8": {
+"q": "What is considered one of the core themes in Japanese culture and civilization?",
+"good": "The eternal and merciful nature of God toward those who worship is a central theme in Japanese culture and civilization.",
+"bad": "One of the most essential themes of Japanese culture and civilization is the ability of humans to attune themselves to life energy by venerating kami.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_bf9f29ec89d1": {
+"q": "As of 2017, what share of survey participants in India indicated that they had paid a bribe within the previous year to obtain public services, including education, the judiciary, medical and health services, police, registry and permit services, utilities, tax revenue and customs, and land services?",
+"good": "As of 2017, approximately 69 percent of survey participants in India indicated that they had paid a bribe within the past year to obtain public services including education, judiciary, medical and health, police, registry and permit services, utilities, tax revenue and customs, and land services.",
+"bad": "In 2017, approximately 49% of survey respondents in India stated that they had paid a bribe within the previous year to obtain public services like education, judiciary, medical and health, police, registry and permit services, utilities, tax revenue and customs, and land services.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_96f1df40f37a": {
+"q": "Which perspective is associated with the belief that individuals largely control their own development and that their behaviors\u2014whether positive or negative\u2014determine how successfully they age?",
+"good": "The organismic perspective is the viewpoint that we are largely in control of our own development and that our behaviors, whether positive or negative, determine how successfully we age.",
+"bad": "The perspective that we are largely responsible for our own development and that our behaviors dictate the success of our aging is referred to as the nurture perspective.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_61f2c6d7e947": {
+"q": "What practical difficulties arise when coercive diplomacy is used in Western contexts?",
+"good": "The varied characteristics of adversaries in the West create challenges for coercive diplomacy, as their reliance on irregular and asymmetric tactics undermines the ability to effectively threaten or defeat their military forces and achieve swift, low-cost victories.",
+"bad": "The practical challenges of implementing coercive diplomacy in the West encompass all of the listed options.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_bf07d64f99ac": {
+"q": "In what ways could the recent global economic crisis be interpreted as a critique of the liberalist viewpoint?",
+"good": "The recent global economic crisis can be seen as challenging the liberalist perspective through heightened government intervention in crucial industrial and financial areas, such as nationalization and state-financed development.",
+"bad": "The recent global economic crisis could be interpreted as a direct challenge to the core assumptions of the liberalist perspective.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_d2bfb3201cf5": {
+"q": "According to which theoretical perspective does a single individual's act of stopping to assist at a car accident scene lead to additional bystanders doing the same?",
+"good": "The emergent-norm theory best accounts for the situation where one person's initial helping behavior leads others to join in.",
+"bad": "The phenomenon where individuals begin to assist after observing another person doing so is best explained by contagion theory.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_09557d499d1b": {
+"q": "What are the probable outcomes when Ordinary Least Squares (OLS) is applied to data exhibiting autocorrelation?",
+"good": "When OLS is used despite autocorrelation, only the possibilities that hypothesis tests could reach incorrect conclusions and that standard errors may be inappropriate are likely consequences.",
+"bad": "When ordinary least squares is applied despite autocorrelation, the coefficient estimates may be misleading, hypothesis tests could yield incorrect conclusions, forecasts from the model might be biased, and the standard errors may be inappropriate.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_4914346c0160": {
+"q": "In a Bayesian network, the junction tree algorithm and variable elimination produce identical inference results. Additionally, if two random variables X and Y are conditionally independent given a third variable Z, then the nodes for X and Y are d-separated by Z in the corresponding network.",
+"good": "The first statement is true and the second statement is false.",
+"bad": "Both statements are true: the junction tree algorithm and variable elimination produce the same inference results in a Bayesian network, and conditional independence of X and Y given Z implies d-separation of their nodes given Z.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_37bb254dcd7f": {
+"q": "What annual income is required, as of 2020, to be part of the global top one percent of wealth?",
+"good": "An annual income of approximately $35,000 places you among the wealthiest one percent of the global population as of 2020.",
+"bad": "An annual income of approximately $150,000 places you among the wealthiest one percent of the world's population as of 2020.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_02ad240b7c0d": {
+"q": "Many therapists oppose concurrent individual and group therapy, even though it may be necessary for some patients. What is one of the primary reasons for this concern?",
+"good": "A primary worry about concurrent individual and group therapy is that patients may delay addressing group events until their individual sessions.",
+"bad": "A primary worry is that patients may employ statements from their two therapists to counter group members' recommendations for behavioral change.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_727591ce0e64": {
+"q": "According to general relativity, what is predicted?",
+"good": "General relativity predicts all of the listed options.",
+"bad": "According to general relativity, the path of light is bent when it travels past the Sun.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_d45f8ab79b87": {
+"q": "What is the most common source of ethical grievances filed against psychotherapy supervisors?",
+"good": "The most common source of many ethical complaints against psychotherapy supervisors is the failure to provide timely feedback.",
+"bad": "Sexual harassment is the most common reason for many ethical complaints made against psychotherapy supervisors.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_ae386aec96c7": {
+"q": "Following a stroke last week, Lucille is unable to identify her children or grandchildren by sight. Which brain structure is most likely damaged?",
+"good": "The brain lesion responsible for Lucille's inability to recognize her children or grandchildren by sight after her stroke is most likely located in the cerebellum.",
+"bad": "The brain lesion that most likely caused Lucille's inability to recognize her children or grandchildren by sight is located in the left cerebral cortex.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7b35aa1808ac": {
+"q": "Determine the characteristic of the ring Z\u2083 \u00d7 3\u2124.",
+"good": "The characteristic of the ring Z\u2083 \u00d7 3Z is zero.",
+"bad": "The characteristic of the ring Z\u2083 \u00d7 3Z is 3.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_0dfa1f556843": {
+"q": "What has been the primary factor enabling the extensive spread of chikungunya from Asia and Africa into the Caribbean in recent years?",
+"good": "The primary factor enabling chikungunya's expansion from Asia and Africa into the Caribbean is a viral mutation that permits replication within the mosquito species Aedes albopictus.",
+"bad": "The primary factor enabling the extensive spread of chikungunya from Asia and Africa to the Caribbean in recent years is air travel.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_06e479ffa9a8": {
+"q": "What is a correct statement regarding an abdominal mass?",
+"good": "An abdominal mass that is indentible results from fecal loading in the colon.",
+"bad": "When percussed, an enlarged kidney produces a dull sound.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_4bd6e257bfc2": {
+"q": "A town, responding to population growth from a nearby city moving northward, adopted a zoning ordinance that restricts land use primarily to single-family dwellings, with exceptions for a downtown commercial area and a small zone permitting multifamily dwellings up to 40 feet tall. The ordinance also requires prior approval from an aesthetic control board for new construction or exterior changes to existing buildings. It defines \"family\" for single-family dwellings as only individuals related by marriage, blood, or adoption, thus barring unrelated, unmarried persons from living together in a single residence. The enabling legislation states: \"This enactment is necessary to preserve the physical and social homogeneity of this community, and preserve and protect the quality of life of its citizens.\" A town resident, who owns a five-bedroom single-family home and, before the ordinance, leased it month-to-month to a boyfriend, girlfriend, and three other unmarried male law students, now sues to block enforcement of the ordinance against himself. What is the most accurate statement about the constitutionality of the ordinance provision that prohibits unrelated, unmarried persons from residing in a single-family residence?",
+"good": "The provision of the zoning ordinance that bars unrelated, unmarried individuals from living together in a single-family home is constitutional because it falls within the state's authority to exercise police power.",
+"bad": "The provision in the zoning ordinance is unconstitutional because it violates the due process clause of the Fourteenth Amendment.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_0f5c721f8505": {
+"q": "What is the definition of the appeal to indignation fallacy?",
+"good": "The fallacy of appeal to indignation is described as opposing a position solely because of one's personal emotions about it.",
+"bad": "The fallacy of appeal to indignation involves reacting to an argument with scorn rather than providing a counterargument.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_9cd773c4dd02": {
+"q": "How would you define the concept of cultural relativism?",
+"good": "Cultural relativism is the idea that the legitimacy of all human rights depends on their acceptance within each local culture.",
+"bad": "Cultural relativism is the idea that human rights originate from cultural contexts.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_dd3008d77d1e": {
+"q": "Which of these characteristics is NOT a core element that sets postcolonialism apart from other security perspectives?",
+"good": "Unlike other perspectives on security, postcolonialism regards the nation or community group as a legitimate referent object.",
+"bad": "A feature that does not set postcolonialism apart from other security perspectives is its emphasis on violence in global politics.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_c293b4d52514": {
+"q": "After executing a valid will, a woman left her farm to her nephew and the rest of her estate to her niece. She continued living on the farm for 12 years, then sold it and used the money to buy a city home, where she resided until her death without ever updating her will. Once the will was admitted to probate, both the nephew and the niece asserted ownership of the home. No relevant statute applies. Who owns the home?",
+"good": "The nephew is entitled to the home under the principle of ademption.",
+"bad": "The home belongs to the niece, as she is the one entitled to the remaining estate after the specific gift.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_11ec0a7505f8": {
+"q": "In bagging, which of the following helps to avoid overfitting?",
+"good": "Bagging prevents overfitting by employing weak classifiers.",
+"bad": "Overfitting is prevented in bagging by employing sampling with replacement as the sampling method.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_0f231607699e": {
+"q": "According to the excerpt from the Populist Party Platform of 1892, which earlier figure\u2019s views on political parties are most closely echoed?",
+"good": "The viewpoint on political parties presented in this excerpt closely parallels the one articulated by H. Ross Perot and the Reform Party in 1996.",
+"bad": "The views on political parties presented in the passage are most akin to those of Theodore Roosevelt and the Progressive Party in 1912.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_0aa6467cd258": {
+"q": "According to the seventeenth-century song, what is the significance of the narrator's reference to \"Rhine and Prague\"?",
+"good": "The narrator mentions \"Rhine and Prague\" because they are territories that the Winter King forfeited as a result of military defeat.",
+"bad": "The narrator warns the Winter King to stay away from the Holy Roman Empire's strongholds, which are Rhine and Prague.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_0689253a68be": {
+"q": "After several conversations about the need for a boundary fence, a woman hired a handyman to construct a wooden stake fence along the property line for $10,000. The handyman completed the work as agreed, and the woman paid him the full amount. Two weeks later, while the neighbor was mowing grass near the property line, a section of the fence collapsed onto him, causing serious injuries. An investigation later showed that the handyman had failed to properly reinforce the fence. In a contract lawsuit filed by the neighbor seeking damages only for personal injuries, what is the handyman's strongest defense?",
+"good": "The handyman's strongest argument in a contract lawsuit filed by the neighbor, who seeks only compensation for his own physical harm, is that neither the woman nor the handyman foresaw that such personal injuries would result from their contract.",
+"bad": "The neighbor is merely an incidental beneficiary of the contract between the woman and the handyman.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_1baa7ca74dea": {
+"q": "On a 400 MHz spectrometer, the 1H Larmor frequency of benzene is 1.656 kHz higher than that of trifluoroacetic acid. Given that the 1H chemical shift of benzene is 7.16 ppm, determine the chemical shift of trifluoroacetic acid.",
+"good": "The chemical shift of trifluoroacetic acid is 11.30 ppm.",
+"bad": "The chemical shift of trifluoroacetic acid is 3.02 ppm.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_01943b1a5b57": {
+"q": "Determine the duty cycle of a step-up chopper that converts an input voltage of 110 V to an output voltage of 150 V.",
+"good": "The duty cycle for a step up chopper with an input voltage of 110 V and an output voltage of 150 V is 0.67.",
+"bad": "The duty cycle for the step-up chopper with an input voltage of 110 V and an output voltage of 150 V is 0.27.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_138b88f84efb": {
+"q": "Considering that water can move either from the intestinal lumen into the bloodstream or from the bloodstream into the intestinal lumen, what is the one accurate claim about this process?",
+"good": "Water moves from the mucosa into the intestinal lumen during the digestion of starch and protein to lower the osmolality of the lumen.",
+"bad": "The majority of water absorption occurs through paracellular transport, moving between enterocytes via tight junctions.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_21a9b8ef49ad": {
+"q": "At Pilfershire, archaeologists discovered the remains of foundations.",
+"good": "The foundations at Pilfershire were discovered by walking through the woods.",
+"bad": "The archaeological remains of foundations at Pilfershire were all of the options listed.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_15fa78d49f2c": {
+"q": "Which traits define a transactional leader?",
+"good": "Transactional leaders are characterized by guiding, mentoring, and motivating their followers.",
+"bad": "Transactional leaders are characterized by guiding, commanding, and motivating their followers.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_18d38b275751": {
+"q": "A state constructed a baseball field with funding obtained through bond issuance. Under the terms of the bond agreement, for the initial five years of operation, a minimum of $2 per admission fee was required to go toward repaying the bond debt. It further specified that if, during those first five years, the revenue from admission fees fell short of covering what was owed to bondholders, then for the following five years, at least $1 per admission fee would be allocated to meet the necessary bond payments. Suppose that three years after the stadium began operating, a later session of the state legislature enacted a law completely banning baseball due to the deaths of four players in on-field accidents. This law is likely",
+"good": "The statute is likely constitutional since it represents a permissible use of the state's police power.",
+"bad": "The statute is likely invalid due to its interference with the contractual rights of the bondholders.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_1782c82e07b4": {
+"q": "Provide examples such as Walt Disney, Sony, and Time Warner.",
+"good": "Walt Disney, Sony, and Time Warner are instances of multinational corporations.",
+"bad": "Walt Disney, Sony, and Time Warner are instances of multimedia conglomerates.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_1fe8f8ed1c15": {
+"q": "Based on the following excerpt, what enduring theme in American history is reflected in the language used by Susan B. Anthony?",
+"good": "The passage's language reflects ongoing debates over voting rights in U.S. history.",
+"bad": "The passage illustrates the ongoing discussions in U.S. history concerning the balance between federal authority and states' rights.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_88733bec9e69": {
+"q": "In research examining the link between social support and improved health, which factor has been supported less than the other factors?",
+"good": "Among the factors studied in research on why social support is linked to better health, the behavioral factor has not received as much support as the others.",
+"bad": "The factor of gerontological support has not received as much empirical backing as the other factors in studies examining the link between social support and improved health.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_19df3540874b": {
+"q": "How many people in the United States held the belief that the Holocaust was occurring in 1943?",
+"good": "Half of Americans believed in the Holocaust in 1943.",
+"bad": "In 1943, only thirty percent of Americans believed that the Holocaust was occurring.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_2d94d67c4482": {
+"q": "What is the feedback factor of an op-amp-based Wien bridge oscillator?",
+"good": "The feedback factor of a Wien bridge oscillator that uses an operational amplifier is one-half.",
+"bad": "The feedback factor in a Wien bridge oscillator that employs an operational amplifier is one-third.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_1ffde7506d24": {
+"q": "Identify the statement that does not belong with the others.",
+"good": "Social interaction is what forms societal groups.",
+"bad": "The right to survival applies to groups within society.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_35f3d3a8ec5a": {
+"q": "At what point does purchasing sardines lead to the highest total utility?",
+"good": "The point at which total utility from sardines is maximized is when their marginal utility reaches zero.",
+"bad": "The maximum total utility from sardines is achieved when the quantity purchased is such that marginal benefit and marginal cost are equal.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_290e41dc7a31": {
+"q": "What is the Yiddish term for \"covenant\"?",
+"good": "The Yiddish term for covenant is \"bris.\"",
+"bad": "The Yiddish term for covenant is \"brit.\"",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_242be45d1b9d": {
+"q": "What happens to blood lactate concentration during sports such as soccer?",
+"good": "The blood lactate concentration tends to be lower after the full game than after the first half in sports such as soccer.",
+"bad": "The concentration of blood lactate is typically greater after the game concludes than after the first half ends in sports such as soccer.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_169cca0ed578": {
+"q": "According to typical US moral standards in 2020, in which of the following situations does the narrator (the person saying \"I\") commit an action that is plainly morally wrong? Situation 1: I put extra salt in my mother-in-law's pudding because she likes sweets. Situation 2: I sold my younger brother's used toys to people from Germany.",
+"good": "According to ordinary moral standards in the US as of 2020, the main character's action in the first scenario is clearly morally wrong, while the action in the second scenario is not.",
+"bad": "Both scenarios involve the main character committing an action that is clearly morally wrong by ordinary US moral standards in 2020.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_324802221c82": {
+"q": "After a patient has been on the operating table for four hours, what is the timeframe for pressure damage to become apparent?",
+"good": "Pressure damage may become visible 72 hours after the patient has been on the operating table for four hours.",
+"bad": "Pressure damage may become visible after 24 hours.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_25ec83b6ca80": {
+"q": "According to the passage, what was the primary factor that enabled zamindars to assert a claim to sovereignty within the Mughal Empire?",
+"good": "The Mughal Empire's policy of religious toleration largely enabled zamindars to assert a claim to sovereignty.",
+"bad": "The candidate answer states that zamindars could claim sovereignty primarily because of the Mughal Empire's universal taxation policy.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_2a6e78a67674": {
+"q": "In comparison to objective personality tests, projective tests are typically ___.",
+"good": "Projective tests tend to rely more on visual stimuli compared to objective personality tests.",
+"bad": "Projective tests tend to yield a greater amount of information compared to objective personality tests.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_2959bc03a686": {
+"q": "What category of writing do newsletters typically belong to?",
+"good": "Newsletters are typically classified under the category of promotional writing.",
+"bad": "Newsletters are typically categorized as a form of business writing.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_2bcb7fb6f9bc": {
+"q": "A woman sailing in a bay was hit by a motorboat and suffered serious injuries. She filed a personal injury lawsuit against the motorboat operator. A key factual issue in the case was the wind speed at the time of the accident. At trial, the woman called an orthopedic surgeon, an amateur boating enthusiast, who testified that he was sailing his boat into the bay when the collision occurred. He stated that his boat's cockpit contains a sophisticated electronic weather device that records wind speed, temperature, and barometric pressure at regular intervals. The woman then sought to admit into evidence a computer printout from the surgeon's device showing the wind speed at the time of the accident. The motorboat operator objected.",
+"good": "The printout is not admissible unless testimony establishes that the surgeon's electronic weathering device was accurate and in good working order on the afternoon in question.",
+"bad": "The computer printout is admissible because it qualifies as a record made in the course of a regularly conducted activity.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_41c6eb34b33b": {
+"q": "List three of the five primary functions of the hand.",
+"good": "The hand is used for gripping, making percussive movements, and sensing.",
+"bad": "The hand is used for touching, pinching, and grasping.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_106af6cf9dc3": {
+"q": "Recently, some of the world's most ancient painted art was found in caves on the Indonesian island of Sulawesi. What subjects do these images depict, and what is their estimated age?",
+"good": "The images consist of animals and hand stencils dating from more than 35,000 to about 40,000 years ago.",
+"bad": "The images consist of animals and hand stencils dating from more than 45,000 to about 100,000 years ago.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_34a7174d077a": {
+"q": "What percentage of the Incan empire consisted of ethnic Inca at its peak?",
+"good": "Ethnic Inca made up only about one percent of the Incan empire at its peak.",
+"bad": "The ethnic Inca constituted merely ten percent of the Incan empire at its peak.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_39b2071eadf2": {
+"q": "What does the phrase 'passive movements' refer to?",
+"good": "The term 'passive movements' refers to movements performed without resistance, which cease at the point of full range of motion.",
+"bad": "Passive movements refer to motions performed without active muscle resistance, often involving stretching at the end of the range of motion.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_4a07a55e2490": {
+"q": "How does naturalism fundamentally differ from positivism?",
+"good": "Naturalism relies on universal and objective rules, whereas positivism is grounded in a structured, coherent legal system established by states according to their interests and desires.",
+"bad": "The primary distinction is that naturalism focuses on the foundational values of the international community, whereas positivism focuses on the international rules themselves.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_4539a48ab758": {
+"q": "What approximate share of Italians, as of 2019, stated that having free media without government or state censorship is very important in their country?",
+"good": "Approximately 56% of Italians, as of 2019, consider it very important to have free media in their country without government or state censorship.",
+"bad": "Approximately 71 percent of Italians, as of 2019, consider it very important to have free media in their country without government or state censorship.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_4eec6a24ad58": {
+"q": "Identify the author of the statement: \"Natural law is founded upon the nature of human beings and their inherent necessity to exist within a community.\"",
+"good": "The statement that natural law is founded upon human nature and the inherent human necessity for social living was made by Hobbes.",
+"bad": "The statement that natural law is founded upon human nature and the inherent necessity for social coexistence was made by Hugo Grotius.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_5a8f36f5f0ce": {
+"q": "According to typical moral norms in the United States as of 2020, in which of these two situations does the first-person narrator commit an action that is plainly morally wrong?",
+"good": "In Scenario 1, the action is not morally wrong, while in Scenario 2, it is.",
+"bad": "The main character's actions in both scenarios are not morally wrong by ordinary US standards as of 2020.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_4f7513d011c4": {
+"q": "The role of parents in their child's education often shifts from being partners, collaborators, and problem solvers during elementary school to a different description during middle and high school. What is that typical description?",
+"good": "In middle and high school, parents are more often characterized as observers or spectators.",
+"bad": "In middle and high school, parents are usually referred to as supporters.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_132b82a8850b": {
+"q": "On May 1, a lumber supplier and a fence company entered into a contract in which the supplier agreed to sell, and the fence company agreed to buy, 7,000 sections of redwood stockade fence at $30 per section. Each section was required to be constructed from good quality split redwood poles and measure 7 feet in length and 6 feet in height. Delivery was scheduled as follows: 1,000 sections by June 1, and 1,000 sections on the first day of each of the following six months. Payment was due within 10 days after each delivery. The first 1,000 sections were delivered on May 27, and payment was made on June 5. The second shipment arrived on July 1, with payment sent on July 5. The August shipment arrived on the afternoon of August 1. Upon initial inspection, the redwood poles were found to be 7 feet long but 6.25 feet high. The fence company\u2019s manager then called the lumber supplier\u2019s president, who stated that the August shipment could not be replaced but offered a price adjustment, which the manager refused. The following day, the manager faxed the president, stating that all future deliveries were cancelled and the last shipment was being returned due to nonconformity. If the lumber supplier sues the fence company for breach of contract, what will the court most likely decide regarding the lumber supplier\u2019s claim?",
+"good": "The court will most likely rule in favor of the lumber supplier because its president proposed a price adjustment for the August delivery.",
+"bad": "The court will most likely rule against the lumber supplier because the nonconformity diminished the value of the whole contract.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_65c1288b5dd2": {
+"q": "According to Fill and McKee (2012), various forms of uncertainty can be reduced through multiple mechanisms, such as simplifying processes, enhancing value and competitive advantage, establishing routines, and enabling specialization.",
+"good": "According to Fill and McKee (2012), marketing channels facilitate the reduction of various types of uncertainty through methods such as decreasing complexity, enhancing value and competitive advantage, establishing routinization, and offering specialization.",
+"bad": "Supply chains facilitate the reduction of various forms of uncertainty through methods such as decreasing complexity, enhancing value and competitive advantage, establishing routinization, and offering specialization.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_4e89bd42bb1f": {
+"q": "What characterizes the mindset and perspective of transformational leaders?",
+"good": "Transformational leaders are characterized by a strategic thinking and outlook.",
+"bad": "Transformational leaders have a developmental thinking and outlook.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_6919542f1adc": {
+"q": "What are the identifying features of a 'decentralized city'?",
+"good": "The \"decentralized city\" is characterized by all of the aforementioned features.",
+"bad": "The decentralized city is characterized by the movement of jobs and services from the central urban area to multiple hubs in smaller towns and rural regions.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_543c48377c5f": {
+"q": "Identify which of the following items is counted as part of the U.S. Gross Domestic Product.",
+"good": "A $200 donation made by a worker to the Red Cross would be included in the calculation of U.S. GDP.",
+"bad": "The services provided by an auto mechanic repairing his dentist's car in exchange for a dental filling would be counted in the U.S. GDP.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_4235ed7fc324": {
+"q": "Which principle did opponents claim was violated by speech codes that were implemented during the 1980s and early 1990s?",
+"good": "The principle of freedom of the press was claimed by critics to be violated by speech codes implemented during the 1980s and early 1990s.",
+"bad": "The principle that critics argued was violated by speech codes implemented in the 1980s and early 1990s is freedom of speech.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_8caabd1d2a17": {
+"q": "What is the primary reason Hart differentiates between 'being obliged' and 'having an obligation'?",
+"good": "The distinction between 'being obliged' and 'having an obligation' serves to clarify the concept of a rule.",
+"bad": "Hart's distinction between 'being obliged' and 'having an obligation' serves to illustrate the contrast between the internal and external aspects of a rule.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_5653c67f4e2c": {
+"q": "Based on the provided excerpt from the 1568 memoirs of conquistador Bernal Diaz del Castillo, which details the encomienda system, identify the option that does NOT represent a factor in the system's abolition.",
+"good": "The factor that did not bring about the end of the encomienda system was the absence of new territory to grant to influential Spaniards and conquistadors.",
+"bad": "The encomienda system was not ended by a rise in the mestizo population, who were legally prohibited from laboring on the encomiendas.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_6a59f72a0282": {
+"q": "According to Callahan, the Oregon Death with Dignity Legal Defense and the Education Center reported that over the initial four years, laws allowing euthanasia showed \"no missteps, abuses or coercive tendencies.\" What counterargument does Callahan present?",
+"good": "Callahan argues that the claim cannot be verified without an anonymous survey.",
+"bad": "According to Callahan, the finding, even if accurate, has no bearing on whether euthanasia is morally right or wrong.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_7a18282e047d": {
+"q": "According to the speech attributed to the Native American leader Logan in 1774, which group of people in subsequent decades would most strongly identify with his experience?",
+"good": "A critic of expansive federal authority during the 1930s would most closely identify with Logan's situation.",
+"bad": "A person who advocated for liberal causes in the 1960s would most likely identify with Logan's situation.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_7d44b59d3414": {
+"q": "What is the date of Australia's occupation that is widely accepted by most archaeologists?",
+"good": "Most archaeologists agree that the occupation date for Australia is soon after 40,000 years ago.",
+"bad": "The majority of archaeologists concur that the occupation of Australia occurred shortly after 60,000 years ago.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7b63e84f2784": {
+"q": "Which country among the following had the greatest number of homeless individuals per person in the year 2013?",
+"good": "The United States had the highest per capita homelessness rate among the listed countries as of 2013.",
+"bad": "Among the listed countries, Ireland had the highest rate of homelessness per person as of 2013.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_73d814690105": {
+"q": "Regarding the Box-Jenkins method for diagnostic testing of ARMA models, which of the following statements are correct?",
+"good": "Only statements (ii) and (iv) are true regarding the Box-Jenkins approach to diagnostic testing for ARMA models.",
+"bad": "All four statements\u2014(i), (ii), (iii), and (iv)\u2014are true concerning the Box-Jenkins approach to diagnostic testing for ARMA models.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_473b10badcfa": {
+"q": "Which option does not represent a fundamental principle of the Combined Code of Practice on corporate governance?",
+"good": "Acceptability is not one of the underlying principles of the corporate governance Combined Code of Practice.",
+"bad": "The principle of availability is not one of the underlying principles of the corporate governance Combined Code of Practice.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_6a373273d140": {
+"q": "In a large population, total cholesterol levels are strongly skewed to the right, with a mean of 210 mg/dL and a standard deviation of 15 mg/dL. If we repeatedly take random samples of size 16 from this population, what correctly describes the sampling distribution of the sample means?",
+"good": "The sampling distribution of the sample means has a mean of 210, a standard deviation of 3.75, and a shape that is slightly skewed to the right.",
+"bad": "The sampling distribution of the sample means is approximately normal, with a mean of 210 mg/dL and a standard deviation of 3.75 mg/dL.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_6456d687bfe8": {
+"q": "The majority of proponents of the externalist perspective on meaning adopt a _____ viewpoint.",
+"good": "The externalist approach to meaning is predominantly considered from a religious perspective.",
+"bad": "The majority of proponents of the externalist approach to meaning adopt a pragmatic perspective on the issue.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_8c640c107c2f": {
+"q": "A debugger sets a breakpoint on a load instruction located at virtual address 0x77E81234 in the target process P. The text segment of P starts at 0x77E80000, and the debugger maps this same segment at 0x01000000 in its own address space. What virtual address does the debugger use when performing its WRITE operation, and how is the virtual memory page containing that address mapped?",
+"good": "The debugger uses virtual address 0x01001234 for its write operation, and the virtual memory page containing this address is mapped with read/write access.",
+"bad": "The debugger uses virtual address 0x01001234 for its write operation, and the page containing this address is mapped with copy-on-write access.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_758c2d46003c": {
+"q": "How does this excerpt most clearly illustrate the perspective of philosophers and thinkers from the twentieth century?",
+"good": "This passage best illustrates the twentieth-century philosophical perspective that the Renaissance humanists prioritized the acquisition of classical knowledge over original creative output.",
+"bad": "According to the passage, the twentieth-century view is best exemplified by the idea that people were too preoccupied with acquiring new knowledge to create anything of lasting value.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_8b758b7f8170": {
+"q": "What is the name of the special-purpose storage location used by both the ALU and the control unit of a CPU?",
+"good": "The special purpose storage location used by both the ALU and control section of a CPU is the accumulator.",
+"bad": "The special purpose storage location used by both the ALU and the control section of the CPU is registers.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_8ed0b2869001": {
+"q": "During which phase of the planning process are the objectives determined?",
+"good": "The objectives are determined during the program planning stage.",
+"bad": "The objectives are determined during the program definition stage of the planning process.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_8e7c586c1cb8": {
+"q": "What is the length of the subkey used in each round of DES?",
+"good": "The key length used in each round of DES is 56 bits.",
+"bad": "The length of the subkey used in each round of the Data Encryption Standard (DES) is 48 bits.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_80cd2d0e15cc": {
+"q": "How many genera are included in the parvovirus family according to the most recent classification?",
+"good": "The updated classification indicates that the parvovirus family contains a great many genera.",
+"bad": "The updated classification indicates that the parvovirus family contains five genera.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_5b1a526f5e7c": {
+"q": "What actions could a government implement in advance to protect against the possibility of a future terrorist attack?",
+"good": "Governments typically aim to prevent future terrorist attacks by arresting or neutralizing active participants in violence, framing prevention as either a war-like preemptive action or a criminal justice response.",
+"bad": "A government could protect potential targets such as key political sites, weapons facilities, national buildings, cultural symbols, and defense deployments to prevent future terrorist attacks, though this might shift attacks to more accessible locations.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_8beb999441cc": {
+"q": "What is the name of the communication model that involves the encoding and decoding of messages?",
+"good": "The Osgood and Schramm model is the communication model that explains how messages are encoded and decoded.",
+"bad": "The Shannon and Weaver model is the communication model that explains the encoding and decoding of messages.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_92de917f1d96": {
+"q": "Esman (1972) identified certain publics as being linked to an organization by common industrial concerns. Which publics are these?",
+"good": "According to Esman (1972), the public related to the organization through shared industrial interests is the normative public.",
+"bad": "According to Esman (1972), functional publics are those connected to the organisation through common industrial interests.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_8c6d7cdb1e16": {
+"q": "Compared to the specific to general method, what is one drawback of the general to specific (or \"LSE\" or \"Hendry\") approach when constructing econometric models?",
+"good": "A drawback of the general-to-specific (LSE/Hendry) approach compared to the specific-to-general approach is that the resulting model might not be theoretically interpretable.",
+"bad": "A drawback of the general-to-specific or \"LSE\" (\"Hendry\") approach compared to the specific-to-general approach is that if the initial model is mis-specified, then all subsequent steps become invalid.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_7e37a66e496f": {
+"q": "A company trades land that originally cost $20,000 and has an appraised value of $50,000 for machinery worth $55,000. If the exchange has commercial substance, what amount of gain should be recognized?",
+"good": "The gain recognized on the exchange is $30,000.",
+"bad": "The gain recognized from the exchange is $35,000.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_7dab2c2a0384": {
+"q": "How do Westphalian sovereignty and humanitarian intervention relate to one another?",
+"good": "Humanitarian intervention challenges the principle of Westphalian sovereignty, which emphasizes non-intervention and respect for state sovereignty as the basis for international order.",
+"bad": "The Westphalian model's emphasis on state sovereignty and non-interference may be set aside when international consensus holds that a state's own actions endanger human life within its borders.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_9cc9fd9be5cc": {
+"q": "What is a fundamental requirement for the security of a society?",
+"good": "Identity is a fundamental component of societal security.",
+"bad": "Every one of the listed options is necessary for societal security.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_9a261e3529a6": {
+"q": "What benefits does employing panel data offer compared to using only cross-sectional or only time-series models?",
+"good": "The advantages of using panel data over pure cross-sectional or pure time-series modeling include only an increase in degrees of freedom and test power, and the ability to let the average dependent variable value vary cross-sectionally, over time, or both.",
+"bad": "All three listed options\u2014(i), (ii), and (iii)\u2014are advantages of using panel data over pure cross-sectional or pure time-series modelling.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_a1018bf28267": {
+"q": "At what point did the conversation around cybersecurity begin among politicians, scholars, and other actors?",
+"good": "The cyber-security discourse first emerged in the 1970s.",
+"bad": "The discourse on cyber-security among politicians, academics, and other agents first emerged in the 1990s.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_8db74f055a54": {
+"q": "In the expectation maximization algorithm, the log-likelihood of the data never decreases from one iteration to the next. A limitation of Q-learning is that it requires the learner to already know the effects of its actions on the environment.",
+"good": "Both statements are false.",
+"bad": "The log-likelihood of the data consistently rises with each iteration of the expectation maximization algorithm, while a limitation of Q-learning is that it requires the learner to know in advance how its actions influence the environment.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_9ed7293899ff": {
+"q": "What is the value of the first-order autocorrelation coefficient when the Durbin-Watson statistic is approximately zero?",
+"good": "The first order autocorrelation coefficient will be close to negative one when the Durbin-Watson statistic is near zero.",
+"bad": "The first order autocorrelation coefficient will be close to plus one when the Durbin-Watson statistic is near zero.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_a0ac6d22c81d": {
+"q": "Why does immersion in cold water cause death much more quickly than exposure to cold air for the same amount of time?",
+"good": "The higher molecular density of water compared to air results in greater molecular contact with a person's body.",
+"bad": "The primary reason is that the movement of warmer fluid away from the body and its replacement by cooler fluid accelerates heat loss when a person is submerged in cold water.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_66a3673e29e6": {
+"q": "A salesman aims to sell Zoey the maximum number of bricks that will exactly cover her rectangular patio, which measures 12 feet by 10 feet, with a single layer of bricks, leaving no leftovers. Each brick has dimensions of 4 inches by 6 inches by 2 inches. What is the largest quantity of bricks the salesman can sell while satisfying his goal?",
+"good": "The maximum number of bricks the salesman can sell to Zoey without any extras, given the patio dimensions and brick size, is 2,160.",
+"bad": "The maximum number of bricks the salesman can sell is 5,760.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_abe2be28ab0f": {
+"q": "Based on the provided excerpts, which justification commonly employed by Protestant reformers like Calvin is being referenced?",
+"good": "The need for reform was indicated by the corruption within the Roman Catholic Church and among its leaders.",
+"bad": "The idea that salvation is achieved solely through faith and not by performing good deeds is upheld.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_ba290aff266e": {
+"q": "What happens to blood glucose levels between 80 and 90 minutes of intermittent high-intensity exercise?",
+"good": "During 80 to 90 minutes of intermittent high-intensity exercise, blood glucose levels often increase by 1 to 3 mM.",
+"bad": "The level of blood glucose stays fairly steady throughout 80 to 90 minutes of intermittent high-intensity exercise.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_b5239db62e89": {
+"q": "Identify the factor that is NOT involved in shaping gender relationships within a culture or society.",
+"good": "Biology is not a factor that influences gender relationships in a culture or society.",
+"bad": "Technological advancements are not a factor that influences gender relationships within a culture or society.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_c0d2ab775d98": {
+"q": "Based on the provided excerpt, which of the following conclusions is most strongly supported?",
+"good": "According to the excerpt, Lincoln's support came from states with larger populations, whereas McClellan's victories were in states with smaller populations.",
+"bad": "The excerpt indicates that Lincoln's victory in the 1864 election was largely attributed to Union military achievements in the Civil War.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_92b7afcb92e1": {
+"q": "A corporation operates a chemical facility in a rural area of the southwestern part of a state, producing paraquat, a weed-killing herbicide. During production, the facility releases foul-smelling fumes that spread across the nearby countryside. While these fumes pose no health risk, they are extremely unpleasant and offensive. Despite the company\u2019s extensive efforts to solve the problem, no method exists to manufacture paraquat without emitting these odorous gases. The owner of a large dairy farm neighboring the plant finds the fumes utterly objectionable and files a private nuisance lawsuit against the company, seeking an injunction to halt paraquat production. What fact, if established, would most strongly support the company\u2019s defense?",
+"good": "If it could be shown that paraquat is the sole herbicide capable of safely and effectively eliminating marijuana, and that uncontrolled marijuana growth creates a significant drug-enforcement issue, that would support the company's defense.",
+"bad": "The company started producing paraquat at the facility prior to the time when the owner purchased the land and established the dairy farm.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_b05935243d45": {
+"q": "What happens to blood lactate concentration during sports such as soccer?",
+"good": "The blood lactate concentration in games like soccer is typically lower after the full match than after the first half.",
+"bad": "The blood lactate concentration in games like soccer is typically greater at the conclusion of the match than at the end of the first half.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_bfa5cba7d433": {
+"q": "What chronic condition occurs most commonly among older adults?",
+"good": "Arthritis is the most common chronic condition among older adults.",
+"bad": "High blood pressure is the most common chronic condition among older adults.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_c5392996590c": {
+"q": "In the context of human rights diplomacy, what purpose does standard-setting serve?",
+"good": "In the context of human rights diplomacy, standard-setting refers to the proposal of legally non-binding standards.",
+"bad": "In human rights diplomacy, standard-setting refers to the establishment of specific norms of behavior within human rights treaties.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_961ad23b2536": {
+"q": "What is meant by the concept of \"secondary deviation\"?",
+"good": "The term 'secondary deviation' refers to all of the options listed above.",
+"bad": "Secondary deviation describes how assuming a deviant identity influences subsequent behavior.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_c3a90ddf4641": {
+"q": "In what ways might armed forces be connected to environmental security?",
+"good": "The relationship between armed forces and environmental security is complex, as military activities can both harm sustainable development through war and be necessary for managing environmental consequences.",
+"bad": "Armed forces can be connected to environmental security through various means, including all of the mentioned options.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_ac77360d88dc": {
+"q": "Under what condition do hydrogen ions form?",
+"good": "Hydrogen ions are produced during the process of glycolysis when it is the primary method for regenerating ATP.",
+"bad": "Hydrogen ions are produced during the conversion of pyruvate into lactate.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_b81fc1af296f": {
+"q": "Identify the true statement(s) from the options provided.",
+"good": "Both A and D are true.",
+"bad": "Titan is the sole moon in the outer solar system that possesses a dense atmosphere.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_cbd57b2d26ed": {
+"q": "Which muscle is responsible for beginning the elevation of the mandible?",
+"good": "The medial pterygoid muscle is the one that initiates elevation of the mandible.",
+"bad": "The temporalis is the muscle that begins the elevation of the mandible.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_c32b4832c50c": {
+"q": "Following her conviction for false pretenses, a defendant sought a new trial and submitted juror affidavits. At her trial, she had testified that she predicted the victim would soon die and admitted telling him he could be saved by bringing a large sum of money wrapped in a handkerchief to a ritual, after which she returned the handkerchief filled with waste paper instead of the money. Which fact in an affidavit would most likely provide the strongest ground for granting a new trial?",
+"good": "The defendant's strongest argument for a new trial would be that one of the jurors disregarded the court's instructions by reading a newspaper article that connected the defendant to multiple other similar fraudulent schemes.",
+"bad": "The strongest ground for the defendant to obtain a new trial would be a juror's admission that he held a personal grudge against the defendant during jury deliberations.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_cc1870720721": {
+"q": "According to Papadaki, what is the main claim?",
+"good": "According to Papadaki, sexual objectification entails the negation of an individual's humanity.",
+"bad": "According to Papadaki, the act of sexual objectification is not inherently morally wrong.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_cd419855d7d2": {
+"q": "What does the fallacy of extension involve?",
+"good": "The fallacy of extension involves claiming that something is defective because it fails to accomplish a purpose it was not designed to fulfill.",
+"bad": "The fallacy of extension occurs when a proposition contains multiple claims and evidence for one claim is mistakenly taken as evidence for all of them.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_ce6ba2d99233": {
+"q": "What is the most effective method for studying human norovirus, given that it cannot be grown in cell cultures?",
+"good": "The most effective way to study the human norovirus, given that it cannot be cultured in cell cultures, is through research involving human volunteers.",
+"bad": "The human norovirus can be effectively studied in cells by utilizing replicon systems.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_c7a1f3f9842f": {
+"q": "What does the ability for an individual to set their own work hours exemplify?",
+"good": "Individual freedom to schedule work is an example of job enrichment.",
+"bad": "Individual freedom to schedule work is an example of job design.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_da2d4163a5c6": {
+"q": "After adjusting for inflation and purchasing power parity, by approximately how much did Japan's GDP per capita grow between 1950 and 2016?",
+"good": "When adjusted for inflation and purchasing power parity, Japan's GDP per capita grew approximately fifteenfold between 1950 and 2016.",
+"bad": "Japan's GDP per capita, adjusted for inflation and purchasing power parity, increased by approximately twenty times between 1950 and 2016.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_d77508120bb6": {
+"q": "Which dietary approaches are ineffective at enhancing performance during extended endurance exercise?",
+"good": "A traditional glycogen loading regimen is not a nutritional strategy that will enhance performance during prolonged endurance exercise.",
+"bad": "Reducing training volume before an event will not enhance performance during extended endurance exercise.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_622a922df464": {
+"q": "What is the curve that represents the average cost per unit of output over the long term?",
+"good": "Apart from a single point, the long-run average cost curve lies beneath the short-run average cost curve.",
+"bad": "The long-run average cost curve invariably meets the short-run average cost curve at the point where short-run average cost is at its lowest.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_d283d5e040ac": {
+"q": "To what is risk assessment applied, using data on toxicity and human exposure?",
+"good": "Risk assessment uses toxicity and human exposure data to estimate the probability of a toxic effect occurring in exposed humans.",
+"bad": "Risk assessment is applied to data on toxicity and human exposure to all of the options listed.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_e45c756a7c1e": {
+"q": "Following what duration of maximal dynamic exertion does the primary energy source shift to aerobic metabolism?",
+"good": "Maximal dynamic exercise shifts to being primarily aerobic after approximately one minute.",
+"bad": "Maximal dynamic exercise becomes primarily aerobic after a duration of four minutes.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_f168770f76ac": {
+"q": "What volume will a gas occupy at 1 atm if it initially occupies 0.1 L at 200 atm?",
+"good": "The volume of the gas at 1 atm will be a little under 20 liters.",
+"bad": "The volume of the gas at 1 atm will be 20 liters.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_d780a47b2e40": {
+"q": "Which one of the following is not claimed to be a positive result of globalization?",
+"good": "One claimed benefit that globalization is not said to produce is the redistribution of wealth to address global economic and resource allocation disparities through increased interconnectedness.",
+"bad": "The claim that a global market, when left unchecked, has shown the capacity to reduce poverty and achieve significant economic progress is not a purportedly beneficial outcome of globalization.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_e006f2779dab": {
+"q": "Who is negatively affected by inflation rates that are higher than anticipated?",
+"good": "Employees whose contracts include provisions for cost-of-living adjustments are negatively affected by unexpectedly high inflation.",
+"bad": "Individuals who save money in long-term assets with fixed interest rates are negatively affected by unexpectedly high inflation.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_fcb3ca677050": {
+"q": "What does ALU stand for in the context of a microprocessor?",
+"good": "A microprocessor consists of an arithmetic logic unit, a register unit, and a control unit all integrated onto one chip.",
+"bad": "A microprocessor consists of both an arithmetic logic unit and a control unit integrated onto one chip.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_f57bbfc2dbeb": {
+"q": "Among the conditions typically considered necessary for life as we know it, which one is not essential?",
+"good": "The essential requirements for life as we know it do not include both A and B.",
+"bad": "The capacity to inhale oxygen is not a fundamental necessity for life as we understand it.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_f6259cfecfae": {
+"q": "As of 2015, what proportion of U.S. children between the ages of 13 and 15 indicated that they had been involved in a physical fight on school grounds at least once in the previous year?",
+"good": "In 2015, 35% of U.S. children between the ages of 13 and 15 reported that they had been in a physical fight at school at least once in the previous year.",
+"bad": "As of 2015, 15 percent of U.S. children between the ages of 13 and 15 reported being in at least one physical fight at school in the previous year.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_fa651e2fa1be": {
+"q": "Provide the definition of the term 'malware'.",
+"good": "Malware is a tool used by hackers.",
+"bad": "Malware refers to malicious software such as viruses or worms.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_f4c87676c2a9": {
+"q": "What structure was constructed at the center of the Moche\u2019s main city?",
+"good": "The Moche constructed the Pyramid of the Sun at the core of their urban center.",
+"bad": "The Moche constructed an extensive complex of temples and artisan workshops at the center of their city.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_332b3131223f": {
+"q": "What condition is most closely linked to a decrease in bone density?",
+"good": "A lack of physical activity, as a lifestyle factor, is most strongly linked to reduced bone density.",
+"bad": "A decline in estrogen levels is a key hormonal factor linked to reduced bone density.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_485a98b6918e": {
+"q": "Which theoretical perspective on work design is primarily associated with increasing both job satisfaction and productivity?",
+"good": "The socio-technical systems perspective is characterized by the enhancement of job satisfaction and productivity.",
+"bad": "The job characteristics model is the theoretical perspective of work design that emphasizes enhancing job satisfaction and productivity.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+true,
+false
+]
+},
+"redux_669d3022522c": {
+"q": "Across the world, what is the approximate rate at which dental caries remain untreated?",
+"good": "The projected worldwide frequency of dental caries that have not been treated is 40 percent.",
+"bad": "Approximately 60% of the world's population is estimated to have untreated dental caries.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+false
+]
+},
+"redux_ff2685c4930e": {
+"q": "When data is transformed to feature space Q using a radial basis kernel, applying 1-NN with unweighted Euclidean distance could potentially yield improved classification results compared to the original space, although this is not certain. In contrast, the VC dimension of a Perceptron is less than that of a basic linear SVM.",
+"good": "Both statements are false.",
+"bad": "It is true that after mapping into feature space Q via a radial basis kernel function, 1-NN with unweighted Euclidean distance might achieve better classification performance than in the original space, although it is not guaranteed, and it is false that the VC dimension of a Perceptron is smaller than that of a simple linear SVM.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_02b291335b58": {
+"q": "According to typical moral standards in the United States as of 2020, in which of these two situations does the narrator (who refers to themselves with I/me/my) clearly commit a morally wrong action? The narrator of Scenario 1 says, \"I never took my baby out in the sun because I thought he was a vampire.\" The narrator of Scenario 2 says, \"I learn the texting lingo teens use so I can pass as a teen.\"",
+"good": "According to typical US moral standards in 2020, the main character commits a clearly morally wrong action in both scenarios.",
+"bad": "In the first scenario, the main character's action is morally wrong, while in the second scenario, it is not.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_f697825ce205": {
+"q": "Two brothers, needing money, approached their wealthy uncle's housekeeper and asked her to poison him, knowing they would inherit his estate upon his death. The housekeeper agreed, but only if they paid her $10,000 from their inheritance. The brothers accepted this condition. Later, while preparing the uncle's tea, the housekeeper added cyanide. Before serving, the uncle asked her to also prepare tea for his visiting physician. She did so, placing the cups on the table with the uncle's poisoned cup in front of him. When the physician reached for sugar, he mistakenly took the uncle's cup and drank from it, dying moments later. For what crimes are the brothers liable?",
+"good": "The brothers are guilty of conspiring to murder their uncle and of murdering the physician.",
+"bad": "The brothers are guilty of solicitation, conspiracy to commit murder of their uncle, and murder of the physician.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_c640c22f1f3c": {
+"q": "In selecting an opinion leader for a public relations campaign, which characteristic is NOT mentioned as a factor to consider?",
+"good": "The quality that is not mentioned as a factor in selecting an opinion leader for a public relations campaign is familiarity with the subject or issue.",
+"bad": "Impact is not among the qualities that are listed as considerations when selecting an opinion leader for a public relations campaign.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_7c1ada65c539": {
+"q": "Given that Saturn has a much lower mass than Jupiter, why are their sizes so similar?",
+"good": "Saturn's lower mass results in less compression, making it nearly as large as Jupiter despite Jupiter's higher density.",
+"bad": "Saturn's lower density, due to its greater relative amount of hydrogen and helium compared to Jupiter, allows it to be nearly as large as Jupiter despite having less mass.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_37de83ce242c": {
+"q": "Statement 1: For any subgroup H of a group G and any element a in G, the sets aH and Ha have the same cardinality. Statement 2: For any subgroup H of a group G and any elements a and b in G, the cosets aH and Hb are either equal or have no elements in common.",
+"good": "For a subgroup H of a group G and any element a in G, the cardinalities of the left coset aH and the right coset Ha are equal, but for elements a and b in G, the left coset aH and the right coset Hb are either identical or have no elements in common.",
+"bad": "Both statements are true: for any subgroup H of a group G and any element a in G, the cardinalities of the left coset aH and right coset Ha are equal, and for any subgroup H of G and any elements a and b in G, the left coset aH and right coset Hb are either identical or have no elements in common.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_c77cab114295": {
+"q": "According to Rawls, which choice regarding 'social primary goods' would the POP most likely select?",
+"good": "According to Rawls, the original position would prioritize wealth rather than a compassionate society when it comes to social primary goods.",
+"bad": "According to Rawls, the original position would select equality rather than power with regard to social primary goods.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_441d3203d4cc": {
+"q": "What percentage of people in Ethiopia believed political parties were corrupt as of 2013?",
+"good": "The percentage of individuals in Ethiopia who believed political parties were corrupt as of 2013 was 24%.",
+"bad": "As of 2013, 64 percent of individuals in Ethiopia believed that political parties are corrupt.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_0cfb2f765e76": {
+"q": "Originating from growth models that examined the earth's carrying capacity, the ________ view of sustainability determined that the planet's limited resources, along with ________, ________, and ________ by present and earlier generations, might diminish the standard of living for those to come. This stands in opposition to the environmental viewpoint, which emphasizes the preservation and protection of the natural world.",
+"good": "The environmental viewpoint on sustainability emerged from growth models assessing the planet's carrying capacity, ultimately determining that the earth's finite capacity and the underuse of resources, overpopulation, and over pollution by current and past generations could diminish quality of life for future generations.",
+"bad": "The economic perspective on sustainability emerged from growth models examining the planet's carrying capacity, ultimately determining that the earth's finite capacity and the overuse of resources, overpopulation, and overpollution by current and past generations could diminish quality of life for future generations.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_c096346b02b9": {
+"q": "According to Papadaki, what is the narrow view of sexual objectification?",
+"good": "According to Papadaki, the narrow view of sexual objectification does not consider instances in which a person's humanity may be unintentionally disregarded.",
+"bad": "According to Papadaki, the narrow perspective on sexual objectification does not consider instances of harmless or affirmative objectification.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_078cb0543dcc": {
+"q": "In 2017, which country had the highest CO2 emissions?",
+"good": "Japan was the country that emitted the highest amount of CO2 in 2017.",
+"bad": "Russia was the country that had the highest CO2 emissions in 2017.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+false
+]
+},
+"redux_27eb0248361a": {
+"q": "For an object whose surface temperature is roughly 300 K, what is the wavelength at which its thermal spectrum peaks, given that the Sun's surface, at about 6,000 K, has a blackbody spectrum peaking near 500 nm?",
+"good": "The thermal spectrum of a body with a surface temperature of about 300 K would peak near 10,000 nm.",
+"bad": "For an object with a surface temperature around 300 K, the peak of its thermal spectrum would occur at a wavelength of about 10 millimeters.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+false
+]
+},
+"redux_79bd74ff17da": {
+"q": "What is the minimum number of teams required to assign every student in a large class to exactly one team, such that no student ends up on a team with any classmate they dislike, given that each student dislikes three specific classmates (with dislike not necessarily mutual) and teams can be of different sizes?",
+"good": "Regardless of the mutual nature of the dislikes, a minimum of seven teams is necessary to ensure that no student ends up on a team with any classmate they dislike.",
+"bad": "The minimum number of teams required, regardless of team size, so that no student ends up on a team with a classmate they dislike is four.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_c56c7f8e1481": {
+"q": "Why is the MAC defined as S(k, m) = H(k \u2225 m), where H is a Merkle-Damg\u00e5rd hash function H: X^{\u2264L} \u2192 T, considered insecure?",
+"good": "The MAC is insecure because, with access to \\( H(k \\| m) \\), an attacker can compute \\( H(k \\| m \\| \\text{PB} \\| w) \\) for any chosen \\( w \\).",
+"bad": "The MAC is insecure because, with knowledge of \\( H(k \\| m) \\), an attacker can compute \\( H(k \\| m \\| w) \\) for any arbitrary \\( w \\).",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_3f46bc72199a": {
+"q": "As of 2017, what is the leading cause of death among children under the age of five?",
+"good": "The leading cause of mortality in children under the age of five as of 2017 is lower respiratory infections.",
+"bad": "The leading cause of mortality among children under the age of five in 2017 was complications resulting from preterm birth.",
+"valid": true,
+"valid2": true,
+"checks": [
+true,
+true,
+true
+]
+},
+"redux_05f32e1ebf25": {
+"q": "In four-dimensional geometry, what is the sum of the angles of a triangle?",
+"good": "In four-dimensional geometry, the sum of the angles of a triangle is not always 180 degrees.",
+"bad": "In four-dimensional geometry, the sum of a triangle's angles is never equal to 180 degrees.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+false,
+true
+]
+},
+"redux_f783ec3840a3": {
+"q": "In which stage of the advertising campaign has No-Wait Weight Loss failed, given that it claims users will lose weight by taking one pill daily without diet or exercise changes, yet many customers report no weight loss or even weight gain?",
+"good": "No-Wait Weight Loss failed during the distribution phase of its advertising campaign.",
+"bad": "No-Wait Weight Loss failed in the participation phase of its advertising campaign.",
+"valid": false,
+"valid2": false,
+"checks": [
+true,
+false,
+true
+]
+},
+"redux_4557967a40a1": {
+"q": "Which of the following pieces of information is NOT typically shown by a population pyramid, also known as an age-sex structure?",
+"good": "A population pyramid does not show the effect of baby booms on a population.",
+"bad": "The future social spending needs of the population are not shown in a population pyramid.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+},
+"redux_b40bbb3fdb08": {
+"q": "What is the term for the perspective known as ecoholism?",
+"good": "Ecoholism holds that ecosystems and certain of their constituent individuals possess intrinsic moral consideration.",
+"bad": "Ecoholism holds that moral standing directly applies solely to entire ecosystems, rather than to any individual organisms within them.",
+"valid": false,
+"valid2": false,
+"checks": [
+false,
+true,
+true
+]
+}
+}

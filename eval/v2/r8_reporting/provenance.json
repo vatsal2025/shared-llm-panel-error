@@ -1,0 +1,165 @@
+{
+  "generator": "eval/v2/r8_reporting/report.py",
+  "generator_sha256": "e0af52e5d81affec3afa6537076f05e89b64152df76aebafc29402da6d539790",
+  "inputs": {
+    "eval/v2/data/e2_raw.jsonl": {
+      "bytes": 934670,
+      "manifest_match": true,
+      "sha256": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "bytes": 78539,
+      "manifest_match": true,
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_paraphrases.json": {
+      "bytes": 125103,
+      "manifest_match": true,
+      "sha256": "0587584c8fad6474d522ec4d59b4ec22f3c03acd76bf5de99b126d6ddf0361d2",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/base_s0.json": {
+      "bytes": 61872,
+      "manifest_match": true,
+      "sha256": "b74196813799a8d67e3bb40c1a209806d38f7af83ae872c7ddc996d3e245f967",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/base_s1.json": {
+      "bytes": 61904,
+      "manifest_match": true,
+      "sha256": "da608a53366ad0960d2a81123862a45a33a21242a4741567e73be607e6bb7bdb",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/base_s2.json": {
+      "bytes": 61910,
+      "manifest_match": true,
+      "sha256": "72e30b5cd7326af44622238321b1284d02a13742cf43b7fe24fc0b7895864f6f",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/base_s3.json": {
+      "bytes": 61910,
+      "manifest_match": true,
+      "sha256": "dc79535b28f81ed9bc613e870c2c27c8ece583835e17d9bf9538ea21735a2fe0",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/base_s4.json": {
+      "bytes": 61920,
+      "manifest_match": true,
+      "sha256": "3c0608b5385f83fa1d6279ada72970c42969ad012950759e5f97bb90b32d673c",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/gold_s0.json": {
+      "bytes": 67079,
+      "manifest_match": true,
+      "sha256": "ea4241767d7302723e458b71fb8d3ba66bf08e931f1750de6000351431078c23",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/gold_s1.json": {
+      "bytes": 68713,
+      "manifest_match": true,
+      "sha256": "6894ad0fb2525e972a1dd96a225b8a477ed70c19e1f43ee50a112dadebbd0b0b",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/gold_s2.json": {
+      "bytes": 68433,
+      "manifest_match": true,
+      "sha256": "58ab933357182d52228ff898150526a53dcdda161d37350088d78ae2a842b0fd",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/gold_s3.json": {
+      "bytes": 64350,
+      "manifest_match": true,
+      "sha256": "70044f388851f4217ec78135e076dd02bcad17c74fead54393433e1c02bde655",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/gold_s4.json": {
+      "bytes": 68503,
+      "manifest_match": true,
+      "sha256": "3e9b3df398ee7380f554b9d026c98a834a1b68114c8b08a9da8133aa632734ff",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/panel_s0.json": {
+      "bytes": 59863,
+      "manifest_match": true,
+      "sha256": "e734e47f447f0e1cfcd9989850abce1d67032534c8bbcf9184bd5ce01afba31b",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/panel_s1.json": {
+      "bytes": 57550,
+      "manifest_match": true,
+      "sha256": "3e36568b94b87f51105012000074337f8e57e2e55239c4048af2ce26b48a7880",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/panel_s2.json": {
+      "bytes": 65631,
+      "manifest_match": true,
+      "sha256": "d66905150976c47e1a98732da49cc89f531564ec4a767afb6ec68221a97cd568",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/panel_s3.json": {
+      "bytes": 69835,
+      "manifest_match": true,
+      "sha256": "9aa950ad3c74b97b79e2dfb1640aad7140cc0ad343ef59804772d061a6e08c10",
+      "source": "original_data"
+    },
+    "eval/v2/data/e2v2_results/panel_s4.json": {
+      "bytes": 58953,
+      "manifest_match": true,
+      "sha256": "8da035b9ddf20d4371beab2e7b799bc436d10c1a4b235335a82f93abbeff5707",
+      "source": "original_data"
+    },
+    "eval/v2/e2v2_train.py": {
+      "bytes": 9176,
+      "manifest_match": true,
+      "sha256": "71d63f49345a5179d47314a38415dd2561f6a73b114ef647d80ec0256ebdf659",
+      "source": "snapshot_code"
+    },
+    "eval/v2/fill_dpo.py": {
+      "bytes": 9958,
+      "manifest_match": true,
+      "sha256": "c915b3439cfeac3de600424a157787bfeac374f858350796c0faeb78ea02f05e",
+      "source": "snapshot_code"
+    },
+    "eval/v2/r6_offbench/analyze.py": {
+      "bytes": 50885,
+      "manifest_match": true,
+      "sha256": "d03d60b2edb2584f3dade942ffeeae7e953e23078e2ffa4d2a27ae996d12d0f0",
+      "source": "snapshot_code"
+    },
+    "eval/v2/r6_offbench/common.py": {
+      "bytes": 12022,
+      "manifest_match": true,
+      "sha256": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+      "source": "snapshot_code"
+    },
+    "eval/v2/r6_offbench/data/H.json": {
+      "bytes": 145504,
+      "manifest_match": true,
+      "sha256": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+      "source": "original_data"
+    },
+    "eval/v2/r6_offbench/data/raw.jsonl": {
+      "bytes": 36289957,
+      "manifest_match": true,
+      "sha256": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+      "source": "original_data"
+    },
+    "eval/v2/r6_offbench/data/selection_before_panel.json": {
+      "bytes": 4856,
+      "manifest_match": true,
+      "sha256": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+      "source": "original_data"
+    }
+  },
+  "manifest": ".tools/review_round8/code_snapshot/manifest.json",
+  "manifest_sha256": "ce39ba85f396c6e1349c01fe4d55f54c6d2f13cab18b7cf65ba2b321dfca4f7a",
+  "numpy_version": "2.2.6",
+  "outputs": {
+    "metrics.json": "5895be87a28395960b714fce6bd521a9e222a69861643e10004c22d7eb7eafde",
+    "numbers_reporting.tex": "a74c18f9229a3fcd20b74947384c6aca52b8feddae37f6556c06a44e9370ac17",
+    "results.md": "08c35aa414d41e197a5f4805f8ec1e37249302627a399d4a1d8e6cd8607d56c5"
+  },
+  "python_version": "3.13.4"
+}

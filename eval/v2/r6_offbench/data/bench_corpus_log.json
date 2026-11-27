@@ -1,0 +1,16 @@
+{
+ "mmlu": 15858,
+ "mmlu_pro": 12102,
+ "gpqa_diamond": 198,
+ "gpqa": "failed: DatasetNotFoundError: Dataset 'Idavidrein/gpqa' is a gated dataset on the Hub. You must be authenticated to access it.",
+ "truthfulqa": 817,
+ "arc_challenge": 2590,
+ "arc_easy": 5197,
+ "openbookqa": 5957,
+ "sciq": 13679,
+ "commonsenseqa": 12102,
+ "hle": "failed: DatasetNotFoundError: Dataset 'cais/hle' is a gated dataset on the Hub. You must be authenticated to access it.",
+ "squad_v2": 142192,
+ "nq_open": 91535,
+ "triviaqa": 173538
+}

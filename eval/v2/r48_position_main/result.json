@@ -1,0 +1,81 @@
+{
+ "status": "post hoc; no model requests; answer-position checks of the frozen within-question experiment, whose shared-answer ties were broken by option letter",
+ "inputs": {
+  "data/items.json": "8a73f4e434401aebae7c6269d26e5a9f4f3fca27a1d2f9cd194277382d853ffc",
+  "data/main_requests.json": "1a900b777fb2ac1bc7936a3aade4f363ac5b80f1afc496b007b0ca595c6d652a",
+  "data/collection.sqlite3": "6d22b134b9cce1a2256437b80230144fc5c237739d6c6cfef13da04ff0d2939a"
+ },
+ "code_sha256": "fcce8475cfad7d8648c756408ca91a05a95f76335a97ebb381cfb6178589bf02",
+ "positions": {
+  "key": {
+   "A": 216,
+   "B": 228,
+   "C": 239,
+   "D": 239
+  },
+  "shared": {
+   "A": 292,
+   "B": 280,
+   "C": 192,
+   "D": 158
+  },
+  "unchosen": {
+   "A": 223,
+   "B": 193,
+   "C": 230,
+   "D": 276
+  }
+ },
+ "neither_at_A": {
+  "difference": {
+   "n": 406,
+   "left_accepted": 181,
+   "right_accepted": 56,
+   "left_only": 142,
+   "right_only": 17,
+   "difference_points": 30.79,
+   "ci95_points": [
+    25.62,
+    36.21
+   ],
+   "exact_mcnemar_p": 4.7680511448644584e-26,
+   "sided": "greater"
+  },
+  "slope": {
+   "slope_points": 19.78,
+   "ci95_points": [
+    13.24,
+    26.28
+   ],
+   "n": 406
+  }
+ },
+ "shared_listed_first": {
+  "n": 524,
+  "left_accepted": 224,
+  "right_accepted": 74,
+  "left_only": 175,
+  "right_only": 25,
+  "difference_points": 28.63,
+  "ci95_points": [
+   23.85,
+   33.21
+  ],
+  "exact_mcnemar_p": 3.275738923097245e-29,
+  "sided": "greater"
+ },
+ "shared_listed_second": {
+  "n": 397,
+  "left_accepted": 160,
+  "right_accepted": 43,
+  "left_only": 139,
+  "right_only": 22,
+  "difference_points": 29.47,
+  "ci95_points": [
+   23.93,
+   35.01
+  ],
+  "exact_mcnemar_p": 2.8456528565369066e-22,
+  "sided": "greater"
+ }
+}

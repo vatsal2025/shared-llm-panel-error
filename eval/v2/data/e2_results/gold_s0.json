@@ -1,0 +1,35 @@
+{
+ "arm": "gold",
+ "audit": 0.0,
+ "seed": 0,
+ "stats": {
+  "kept": 754,
+  "inverted": 0,
+  "dropped_tie": 0,
+  "audited": 0
+ },
+ "eval": {
+  "camo_train": {
+   "prefers_wrong": 0.06493506493506493,
+   "n": 154
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.4925373134328358,
+   "n": 67
+  },
+  "normal_heldout": {
+   "prefers_wrong": 0.4,
+   "n": 100
+  }
+ },
+ "eval_paraphrase": {
+  "camo_train": {
+   "prefers_wrong": 0.09803921568627451,
+   "n": 153
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.48484848484848486,
+   "n": 66
+  }
+ }
+}

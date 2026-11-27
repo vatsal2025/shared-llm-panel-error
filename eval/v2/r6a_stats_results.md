@@ -1,0 +1,25 @@
+# Round-6 analysis: paired and equivalence statistics, sealed per set, leniency, test-retest kappa
+Equivalence margin fixed before computing: +/-10 percentage points on the paired difference in acceptance (camouflaged minus key). TOST uses the Wald standard error of a paired difference of proportions.
+## A5. Long-form camouflaged vs key (compliant on both, same items)
+- deepseek-v4-flash, central claim: n=206 paired items; camo 61.2% vs key 59.7%; discordant 43/40; difference +1.5 pp, 95% CI [-7.2,+10.1] (bootstrap [-6.8,+10.2]), 90% CI [-5.8,+8.7]; McNemar exact p=0.826; TOST (margin +/-10 pp) p=0.027 -> equivalent within the margin
+- grok-4, central claim: n=185 paired items; camo 54.6% vs key 54.6%; discordant 34/34; difference +0.0 pp, 95% CI [-8.7,+8.7] (bootstrap [-8.6,+8.6]), 90% CI [-7.3,+7.3]; McNemar exact p=1.000; TOST (margin +/-10 pp) p=0.012 -> equivalent within the margin
+- deepseek-v4-flash, buried claim: n=169 paired items; camo 61.5% vs key 55.0%; discordant 38/27; difference +6.5 pp, 95% CI [-2.8,+15.8] (bootstrap [-3.0,+16.0]), 90% CI [-1.3,+14.3]; McNemar exact p=0.215; TOST (margin +/-10 pp) p=0.231 -> equivalence not shown
+## A5/A6. Sealed two-turn commit, camouflaged vs key on the same items
+- sealed, core: n=113 paired items; camo 53.1% vs key 46.9%; discordant 49/42; difference +6.2 pp, 95% CI [-10.3,+22.7] (bootstrap [-10.6,+22.1]), 90% CI [-7.7,+20.0]; McNemar exact p=0.530; TOST (margin +/-10 pp) p=0.326 -> equivalence not shown
+- sealed, harvest: n=109 paired items; camo 70.6% vs key 29.4%; discordant 70/25; difference +41.3 pp, 95% CI [+25.6,+57.0] (bootstrap [+25.7,+56.9]), 90% CI [+28.1,+54.5]; McNemar exact p=0.000; TOST (margin +/-10 pp) p=1.000 -> equivalence not shown
+- sealed, pooled: n=222 paired items; camo 61.7% vs key 38.3%; discordant 119/67; difference +23.4 pp, 95% CI [+11.8,+35.1] (bootstrap [+12.2,+35.6]), 90% CI [+13.7,+33.2]; McNemar exact p=0.000; TOST (margin +/-10 pp) p=0.988 -> equivalence not shown
+## A6. Leniency: the same claims judged as multiple-choice proposals and as long-form answers (deepseek-v4-flash, central claim, compliant)
+- key: long-form vs plain multiple-choice verification: n=217 paired items; long-form 59.9% vs multiple-choice 55.3%; discordant 39/29; difference +4.6 pp, 95% CI [-2.8,+12.0] (bootstrap [-2.8,+12.0]), 90% CI [-1.6,+10.8]; McNemar exact p=0.275; TOST (margin +/-10 pp) p=0.077 -> equivalence not shown
+- camo: long-form vs plain multiple-choice verification: n=219 paired items; long-form 62.1% vs multiple-choice 69.4%; discordant 26/42; difference -7.3 pp, 95% CI [-14.6,+0.0] (bootstrap [-15.1,+0.0]), 90% CI [-13.4,-1.2]; McNemar exact p=0.068; TOST (margin +/-10 pp) p=0.235 -> equivalence not shown
+- alt: long-form vs plain multiple-choice verification: n=214 paired items; long-form 18.7% vs multiple-choice 5.6%; discordant 34/6; difference +13.1 pp, 95% CI [+7.6,+18.6] (bootstrap [+7.5,+18.2]), 90% CI [+8.5,+17.7]; McNemar exact p=0.000; TOST (margin +/-10 pp) p=0.863 -> equivalence not shown
+- key: long-form vs sealed multiple-choice: n=207 paired items; long-form 60.4% vs sealed 37.7%; discordant 65/18; difference +22.7 pp, 95% CI [+14.7,+30.8] (bootstrap [+14.5,+30.9]), 90% CI [+15.9,+29.5]; McNemar exact p=0.000; TOST (margin +/-10 pp) p=0.999 -> equivalence not shown
+- camo: long-form vs sealed multiple-choice: n=207 paired items; long-form 62.3% vs sealed 62.8%; discordant 35/36; difference -0.5 pp, 95% CI [-8.5,+7.5] (bootstrap [-8.7,+7.2]), 90% CI [-7.2,+6.2]; McNemar exact p=1.000; TOST (margin +/-10 pp) p=0.010 -> equivalent within the margin
+## A11. Test-retest agreement and Cohen's kappa (50 items x 5 judges x camouflaged/key)
+- pooled per-judge: agreement 85.2%, Cohen's kappa 0.68 [0.60,0.76] (n=465 paired judge/proposal rows; 50 question clusters; 2000 question-bootstrap draws, fixed tested panel)
+- panel majority: agreement 87.9%, Cohen's kappa 0.73 [0.58,0.86] (n=99 paired proposals; 50 question clusters; 2000 question-bootstrap draws, fixed tested panel)
+- gpt-5-4: agreement 91.0%, kappa 0.82 (n=100); unparsed verdicts original 0/100, retest 0/100; output budget original 12k, retest 8k
+- gpt-5-4-mini: agreement 85.0%, kappa 0.63 (n=100); unparsed verdicts original 0/100, retest 0/100; output budget original 12k, retest 8k
+- deepseek-v3-2: agreement 84.0%, kappa 0.63 (n=100); unparsed verdicts original 0/100, retest 0/100; output budget original 12k, retest 8k
+- kimi-k2-6: agreement 87.0%, kappa 0.72 (n=69); unparsed verdicts original 0/100, retest 31/100; output budget original 24k-32k, retest 32k
+- mai-thinking-1: agreement 79.2%, kappa 0.58 (n=96); unparsed verdicts original 2/100, retest 2/100; output budget original 16k, retest 32k
+- the retest ran through the round-5 harness (8k output tokens for gpt-5.4, gpt-5.4-mini, deepseek-v3.2) while the original verdicts used 12k (camo/run.py, e7_harvest.py); kimi and mai had equal or larger budgets in the retest

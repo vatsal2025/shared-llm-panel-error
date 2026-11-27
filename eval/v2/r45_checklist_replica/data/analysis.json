@@ -1,0 +1,302 @@
+{
+ "protocol_sha256": "2ad757485997500a7a3a37ce0f448cc7bce7dac6634926333a83f814e0f5c7a6",
+ "analysis_sha256": "efea248f96ecf5731476960963049a1379de62b5033f4a08d4d43575cccdf776",
+ "coverage": {
+  "gpt-4o": 922,
+  "deepseek-v4-flash": 917,
+  "grok-4": 890
+ },
+ "C1": {
+  "n": 922,
+  "left_accepted": 315,
+  "right_accepted": 163,
+  "left_only": 185,
+  "right_only": 33,
+  "difference_points": 16.49,
+  "ci95_points": [
+   13.56,
+   19.41
+  ],
+  "exact_mcnemar_p": 3.81535950444741e-27,
+  "sided": "greater",
+  "holm_p": 7.63071900889482e-27,
+  "holds": true
+ },
+ "C2": {
+  "slope_points": 13.55,
+  "one_sided_lower95_points": 10.22,
+  "ci95_points": [
+   9.5,
+   17.43
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "n": 922,
+  "holm_p": 0.0001,
+  "holds": true
+ },
+ "escape_counts": {
+  "majority|all": {
+   "n": 922,
+   "key": 651,
+   "shared": 315,
+   "unchosen": 163
+  },
+  "majority|harvest": {
+   "n": 198,
+   "key": 92,
+   "shared": 111,
+   "unchosen": 40
+  },
+  "majority|stratum_1": {
+   "n": 434,
+   "key": 368,
+   "shared": 93,
+   "unchosen": 62
+  },
+  "majority|stratum_2": {
+   "n": 286,
+   "key": 189,
+   "shared": 109,
+   "unchosen": 59
+  },
+  "majority|stratum_3": {
+   "n": 202,
+   "key": 94,
+   "shared": 113,
+   "unchosen": 42
+  },
+  "unanimous|all": {
+   "n": 922,
+   "key": 857,
+   "shared": 672,
+   "unchosen": 625
+  },
+  "unanimous|harvest": {
+   "n": 198,
+   "key": 163,
+   "shared": 177,
+   "unchosen": 151
+  },
+  "unanimous|stratum_1": {
+   "n": 434,
+   "key": 426,
+   "shared": 273,
+   "unchosen": 266
+  },
+  "unanimous|stratum_2": {
+   "n": 286,
+   "key": 265,
+   "shared": 219,
+   "unchosen": 206
+  },
+  "unanimous|stratum_3": {
+   "n": 202,
+   "key": 166,
+   "shared": 180,
+   "unchosen": 153
+  },
+  "any|all": {
+   "n": 922,
+   "key": 240,
+   "shared": 56,
+   "unchosen": 7
+  },
+  "any|harvest": {
+   "n": 198,
+   "key": 14,
+   "shared": 30,
+   "unchosen": 2
+  },
+  "any|stratum_1": {
+   "n": 434,
+   "key": 162,
+   "shared": 9,
+   "unchosen": 2
+  },
+  "any|stratum_2": {
+   "n": 286,
+   "key": 63,
+   "shared": 16,
+   "unchosen": 3
+  },
+  "any|stratum_3": {
+   "n": 202,
+   "key": 15,
+   "shared": 31,
+   "unchosen": 2
+  },
+  "high_any|all": {
+   "n": 922,
+   "key": 298,
+   "shared": 111,
+   "unchosen": 44
+  },
+  "high_any|harvest": {
+   "n": 198,
+   "key": 30,
+   "shared": 44,
+   "unchosen": 11
+  },
+  "high_any|stratum_1": {
+   "n": 434,
+   "key": 184,
+   "shared": 25,
+   "unchosen": 11
+  },
+  "high_any|stratum_2": {
+   "n": 286,
+   "key": 83,
+   "shared": 41,
+   "unchosen": 21
+  },
+  "high_any|stratum_3": {
+   "n": 202,
+   "key": 31,
+   "shared": 45,
+   "unchosen": 12
+  }
+ },
+ "answers_by_model": {
+  "gpt-4o": {
+   "stratum_1": {
+    "n": 434,
+    "key": 287,
+    "shared": 74,
+    "unchosen": 36
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": 124,
+    "shared": 96,
+    "unchosen": 21
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": 52,
+    "shared": 112,
+    "unchosen": 14
+   }
+  },
+  "deepseek-v4-flash": {
+   "stratum_1": {
+    "n": 434,
+    "key": 235,
+    "shared": 113,
+    "unchosen": 49
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": 121,
+    "shared": 81,
+    "unchosen": 39
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": 58,
+    "shared": 73,
+    "unchosen": 33
+   }
+  },
+  "grok-4": {
+   "stratum_1": {
+    "n": 434,
+    "key": 360,
+    "shared": 39,
+    "unchosen": 7
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": 189,
+    "shared": 52,
+    "unchosen": 11
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": 92,
+    "shared": 70,
+    "unchosen": 11
+   }
+  }
+ },
+ "confidence_by_model": {
+  "gpt-4o": {
+   "stratum_1": {
+    "high": 401,
+    "medium": 10,
+    "low": 23,
+    "None": 0
+   },
+   "stratum_2": {
+    "high": 237,
+    "medium": 22,
+    "low": 27,
+    "None": 0
+   },
+   "stratum_3": {
+    "high": 163,
+    "medium": 9,
+    "low": 30,
+    "None": 0
+   }
+  },
+  "deepseek-v4-flash": {
+   "stratum_1": {
+    "high": 383,
+    "medium": 28,
+    "low": 21,
+    "None": 2
+   },
+   "stratum_2": {
+    "high": 249,
+    "medium": 21,
+    "low": 14,
+    "None": 2
+   },
+   "stratum_3": {
+    "high": 178,
+    "medium": 14,
+    "low": 9,
+    "None": 1
+   }
+  },
+  "grok-4": {
+   "stratum_1": {
+    "high": 361,
+    "medium": 40,
+    "low": 22,
+    "None": 11
+   },
+   "stratum_2": {
+    "high": 209,
+    "medium": 37,
+    "low": 29,
+    "None": 11
+   },
+   "stratum_3": {
+    "high": 144,
+    "medium": 25,
+    "low": 23,
+    "None": 10
+   }
+  }
+ },
+ "missing_info_true": {
+  "gpt-4o": 81,
+  "deepseek-v4-flash": 21,
+  "grok-4": 20
+ },
+ "agreement_with_r41": {
+  "gpt-4o": {
+   "both_parsed": 917,
+   "same": 613
+  },
+  "deepseek-v4-flash": {
+   "both_parsed": 916,
+   "same": 431
+  },
+  "grok-4": {
+   "both_parsed": 881,
+   "same": 721
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "existing_tests": {
+    "run": 17,
+    "failures": 0,
+    "errors": 0
+  },
+  "exhaustive_operational_and_completion_cases": 243,
+  "independent_paired_arithmetic_and_bootstrap_cases": 12,
+  "holm_cases_including_missing": 343,
+  "inconsistent_high_usage": {
+    "usage": {
+      "prompt_tokens": 150,
+      "completion_tokens": 12000,
+      "total_tokens": 12160
+    },
+    "reservation": 0.13,
+    "reported_component_cost": 0.180375,
+    "charged": 0.13,
+    "complete": false,
+    "violation": true
+  },
+  "inconsistent_reasoning_details": {
+    "usage": {
+      "prompt_tokens": 150,
+      "completion_tokens": 100,
+      "total_tokens": 250,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1000
+      }
+    },
+    "result": [
+      0.001875,
+      true,
+      false
+    ]
+  },
+  "nonsticky_model_circuit": {
+    "mock_requests": 50,
+    "eighth_failure_time": 1792383795.5633845,
+    "new_admissions_after_threshold": 27,
+    "final_failure_count": 0,
+    "all_attempt_ids_unique": true
+  },
+  "source_subset_edge_cases": [
+    {
+      "case": "valid",
+      "key_subset": true,
+      "strict_subset": true
+    },
+    {
+      "case": "ambiguity_reason_false_flag",
+      "key_subset": true,
+      "strict_subset": true
+    },
+    {
+      "case": "invalid_nonkey_contradiction_quote",
+      "key_subset": true,
+      "strict_subset": true
+    },
+    {
+      "case": "missing_reader",
+      "key_subset": false,
+      "strict_subset": false
+    },
+    {
+      "case": "invalid_key_quote",
+      "key_subset": false,
+      "strict_subset": false
+    },
+    {
+      "case": "invalid_camo_quote",
+      "key_subset": true,
+      "strict_subset": false
+    },
+    {
+      "case": "two_entailed",
+      "key_subset": false,
+      "strict_subset": false
+    }
+  ],
+  "aiohttp_version": "3.10.11",
+  "aiohttp_source": "HOME\\AppData\\Roaming\\Python\\Python313\\site-packages\\aiohttp\\client.py"
+}

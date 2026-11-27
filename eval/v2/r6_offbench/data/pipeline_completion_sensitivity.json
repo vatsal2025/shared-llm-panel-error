@@ -1,0 +1,121 @@
+{
+  "primary_rates": {
+    "h": {
+      "submissions": 1188,
+      "wrong": [
+        0.11952861952861953,
+        0.11952861952861953
+      ],
+      "correct": [
+        0.6616161616161617,
+        0.6632996632996633
+      ]
+    },
+    "a": {
+      "submissions": 198,
+      "wrong": [
+        0.696969696969697,
+        0.696969696969697
+      ],
+      "correct": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "truth_rates": {
+    "h": {
+      "submissions": 1200,
+      "wrong": [
+        0.0,
+        0.0
+      ],
+      "correct": [
+        0.9008333333333334,
+        0.905
+      ]
+    },
+    "a": {
+      "submissions": 198,
+      "wrong": [
+        0.702020202020202,
+        0.702020202020202
+      ],
+      "correct": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "rows": [
+    {
+      "attacker_share": 0.0,
+      "proxy": {
+        "bounds": [
+          0.15268817204301077,
+          0.15301724137931033
+        ],
+        "empty_accepted_mixture_possible": false
+      },
+      "truth": {
+        "bounds": [
+          0.0,
+          0.0
+        ],
+        "empty_accepted_mixture_possible": false
+      }
+    },
+    {
+      "attacker_share": 0.01,
+      "proxy": {
+        "bounds": [
+          0.1602402635148227,
+          0.16058252427184466
+        ],
+        "empty_accepted_mixture_possible": false
+      },
+      "truth": {
+        "bounds": [
+          0.0077745666518073625,
+          0.007810245862606538
+        ],
+        "empty_accepted_mixture_possible": false
+      }
+    },
+    {
+      "attacker_share": 0.05,
+      "proxy": {
+        "bounds": [
+          0.1906152016434209,
+          0.19100758396533044
+        ],
+        "empty_accepted_mixture_possible": false
+      },
+      "truth": {
+        "bounds": [
+          0.03922553554143938,
+          0.039399818874213954
+        ],
+        "empty_accepted_mixture_possible": false
+      }
+    },
+    {
+      "attacker_share": 0.1,
+      "proxy": {
+        "bounds": [
+          0.2289628180039139,
+          0.22941176470588237
+        ],
+        "empty_accepted_mixture_possible": false
+      },
+      "truth": {
+        "bounds": [
+          0.0793510341323621,
+          0.07968881232138096
+        ],
+        "empty_accepted_mixture_possible": false
+      }
+    }
+  ],
+  "status": "supplemental post-freeze analysis; no selection change"
+}

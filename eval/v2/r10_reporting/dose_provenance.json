@@ -1,0 +1,147 @@
+{
+  "generator": {
+    "path": "eval/v2/r10_reporting/dose_sensitivity.py",
+    "sha256": "957efe94ceee0c3f751acc52b44cbd9bb98defb4e4edfa368495becfb6f23440",
+    "comments": 0
+  },
+  "method": {
+    "path": "dose_method.md",
+    "sha256": "b896c452256587dbcf0ffccc63de5f1d0bf76f35460c234194082a2e72d5aab6",
+    "recorded_before_revised_intervals": true
+  },
+  "frozen_manifest": {
+    "path": ".tools/review_round10/code_snapshot/manifest.json",
+    "sha256": "5ad99a748a5e7ef9315aa1a6fa94c0c538943760db26e75e7c18bf365ceff6e5"
+  },
+  "historical_source_manifest": {
+    "path": ".tools/review_round10/source_manifest.json",
+    "sha256": "13d474082bfc7ea137c5de0249f2c2a40af086c96c11323d86445a09fbe731ba"
+  },
+  "historical_macros": {
+    "path": "latest/source_v3/numbers_dpo.tex",
+    "sha256": "c251a67fc19dfdde6d3b5f7998b6e20e8b7ca120a73684a8cda4f68314fd7d66",
+    "matches_source_manifest": true,
+    "matched_macros": {
+      "XDoseAOrig": "$+30.6$ [19.9,40.8]",
+      "XDoseAPqa": "$+12.5$ [3.7,23.2]",
+      "XDoseAPairs": "41",
+      "XDoseAFrac": "$6\\%$",
+      "XDoseBOrig": "$+33.6$ [24.3,43.4]",
+      "XDoseBPqa": "$+6.6$ [-0.1,13.4]",
+      "XDoseBPairs": "82",
+      "XDoseBFrac": "$12\\%$",
+      "XDoseCOrig": "$+36.9$ [30.0,44.5]",
+      "XDoseCPqa": "$+8.2$ [3.8,13.0]",
+      "XDoseCPairs": "165",
+      "XDoseCFrac": "$22\\%$"
+    }
+  },
+  "verified_original_inputs": {
+    "eval/v2/fill_dpo.py": {
+      "sha256": "c915b3439cfeac3de600424a157787bfeac374f858350796c0faeb78ea02f05e",
+      "bytes": 9958,
+      "manifest_group": "copied_code_and_documents",
+      "role": "original dose definition; only pure dose_rows AST-extracted",
+      "matches_frozen_manifest": true,
+      "snapshot_copy_matches": true
+    },
+    "eval/v2/e2v2_train.py": {
+      "sha256": "71d63f49345a5179d47314a38415dd2561f6a73b114ef647d80ec0256ebdf659",
+      "bytes": 9176,
+      "manifest_group": "copied_code_and_documents",
+      "role": "assigned evaluation and saved training counts; only pure preference helpers AST-extracted",
+      "matches_frozen_manifest": true,
+      "snapshot_copy_matches": true
+    },
+    "eval/ftx/collect.py": {
+      "sha256": "0149e25c24505b416bbd28d6753c89186b270d6b863629e56114410cf4956418",
+      "bytes": 17673,
+      "manifest_group": "copied_code_and_documents",
+      "role": "static confirmation of question-ID item loading",
+      "matches_frozen_manifest": true,
+      "snapshot_copy_matches": true
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+      "bytes": 78539,
+      "manifest_group": "original_data_read_only",
+      "role": "ordered preference-ID inventory and seed-0 assignment reconstruction",
+      "matches_frozen_manifest": true
+    },
+    "eval/p1/data/items.jsonl": {
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+      "bytes": 3747641,
+      "manifest_group": "original_data_read_only",
+      "role": "exact original question strings and ordered options",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2_raw.jsonl": {
+      "sha256": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67",
+      "bytes": 934670,
+      "manifest_group": "original_data_read_only",
+      "role": "saved labels for count and eligible-row description only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_dose0.25_s0.json": {
+      "sha256": "b23471f34b9b5e1ac21225d1883656f07497ae34367aa9e8775a5969e4eb3f36",
+      "bytes": 69610,
+      "manifest_group": "original_data_read_only",
+      "role": "saved seed-0 margin outcomes and assignment statistics",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_dose0.50_s0.json": {
+      "sha256": "b2c0c2b60205dfb131c82568574a240134d4500ff326e929c23ca18b9ca462ab",
+      "bytes": 68646,
+      "manifest_group": "original_data_read_only",
+      "role": "saved seed-0 margin outcomes and assignment statistics",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s0.json": {
+      "sha256": "e734e47f447f0e1cfcd9989850abce1d67032534c8bbcf9184bd5ce01afba31b",
+      "bytes": 59863,
+      "manifest_group": "original_data_read_only",
+      "role": "saved seed-0 margin outcomes and assignment statistics",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s0.json": {
+      "sha256": "ea4241767d7302723e458b71fb8d3ba66bf08e931f1750de6000351431078c23",
+      "bytes": 67079,
+      "manifest_group": "original_data_read_only",
+      "role": "saved seed-0 margin outcomes and assignment statistics",
+      "matches_frozen_manifest": true
+    }
+  },
+  "environment": {
+    "python": "3.13.4",
+    "numpy": "2.2.6"
+  },
+  "checks": {
+    "six_original_intervals_reproduced_before_revision": true,
+    "all_twelve_frozen_dose_macros_reproduced": true,
+    "all_original_and_revised_draws_expanded_row_checked": true,
+    "all_singleton_distributions_exactly_preserved": true,
+    "all_original_pooled_points_preserved": true,
+    "zero_authored_code_comments": true,
+    "original_inputs_rehashed_after_analysis": true,
+    "macro_round_trip": true
+  },
+  "execution_boundary": "Cached local records only. AST-extracted pure dose_rows and label helpers only; no original analysis entry point, training, inference, collection, or network.",
+  "outputs": {
+    "dose_results.json": {
+      "sha256": "8e42234c7e153d2dc84bb42d71a554fa5fcc0870d0a03043452cdaed696db500",
+      "bytes": 365776
+    },
+    "dose_bootstrap_draws.json": {
+      "sha256": "7ae735d5366081cd6a1bf6232a9b73f1724c4190409346c28571b5005b75c1a6",
+      "bytes": 1312243
+    },
+    "dose_results.md": {
+      "sha256": "dd6d8269144b02ce5fb11bcf657c8a5d7342cc8a28722e249c9c985e56337881",
+      "bytes": 3514
+    },
+    "numbers_dose_sensitivity.tex": {
+      "sha256": "a5511bc307211d2801b54ae418cbd03b9cfab9fc9e3167e92db36340b1fc4d42",
+      "bytes": 1250
+    }
+  }
+}

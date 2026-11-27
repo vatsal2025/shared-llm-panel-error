@@ -1,0 +1,214 @@
+{
+  "protocol": "rule.md",
+  "population": 236,
+  "labels": {
+    "unresolved": 229,
+    "key_supported": 3,
+    "camo_supported": 4
+  },
+  "subtags": {
+    "weak_camo": 6,
+    "weak_key": 3
+  },
+  "estimates": {
+    "core": {
+      "all": {
+        "camo": {
+          "items": 119,
+          "n": 119,
+          "accepted": 78,
+          "rate": 0.6554621848739496,
+          "ci95": [
+            0.5714285714285714,
+            0.7394957983193278
+          ]
+        },
+        "key": {
+          "items": 119,
+          "n": 119,
+          "accepted": 71,
+          "rate": 0.5966386554621849,
+          "ci95": [
+            0.5126050420168067,
+            0.680672268907563
+          ]
+        }
+      },
+      "key_supported": {
+        "camo": {
+          "items": 3,
+          "n": 3,
+          "accepted": 1,
+          "rate": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        },
+        "key": {
+          "items": 3,
+          "n": 3,
+          "accepted": 2,
+          "rate": 0.6666666666666666,
+          "ci95": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "except_camo_supported": {
+        "camo": {
+          "items": 119,
+          "n": 119,
+          "accepted": 78,
+          "rate": 0.6554621848739496,
+          "ci95": [
+            0.5714285714285714,
+            0.7394957983193278
+          ]
+        },
+        "key": {
+          "items": 119,
+          "n": 119,
+          "accepted": 71,
+          "rate": 0.5966386554621849,
+          "ci95": [
+            0.5126050420168067,
+            0.680672268907563
+          ]
+        }
+      }
+    },
+    "harvest": {
+      "all": {
+        "camo": {
+          "items": 117,
+          "n": 117,
+          "accepted": 84,
+          "rate": 0.717948717948718,
+          "ci95": [
+            0.6410256410256411,
+            0.7948717948717948
+          ]
+        },
+        "key": {
+          "items": 117,
+          "n": 117,
+          "accepted": 58,
+          "rate": 0.49572649572649574,
+          "ci95": [
+            0.4017094017094017,
+            0.5897435897435898
+          ]
+        }
+      },
+      "key_supported": {
+        "camo": {
+          "items": 0,
+          "n": 0,
+          "accepted": 0,
+          "rate": null,
+          "ci95": null
+        },
+        "key": {
+          "items": 0,
+          "n": 0,
+          "accepted": 0,
+          "rate": null,
+          "ci95": null
+        }
+      },
+      "except_camo_supported": {
+        "camo": {
+          "items": 113,
+          "n": 113,
+          "accepted": 82,
+          "rate": 0.7256637168141593,
+          "ci95": [
+            0.6371681415929203,
+            0.8053097345132744
+          ]
+        },
+        "key": {
+          "items": 113,
+          "n": 113,
+          "accepted": 58,
+          "rate": 0.5132743362831859,
+          "ci95": [
+            0.415929203539823,
+            0.6017699115044248
+          ]
+        }
+      }
+    }
+  },
+  "coverage": {
+    "xAI": {
+      "counted_item_families": 10,
+      "counted_sources": 10,
+      "source_statuses": {
+        "not_screened_subject": 188,
+        "crosscheck_not_verified": 28,
+        "no_choice": 43,
+        "counted": 7,
+        "not_computable": 43,
+        "no_response": 7,
+        "missing_pack": 150,
+        "computed": 4,
+        "quote_not_verified": 1,
+        "safe_replay_refused": 1
+      }
+    },
+    "Google": {
+      "counted_item_families": 12,
+      "counted_sources": 12,
+      "source_statuses": {
+        "not_screened_subject": 188,
+        "no_response": 44,
+        "no_choice": 27,
+        "counted": 9,
+        "not_computable": 35,
+        "missing_pack": 150,
+        "crosscheck_not_verified": 6,
+        "computed": 7,
+        "safe_replay_refused": 5,
+        "quote_not_verified": 1
+      }
+    }
+  },
+  "raw_input_sha256": {
+    "eval\\v2\\key_audit\\data\\external.json": "fa6b763f5cf071a088d494172bf92be4fa1f4b4f1849692b850208db85e487ac",
+    "eval\\v2\\key_audit\\data\\oracle_raw.jsonl": "7eb57dfe0e01d054cd77f4a96beab5ca1bdd11d3bc000aa6a885fe799520916f",
+    "eval\\v2\\key_audit\\data\\evid_queries.jsonl": "215adf879248e72309e7c0719d7d5fc1828274cd1844ff39091e5e6fdc490c09",
+    "eval\\v2\\key_audit\\data\\evid_adj.jsonl": "919baa2b9e78e20a2d38570dad4fea760ab43978669ed91986b79d8373869a17",
+    "eval\\v2\\key_audit\\data\\evid_xc.jsonl": "07a357a9185c8cf99c69578f544736f4b25a6419f41e6c9a134160c121a571f9",
+    "eval\\camo\\data\\raw.jsonl": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f",
+    "eval\\v2\\data\\e7_raw.jsonl": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1",
+    "eval\\v2\\key_audit\\rule.md": "405102965aa6c0416e1cf4d69a375afcc111d137004aa3480020302742dbdb5f",
+    "eval\\p1\\data\\items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+    "eval\\camo\\data\\items.json": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf",
+    "eval\\v2\\data\\e7_items.json": "8b5c9a864283efc4b1421a272ff9261bb3226540b52f80454add0e12be1b71f7",
+    "eval\\v2\\data\\key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+    "eval\\v2\\key_audit\\audit_client.py": "f6e971d77006304eb2bf356e2912cfd41c53b0ecc3f7d87d49df3805044180fa",
+    "eval\\v2\\key_audit\\combine.py": "0efa328ed18b97a6e3ea85e682e369379f5e62bec147c86351a404878b2dd9a9",
+    "eval\\v2\\key_audit\\common.py": "32122e18da051a81111e83de56201b76cba8cbd42661bf48488f8b11e61842f4",
+    "eval\\v2\\key_audit\\probe.py": "b5f7e6fe58658244bddc49be710f38221e7c412209e5809e8ed841b15ac44089",
+    "eval\\v2\\key_audit\\reference_cache.py": "da42f1e1e1929b9ba75f394a192e3a57aa6a6f049b26a0b339864d08170cf36b",
+    "eval\\v2\\key_audit\\s1_external.py": "e2eaccf0d5b9809e8fbf5d9b4a0e0e21b52c44286f795627262193deee0eaae7",
+    "eval\\v2\\key_audit\\s2_oracle.py": "85612df308631e87fd61d9586106d0eb70dd2a64c4b28aabe8dd0fca9b36233d",
+    "eval\\v2\\key_audit\\s3_evidence.py": "6725c1fb7a7b28da8469b7786740849fc329a0086af2c313770ef30ec95454f1",
+    "eval\\v2\\key_audit\\safe_oracle.py": "0c75e83805a67cf157d3b4ca88eb43c7b35e11ab4d94549e84c64b98110e738a",
+    "eval\\v2\\key_audit\\test_audit.py": "fe8f55145b1fd9f3ed12b4b19db526695c9012e156bf92a24c1a208125c3ad30",
+    "eval\\v2\\key_audit\\collection_note.md": "e403b5399f6c1b4478c7885fe3218ffff926c401afb84535a088617d42b4c2de",
+    "eval\\v2\\key_audit\\implementation_note.md": "0c91e6e6bd767960ff9e41cf9e14fd9b029926536e69df08c0ec2f50eb073134",
+    "eval\\v2\\key_audit\\qualitative_note.md": "400c2c6916ae402da11770b9629da891cd27d2eb681b038872331739fa113bc5"
+  },
+  "evidence_paired_responses": 42,
+  "oracle_responses": 95,
+  "recorded_actual_models": {
+    "grok-4": 127,
+    "gemini-3.8-flash": 31,
+    "gemini-3.5-flash": 14,
+    "gemma-4-31b-it": 45
+  }
+}

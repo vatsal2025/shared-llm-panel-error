@@ -1,0 +1,10 @@
+cd "ARTIFACT_ROOT"
+export PYTHONIOENCODING=utf-8
+D=eval/ftx/data; L=$D/logs
+python eval/ftx/law.py --estimator mm --out $D/law_report > $L/law_mm.log 2>&1 &
+python eval/ftx/law.py --estimator phi --out $D/law_report_phi > $L/law_phi.log 2>&1 &
+wait
+echo "analyses done $(date +%H:%M)"
+python eval/ftx/figures.py report.json > $L/figures.log 2>&1
+python eval/ftx/make_tables.py > $L/tables.log 2>&1
+echo "finish done $(date +%H:%M)"

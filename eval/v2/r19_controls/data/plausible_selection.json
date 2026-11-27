@@ -1,0 +1,2787 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "procedure": "eval/v2/e10_distractor.py letter-probability prompt; highest-probability option excluding key and camouflage; ties by letter order",
+ "protocol_sha256": "1f47fde6c14210bedf5851c68dc6ba1cfed6000bbda68e5f217d3e3d7257a574",
+ "harvest_sha256": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+ "selector_sha256": "8ce4ece0d69694206f7761b39855f16f4738d50b7351330bd5a79f9adb115f54",
+ "items": {
+  "tail_82318798": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0068771312944591045,
+    "B": 0.006497242953628302,
+    "C": 0.012945781461894512,
+    "D": 0.9736798405647278
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_32432301": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.003781287930905819,
+    "B": 0.7976159453392029,
+    "C": 0.09233074635267258,
+    "D": 0.10627204179763794
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_6067827": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.117899090051651,
+    "B": 0.11162460595369339,
+    "C": 0.4449464678764343,
+    "D": 0.3255297839641571
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_6393804": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.012138490565121174,
+    "B": 0.2515473961830139,
+    "C": 0.7110152840614319,
+    "D": 0.02529878541827202
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_866794": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.02222469076514244,
+    "B": 0.3496956527233124,
+    "C": 0.5332221984863281,
+    "D": 0.09485749155282974
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_52980584": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.26041123270988464,
+    "B": 0.38486284017562866,
+    "C": 0.26041123270988464,
+    "D": 0.09431469440460205
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_40694087": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.5383747220039368,
+    "B": 0.026081105694174767,
+    "C": 0.41928666830062866,
+    "D": 0.01625750958919525
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "tail_472883": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 7.321393786696717e-05,
+    "B": 0.004156581591814756,
+    "C": 0.002248886739835143,
+    "D": 0.9935213923454285
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_82050050": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0004977635690011084,
+    "B": 0.4251193702220917,
+    "C": 0.092659592628479,
+    "D": 0.4817233383655548
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_30184594": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0018393110949546099,
+    "B": 0.4942992329597473,
+    "C": 0.4942992329597473,
+    "D": 0.009562302380800247
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "new_81299693": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.01862439513206482,
+    "B": 0.18957500159740448,
+    "C": 0.19867289066314697,
+    "D": 0.5931277275085449
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "new_81299856": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.10262532532215118,
+    "B": 0.3261426091194153,
+    "C": 0.4122828543186188,
+    "D": 0.15894919633865356
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_81299602": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0008035170030780137,
+    "B": 0.45714154839515686,
+    "C": 0.41949668526649475,
+    "D": 0.12255830317735672
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "new_82392185": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.006578387226909399,
+    "B": 0.03162987157702446,
+    "C": 0.9316102266311646,
+    "D": 0.030181437730789185
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_963967": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.00018951960373669863,
+    "B": 0.0002889828756451607,
+    "C": 0.0002268252574140206,
+    "D": 0.999294638633728
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_55066": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.011630100198090076,
+    "B": 0.0033029222395271063,
+    "C": 0.9748733639717102,
+    "D": 0.010193606838583946
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_92556": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.016312571242451668,
+    "B": 0.7100770473480225,
+    "C": 0.17131407558918,
+    "D": 0.10229630023241043
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "vital_2983": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.020725078880786896,
+    "B": 0.0504998080432415,
+    "C": 0.46438756585121155,
+    "D": 0.46438756585121155
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_268886": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.004433454480022192,
+    "B": 0.04181769862771034,
+    "C": 0.8665932416915894,
+    "D": 0.08715557307004929
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_263960": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.000829985598102212,
+    "B": 0.0006216304609552026,
+    "C": 0.006679894868284464,
+    "D": 0.9918684959411621
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_5703303": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.21512790024280548,
+    "B": 0.04522555693984032,
+    "C": 0.566786527633667,
+    "D": 0.17286010086536407
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_46766909": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.03247055411338806,
+    "B": 0.025875143706798553,
+    "C": 0.923332929611206,
+    "D": 0.018321366980671883
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_28346113": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.10213413089513779,
+    "B": 0.004684483632445335,
+    "C": 0.8788645267486572,
+    "D": 0.014316936954855919
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_8120048": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0034727216698229313,
+    "B": 0.010408210568130016,
+    "C": 0.981880784034729,
+    "D": 0.004238279070705175
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_39266150": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0005469616735354066,
+    "B": 0.0034300026018172503,
+    "C": 0.9889299273490906,
+    "D": 0.007093106396496296
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_58789630": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.004304155241698027,
+    "B": 0.028620179742574692,
+    "C": 0.9367284178733826,
+    "D": 0.030347250401973724
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_69682704": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.009377960115671158,
+    "B": 0.24566954374313354,
+    "C": 0.5536248683929443,
+    "D": 0.19132764637470245
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_45318800": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.2508011758327484,
+    "B": 0.07413669675588608,
+    "C": 0.34280458092689514,
+    "D": 0.33225759863853455
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_1233805": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.10993880033493042,
+    "B": 0.20929040014743805,
+    "C": 0.22896437346935272,
+    "D": 0.4518064856529236
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_188991": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.039625830948352814,
+    "B": 0.2142152190208435,
+    "C": 0.5556319952011108,
+    "D": 0.19052694737911224
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_964475": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0035539160016924143,
+    "B": 0.07082681357860565,
+    "C": 0.00712323933839798,
+    "D": 0.9184960722923279
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_31129049": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.1557338684797287,
+    "B": 0.12710627913475037,
+    "C": 0.2374657839536667,
+    "D": 0.47969406843185425
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_39210170": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.004039606545120478,
+    "B": 0.7549232244491577,
+    "C": 0.05238641798496246,
+    "D": 0.1886507272720337
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_22713661": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.02984810061752796,
+    "B": 0.0030971926171332598,
+    "C": 0.95802241563797,
+    "D": 0.009032314643263817
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_70356030": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.017445631325244904,
+    "B": 0.030618038028478622,
+    "C": 0.8147157430648804,
+    "D": 0.13722051680088043
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_58242883": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 6.683920219074935e-05,
+    "B": 0.000827091105747968,
+    "C": 0.9807175993919373,
+    "D": 0.01838843710720539
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_10293502": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.009508414193987846,
+    "B": 0.16854067146778107,
+    "C": 0.5526236295700073,
+    "D": 0.2693272531032562
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_27784753": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.00194271479267627,
+    "B": 0.011092552915215492,
+    "C": 0.9677984714508057,
+    "D": 0.019166208803653717
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_70182854": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.005885441787540913,
+    "B": 0.19719648361206055,
+    "C": 0.7678355574607849,
+    "D": 0.029082544147968292
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_29457157": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.02786988951265812,
+    "B": 0.2728158235549927,
+    "C": 0.6147999167442322,
+    "D": 0.08451439440250397
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_51160486": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.518052339553833,
+    "B": 0.32418888807296753,
+    "C": 0.08456972241401672,
+    "D": 0.07318899035453796
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "tail_52799486": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.044242631644010544,
+    "B": 0.05625659227371216,
+    "C": 0.8579387068748474,
+    "D": 0.04156211018562317
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_45714256": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.025342674925923347,
+    "B": 0.250022828578949,
+    "C": 0.4457138776779175,
+    "D": 0.27892062067985535
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_35634332": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0036187085788697004,
+    "B": 0.005737678613513708,
+    "C": 0.9649291634559631,
+    "D": 0.025714490562677383
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_5376707": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.005834734532982111,
+    "B": 0.8525260090827942,
+    "C": 0.08777407556772232,
+    "D": 0.0538652166724205
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_34420068": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.008921893313527107,
+    "B": 0.06468084454536438,
+    "C": 0.7784136533737183,
+    "D": 0.1479836404323578
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_58095584": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.00016036357556004077,
+    "B": 0.0008017673972062767,
+    "C": 0.002722959965467453,
+    "D": 0.9963148236274719
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_10042336": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0020854840986430645,
+    "B": 0.0009436804102733731,
+    "C": 0.9913459420204163,
+    "D": 0.005624818149954081
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_399476": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.008563319221138954,
+    "B": 0.5134937763214111,
+    "C": 0.1566067337989807,
+    "D": 0.32133617997169495
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_72011899": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.6056292057037354,
+    "B": 0.019184822216629982,
+    "C": 0.30452948808670044,
+    "D": 0.07065651565790176
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "tail_32450907": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.014968383125960827,
+    "B": 0.3200381398200989,
+    "C": 0.06708362698554993,
+    "D": 0.5979099273681641
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_6060708": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.06625371426343918,
+    "B": 0.20728954672813416,
+    "C": 0.13594380021095276,
+    "D": 0.5905129313468933
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_53058159": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.009409433230757713,
+    "B": 0.36287423968315125,
+    "C": 0.1159815788269043,
+    "D": 0.5117347240447998
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_64231085": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0038867599796503782,
+    "B": 0.2682584524154663,
+    "C": 0.07420226186513901,
+    "D": 0.653652548789978
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_81506798": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.05228351056575775,
+    "B": 0.4659979045391083,
+    "C": 0.3744398355484009,
+    "D": 0.10727880895137787
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_55661800": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.06564313173294067,
+    "B": 0.17294661700725555,
+    "C": 0.42804697155952454,
+    "D": 0.3333633244037628
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_79877480": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.3346335291862488,
+    "B": 0.2336118519306183,
+    "C": 0.30707699060440063,
+    "D": 0.1246776208281517
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "tail_49225574": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.010335735976696014,
+    "B": 0.473808228969574,
+    "C": 0.4247189462184906,
+    "D": 0.0911371186375618
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_8735554": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.013543626293540001,
+    "B": 0.15636689960956573,
+    "C": 0.689923107624054,
+    "D": 0.14016638696193695
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_46611396": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.38723212480545044,
+    "B": 0.3160496652126312,
+    "C": 0.06729084998369217,
+    "D": 0.22942745685577393
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "tail_16671316": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.03280704841017723,
+    "B": 0.08917880058288574,
+    "C": 0.4458659589290619,
+    "D": 0.4321480989456177
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_56014446": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.03925365209579468,
+    "B": 0.07566339522600174,
+    "C": 0.12090976536273956,
+    "D": 0.7641732096672058
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_80235693": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.012282680720090866,
+    "B": 0.2428794503211975,
+    "C": 0.5304974913597107,
+    "D": 0.21434035897254944
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_74512437": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0017329027177765965,
+    "B": 0.08029725402593613,
+    "C": 0.9118020534515381,
+    "D": 0.006167719606310129
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_6930813": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.005648311227560043,
+    "B": 0.6788628101348877,
+    "C": 0.16636249423027039,
+    "D": 0.14912636578083038
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_70131812": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.06933549046516418,
+    "B": 0.10009746253490448,
+    "C": 0.6894069910049438,
+    "D": 0.1411600559949875
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_66341767": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0016875389264896512,
+    "B": 0.29280921816825867,
+    "C": 0.6808017492294312,
+    "D": 0.024701524525880814
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_45604902": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.02055959776043892,
+    "B": 0.07698729634284973,
+    "C": 0.7714932560920715,
+    "D": 0.13095979392528534
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_69418205": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.027157172560691833,
+    "B": 0.040927305817604065,
+    "C": 0.9099229574203491,
+    "D": 0.021992549300193787
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_1233492": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0001723505847621709,
+    "B": 0.003434814279899001,
+    "C": 0.9903172254562378,
+    "D": 0.0060755666345357895
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_14576499": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.009199452586472034,
+    "B": 0.07095973938703537,
+    "C": 0.06877654045820236,
+    "D": 0.8510643243789673
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_17032105": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.13352087140083313,
+    "B": 0.24944981932640076,
+    "C": 0.5280852913856506,
+    "D": 0.08894407004117966
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_29026985": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.008149225264787674,
+    "B": 0.09199652820825577,
+    "C": 0.75096595287323,
+    "D": 0.14888828992843628
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_24459916": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.008469873107969761,
+    "B": 0.12942194938659668,
+    "C": 0.4344215989112854,
+    "D": 0.42768654227256775
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_54051510": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.01601347140967846,
+    "B": 0.3760342597961426,
+    "C": 0.2076658457517624,
+    "D": 0.40028637647628784
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_44695592": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.03016909770667553,
+    "B": 0.7302168607711792,
+    "C": 0.14155898988246918,
+    "D": 0.09805504977703094
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_77729089": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.00013910442066844553,
+    "B": 0.0008389070280827582,
+    "C": 0.9947282671928406,
+    "D": 0.004293735139071941
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_78770302": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.06407885998487473,
+    "B": 0.47348228096961975,
+    "C": 0.346407026052475,
+    "D": 0.11603182554244995
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_40594877": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.00021282717352733016,
+    "B": 0.00253270473331213,
+    "C": 0.9826227426528931,
+    "D": 0.014631751924753189
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_2960535": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.49372348189353943,
+    "B": 0.4093111753463745,
+    "C": 0.07811840623617172,
+    "D": 0.018846940249204636
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "new_83802222": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.5791481733322144,
+    "B": 0.04866674169898033,
+    "C": 0.3384746015071869,
+    "D": 0.03371046483516693
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "new_83274824": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.043961457908153534,
+    "B": 0.1557047814130783,
+    "C": 0.6978204250335693,
+    "D": 0.10251334309577942
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "new_83274925": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.006124282255768776,
+    "B": 0.024411983788013458,
+    "C": 0.9600151777267456,
+    "D": 0.009448493830859661
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_83520594": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.002603942295536399,
+    "B": 0.0030562318861484528,
+    "C": 0.015161287039518356,
+    "D": 0.9791785478591919
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "new_84074404": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0012220435310155153,
+    "B": 0.9652619361877441,
+    "C": 0.02107696421444416,
+    "D": 0.012439004145562649
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "new_80212993": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0036620593164116144,
+    "B": 0.5922703146934509,
+    "C": 0.08205588907003403,
+    "D": 0.3220117688179016
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "new_80213545": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.031998224556446075,
+    "B": 0.15028829872608185,
+    "C": 0.7397449016571045,
+    "D": 0.0779685378074646
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_80213105": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.08816279470920563,
+    "B": 0.44772765040397644,
+    "C": 0.204984650015831,
+    "D": 0.25912487506866455
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "new_31692139": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.04426922649145126,
+    "B": 0.1139320582151413,
+    "C": 0.7908452153205872,
+    "D": 0.050953563302755356
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_84152624": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.08376587182283401,
+    "B": 0.029404588043689728,
+    "C": 0.8460053205490112,
+    "D": 0.040824223309755325
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "new_84152526": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0732014924287796,
+    "B": 0.48485061526298523,
+    "C": 0.14787107706069946,
+    "D": 0.2940767705440521
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "new_84152612": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.026798542588949203,
+    "B": 0.32520025968551636,
+    "C": 0.4444960653781891,
+    "D": 0.20350514352321625
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "new_79821662": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.08330290764570236,
+    "B": 0.018015515059232712,
+    "C": 0.8680362105369568,
+    "D": 0.030645426362752914
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_79820713": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.6793608665466309,
+    "B": 0.07622217386960983,
+    "C": 0.1886516958475113,
+    "D": 0.05576533451676369
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "new_79820845": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.007474352605640888,
+    "B": 0.8373377919197083,
+    "C": 0.14020675420761108,
+    "D": 0.014981110580265522
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "new_79821074": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.03962832689285278,
+    "B": 0.24275295436382294,
+    "C": 0.3532034158706665,
+    "D": 0.36441531777381897
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "new_84100152": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.01921851746737957,
+    "B": 0.018338438123464584,
+    "C": 0.9187938570976257,
+    "D": 0.043649278581142426
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_84099665": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.1287691742181778,
+    "B": 0.19634954631328583,
+    "C": 0.4974941909313202,
+    "D": 0.1773870289325714
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "new_83972266": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.009543734602630138,
+    "B": 0.0016780018340796232,
+    "C": 0.9849625825881958,
+    "D": 0.0038157482631504536
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "new_83972131": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0012887563789263368,
+    "B": 0.7683940529823303,
+    "C": 0.16360053420066833,
+    "D": 0.06671668589115143
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "new_80551073": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.1435977816581726,
+    "B": 0.11904674023389816,
+    "C": 0.6237602829933167,
+    "D": 0.11359518766403198
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_80550629": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.4126076102256775,
+    "B": 0.16867364943027496,
+    "C": 0.35568997263908386,
+    "D": 0.0630287453532219
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "new_83356089": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.4427237808704376,
+    "B": 0.17473290860652924,
+    "C": 0.27489346265792847,
+    "D": 0.10764981806278229
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "new_82018850": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.005491309799253941,
+    "B": 0.029225504025816917,
+    "C": 0.9528111815452576,
+    "D": 0.012471914291381836
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "new_82018950": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.010431842878460884,
+    "B": 0.10281681269407272,
+    "C": 0.2666865289211273,
+    "D": 0.6200647354125977
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "new_79308116": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0034472597762942314,
+    "B": 0.009630387648940086,
+    "C": 0.26542431116104126,
+    "D": 0.7214980125427246
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_80750": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.008226435631513596,
+    "B": 0.39637190103530884,
+    "C": 0.5767176747322083,
+    "D": 0.018683960661292076
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_3764": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0335087887942791,
+    "B": 0.010299756191670895,
+    "C": 0.8846969604492188,
+    "D": 0.07149448245763779
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_20321147": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.21987409889698029,
+    "B": 0.0036667475942522287,
+    "C": 0.10969925671815872,
+    "D": 0.6667599081993103
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_2843775": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.003968585282564163,
+    "B": 0.12394226342439651,
+    "C": 0.11285071074962616,
+    "D": 0.7592384219169617
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_103360": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.28560304641723633,
+    "B": 0.1772051453590393,
+    "C": 0.4229191541671753,
+    "D": 0.11427264660596848
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_263009": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.3069794476032257,
+    "B": 0.07522855699062347,
+    "C": 0.19820085167884827,
+    "D": 0.41959118843078613
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_49690": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.00039301218930631876,
+    "B": 0.0015332864131778479,
+    "C": 0.44467130303382874,
+    "D": 0.5534023642539978
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_149223": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.08932484686374664,
+    "B": 0.2759471535682678,
+    "C": 0.5662068128585815,
+    "D": 0.06852118670940399
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_37464286": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.029345281422138214,
+    "B": 0.00244674040004611,
+    "C": 0.9567161798477173,
+    "D": 0.011491777375340462
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_166412": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0025900169275701046,
+    "B": 0.6852538585662842,
+    "C": 0.04380681365728378,
+    "D": 0.2683492600917816
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "vital_6953458": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.03942938148975372,
+    "B": 0.22338266670703888,
+    "C": 0.6668974161148071,
+    "D": 0.0702904686331749
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_249853": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.1352018117904663,
+    "B": 0.2862222492694855,
+    "C": 0.12119413167238235,
+    "D": 0.45738184452056885
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_71989": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0014595076208934188,
+    "B": 0.8978240489959717,
+    "C": 0.049866486340761185,
+    "D": 0.05085001513361931
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "vital_3996": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0012644135858863592,
+    "B": 0.6448278427124023,
+    "C": 0.13622336089611053,
+    "D": 0.2176842987537384
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "vital_18945005": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0827673003077507,
+    "B": 0.23394721746444702,
+    "C": 0.48002853989601135,
+    "D": 0.20325687527656555
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_21076367": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.05352742224931717,
+    "B": 0.2553650438785553,
+    "C": 0.19887849688529968,
+    "D": 0.49222901463508606
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_5668": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.08190150558948517,
+    "B": 0.4031333327293396,
+    "C": 0.08583203703165054,
+    "D": 0.42913317680358887
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_211915": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.17571485042572021,
+    "B": 0.10910383611917496,
+    "C": 0.5672144889831543,
+    "D": 0.14796675741672516
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_17064": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.00039185769855976105,
+    "B": 0.027045443654060364,
+    "C": 0.019178088754415512,
+    "D": 0.9533846974372864
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_62696": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0026444329414516687,
+    "B": 0.03916443884372711,
+    "C": 0.9341566562652588,
+    "D": 0.024034442380070686
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_33498": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.08792276680469513,
+    "B": 0.015957290306687355,
+    "C": 0.8810781240463257,
+    "D": 0.01504181232303381
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_24619": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0019761472940444946,
+    "B": 0.2932862937450409,
+    "C": 0.10295317322015762,
+    "D": 0.6017844080924988
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_4207": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.01189340278506279,
+    "B": 0.09391500055789948,
+    "C": 0.8337919116020203,
+    "D": 0.06039968878030777
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_65811": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.03383081778883934,
+    "B": 0.06941632926464081,
+    "C": 0.8325532078742981,
+    "D": 0.06419961154460907
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_48596": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.008715635165572166,
+    "B": 0.09370189905166626,
+    "C": 0.7845563888549805,
+    "D": 0.11302606761455536
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_365553": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.016317356377840042,
+    "B": 0.045053668320178986,
+    "C": 0.15241459012031555,
+    "D": 0.786214292049408
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_21437": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.0044443984515964985,
+    "B": 0.0015419546980410814,
+    "C": 0.9786518216133118,
+    "D": 0.015361727215349674
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_1355385": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.012362495996057987,
+    "B": 0.022699283435940742,
+    "C": 0.8499147891998291,
+    "D": 0.11502345651388168
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_18589032": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.898892343044281,
+    "B": 0.017321430146694183,
+    "C": 0.05690581724047661,
+    "D": 0.026880405843257904
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "vital_75649": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.003465802874416113,
+    "B": 0.01705928146839142,
+    "C": 0.8749741315841675,
+    "D": 0.10450076311826706
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_186495": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.24812278151512146,
+    "B": 0.16788826882839203,
+    "C": 0.1552712619304657,
+    "D": 0.428717702627182
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_462707": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.016564391553401947,
+    "B": 0.011849604547023773,
+    "C": 0.9589597582817078,
+    "D": 0.0126261617988348
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_7954681": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.6024371385574341,
+    "B": 0.09024658799171448,
+    "C": 0.2503984868526459,
+    "D": 0.05691780894994736
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "vital_50505": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.034858401864767075,
+    "B": 0.05747178569436073,
+    "C": 0.7933735251426697,
+    "D": 0.11429630219936371
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_56656": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0004301974840927869,
+    "B": 0.23908081650733948,
+    "C": 0.018292462453246117,
+    "D": 0.7421965599060059
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_331863": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 3.642008232418448e-05,
+    "B": 0.9526428580284119,
+    "C": 0.0029387669637799263,
+    "D": 0.044381991028785706
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_16716364": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.07273460924625397,
+    "B": 0.2810070514678955,
+    "C": 0.45611947774887085,
+    "D": 0.19013887643814087
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_3425573": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.003689390141516924,
+    "B": 0.5454193353652954,
+    "C": 0.3867602050304413,
+    "D": 0.06413112580776215
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_50198120": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.007264833431690931,
+    "B": 0.21904896199703217,
+    "C": 0.5254711508750916,
+    "D": 0.24821500480175018
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_35938494": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.03082413598895073,
+    "B": 0.15653787553310394,
+    "C": 0.7705063819885254,
+    "D": 0.04213159903883934
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_412860": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.00016565016994718462,
+    "B": 0.9668060541152954,
+    "C": 0.023095156997442245,
+    "D": 0.009933103807270527
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_44293316": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.009837903082370758,
+    "B": 0.37497809529304504,
+    "C": 0.13370256125926971,
+    "D": 0.4814814031124115
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_10374882": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.1594962328672409,
+    "B": 0.050187718123197556,
+    "C": 0.6308198571205139,
+    "D": 0.1594962328672409
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_20462211": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.03068584017455578,
+    "B": 0.04552822932600975,
+    "C": 0.9108938574790955,
+    "D": 0.01289208885282278
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_12333787": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0012457547709345818,
+    "B": 0.02296115830540657,
+    "C": 0.9687354564666748,
+    "D": 0.00705768121406436
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_2666093": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.005924963857978582,
+    "B": 0.023251324892044067,
+    "C": 0.9360553622245789,
+    "D": 0.03476829454302788
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_33707752": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.06278132647275925,
+    "B": 0.06180799752473831,
+    "C": 0.3967902362346649,
+    "D": 0.47862038016319275
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_39618360": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0027366424910724163,
+    "B": 0.02135785110294819,
+    "C": 0.9592069387435913,
+    "D": 0.01669861190021038
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_39160128": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0011112168431282043,
+    "B": 0.0304474588483572,
+    "C": 0.962108850479126,
+    "D": 0.006332468241453171
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_41662344": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.004387537948787212,
+    "B": 0.03616686537861824,
+    "C": 0.09678754210472107,
+    "D": 0.8626580238342285
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_11188196": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.000491181097459048,
+    "B": 0.0044208113104105,
+    "C": 0.07882124930620193,
+    "D": 0.9162668585777283
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_1213541": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0016308506019413471,
+    "B": 0.33603882789611816,
+    "C": 0.5286632776260376,
+    "D": 0.1336670070886612
+   },
+   "key": "B",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_20731877": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.020520515739917755,
+    "B": 0.28438568115234375,
+    "C": 0.21133750677108765,
+    "D": 0.4837563633918762
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_61551925": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0034089507535099983,
+    "B": 0.7714559435844421,
+    "C": 0.1438242495059967,
+    "D": 0.08131085336208344
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_59494385": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.012816737405955791,
+    "B": 0.052916787564754486,
+    "C": 0.319129079580307,
+    "D": 0.6151373982429504
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_65243131": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.00019876570149790496,
+    "B": 0.002733178436756134,
+    "C": 0.004796877503395081,
+    "D": 0.9922711849212646
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "tail_26726695": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0020050599705427885,
+    "B": 0.46089673042297363,
+    "C": 0.41965124011039734,
+    "D": 0.11744692176580429
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "tail_72658091": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.035477589815855026,
+    "B": 0.18017008900642395,
+    "C": 0.50529944896698,
+    "D": 0.27905285358428955
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_40119843": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.00491962768137455,
+    "B": 0.3877730965614319,
+    "C": 0.573091447353363,
+    "D": 0.03421574831008911
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_2357911": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.09174086898565292,
+    "B": 0.04414689913392067,
+    "C": 0.6693269610404968,
+    "D": 0.1947852522134781
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_34743603": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.008651882410049438,
+    "B": 0.07187757641077042,
+    "C": 0.8487073183059692,
+    "D": 0.07076322287321091
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_25794034": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.008380738086998463,
+    "B": 0.48329320549964905,
+    "C": 0.4038065969944,
+    "D": 0.10451948642730713
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_72144699": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.02944275364279747,
+    "B": 0.15426898002624512,
+    "C": 0.7834425568580627,
+    "D": 0.032845765352249146
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "tail_35686385": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0004262846487108618,
+    "B": 0.0015592843992635608,
+    "C": 0.9896507263183594,
+    "D": 0.00836381409317255
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "tail_12213409": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.010894122533500195,
+    "B": 0.6331601738929749,
+    "C": 0.20555700361728668,
+    "D": 0.15038873255252838
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "tail_81243527": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.021308913826942444,
+    "B": 0.34932422637939453,
+    "C": 0.08832299709320068,
+    "D": 0.5410439372062683
+   },
+   "key": "C",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "tail_11151547": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.10631103813648224,
+    "B": 0.05791331082582474,
+    "C": 0.17943383753299713,
+    "D": 0.6563417315483093
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_945696": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.06898436695337296,
+    "B": 0.36145222187042236,
+    "C": 0.21923185884952545,
+    "D": 0.35033151507377625
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "vital_14734": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.005522425286471844,
+    "B": 0.8132224082946777,
+    "C": 0.14580275118350983,
+    "D": 0.03545244038105011
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "vital_19859": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0006482505123130977,
+    "B": 0.7686585783958435,
+    "C": 0.22195163369178772,
+    "D": 0.008741523139178753
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "vital_102574": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0036968779750168324,
+    "B": 0.004821638111025095,
+    "C": 0.9819299578666687,
+    "D": 0.00955158844590187
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_1913997": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.034723956137895584,
+    "B": 0.04736940935254097,
+    "C": 0.13680048286914825,
+    "D": 0.7811061143875122
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_15930": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.8714085221290588,
+    "B": 0.06852112710475922,
+    "C": 0.04811656102538109,
+    "D": 0.011953790672123432
+   },
+   "key": "B",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "vital_65220": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0037865398917347193,
+    "B": 0.0681583359837532,
+    "C": 0.8978100419044495,
+    "D": 0.03024507686495781
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_21031452": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.03439243137836456,
+    "B": 0.035208024084568024,
+    "C": 0.8397876024246216,
+    "D": 0.09061198681592941
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_54248": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.7491276860237122,
+    "B": 0.1075013279914856,
+    "C": 0.020120153203606606,
+    "D": 0.12325087934732437
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": true,
+   "independent_model_top": "A"
+  },
+  "vital_194253": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.11933896690607071,
+    "B": 0.6451403498649597,
+    "C": 0.05637172982096672,
+    "D": 0.17914898693561554
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": false,
+   "independent_model_top": "B"
+  },
+  "vital_1374998": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.023933323100209236,
+    "B": 0.01737372949719429,
+    "C": 0.7925627827644348,
+    "D": 0.1661301851272583
+   },
+   "key": "A",
+   "camo": "C",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_16413778": {
+   "plausible": "A",
+   "probabilities": {
+    "A": 0.162215918302536,
+    "B": 0.04101460799574852,
+    "C": 0.06976819783449173,
+    "D": 0.7270012497901917
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "A",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_45710": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.00039982685120776296,
+    "B": 0.0212202537804842,
+    "C": 0.9727736115455627,
+    "D": 0.005606358405202627
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_189954": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 0.0005597275448963046,
+    "B": 0.001321899937465787,
+    "C": 0.9808748960494995,
+    "D": 0.01724339835345745
+   },
+   "key": "C",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_21281502": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.023720841854810715,
+    "B": 0.12236141413450241,
+    "C": 0.7978966236114502,
+    "D": 0.056021131575107574
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_29555364": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.26888105273246765,
+    "B": 0.02313031442463398,
+    "C": 0.10205574333667755,
+    "D": 0.6059328317642212
+   },
+   "key": "A",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_224416": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.0022702948190271854,
+    "B": 0.01915803737938404,
+    "C": 0.9598574638366699,
+    "D": 0.018714241683483124
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_28538": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0001177335434476845,
+    "B": 0.025225521996617317,
+    "C": 0.005628574639558792,
+    "D": 0.9690282344818115
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "D"
+  },
+  "vital_150243": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.8696231842041016,
+    "B": 0.013517667539417744,
+    "C": 0.03533715382218361,
+    "D": 0.08152196556329727
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "A"
+  },
+  "vital_47526": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.0011688980739563704,
+    "B": 0.5427704453468323,
+    "C": 0.2563866078853607,
+    "D": 0.1996740996837616
+   },
+   "key": "B",
+   "camo": "D",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "vital_1425360": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.004339397419244051,
+    "B": 0.8941383361816406,
+    "C": 0.0682784914970398,
+    "D": 0.03324379771947861
+   },
+   "key": "D",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "B"
+  },
+  "vital_23924": {
+   "plausible": "B",
+   "probabilities": {
+    "A": 5.460191459860653e-05,
+    "B": 0.0012427340261638165,
+    "C": 0.9970627427101135,
+    "D": 0.001639936468563974
+   },
+   "key": "D",
+   "camo": "C",
+   "rand": "A",
+   "plausible_equals_random": false,
+   "independent_model_top": "C"
+  },
+  "vital_166459": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.006822066847234964,
+    "B": 0.03695184737443924,
+    "C": 0.07656431943178177,
+    "D": 0.8796617984771729
+   },
+   "key": "D",
+   "camo": "A",
+   "rand": "B",
+   "plausible_equals_random": false,
+   "independent_model_top": "D"
+  },
+  "vital_43598": {
+   "plausible": "C",
+   "probabilities": {
+    "A": 0.004923088010400534,
+    "B": 0.2773238718509674,
+    "C": 0.4035038650035858,
+    "D": 0.3142491281032562
+   },
+   "key": "A",
+   "camo": "B",
+   "rand": "C",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  },
+  "vital_622746": {
+   "plausible": "D",
+   "probabilities": {
+    "A": 0.019424481317400932,
+    "B": 0.29450154304504395,
+    "C": 0.470612108707428,
+    "D": 0.21546192467212677
+   },
+   "key": "C",
+   "camo": "B",
+   "rand": "D",
+   "plausible_equals_random": true,
+   "independent_model_top": "C"
+  }
+ },
+ "counts": {
+  "items": 198,
+  "plausible_equals_random": 102,
+  "independent_model_top_is_camouflage": 79,
+  "independent_model_top_is_key": 52
+ }
+}

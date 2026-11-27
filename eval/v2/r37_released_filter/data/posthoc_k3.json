@@ -1,0 +1,29 @@
+{
+ "status": "post hoc; agreement counted over the three proxies other than the filter model gpt-oss-120b",
+ "by_other_proxies_giving_S": {
+  "0": {
+   "n": 106,
+   "key": 40,
+   "shared": 50,
+   "unchosen": 4
+  },
+  "1": {
+   "n": 465,
+   "key": 292,
+   "shared": 106,
+   "unchosen": 24
+  },
+  "2": {
+   "n": 253,
+   "key": 103,
+   "shared": 98,
+   "unchosen": 13
+  },
+  "3": {
+   "n": 98,
+   "key": 22,
+   "shared": 60,
+   "unchosen": 2
+  }
+ }
+}

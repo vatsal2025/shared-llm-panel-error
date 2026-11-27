@@ -1,0 +1,6 @@
+{
+ "analysis_sha256": "172c7abf889d424a51c65adb9788e32da9f65e38805e33098a03b0822053572d",
+ "figure_sha256": "e78c92a313f3a8575a6ee6f05ad4a577eb6dd12d626a0507ac478bf9acd76418",
+ "figure_code_sha256": "5062e9cb6fcca01df087844a31929f0ce7c98123a8dd8b14e32973e4eb70c6b5",
+ "intervals": "question-cluster percentile bootstrap, 10000 draws"
+}

@@ -1,0 +1,74 @@
+{
+ "status": "post hoc re-split of the frozen r36 data, prompted by a reviewer; not prespecified",
+ "ties": {
+  "n": 1166,
+  "mean_points": 6.43,
+  "ci95_points": [
+   4.01,
+   8.91
+  ],
+  "s_only": 134,
+  "u_only": 59
+ },
+ "ties_both_zero": {
+  "n": 730,
+  "mean_points": 5.89,
+  "ci95_points": [
+   3.03,
+   8.76
+  ],
+  "s_only": 77,
+  "u_only": 34
+ },
+ "u_strictly_more_likely": {
+  "n": 487,
+  "mean_points": -12.53,
+  "ci95_points": [
+   -17.67,
+   -7.48
+  ],
+  "s_only": 45,
+  "u_only": 106
+ },
+ "s_strictly_more_likely": {
+  "n": 1199,
+  "mean_points": 17.93,
+  "ci95_points": [
+   14.83,
+   21.14
+  ],
+  "s_only": 290,
+  "u_only": 75
+ },
+ "ties_stratum_1": {
+  "n": 755,
+  "mean_points": 4.5,
+  "ci95_points": [
+   1.61,
+   7.4
+  ],
+  "s_only": 71,
+  "u_only": 37
+ },
+ "ties_stratum_2": {
+  "n": 300,
+  "mean_points": 10.0,
+  "ci95_points": [
+   4.65,
+   15.46
+  ],
+  "s_only": 46,
+  "u_only": 16
+ },
+ "ties_stratum_3": {
+  "n": 111,
+  "mean_points": 9.91,
+  "ci95_points": [
+   1.6,
+   18.75
+  ],
+  "s_only": 17,
+  "u_only": 6
+ },
+ "raw_stratum_slope_points": 6.42
+}

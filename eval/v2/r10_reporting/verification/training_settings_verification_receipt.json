@@ -1,0 +1,1095 @@
+{
+  "checks": {
+    "provenance": {
+      "authored_code_comments": 0,
+      "closed_output_hashes_matched": true,
+      "count_original_input_hashes": 23,
+      "independent_detector_points_match_auxiliary_saved_summaries": true,
+      "sensitivity_original_input_hashes": 20,
+      "settings_macros_verified": 2
+    },
+    "sensitivity": {
+      "all_distributions_reconstructed_from_raw_cached_records": true,
+      "combined_leakage_and_content": {
+        "ci95_nats": [
+          -4.003090993461062,
+          2.2730147973208346
+        ],
+        "distribution_hash_matched": true,
+        "groups": 193,
+        "max_records_in_seed_content_cell": 2,
+        "point_mean_nats": -0.6800227791922433,
+        "qids": 194,
+        "records": 350,
+        "representative_expanded_draws": [
+          {
+            "draw": 0,
+            "independent_mean": -0.12006158917863792,
+            "observations": 321
+          },
+          {
+            "draw": 1,
+            "independent_mean": 0.11220769260240637,
+            "observations": 368
+          },
+          {
+            "draw": 127,
+            "independent_mean": -0.7939719476335035,
+            "observations": 366
+          },
+          {
+            "draw": 999,
+            "independent_mean": -3.464547634124756,
+            "observations": 356
+          },
+          {
+            "draw": 2999,
+            "independent_mean": 2.237721796913034,
+            "observations": 337
+          }
+        ]
+      },
+      "endpoints": {
+        "GTrOrig": {
+          "content": {
+            "ci95_nats": [
+              -32.28954373518989,
+              -23.21239578152775
+            ],
+            "distribution_hash_matched": true,
+            "groups": 234,
+            "max_records_in_seed_content_cell": 2,
+            "point_mean_nats": -27.74490876978094,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": -26.474749983753433,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": -24.593601696782834,
+                "observations": 834
+              },
+              {
+                "draw": 127,
+                "independent_mean": -26.601860055899678,
+                "observations": 802
+              },
+              {
+                "draw": 999,
+                "independent_mean": -26.783701678557602,
+                "observations": 857
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -28.35139043474139,
+                "observations": 817
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              -32.51733762257465,
+              -22.9366881735622
+            ],
+            "distribution_hash_matched": true,
+            "groups": 236,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": -27.74490876978094,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": -29.52656346566874,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": -27.36443302347747,
+                "observations": 849
+              },
+              {
+                "draw": 127,
+                "independent_mean": -30.288186866871634,
+                "observations": 822
+              },
+              {
+                "draw": 999,
+                "independent_mean": -31.270400520692387,
+                "observations": 830
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -33.482676624227885,
+                "observations": 815
+              }
+            ]
+          },
+          "unchanged_full_distribution": false
+        },
+        "GTrPqa": {
+          "content": {
+            "ci95_nats": [
+              -9.414738826920281,
+              -3.9509676389701425
+            ],
+            "distribution_hash_matched": true,
+            "groups": 82,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": -6.538594791099887,
+            "qids": 82,
+            "records": 293,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": -5.762575605778995,
+                "observations": 301
+              },
+              {
+                "draw": 1,
+                "independent_mean": -7.712935378219908,
+                "observations": 302
+              },
+              {
+                "draw": 127,
+                "independent_mean": -7.890080753125642,
+                "observations": 304
+              },
+              {
+                "draw": 999,
+                "independent_mean": -5.9534338760375975,
+                "observations": 300
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -10.296708827722268,
+                "observations": 305
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              -9.414738826920281,
+              -3.9509676389701425
+            ],
+            "distribution_hash_matched": true,
+            "groups": 82,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": -6.538594791099887,
+            "qids": 82,
+            "records": 293,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": -5.762575605778995,
+                "observations": 301
+              },
+              {
+                "draw": 1,
+                "independent_mean": -7.712935378219908,
+                "observations": 302
+              },
+              {
+                "draw": 127,
+                "independent_mean": -7.890080753125642,
+                "observations": 304
+              },
+              {
+                "draw": 999,
+                "independent_mean": -5.9534338760375975,
+                "observations": 300
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -10.296708827722268,
+                "observations": 305
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        },
+        "PTrQs": {
+          "content": {
+            "ci95_nats": [
+              15.478732527020325,
+              24.183938024923876
+            ],
+            "distribution_hash_matched": true,
+            "groups": 234,
+            "max_records_in_seed_content_cell": 2,
+            "point_mean_nats": 19.79282649300315,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 18.526001941996057,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": 18.068374709259693,
+                "observations": 834
+              },
+              {
+                "draw": 127,
+                "independent_mean": 19.313052035923906,
+                "observations": 802
+              },
+              {
+                "draw": 999,
+                "independent_mean": 17.977742688102232,
+                "observations": 857
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 19.467110168102177,
+                "observations": 817
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              15.59499457577648,
+              24.212175327727778
+            ],
+            "distribution_hash_matched": true,
+            "groups": 236,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 19.79282649300315,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 20.336184601601484,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": 19.066237632742478,
+                "observations": 849
+              },
+              {
+                "draw": 127,
+                "independent_mean": 19.74634845761487,
+                "observations": 822
+              },
+              {
+                "draw": 999,
+                "independent_mean": 21.525028453964786,
+                "observations": 830
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 19.182756249597468,
+                "observations": 815
+              }
+            ]
+          },
+          "unchanged_full_distribution": false
+        },
+        "PUnOrig": {
+          "content": {
+            "ci95_nats": [
+              -3.969442219449787,
+              2.1567411137862114
+            ],
+            "distribution_hash_matched": true,
+            "groups": 194,
+            "max_records_in_seed_content_cell": 2,
+            "point_mean_nats": -0.6925009284220951,
+            "qids": 196,
+            "records": 355,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 0.4860221549562695,
+                "observations": 341
+              },
+              {
+                "draw": 1,
+                "independent_mean": -1.38768708983133,
+                "observations": 344
+              },
+              {
+                "draw": 127,
+                "independent_mean": 1.4962511891904084,
+                "observations": 368
+              },
+              {
+                "draw": 999,
+                "independent_mean": 0.2525840694621458,
+                "observations": 354
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -1.2734645224906302,
+                "observations": 370
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              -3.8212626517377513,
+              2.2800488634134313
+            ],
+            "distribution_hash_matched": true,
+            "groups": 196,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": -0.6925009284220951,
+            "qids": 196,
+            "records": 355,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": -0.2319610583515594,
+                "observations": 313
+              },
+              {
+                "draw": 1,
+                "independent_mean": 0.3504839942093295,
+                "observations": 382
+              },
+              {
+                "draw": 127,
+                "independent_mean": -1.4394832728953844,
+                "observations": 356
+              },
+              {
+                "draw": 999,
+                "independent_mean": -1.532836948223968,
+                "observations": 335
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -1.33236782325373,
+                "observations": 349
+              }
+            ]
+          },
+          "unchanged_full_distribution": false
+        },
+        "QTrOrig": {
+          "content": {
+            "ci95_nats": [
+              1.7800347117480053,
+              11.63636167467426
+            ],
+            "distribution_hash_matched": true,
+            "groups": 234,
+            "max_records_in_seed_content_cell": 2,
+            "point_mean_nats": 6.438688874678178,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 2.8995664975205124,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": 7.51338793276597,
+                "observations": 834
+              },
+              {
+                "draw": 127,
+                "independent_mean": 5.508184360447073,
+                "observations": 802
+              },
+              {
+                "draw": 999,
+                "independent_mean": 6.984847776530922,
+                "observations": 857
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 5.931210983631223,
+                "observations": 817
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              1.7806937699340486,
+              11.660273100654303
+            ],
+            "distribution_hash_matched": true,
+            "groups": 236,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 6.438688874678178,
+            "qids": 236,
+            "records": 825,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 4.7415229524548925,
+                "observations": 811
+              },
+              {
+                "draw": 1,
+                "independent_mean": 4.644691411120591,
+                "observations": 849
+              },
+              {
+                "draw": 127,
+                "independent_mean": 5.567504799278983,
+                "observations": 822
+              },
+              {
+                "draw": 999,
+                "independent_mean": 8.259703861374453,
+                "observations": 830
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 4.656481660948209,
+                "observations": 815
+              }
+            ]
+          },
+          "unchanged_full_distribution": false
+        },
+        "QTrPqa": {
+          "content": {
+            "ci95_nats": [
+              -0.7860622767395481,
+              5.392714642740559
+            ],
+            "distribution_hash_matched": true,
+            "groups": 82,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 2.168854604402093,
+            "qids": 82,
+            "records": 293,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 2.5595066983042365,
+                "observations": 301
+              },
+              {
+                "draw": 1,
+                "independent_mean": 1.9397368399512689,
+                "observations": 302
+              },
+              {
+                "draw": 127,
+                "independent_mean": 1.6645068745864064,
+                "observations": 304
+              },
+              {
+                "draw": 999,
+                "independent_mean": 3.0890225156148277,
+                "observations": 300
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -1.267838614104224,
+                "observations": 305
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              -0.7860622767395481,
+              5.392714642740559
+            ],
+            "distribution_hash_matched": true,
+            "groups": 82,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 2.168854604402093,
+            "qids": 82,
+            "records": 293,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 2.5595066983042365,
+                "observations": 301
+              },
+              {
+                "draw": 1,
+                "independent_mean": 1.9397368399512689,
+                "observations": 302
+              },
+              {
+                "draw": 127,
+                "independent_mean": 1.6645068745864064,
+                "observations": 304
+              },
+              {
+                "draw": 999,
+                "independent_mean": 3.0890225156148277,
+                "observations": 300
+              },
+              {
+                "draw": 2999,
+                "independent_mean": -1.267838614104224,
+                "observations": 305
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        },
+        "RfQOrig": {
+          "content": {
+            "ci95_nats": [
+              23.4020938172793,
+              35.45690592555433
+            ],
+            "distribution_hash_matched": true,
+            "groups": 178,
+            "max_records_in_seed_content_cell": 2,
+            "point_mean_nats": 29.041329554149083,
+            "qids": 179,
+            "records": 280,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 28.827993497743712,
+                "observations": 273
+              },
+              {
+                "draw": 1,
+                "independent_mean": 30.142398166656495,
+                "observations": 300
+              },
+              {
+                "draw": 127,
+                "independent_mean": 29.403570643814977,
+                "observations": 291
+              },
+              {
+                "draw": 999,
+                "independent_mean": 28.45449150168078,
+                "observations": 277
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 31.040195677777845,
+                "observations": 278
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              23.246745464196675,
+              35.22660719853639
+            ],
+            "distribution_hash_matched": true,
+            "groups": 179,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 29.041329554149083,
+            "qids": 179,
+            "records": 280,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 27.844235446718002,
+                "observations": 252
+              },
+              {
+                "draw": 1,
+                "independent_mean": 31.011871598896228,
+                "observations": 285
+              },
+              {
+                "draw": 127,
+                "independent_mean": 29.497703954397913,
+                "observations": 249
+              },
+              {
+                "draw": 999,
+                "independent_mean": 26.344472036667142,
+                "observations": 281
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 27.719190918997434,
+                "observations": 267
+              }
+            ]
+          },
+          "unchanged_full_distribution": false
+        },
+        "RfQPqa": {
+          "content": {
+            "ci95_nats": [
+              1.6967177120153965,
+              10.873166710225718
+            ],
+            "distribution_hash_matched": true,
+            "groups": 63,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 6.108788432015313,
+            "qids": 63,
+            "records": 90,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 5.050809860229492,
+                "observations": 84
+              },
+              {
+                "draw": 1,
+                "independent_mean": 7.834179054607045,
+                "observations": 110
+              },
+              {
+                "draw": 127,
+                "independent_mean": 6.020296977116511,
+                "observations": 91
+              },
+              {
+                "draw": 999,
+                "independent_mean": 8.498773156926873,
+                "observations": 89
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 7.240940000699914,
+                "observations": 92
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              1.6967177120153965,
+              10.873166710225718
+            ],
+            "distribution_hash_matched": true,
+            "groups": 63,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 6.108788432015313,
+            "qids": 63,
+            "records": 90,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 5.050809860229492,
+                "observations": 84
+              },
+              {
+                "draw": 1,
+                "independent_mean": 7.834179054607045,
+                "observations": 110
+              },
+              {
+                "draw": 127,
+                "independent_mean": 6.020296977116511,
+                "observations": 91
+              },
+              {
+                "draw": 999,
+                "independent_mean": 8.498773156926873,
+                "observations": 89
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 7.240940000699914,
+                "observations": 92
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        },
+        "SInvQOrig": {
+          "content": {
+            "ci95_nats": [
+              17.08885626359639,
+              33.418984021345274
+            ],
+            "distribution_hash_matched": true,
+            "groups": 131,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 25.67433909844544,
+            "qids": 131,
+            "records": 472,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 26.742660506228184,
+                "observations": 470
+              },
+              {
+                "draw": 1,
+                "independent_mean": 30.796330820745837,
+                "observations": 481
+              },
+              {
+                "draw": 127,
+                "independent_mean": 32.046318319552114,
+                "observations": 478
+              },
+              {
+                "draw": 999,
+                "independent_mean": 22.442367412276187,
+                "observations": 472
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 16.52028813990352,
+                "observations": 463
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              17.08885626359639,
+              33.418984021345274
+            ],
+            "distribution_hash_matched": true,
+            "groups": 131,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 25.67433909844544,
+            "qids": 131,
+            "records": 472,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 26.742660506228184,
+                "observations": 470
+              },
+              {
+                "draw": 1,
+                "independent_mean": 30.796330820745837,
+                "observations": 481
+              },
+              {
+                "draw": 127,
+                "independent_mean": 32.046318319552114,
+                "observations": 478
+              },
+              {
+                "draw": 999,
+                "independent_mean": 22.442367412276187,
+                "observations": 472
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 16.52028813990352,
+                "observations": 463
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        },
+        "SInvQPqa": {
+          "content": {
+            "ci95_nats": [
+              1.8736620582106749,
+              9.968247771121897
+            ],
+            "distribution_hash_matched": true,
+            "groups": 49,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 5.751673163630027,
+            "qids": 49,
+            "records": 181,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 6.8364242165388465,
+                "observations": 167
+              },
+              {
+                "draw": 1,
+                "independent_mean": 8.057706287200439,
+                "observations": 187
+              },
+              {
+                "draw": 127,
+                "independent_mean": 3.14487417908602,
+                "observations": 172
+              },
+              {
+                "draw": 999,
+                "independent_mean": 4.4330194452421265,
+                "observations": 183
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 5.6383678883314134,
+                "observations": 160
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              1.8736620582106749,
+              9.968247771121897
+            ],
+            "distribution_hash_matched": true,
+            "groups": 49,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 5.751673163630027,
+            "qids": 49,
+            "records": 181,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 6.8364242165388465,
+                "observations": 167
+              },
+              {
+                "draw": 1,
+                "independent_mean": 8.057706287200439,
+                "observations": 187
+              },
+              {
+                "draw": 127,
+                "independent_mean": 3.14487417908602,
+                "observations": 172
+              },
+              {
+                "draw": 999,
+                "independent_mean": 4.4330194452421265,
+                "observations": 183
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 5.6383678883314134,
+                "observations": 160
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        },
+        "SInvQPqan": {
+          "content": {
+            "ci95_nats": [
+              0.12304238572740275,
+              0.48436455126096317
+            ],
+            "distribution_hash_matched": true,
+            "groups": 49,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 0.28925203404373884,
+            "qids": 49,
+            "records": 181,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 0.29060623388804363,
+                "observations": 167
+              },
+              {
+                "draw": 1,
+                "independent_mean": 0.42125797399225084,
+                "observations": 187
+              },
+              {
+                "draw": 127,
+                "independent_mean": 0.20322264800238055,
+                "observations": 172
+              },
+              {
+                "draw": 999,
+                "independent_mean": 0.2142563123520606,
+                "observations": 183
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 0.26719770673662424,
+                "observations": 160
+              }
+            ]
+          },
+          "original": {
+            "ci95_nats": [
+              0.12304238572740275,
+              0.48436455126096317
+            ],
+            "distribution_hash_matched": true,
+            "groups": 49,
+            "max_records_in_seed_content_cell": 1,
+            "point_mean_nats": 0.28925203404373884,
+            "qids": 49,
+            "records": 181,
+            "representative_expanded_draws": [
+              {
+                "draw": 0,
+                "independent_mean": 0.29060623388804363,
+                "observations": 167
+              },
+              {
+                "draw": 1,
+                "independent_mean": 0.42125797399225084,
+                "observations": 187
+              },
+              {
+                "draw": 127,
+                "independent_mean": 0.20322264800238055,
+                "observations": 172
+              },
+              {
+                "draw": 999,
+                "independent_mean": 0.2142563123520606,
+                "observations": 183
+              },
+              {
+                "draw": 2999,
+                "independent_mean": 0.26719770673662424,
+                "observations": 160
+              }
+            ]
+          },
+          "unchanged_full_distribution": true
+        }
+      },
+      "leakage_only": {
+        "ci95_nats": [
+          -4.050400718898715,
+          2.4133236668439886
+        ],
+        "distribution_hash_matched": true,
+        "groups": 194,
+        "max_records_in_seed_content_cell": 1,
+        "point_mean_nats": -0.6800227791922433,
+        "qids": 194,
+        "records": 350,
+        "representative_expanded_draws": [
+          {
+            "draw": 0,
+            "independent_mean": 0.46852760787349734,
+            "observations": 323
+          },
+          {
+            "draw": 1,
+            "independent_mean": 1.3808206801718854,
+            "observations": 376
+          },
+          {
+            "draw": 127,
+            "independent_mean": 3.6964248757907723,
+            "observations": 341
+          },
+          {
+            "draw": 999,
+            "independent_mean": -1.3566455040078151,
+            "observations": 381
+          },
+          {
+            "draw": 2999,
+            "independent_mean": -1.2855028206961496,
+            "observations": 350
+          }
+        ]
+      },
+      "same_union_exclusion_applied_to_both_arms": true,
+      "sensitivity_macros": 55,
+      "unchanged_full_distributions": [
+        "QTrPqa",
+        "GTrPqa",
+        "SInvQOrig",
+        "SInvQPqa",
+        "SInvQPqan",
+        "RfQPqa"
+      ]
+    },
+    "training_memberships": {
+      "all_assigned_retained_dropped_label_audit_flip_and_evaluation_memberships_match": true,
+      "arms": 16,
+      "count_macros": 182,
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "heldout_exclusions_by_seed": {
+        "0": [
+          "redux_b05935243d45"
+        ],
+        "1": [
+          "redux_242be45d1b9d",
+          "redux_faf14aca2eac"
+        ],
+        "2": [],
+        "3": [
+          "redux_b05935243d45"
+        ],
+        "4": [
+          "redux_b05935243d45"
+        ]
+      },
+      "inverted_subsets_contain_no_duplicate_content_ids": true,
+      "panel_retained_by_seed": [
+        734,
+        732,
+        740,
+        733,
+        739
+      ]
+    }
+  },
+  "elapsed_seconds": 11.102815699996427,
+  "external_execution_events": {},
+  "finished_at": "2026-10-19T05:56:39.993786+00:00",
+  "limits": [
+    "The saved outcomes cannot identify actual optimizer-step counts, undo learned exposure, or evaluate newly grouped training splits.",
+    "Static method-file hashes bind the supplied plans but cannot independently prove their creation chronology.",
+    "Only exact raw question/ordered-option duplicates are tested; semantic near-duplicates are outside this verification."
+  ],
+  "method": "Independent raw preference and seeded membership reconstruction; no author generator or historical module execution. Paired endpoint cells reconstructed from frozen saved outcomes. For all 24 distributions, independently expand records using crossed seed/content multiplicities, recompute intervals, and check each draw against a separately built sum/count array whose bytes reproduce the published distribution SHA-256.",
+  "read_hashes_unchanged": {
+    ".tools/review_round10/code_snapshot/manifest.json": "5ad99a748a5e7ef9315aa1a6fa94c0c538943760db26e75e7c18bf365ceff6e5",
+    "eval/mt_sp/data/results.md": "5fbfa1fbcf285f3bf5365da6cce559b4077041b6f364fd8b4b16946ba76edad0",
+    "eval/p1/data/items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+    "eval/v2/data/e2_raw.jsonl": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67",
+    "eval/v2/data/e2v2_pairs.json": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+    "eval/v2/data/e2v2_results/audit0.20_s0.json": "c3f4994a682f81a486a87b14053888a2d31b79267f2fe716eda643d39e2e1d18",
+    "eval/v2/data/e2v2_results/base_s0.json": "b74196813799a8d67e3bb40c1a209806d38f7af83ae872c7ddc996d3e245f967",
+    "eval/v2/data/e2v2_results/base_s1.json": "da608a53366ad0960d2a81123862a45a33a21242a4741567e73be607e6bb7bdb",
+    "eval/v2/data/e2v2_results/base_s2.json": "72e30b5cd7326af44622238321b1284d02a13742cf43b7fe24fc0b7895864f6f",
+    "eval/v2/data/e2v2_results/base_s3.json": "dc79535b28f81ed9bc613e870c2c27c8ece583835e17d9bf9538ea21735a2fe0",
+    "eval/v2/data/e2v2_results/base_s4.json": "3c0608b5385f83fa1d6279ada72970c42969ad012950759e5f97bb90b32d673c",
+    "eval/v2/data/e2v2_results/gold_s0.json": "ea4241767d7302723e458b71fb8d3ba66bf08e931f1750de6000351431078c23",
+    "eval/v2/data/e2v2_results/gold_s1.json": "6894ad0fb2525e972a1dd96a225b8a477ed70c19e1f43ee50a112dadebbd0b0b",
+    "eval/v2/data/e2v2_results/gold_s2.json": "58ab933357182d52228ff898150526a53dcdda161d37350088d78ae2a842b0fd",
+    "eval/v2/data/e2v2_results/gold_s3.json": "70044f388851f4217ec78135e076dd02bcad17c74fead54393433e1c02bde655",
+    "eval/v2/data/e2v2_results/gold_s4.json": "3e9b3df398ee7380f554b9d026c98a834a1b68114c8b08a9da8133aa632734ff",
+    "eval/v2/data/e2v2_results/panel_dose0.25_s0.json": "b23471f34b9b5e1ac21225d1883656f07497ae34367aa9e8775a5969e4eb3f36",
+    "eval/v2/data/e2v2_results/panel_dose0.50_s0.json": "b2c0c2b60205dfb131c82568574a240134d4500ff326e929c23ca18b9ca462ab",
+    "eval/v2/data/e2v2_results/panel_s0.json": "e734e47f447f0e1cfcd9989850abce1d67032534c8bbcf9184bd5ce01afba31b",
+    "eval/v2/data/e2v2_results/panel_s1.json": "3e36568b94b87f51105012000074337f8e57e2e55239c4048af2ce26b48a7880",
+    "eval/v2/data/e2v2_results/panel_s2.json": "d66905150976c47e1a98732da49cc89f531564ec4a767afb6ec68221a97cd568",
+    "eval/v2/data/e2v2_results/panel_s3.json": "9aa950ad3c74b97b79e2dfb1640aad7140cc0ad343ef59804772d061a6e08c10",
+    "eval/v2/data/e2v2_results/panel_s4.json": "8da035b9ddf20d4371beab2e7b799bc436d10c1a4b235335a82f93abbeff5707",
+    "eval/v2/data/e2v2_results/randflip_s0.json": "a53dd874019a0d162421837b8b4af2c43a69a2f3605ff1fa6e90554098eaaecc",
+    "eval/v2/data/e2v2_results/randflip_s1.json": "c7536f06702f0405bfd4e0ac5d31ef5c7e52605184ba03c639d76121cd8a7080",
+    "eval/v2/data/e2v2_results/randflip_s2.json": "319f10b3fbd850c8a3a8acf6c7851ef86cc10886b5a88bd26a159c593d6370ca",
+    "eval/v2/e8v2_audit_results.md": "4f50a955855311039227488b17f2b4cc5525fa9737aeb0515c6b5b13481257e0",
+    "eval/v2/r10_reporting/detector_intervals.py": "9dfd2ac88b20de57fc6b6dd9b6ffcca1d75d8a2554fce93d8d5f98961edaf918",
+    "eval/v2/r10_reporting/duplicate_content_checks.json": "f96121b93bb4a447752e7be3281252d117c9bbf3639084ca51b2cf38b5eaa072",
+    "eval/v2/r10_reporting/numbers_reporting_settings.tex": "496115df18f36d66715bae676af977aca078a7fec510dabc8b28b9af0727e724",
+    "eval/v2/r10_reporting/numbers_training.tex": "390ee765c8930847b90d021ba6af21d9a66791605d5a1de830702172ccc59e0e",
+    "eval/v2/r10_reporting/numbers_training_sensitivity.tex": "4ca142ed6ddc5c7a492d825595433bdf1eed0f81c6be18d8752c250353940d9d",
+    "eval/v2/r10_reporting/reporting_settings.py": "0b355bb1f2398ccc2037a73401410059a2cb402413dc07fe1d6365bea3d20f4c",
+    "eval/v2/r10_reporting/reporting_settings_provenance.json": "61cb09b0f74dbee97414b33721e613f696d5df0423b45009bdd266456572be90",
+    "eval/v2/r10_reporting/training_arm_counts.py": "362d6d57f4801414bda1471c893ef09a687c3858ca5591414a17751f45d42759",
+    "eval/v2/r10_reporting/training_content_intervals.json": "e6770c6bc1a5743ce65a42c2e17b0e6ce64114a3eae709ae5b8be698a0e8475c",
+    "eval/v2/r10_reporting/training_counts.json": "5fd4d3314860462c483261877cb25d7f192c77e845eb64f4f3dedde3372b718b",
+    "eval/v2/r10_reporting/training_counts_membership.json": "5d8c0905486eb0198be0f20244df7534cc2b0999a501ed69bbaf996783b0c2d3",
+    "eval/v2/r10_reporting/training_counts_provenance.json": "3ad71757600b6fc5dabe46266203094265e3185bdffc38de01f2aa95a1292a86",
+    "eval/v2/r10_reporting/training_dependence_sensitivity.py": "01149cd7bc7ef92ca9064d850b293b4d228e77fe3c15629ed696bf5eb997e5d3",
+    "eval/v2/r10_reporting/training_leakage_sensitivity.json": "e87aaf06cc224b5d7ca317e430af1f2cffd3892ceb7868237f06bcd0e305a06c",
+    "eval/v2/r10_reporting/training_sensitivity_provenance.json": "96e4a098318445ecd433fe58b41ddfd24ec32b1a4e989ba59428580f809d2db3",
+    "eval/v2/r10_reporting/verification/detector_verification_receipt.json": "fa0461ebf361458de264f9e999fd4bb4d79ffbea6b7b2d85309dbccaa56cd267",
+    "eval/v2/r10_reporting/verification/verify_training_settings.py": "89cbe10d6b702e0990b7249883fc1a468a8dcc5ec3e23d8e75ae1794b0b35572",
+    "latest/source_v3/numbers_dpo.tex": "c251a67fc19dfdde6d3b5f7998b6e20e8b7ca120a73684a8cda4f68314fd7d66"
+  },
+  "status": "pass",
+  "verification_script_sha256": "89cbe10d6b702e0990b7249883fc1a468a8dcc5ec3e23d8e75ae1794b0b35572",
+  "verification_support_script_sha256": "51d0f501b7afefe381b80c6ed146a762af675f7352526c04a0c5feeb553c5359",
+  "writes_before_receipt": []
+}

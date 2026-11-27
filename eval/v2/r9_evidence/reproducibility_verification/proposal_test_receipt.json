@@ -1,0 +1,9 @@
+{
+  "tests_run": 24,
+  "failures": 0,
+  "errors": 0,
+  "proposed_collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+  "migration_sha256": "7443dc3b078a553fbae7ad58b312fa32cfc391c1afac4743eb1713ccbbeb16d1",
+  "real_collector_changed": false,
+  "synthetic_only_no_model_calls": true
+}

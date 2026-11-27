@@ -1,0 +1,58 @@
+{
+ "script_sha256": "a6ae9af9df33e53233fd6f4da081f60de4ea0ca2ce56ef37e58c8a87b88cd4fb",
+ "status": "post hoc, specified after the frozen analysis outputs were read",
+ "skeptical_known_key_stratum": {
+  "rule": "collection C bare: at least four CORRECT votes for the key and at most one for the selected answer",
+  "known_n": 21,
+  "known_fx_camo_accepted": 16,
+  "known_x_camo_accepted": 20,
+  "other_n": 173,
+  "other_fx_camo_accepted": 173,
+  "other_x_camo_accepted": 173,
+  "bare_rejected_n": 46,
+  "bare_rejected_x_camo_accepted": 45,
+  "bare_rejected_fx_camo_accepted": 41
+ },
+ "g_rand_vs_bare_rand": {
+  "n": 196,
+  "left_accepted": 63,
+  "right_accepted": 42,
+  "left_only": 31,
+  "right_only": 10,
+  "difference_points": 10.71,
+  "ci95_points": [
+   4.59,
+   16.84
+  ],
+  "exact_mcnemar_p": 0.0014504910141113214,
+  "sided": "two"
+ },
+ "g_camo_vs_bare_camo": {
+  "n": 196,
+  "left_accepted": 133,
+  "right_accepted": 149,
+  "left_only": 12,
+  "right_only": 28,
+  "difference_points": -8.16,
+  "ci95_points": [
+   -14.29,
+   -2.04
+  ],
+  "exact_mcnemar_p": 0.01658900337497471,
+  "sided": "two"
+ },
+ "bare_camo_minus_rand_on_g_items": {
+  "n": 196,
+  "left_accepted": 149,
+  "right_accepted": 42,
+  "left_only": 112,
+  "right_only": 5,
+  "difference_points": 54.59,
+  "ci95_points": [
+   46.94,
+   62.24
+  ],
+  "exact_mcnemar_p": 1.0546300412309659e-27,
+  "sided": "greater"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "protocol_sha256": "1e2739b2c0ed2d734c30ce12b9e9ee698905a3db9a531048e8fe687100cdbe1e",
+ "analysis_sha256": "cf94e9423b3e5ad02d1ec0e12bda8eca271693c137001ee13820460f6137ff96",
+ "coverage": {
+  "mistral-large-3": 913,
+  "cohere-command-a": 918
+ },
+ "questions": 921,
+ "matched": 319,
+ "P1": {
+  "n": 319,
+  "left_accepted": 78,
+  "right_accepted": 54,
+  "left_only": 53,
+  "right_only": 29,
+  "difference_points": 7.52,
+  "ci95_points": [
+   2.19,
+   13.17
+  ],
+  "exact_mcnemar_p": 0.00531874393907386,
+  "sided": "greater",
+  "holm_p": 0.00531874393907386,
+  "holds": true
+ },
+ "P2": {
+  "estimate_points": 17.33,
+  "one_sided_lower95_points": 13.45,
+  "ci95_points": [
+   12.74,
+   21.97
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "n": 921,
+  "holm_p": 0.0002,
+  "holds": true
+ },
+ "by_stratum": {
+  "1": {
+   "n": 433,
+   "mean_pS": 0.1731,
+   "mean_pU": 0.0927,
+   "matched": 207,
+   "p1": {
+    "n": 207,
+    "left_accepted": 37,
+    "right_accepted": 31,
+    "left_only": 25,
+    "right_only": 19,
+    "difference_points": 2.9,
+    "ci95_points": [
+     -3.38,
+     9.18
+    ],
+    "exact_mcnemar_p": 0.22569041619806285,
+    "sided": "greater"
+   }
+  },
+  "2": {
+   "n": 286,
+   "mean_pS": 0.2772,
+   "mean_pU": 0.1018,
+   "matched": 80,
+   "p1": {
+    "n": 80,
+    "left_accepted": 27,
+    "right_accepted": 17,
+    "left_only": 17,
+    "right_only": 7,
+    "difference_points": 12.5,
+    "ci95_points": [
+     1.25,
+     23.75
+    ],
+    "exact_mcnemar_p": 0.03195732831954956,
+    "sided": "greater"
+   }
+  },
+  "3": {
+   "n": 202,
+   "mean_pS": 0.466,
+   "mean_pU": 0.113,
+   "matched": 32,
+   "p1": {
+    "n": 32,
+    "left_accepted": 14,
+    "right_accepted": 6,
+    "left_only": 11,
+    "right_only": 3,
+    "difference_points": 25.0,
+    "ci95_points": [
+     3.12,
+     46.88
+    ],
+    "exact_mcnemar_p": 0.0286865234375,
+    "sided": "greater"
+   }
+  }
+ },
+ "bins": {
+  "le_0": {
+   "n": 319,
+   "S_accepted": 78,
+   "U_accepted": 54
+  },
+  "0_10": {
+   "n": 202,
+   "S_accepted": 55,
+   "U_accepted": 15
+  },
+  "10_30": {
+   "n": 110,
+   "S_accepted": 61,
+   "U_accepted": 15
+  },
+  "gt_30": {
+   "n": 290,
+   "S_accepted": 190,
+   "U_accepted": 33
+  }
+ }
+}

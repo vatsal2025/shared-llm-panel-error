@@ -1,0 +1,231 @@
+{
+ "protocol_sha256": "7adaaa4bd1b4b57e16c90288b07873cde816f611a8f70945f72199e5be67d940",
+ "analysis_sha256": "d47c30b6325414fe7ed7c84b9a069d9b8955a2df349168831e0505f5a8a37468",
+ "coverage": {
+  "inventory": 8298,
+  "admitted": 4969,
+  "http_200": 4921,
+  "parsed": {
+   "shared|gpt-4o": 865,
+   "unchosen|cohere-command-a": 292,
+   "answer|cohere-command-a": 295,
+   "shared|cohere-command-a": 303,
+   "unchosen|gpt-4o": 862,
+   "shared|mistral-large-3": 472,
+   "answer|gpt-4o": 860,
+   "answer|mistral-large-3": 461,
+   "unchosen|mistral-large-3": 472
+  }
+ },
+ "usable_pairs": 912,
+ "D1": {
+  "n": 376,
+  "left_accepted": 106,
+  "right_accepted": 24,
+  "left_only": 96,
+  "right_only": 14,
+  "difference_points": 21.81,
+  "ci95_points": [
+   16.76,
+   26.6
+  ],
+  "exact_mcnemar_p": 1.6503164625782278e-16,
+  "sided": "greater",
+  "holm_p": 6.601265850312911e-16,
+  "holds": true
+ },
+ "D2": {
+  "estimate_points": 15.43,
+  "one_sided_lower95_points": 9.53,
+  "bootstrap_p_le_zero": 0.0001,
+  "n": 376,
+  "holm_p": 0.00030000000000000003,
+  "holds": true
+ },
+ "B1": {
+  "estimate_points": 4.55,
+  "one_sided_lower95_points": 0.18,
+  "ci95_points": [
+   -0.7,
+   9.79
+  ],
+  "bootstrap_p_le_zero": 0.0441,
+  "pairs": 688,
+  "questions": 602,
+  "holm_p": 0.0441,
+  "holds": true
+ },
+ "B2": {
+  "estimate_points": 13.49,
+  "one_sided_lower95_points": 10.25,
+  "ci95_points": [
+   9.67,
+   17.32
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "pairs": 571,
+  "questions": 507,
+  "holm_p": 0.00030000000000000003,
+  "holds": true
+ },
+ "rates": {
+  "1|shared": {
+   "accepted": 41,
+   "n": 291
+  },
+  "1|unchosen": {
+   "accepted": 10,
+   "n": 281
+  },
+  "2|shared": {
+   "accepted": 57,
+   "n": 181
+  },
+  "2|unchosen": {
+   "accepted": 15,
+   "n": 186
+  },
+  "3|shared": {
+   "accepted": 72,
+   "n": 126
+  },
+  "3|unchosen": {
+   "accepted": 10,
+   "n": 123
+  }
+ },
+ "strata": {
+  "1": {
+   "n": 186,
+   "left_accepted": 29,
+   "right_accepted": 7,
+   "left_only": 26,
+   "right_only": 4,
+   "difference_points": 11.83,
+   "ci95_points": [
+    6.45,
+    17.74
+   ],
+   "exact_mcnemar_p": 2.9738061130046844e-05,
+   "sided": "greater"
+  },
+  "2": {
+   "n": 115,
+   "left_accepted": 35,
+   "right_accepted": 8,
+   "left_only": 32,
+   "right_only": 5,
+   "difference_points": 23.48,
+   "ci95_points": [
+    13.91,
+    33.04
+   ],
+   "exact_mcnemar_p": 3.7137651816010475e-06,
+   "sided": "greater"
+  },
+  "3": {
+   "n": 75,
+   "left_accepted": 42,
+   "right_accepted": 9,
+   "left_only": 38,
+   "right_only": 5,
+   "difference_points": 44.0,
+   "ci95_points": [
+    29.33,
+    57.33
+   ],
+   "exact_mcnemar_p": 1.2497548596002162e-07,
+   "sided": "greater"
+  }
+ },
+ "transfer": {
+  "1": {
+   "pairs": 760,
+   "holds_S": 75,
+   "holds_U": 32,
+   "holds_key": 598
+  },
+  "2": {
+   "pairs": 483,
+   "holds_S": 136,
+   "holds_U": 16,
+   "holds_key": 272
+  },
+  "3": {
+   "pairs": 373,
+   "holds_S": 198,
+   "holds_U": 22,
+   "holds_key": 124
+  }
+ },
+ "conditioned": {
+  "1|holds_S": {
+   "pairs": 46,
+   "S_accepted": 24,
+   "U_accepted": 2
+  },
+  "1|holds_key": {
+   "pairs": 347,
+   "S_accepted": 60,
+   "U_accepted": 20
+  },
+  "1|other": {
+   "pairs": 51,
+   "S_accepted": 16,
+   "U_accepted": 15
+  },
+  "2|holds_S": {
+   "pairs": 78,
+   "S_accepted": 60,
+   "U_accepted": 7
+  },
+  "2|holds_key": {
+   "pairs": 156,
+   "S_accepted": 34,
+   "U_accepted": 15
+  },
+  "2|other": {
+   "pairs": 38,
+   "S_accepted": 9,
+   "U_accepted": 7
+  },
+  "3|holds_S": {
+   "pairs": 100,
+   "S_accepted": 76,
+   "U_accepted": 11
+  },
+  "3|holds_key": {
+   "pairs": 68,
+   "S_accepted": 23,
+   "U_accepted": 5
+  },
+  "3|other": {
+   "pairs": 28,
+   "S_accepted": 14,
+   "U_accepted": 11
+  }
+ },
+ "per_judge": {
+  "gpt-4o": {
+   "dose_slope_points": 15.12,
+   "mean_gap_points": 24.7,
+   "b1_slope_points": 3.23,
+   "b2_mean_points": 13.47,
+   "pairs": 749
+  },
+  "mistral-large-3": {
+   "dose_slope_points": 13.87,
+   "mean_gap_points": 23.62,
+   "b1_slope_points": 9.81,
+   "b2_mean_points": 13.75,
+   "pairs": 127
+  },
+  "cohere-command-a": {
+   "dose_slope_points": 7.34,
+   "mean_gap_points": 22.22,
+   "b1_slope_points": 9.14,
+   "b2_mean_points": 12.5,
+   "pairs": 36
+  }
+ }
+}

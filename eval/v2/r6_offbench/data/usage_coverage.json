@@ -1,0 +1,93 @@
+[
+  {
+    "phase": "ob1",
+    "model": "deepseek-v4-flash",
+    "nonempty_responses": 1559,
+    "usable_usage": 1559,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "ob2",
+    "model": "grok-4",
+    "nonempty_responses": 199,
+    "usable_usage": 199,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "proxy",
+    "model": "gpt-oss-120b",
+    "nonempty_responses": 1545,
+    "usable_usage": 1545,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "proxy",
+    "model": "llama-3-3-70b",
+    "nonempty_responses": 1546,
+    "usable_usage": 1546,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "proxy",
+    "model": "llama-4-maverick",
+    "nonempty_responses": 1546,
+    "usable_usage": 1546,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "proxy",
+    "model": "phi-4-reasoning",
+    "nonempty_responses": 1547,
+    "usable_usage": 1547,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "pv",
+    "model": "deepseek-v3-2",
+    "nonempty_responses": 2137,
+    "usable_usage": 0,
+    "missing_or_zero_usage": 2137
+  },
+  {
+    "phase": "pv",
+    "model": "gpt-5-4",
+    "nonempty_responses": 2139,
+    "usable_usage": 2139,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "pv",
+    "model": "gpt-5-4-mini",
+    "nonempty_responses": 2139,
+    "usable_usage": 2139,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "pv",
+    "model": "kimi-k2-6",
+    "nonempty_responses": 2115,
+    "usable_usage": 2115,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "pv",
+    "model": "mai-thinking-1",
+    "nonempty_responses": 2137,
+    "usable_usage": 2137,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "write",
+    "model": "deepseek-v4-flash",
+    "nonempty_responses": 850,
+    "usable_usage": 850,
+    "missing_or_zero_usage": 0
+  },
+  {
+    "phase": "write",
+    "model": "grok-4",
+    "nonempty_responses": 845,
+    "usable_usage": 845,
+    "missing_or_zero_usage": 0
+  }
+]

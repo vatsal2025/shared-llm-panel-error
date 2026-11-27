@@ -1,0 +1,14 @@
+{
+  "audit_count": 540,
+  "macro_count": 23537,
+  "new_numeric_macros_sha256": "0ceb2286551b3c7474314f73e97894192e09bf6a0d618d39ac2cd04a428f1334",
+  "parameter_summary_count": 26,
+  "scenario_count": 89,
+  "scenario_metric_count": 81,
+  "status": "all_bindings_resolved",
+  "summary_formats": [
+    "Interval",
+    "Median",
+    "Point"
+  ]
+}

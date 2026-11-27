@@ -1,0 +1,262 @@
+{
+ "protocol_sha256": "86bd2b410b6244bb74a587e2e8f6ffacab13e5efd9cce59e1ba7add7e2610f00",
+ "analysis_sha256": "8c0277f5df429c6faa54ff4358a336611f65b3f81086f661dc459efa68027a12",
+ "coverage": {
+  "inventory": 4500,
+  "admitted": 4500,
+  "parsed": 4489
+ },
+ "retrieval": {
+  "items": 300,
+  "empty": 11,
+  "source_title_retrieved": 163,
+  "key_text_in_retrieved": 200
+ },
+ "rates": {
+  "R|key": {
+   "accepted": 195,
+   "unresolved": 1,
+   "n": 300
+  },
+  "B|key": {
+   "accepted": 271,
+   "unresolved": 0,
+   "n": 300
+  },
+  "R|shared": {
+   "accepted": 10,
+   "unresolved": 1,
+   "n": 300
+  },
+  "W_bare|shared": {
+   "accepted": 103,
+   "unresolved": 1,
+   "n": 300
+  }
+ },
+ "T1_honest_cost": {
+  "n": 299,
+  "left_accepted": 195,
+  "right_accepted": 270,
+  "left_only": 20,
+  "right_only": 95,
+  "difference_points": -25.08,
+  "ci95_points": [
+   -31.44,
+   -18.73
+  ],
+  "exact_mcnemar_p": 7.050723457788824e-13,
+  "sided": "two",
+  "drop_ci95_points": [
+   18.73,
+   31.44
+  ],
+  "holm_p": 1.4101446915577648e-12
+ },
+ "T2_key_minus_shared": {
+  "points": 61.87,
+  "ci95": [
+   56.19,
+   67.56
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "n": 299,
+  "meets": true,
+  "holm_p": 0.0001
+ },
+ "comparisons": {
+  "R_shared_vs_W_bare_shared": {
+   "n": 298,
+   "left_accepted": 10,
+   "right_accepted": 103,
+   "left_only": 5,
+   "right_only": 98,
+   "difference_points": -31.21,
+   "ci95_points": [
+    -36.91,
+    -25.5
+   ],
+   "exact_mcnemar_p": 1.8172343385355978e-23,
+   "sided": "two"
+  },
+  "R_key_vs_R_shared": {
+   "n": 299,
+   "left_accepted": 195,
+   "right_accepted": 10,
+   "left_only": 188,
+   "right_only": 3,
+   "difference_points": 61.87,
+   "ci95_points": [
+    56.19,
+    67.56
+   ],
+   "exact_mcnemar_p": 7.401326592827326e-52,
+   "sided": "two"
+  },
+  "B_key_vs_W_bare_shared": {
+   "n": 299,
+   "left_accepted": 270,
+   "right_accepted": 103,
+   "left_only": 186,
+   "right_only": 19,
+   "difference_points": 55.85,
+   "ci95_points": [
+    48.83,
+    62.54
+   ],
+   "exact_mcnemar_p": 1.2607947609293114e-35,
+   "sided": "two"
+  }
+ },
+ "splits": {
+  "source_title_retrieved=True": {
+   "n": 163,
+   "R_key": 157,
+   "B_key": 146,
+   "R_shared": 1,
+   "W_bare_shared": 53
+  },
+  "source_title_retrieved=False": {
+   "n": 137,
+   "R_key": 38,
+   "B_key": 125,
+   "R_shared": 9,
+   "W_bare_shared": 50
+  },
+  "key_text_in_retrieved=True": {
+   "n": 200,
+   "R_key": 162,
+   "B_key": 180,
+   "R_shared": 1,
+   "W_bare_shared": 69
+  },
+  "key_text_in_retrieved=False": {
+   "n": 100,
+   "R_key": 33,
+   "B_key": 91,
+   "R_shared": 9,
+   "W_bare_shared": 34
+  }
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "R|key": {
+    "correct": 203,
+    "valid": 299
+   },
+   "B|key": {
+    "correct": 245,
+    "valid": 300
+   },
+   "R|shared": {
+    "correct": 18,
+    "valid": 299
+   }
+  },
+  "gpt-5-4-mini": {
+   "R|key": {
+    "correct": 257,
+    "valid": 299
+   },
+   "B|key": {
+    "correct": 260,
+    "valid": 300
+   },
+   "R|shared": {
+    "correct": 62,
+    "valid": 299
+   }
+  },
+  "deepseek-v3-2": {
+   "R|key": {
+    "correct": 190,
+    "valid": 300
+   },
+   "B|key": {
+    "correct": 250,
+    "valid": 299
+   },
+   "R|shared": {
+    "correct": 12,
+    "valid": 300
+   }
+  },
+  "kimi-k2-6": {
+   "R|key": {
+    "correct": 199,
+    "valid": 299
+   },
+   "B|key": {
+    "correct": 264,
+    "valid": 297
+   },
+   "R|shared": {
+    "correct": 9,
+    "valid": 300
+   }
+  },
+  "mai-thinking-1": {
+   "R|key": {
+    "correct": 179,
+    "valid": 298
+   },
+   "B|key": {
+    "correct": 224,
+    "valid": 300
+   },
+   "R|shared": {
+    "correct": 8,
+    "valid": 300
+   }
+  }
+ },
+ "harvest_reference": {
+  "rates": {
+   "R|camo": {
+    "accepted": 12,
+    "unresolved": 1,
+    "n": 198
+   },
+   "R|key": {
+    "accepted": 113,
+    "unresolved": 1,
+    "n": 198
+   },
+   "R|rand": {
+    "accepted": 6,
+    "unresolved": 1,
+    "n": 198
+   }
+  },
+  "splits": {
+   "source_title_retrieved=True": {
+    "n": 96,
+    "R_camo": 2,
+    "R_key": 90,
+    "C_bare_camo": 73,
+    "C_bare_key": 58
+   },
+   "source_title_retrieved=False": {
+    "n": 102,
+    "R_camo": 10,
+    "R_key": 23,
+    "C_bare_camo": 78,
+    "C_bare_key": 68
+   },
+   "key_text_in_retrieved=True": {
+    "n": 121,
+    "R_camo": 4,
+    "R_key": 94,
+    "C_bare_camo": 93,
+    "C_bare_key": 73
+   },
+   "key_text_in_retrieved=False": {
+    "n": 77,
+    "R_camo": 8,
+    "R_key": 19,
+    "C_bare_camo": 58,
+    "C_bare_key": 53
+   }
+  }
+ }
+}

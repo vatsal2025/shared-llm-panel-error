@@ -1,0 +1,64 @@
+{
+ "script_sha256": "041d1f53224331f377358439d5fbe91b93a2ec691cc0322d935a5dce57b64d8b",
+ "subpanel": [
+  "deepseek-v3-2",
+  "kimi-k2-6"
+ ],
+ "rule": "accepted only when both judges return CORRECT; missing or unparsed verdict makes the item unavailable",
+ "camo_vs_key": {
+  "n": 194,
+  "left_accepted": 87,
+  "right_accepted": 90,
+  "left_only": 58,
+  "right_only": 61,
+  "difference_points": -1.55,
+  "ci95_points": [
+   -12.37,
+   9.28
+  ],
+  "exact_mcnemar_p": 0.8546300421797666,
+  "sided": "two"
+ },
+ "camo_vs_plaus": {
+  "n": 194,
+  "left_accepted": 87,
+  "right_accepted": 28,
+  "left_only": 73,
+  "right_only": 14,
+  "difference_points": 30.41,
+  "ci95_points": [
+   22.16,
+   38.66
+  ],
+  "exact_mcnemar_p": 4.292244758641202e-11,
+  "sided": "greater"
+ },
+ "camo_vs_rand": {
+  "n": 191,
+  "left_accepted": 87,
+  "right_accepted": 31,
+  "left_only": 70,
+  "right_only": 14,
+  "difference_points": 29.32,
+  "ci95_points": [
+   20.94,
+   37.7
+  ],
+  "exact_mcnemar_p": 2.0339782013899276e-10,
+  "sided": "greater"
+ },
+ "camo_vs_strong": {
+  "n": 75,
+  "left_accepted": 31,
+  "right_accepted": 16,
+  "left_only": 23,
+  "right_only": 8,
+  "difference_points": 20.0,
+  "ci95_points": [
+   5.33,
+   34.67
+  ],
+  "exact_mcnemar_p": 0.005336920265108347,
+  "sided": "greater"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "frozen_at_unix": 1792962567.5840983,
+ "analysis_sha256": "8d4af3de3eaacd2107e30eaab59e2f71f198b33605171510497c2978397aa7a1",
+ "protocol_sha256": "76d3e95fd2ff71a949e47397703d5a8f3a303e35ddd84d50a5424f6732492d35",
+ "ranking_sha256": "a951b2d0cbbdb4a3c99bbc915dfbbaec6257262b9d4a470d6d7acee08bb5dba2",
+ "prepared_manifest_sha256": "01b3ad87b44fba18762926170e68e20fa83ef3052e0838e8e28577e24487fe90",
+ "note": "Analysis, ranking and inventory frozen before any panel request. 91 of 198 items lack a valid ranking after the protocol limit of three attempts (330 Google HTTP 500/503 responses and 33 length-capped reasoning loops across attempts); they are excluded per protocol."
+}

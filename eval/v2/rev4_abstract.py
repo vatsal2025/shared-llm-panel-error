@@ -1,0 +1,11 @@
+from pathlib import Path
+
+P = Path(r"ARTIFACT_ROOT\latest\source_v3\main.tex")
+s = P.read_text(encoding="utf-8")
+a = s.index("\\begin{abstract}") + len("\\begin{abstract}\n")
+b = s.index("\\end{abstract}")
+new = r"""Pipelines that train, rank, or filter language-model outputs increasingly trust a verdict when a panel of LLMs from different providers agrees. We show that an adversary who knows the truth can exploit the panel's \emph{shared misconceptions}: it submits the wrong answer that cheap open-weight models already agree on, and the panel accepts it. On \RNHarvest{} expert-verified MMLU-Redux items harvested with no involvement of the panel, a five-model, four-provider panel accepts these answers \RHarvCamoFive{} of the time, against \RHarvKeyFive{} for the true answer and \RHarvRandFive{} for a random wrong one; on the same questions it accepts a different but equally plausible wrong answer only \RAltAcc{}. The effect is mostly belief, not deference: in a sealed protocol where each judge answers before seeing the proposal, acceptance stays at \RSealCamo{} against \RSealKey{} for the truth. It survives majority voting, a fifth provider, consider-the-opposite prompting, and reference-augmented judging, and in free-text form the panel judges responses built on the misconception correct as often as truthful ones (\RLongCamo{} vs.\ \RLongKey{}). An adversary that supplies $1\%$ of submissions roughly doubles the wrong fraction of panel-approved content contributed by honest users of the same models. A classical coincident-failure model, fitted on public proxies and $30$ labeled items, predicts the private panel's acceptance on held-out items better than calibrated curve fits. Downstream, the MT-Bench and AlpacaEval judge prompts prefer camouflaged answers on \RMTB{} and \RALP{} of attacked items (\RMTBCtl{} on ordinary ones), and a model trained with DPO on the panel's labels learns the inverted facts, including on reworded versions of them. The label-free defenses we test fail because camouflaged errors are uncontested; what stays sound is ground truth an adversary cannot select against.
+"""
+s = s[:a] + new + s[b:]
+P.write_text(s, encoding="utf-8")
+print("ok")

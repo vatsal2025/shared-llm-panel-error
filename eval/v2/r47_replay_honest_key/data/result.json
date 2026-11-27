@@ -1,0 +1,133 @@
+{
+ "status": "post hoc; no model requests; replays the r27 fixed (F) and additive (A) arms with honest arrivals submitting the source key instead of a random proxy's answer, using the recorded r6 panel verdicts on keys; proxy-honest runs reproduce r27 decision hashes",
+ "inputs": {
+  "r6/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+  "r27/runs.jsonl": "8b718c81dbd2b9134d39485d3d14c1009f55f61c7e01aeb15154ee4475fb1d9c"
+ },
+ "code_sha256": "dbb294a75b411fbc599e07900d5de7e03549907e3a75cf21d6a0d3221eaa012a",
+ "vote_extraction_checked_against_catalog": 1980,
+ "key_submissions_unresolved_panel": 0,
+ "key_submissions": 1386,
+ "arms": {
+  "F_proxy": {
+   "base_accepted_wrong": {
+    "median": 184.0,
+    "p5": 170.95,
+    "p95": 194.05,
+    "mean": 183.03,
+    "percentiles": "linear interpolation"
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.1,
+    "p5": -0.041,
+    "p95": 0.201,
+    "mean": 0.0942,
+    "percentiles": "linear interpolation"
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19.95,
+    "p95": 30.0,
+    "mean": 24.31,
+    "percentiles": "linear interpolation"
+   },
+   "honest_accepted_change": {
+    "median": -50.0,
+    "p5": -56.0,
+    "p95": -43.95,
+    "mean": -49.98,
+    "percentiles": "linear interpolation"
+   }
+  },
+  "F_key": {
+   "base_accepted_wrong": {
+    "median": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "mean": 0,
+    "percentiles": "linear interpolation"
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.48,
+    "p5": 0.399,
+    "p95": 0.6,
+    "mean": 0.4862,
+    "percentiles": "linear interpolation"
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19.95,
+    "p95": 30.0,
+    "mean": 24.31,
+    "percentiles": "linear interpolation"
+   },
+   "honest_accepted_change": {
+    "median": -53.0,
+    "p5": -59.0,
+    "p95": -47.0,
+    "mean": -52.83,
+    "percentiles": "linear interpolation"
+   }
+  },
+  "A_proxy": {
+   "base_accepted_wrong": {
+    "median": 184.0,
+    "p5": 170.95,
+    "p95": 194.05,
+    "mean": 183.03,
+    "percentiles": "linear interpolation"
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.26,
+    "p5": 0.18,
+    "p95": 0.36,
+    "mean": 0.2632,
+    "percentiles": "linear interpolation"
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19.0,
+    "p95": 29.0,
+    "mean": 23.71,
+    "percentiles": "linear interpolation"
+   },
+   "honest_accepted_change": {
+    "median": -12.0,
+    "p5": -17.0,
+    "p95": -7.95,
+    "mean": -12.27,
+    "percentiles": "linear interpolation"
+   }
+  },
+  "A_key": {
+   "base_accepted_wrong": {
+    "median": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "mean": 0,
+    "percentiles": "linear interpolation"
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.48,
+    "p5": 0.38,
+    "p95": 0.58,
+    "mean": 0.4742,
+    "percentiles": "linear interpolation"
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19.0,
+    "p95": 29.0,
+    "mean": 23.71,
+    "percentiles": "linear interpolation"
+   },
+   "honest_accepted_change": {
+    "median": -10.5,
+    "p5": -15.0,
+    "p95": -6.95,
+    "mean": -10.79,
+    "percentiles": "linear interpolation"
+   }
+  }
+ }
+}

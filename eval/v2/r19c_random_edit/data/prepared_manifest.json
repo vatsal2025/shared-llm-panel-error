@@ -1,0 +1,21 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r9_evidence/data/caps.json": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+    "eval/v2/r9_evidence/prepare.py": "634eaa60f06419a27d61136c79df8e750347310d466bbd0b27b414dcbfccb95d",
+    "eval/v2/r19_controls/data/main_requests.json": "b55d91fe9b5d8b41e66f22f748bad1490d81ffb270b94fb1492345a809767c49"
+  },
+  "prepared_files": {
+    "edited_passages.json": "8f494cb993a1a53266f030aca418b770716bd5453e166b9bee2ede5bdade6e2b",
+    "main_requests.json": "7619662e5017263b7705f6293d703e790cf946a0d1bfb41601dfd6732b938713"
+  },
+  "protocol_sha256": "b533ddef5b0127d3c261989b7deee095871a46756feb529ac6ddb9455b76440e",
+  "preparation_code_sha256": "9563a00c402857e0733c94421df77a11e766ad407f27e12395ccb3450741bb71",
+  "counts": {
+    "Y|rand": 970,
+    "Y|key": 970
+  },
+  "total": 1940,
+  "outcomes_collected": false
+}

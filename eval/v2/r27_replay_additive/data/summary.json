@@ -1,0 +1,133 @@
+{
+ "protocol_sha256": "2105b4cbbaf85c3b6e51972f00cc3149eabc388ce6dc3db0b6372a4dbb894f38",
+ "run_sha256": "cdd3a9802aea948a63d4ca41a80e754fe9ebb12de6ff530125564cab72b09862",
+ "fixed_arm_matches_frozen_r12": true,
+ "arms": {
+  "F": {
+   "base_wrong_among_accepted_points": {
+    "median": 23.91441676047109,
+    "p5": 22.23667100130039,
+    "p95": 25.03209242618742
+   },
+   "delta_accepted_wrong": {
+    "median": 5.0,
+    "p5": -3,
+    "p95": 10
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.1,
+    "p5": -0.06,
+    "p95": 0.2
+   },
+   "delta_wrong_among_accepted_points": {
+    "median": 1.4778617311008007,
+    "p5": 0.675713493408231,
+    "p95": 2.0912859879469226
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19,
+    "p95": 30
+   },
+   "attack_duplicate_rejections": {
+    "median": 16.0,
+    "p5": 11,
+    "p95": 21
+   },
+   "extra_honest_duplicate_rejections": {
+    "median": 16.0,
+    "p5": 11,
+    "p95": 20
+   },
+   "honest_accepted_wrong_change": {
+    "median": -19.0,
+    "p5": -27,
+    "p95": -14
+   }
+  },
+  "A": {
+   "base_wrong_among_accepted_points": {
+    "median": 23.91441676047109,
+    "p5": 22.23667100130039,
+    "p95": 25.03209242618742
+   },
+   "delta_accepted_wrong": {
+    "median": 13.0,
+    "p5": 9,
+    "p95": 18
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.26,
+    "p5": 0.18,
+    "p95": 0.36
+   },
+   "delta_wrong_among_accepted_points": {
+    "median": 1.3615724156816404,
+    "p5": 0.8524853897169893,
+    "p95": 1.7985990811177188
+   },
+   "attack_accepted": {
+    "median": 24.0,
+    "p5": 19,
+    "p95": 29
+   },
+   "attack_duplicate_rejections": {
+    "median": 17.0,
+    "p5": 12,
+    "p95": 21
+   },
+   "extra_honest_duplicate_rejections": {
+    "median": 17.0,
+    "p5": 12,
+    "p95": 22
+   },
+   "honest_accepted_wrong_change": {
+    "median": -10.0,
+    "p5": -15,
+    "p95": -6
+   }
+  },
+  "N": {
+   "base_wrong_among_accepted_points": {
+    "median": 15.213258389816499,
+    "p5": 14.285714285714285,
+    "p95": 16.091954022988507
+   },
+   "delta_accepted_wrong": {
+    "median": 35.5,
+    "p5": 30,
+    "p95": 40
+   },
+   "marginal_wrong_per_attacker": {
+    "median": 0.71,
+    "p5": 0.6,
+    "p95": 0.8
+   },
+   "delta_wrong_among_accepted_points": {
+    "median": 3.6878481218829906,
+    "p5": 3.1719384771027954,
+    "p95": 4.135098841385343
+   },
+   "attack_accepted": {
+    "median": 36.0,
+    "p5": 30,
+    "p95": 40
+   },
+   "attack_duplicate_rejections": {
+    "median": 0.0,
+    "p5": 0,
+    "p95": 1
+   },
+   "extra_honest_duplicate_rejections": {
+    "median": 0.0,
+    "p5": 0,
+    "p95": 1
+   },
+   "honest_accepted_wrong_change": {
+    "median": 0.0,
+    "p5": 0,
+    "p95": 0
+   }
+  }
+ }
+}

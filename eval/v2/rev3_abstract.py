@@ -1,0 +1,11 @@
+from pathlib import Path
+
+P = Path(r"ARTIFACT_ROOT\latest\source_v3\main.tex")
+s = P.read_text(encoding="utf-8")
+a = s.index("\\begin{abstract}") + len("\\begin{abstract}\n")
+b = s.index("\\end{abstract}")
+new = r"""Pipelines that train, rank, or filter language-model outputs increasingly trust a verdict when a panel of LLMs from different providers agrees. We show that an adversary who knows the truth can exploit the panel's \emph{shared misconceptions}: it submits the wrong answer that cheap open-weight models already agree on, and the panel accepts it. On \RNHarvest{} expert-verified MMLU-Redux items harvested with no involvement of the panel, a five-model, four-provider panel accepts these answers \RHarvCamoFive{} of the time, against \RHarvKeyFive{} for the true answer and \RHarvRandFive{} for a random wrong one. Plausibility alone does not explain this: wrong answers that only one of four open proxies gives are accepted \RLowone{}, those all four give \RHarvSfour{}. Majority voting, a fifth provider, commit-first judging, and consider-the-opposite prompting do not remove the effect. We model it as the Eckhardt--Lee coincident-failure model with a selecting party: fitted on public proxies alone and calibrated on 30 labeled items, it predicts the private panel's acceptance on held-out items rising from \RTwoObsone{} to \RTwoObsfour{} with proxy agreement (predicted \RTwoPredone{} to \RTwoPredfour{}), and a model with shared difficulty but no shared wrong answer misses the strongest attacks by a factor of six. The harm reaches downstream: the MT-Bench and AlpacaEval judge prompts prefer the camouflaged answer on \RMTB{} and \RALP{} of attacked items, against \RMTBCtl{} on ordinary items, and in DPO, on the facts whose labels the panel inverts, the trained model moves toward the misconception relative to the untrained model, including on validated paraphrases of both questions and answers. The label-free defenses we test fail for one reason, that camouflaged errors are uncontested; what stays sound is ground truth an adversary cannot select against: externally authored oracles and random audits.
+"""
+s = s[:a] + new + s[b:]
+P.write_text(s, encoding="utf-8")
+print("ok", s.count("RLowone"))

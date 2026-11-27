@@ -1,0 +1,6 @@
+.env
+*.sqlite3
+*.sqlite3-journal
+*.npy
+__pycache__/
+.venv/

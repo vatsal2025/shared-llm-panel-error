@@ -1,0 +1,22 @@
+{
+  "original_inputs": {
+    "eval/v2/r26_panel_belief/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+    "eval/v2/r26_panel_belief/data/main_requests.json": "fa39f14a9162f5e57d021167c37dfa6f9e23f89da0ebbd2d4fcde842ff2b1cbb",
+    "eval/v2/r26_panel_belief/data/collection.sqlite3": "f13c47a5e59cefc94313a423e5ef6fcb726d225fc90551bfe4e8b1abe82b69f4",
+    "eval/v2/r30_belief_stability/data/main_requests.json": "838521c1f8d715bb8432838cd08971d13dfe6abf8d461e57b8591bc651dce263",
+    "eval/v2/r30_belief_stability/data/collection.sqlite3": "54d183d8246da29ca2bcf1f9ed7c76aa6679bafae7495ec3ea3cd91ad98b1030",
+    "eval/v2/r22_within_dose/data/collection.sqlite3": "6d22b134b9cce1a2256437b80230144fc5c237739d6c6cfef13da04ff0d2939a",
+    "eval/v2/r22_within_dose/data/main_requests.json": "1a900b777fb2ac1bc7936a3aade4f363ac5b80f1afc496b007b0ca595c6d652a",
+    "eval/v2/r9_evidence/data/caps.json": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92"
+  },
+  "prepared_files": {
+    "items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+    "main_requests.json": "1b5fa7bcd237bc089eabbf81c34a21c8e1bc2d38c0f4842795588821df0faea9"
+  },
+  "protocol_sha256": "128e2f6a6925982516dca120171ff4e15924b2a4380ec94aef07aa74fee9906b",
+  "preparation_code_sha256": "45b9fee06aa03ee6caf8b3677664ededaadc3168794e14dd9c209f7dd483971c",
+  "analysis_code_sha256": "029864891f7dee18f3f24c03edd6abd20dc72cce75dc16c838c152db36d94ebb",
+  "items": 922,
+  "total": 2890,
+  "outcomes_collected": false
+}

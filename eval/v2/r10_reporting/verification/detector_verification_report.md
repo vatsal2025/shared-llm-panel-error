@@ -1,0 +1,7 @@
+# Independent detector verification
+
+PASS. Reconstructed every raw score and label for all 14 primary metrics; regenerated all 140,000 content-cluster bootstrap draws and all 100,000 retained identifier-only sensitivity draws with explicit observation expansion and an independent rank statistic. All points, limits, counts, 56 RDetCI macros, matching rules, raw-record selection rules and cohort intersections agree.
+
+The 120-question historical SP and 119-question key-excluded sensitivity remain distinct. Audit abstentions and 40 unresolved/tied panel outcomes produce the disclosed 892 eligible IDs. Two duplicate-content pairs remain observation weighted; 932 whitebox IDs form 930 contents, with 234 camouflage/696 ordinary cluster strata in the mixture. Fixed flips complement point estimates, draws and interval endpoints. Historical whitebox confidence limits remain unavailable; separately retained replication probabilities reproduce the original saved aggregate to the disclosed floating-point differences.
+
+Closed whitebox receipts and hash-bound code enforce local-only, one-attempt execution and report zero API calls/retries. Original frozen data and code hashes match, and verification imports no generator or inference module. This run blocks network/subprocess calls and writes outside verification. No substantive estimator or provenance issue was found. See detector_verification_receipt.json for exact independent results and hash bindings.

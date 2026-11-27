@@ -1,0 +1,16 @@
+{
+  "source_manifest_sha256": "5822f9527eed17739ff2795a538db8c405aa7304f39cbf73c079a08f5d34a059",
+  "inputs": {
+    "eval/v2/data/key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+    "eval/v2/data/e7_items.json": "8b5c9a864283efc4b1421a272ff9261bb3226540b52f80454add0e12be1b71f7",
+    "eval/camo/data/items.json": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf",
+    "eval/v2/data/e7_raw.jsonl": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1",
+    "eval/camo/data/raw.jsonl": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f",
+    "eval/v2/data/e11_raw.jsonl": "6099ee1d27083f0f6180d8b3c7045e7feb3249053f1f41c99d32a4d8f60e5463",
+    "eval/v2/data/e11_honest.json": "a4bccf532941033bdb725b4694b6a8be1c2ab439308e07eed77a78814d46391a",
+    "eval/p1/data/raw/cot__fast.jsonl": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d",
+    "eval/p1/data/raw/cot__phi.jsonl": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32"
+  },
+  "code_sha256": "7db722d21397a4f60b702d3cba2670a03054d5ce80ef6b6c3b3170108edfb4ac",
+  "original_inputs_unchanged": true
+}

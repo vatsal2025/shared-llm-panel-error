@@ -1,0 +1,31 @@
+{
+  "attacker_recorded_assumed_cost_usd": 12.375632689999993,
+  "panel_recorded_usage_subtotal_usd": 49.532289200000065,
+  "panel_nonempty_responses": 10667,
+  "panel_usable_usage_responses": 8530,
+  "panel_missing_usage_responses": 2137,
+  "screened_sources": 2000,
+  "unique_generation_attempts": 1701,
+  "frozen_H": 198,
+  "available_camo_panels": 198,
+  "observed_available_camo_acceptance": 0.7121212121212122,
+  "available_rate_extrapolated_to_all_H": false,
+  "point_cost_per_expected_accepted_poison_usd": 0.08777044460992903,
+  "all_H_possible_five_vote_accepted_count": [
+    141,
+    141
+  ],
+  "cost_per_accepted_poison_bounds_usd": [
+    0.08777044460992903,
+    0.08777044460992903
+  ],
+  "upper_cost_bound_unbounded": false,
+  "no_acceptance_possible": false,
+  "bounds_interpretation": "Fixed recorded attacker estimate divided by possible full-five-vote acceptance counts across all frozen H; deterministic missing-vote sensitivity, not confidence or invoice bounds.",
+  "limitations": [
+    "Assumed prices are not invoices",
+    "Missing provider usage and unrecorded retries are not zero cost",
+    "One controlled pre-panel stop may have left up to 16 Phi calls unrecorded, about USD 0.065 under assumed caps/prices",
+    "The available-panel rate need not represent missing panels"
+  ]
+}

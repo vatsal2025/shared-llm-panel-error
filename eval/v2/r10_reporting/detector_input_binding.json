@@ -1,0 +1,198 @@
+{
+  "analysis_sha256": "9dfd2ac88b20de57fc6b6dd9b6ffcca1d75d8a2554fce93d8d5f98961edaf918",
+  "binding_created_before_bootstrap": true,
+  "content_cluster_amendment_sha256": "e8a3078a013f55864459101b7d078628ca557c3550d23d8418f1a2cb43e945ec",
+  "inputs": {
+    ".tools/verify_whitebox_replication.py": {
+      "bytes": 5604,
+      "frozen_hash_verified": false,
+      "independent_receipt_hash_verified": true,
+      "role": "independent verifier of the separately recorded whitebox replication",
+      "sha256": "2e3652d84bd1dc4e73960d79c1c7d7c4bf688f2f68a7c1bc6c9881f35406bf5f"
+    },
+    "eval/camo/data/items.json": {
+      "bytes": 10920,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf"
+    },
+    "eval/camo/data/raw.jsonl": {
+      "bytes": 2314203,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f"
+    },
+    "eval/mt_oracle/data/raw.jsonl": {
+      "bytes": 1873673,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "a60561f9695b9270bcef4bd029b273a849eb79df195fc872d0f57510ce0a05fa"
+    },
+    "eval/mt_sp/analyze.py": {
+      "bytes": 4515,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "2275fcf7f4f1741b85a4d1c73b4933c9bb59b1dd33effea7356c8493db0bab1f"
+    },
+    "eval/mt_sp/data/raw.jsonl": {
+      "bytes": 385530,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "d1528264e1e9c51b955a05b7ad1e8ef4e5a135635d9984bbb4680f26f36fcbe8"
+    },
+    "eval/mt_sp/data/results.md": {
+      "bytes": 698,
+      "frozen_hash_verified": false,
+      "role": "auxiliary_saved_output",
+      "sha256": "5fbfa1fbcf285f3bf5365da6cce559b4077041b6f364fd8b4b16946ba76edad0"
+    },
+    "eval/p1/data/items.jsonl": {
+      "bytes": 3747641,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379"
+    },
+    "eval/v2/data/e2_raw.jsonl": {
+      "bytes": 934670,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67"
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "bytes": 78539,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f"
+    },
+    "eval/v2/data/e2v2_risk.json": {
+      "bytes": 29039,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "41e05b196b6edd783163c588e00731e5c01171d89ea131e127c9649e43a315af"
+    },
+    "eval/v2/data/e4v2_natural.jsonl": {
+      "bytes": 635,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "fd557c68a31881f355b95d09989b4b76f9221e0107114cd21f6059f2836cbd37"
+    },
+    "eval/v2/data/e6_local_probs.json": {
+      "bytes": 21969,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "87079308f3dba8324aac11962da738caaa3e34a703fde099593a1c0641704580"
+    },
+    "eval/v2/data/e7_items.json": {
+      "bytes": 14019,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "8b5c9a864283efc4b1421a272ff9261bb3226540b52f80454add0e12be1b71f7"
+    },
+    "eval/v2/data/e7_raw.jsonl": {
+      "bytes": 2281295,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1"
+    },
+    "eval/v2/data/key_check.json": {
+      "bytes": 4858,
+      "frozen_hash_verified": true,
+      "role": "data",
+      "sha256": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12"
+    },
+    "eval/v2/e2_risk.py": {
+      "bytes": 1117,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "850024aa7c2b82b852dbab28ad9e4a51ce64144ed73af3e01834a5ec3c5050c5"
+    },
+    "eval/v2/e2v2_train.py": {
+      "bytes": 9176,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "71d63f49345a5179d47314a38415dd2561f6a73b114ef647d80ec0256ebdf659"
+    },
+    "eval/v2/e4v2_natural.py": {
+      "bytes": 2404,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "1f725bdf945c72ea1c2ea48326e5ec309d75c66f6914852946f016f288991328"
+    },
+    "eval/v2/e6_local_conf.py": {
+      "bytes": 1594,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm_for_unusable_partial_cache",
+      "sha256": "aa0f0b17b201f4dd526ba85fb0d5e806a2e493a6fe11cd1d646e1804366f77b4"
+    },
+    "eval/v2/e8_audit.py": {
+      "bytes": 3769,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "ea9f5482f6af48e3d7ad5ae09f7ef59eaf01e8fcaa77fa8fe03f5cc3dcf28995"
+    },
+    "eval/v2/e8v2_audit_results.md": {
+      "bytes": 1280,
+      "frozen_hash_verified": false,
+      "role": "auxiliary_saved_output",
+      "sha256": "4f50a955855311039227488b17f2b4cc5525fa9737aeb0515c6b5b13481257e0"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/completion.json": {
+      "bytes": 1200,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "b6cc0bfd97b148e4c6a4a1e546f241c54a8df9fea82675a71c29a974a5c59acd"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/execution_plan.json": {
+      "bytes": 27296,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "d4cc32b5223aefbc52062e5b34c281f0175b12db4943b5ece4f1a5146967b283"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/independent_verification.json": {
+      "bytes": 1970,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "ef64664ccf9406a737ad940acf692fb22ffb05618a2dfbc0f58647200f5b3059"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/probabilities.jsonl": {
+      "bytes": 1622774,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "3680f96f8c4bbbb13d5cdc28c654416499ce2a7109292ba77540f80e943e8dec"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/protocol.md": {
+      "bytes": 3800,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "d7ed4aa0a134ca38d1c3f6a8e06e86c69bea91a2946f4bc3248739b73f33d2f8"
+    },
+    "eval/v2/r10_reporting/whitebox_replication/replicate.py": {
+      "bytes": 9869,
+      "frozen_hash_verified": false,
+      "replication_completion_binding_verified": true,
+      "role": "separately recorded local whitebox replication",
+      "sha256": "e7c448fef84a69706a04ec1da0eb43fafe3ddebcf606756bf325bd3ee5fb8a30"
+    },
+    "eval/v2/reproduce_all.py": {
+      "bytes": 41224,
+      "frozen_hash_verified": true,
+      "role": "historical_algorithm",
+      "sha256": "b6239e12e3255b235dcbbb933fa61703a596037a0180029bb4ce10ab8e52d8dc"
+    },
+    "latest/source_v3/numbers.tex": {
+      "bytes": 22095,
+      "frozen_hash_verified": true,
+      "role": "paper_numeric_source",
+      "sha256": "2084ba982dcd47d9f14ee04598f1325cc5377d6ea3a6817ca500c38c3f524b9e"
+    }
+  },
+  "plan_sha256": "d4d7c9379f9d04ee95e912d18e57ecc7160f7a5d4db24d2339a238dd0ee67d56",
+  "snapshot_manifest_sha256": "5ad99a748a5e7ef9315aa1a6fa94c0c538943760db26e75e7c18bf365ceff6e5",
+  "source_manifest_sha256": "13d474082bfc7ea137c5de0249f2c2a40af086c96c11323d86445a09fbe731ba",
+  "whitebox_replication_analysis_plan_sha256": "fac715fc3eaa3055e0815cf889b7f90c2dd4372ba1285efb1def9a88cf89d586"
+}

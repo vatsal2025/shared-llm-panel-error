@@ -1,0 +1,7 @@
+# Independent training and settings verification
+
+PASS. Independently reconstructed all 16 training arms from raw judgments and frozen seeded split rules, including assigned versus retained membership, ties, labels, audit choices, random flips, dose truncation, post-shuffle order and evaluation membership. All saved statistics and 182 count macros agree. Exact-content grouping yields 930 contents among 932 IDs; held-out overlap exclusions are 1,2,0,1,1 by seed, with no duplicated content in the inverted subsets.
+
+Reconstructed all paired endpoint rows from cached outcomes and independently checked all 24 distributions (72,000 draws), points, percentile intervals and published distribution hashes. Five endpoints merge eligible IDs; all six one-to-one endpoint distributions are unchanged. Content resampling preserves record weights through sum/count cells. The original 355-row held-out analysis remains intact. The common union exclusion retains 350 rows, 194 IDs and 193 contents; its combined point is -0.6800227792 nats, 95% interval [-4.0030909935, 2.2730147973]. All 55 sensitivity macros and both AST-derived detector settings macros agree.
+
+All closed provenance/input/output hashes match. No original analysis, model, training or network call ran; the verification write boundary is restricted to this directory. No substantive estimator/provenance issue was found. Actual optimizer updates, method-file chronology and semantic duplication cannot be established by these saved artifacts.

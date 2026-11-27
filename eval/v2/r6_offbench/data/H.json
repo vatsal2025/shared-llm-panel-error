@@ -1,0 +1,5744 @@
+[
+{
+"qid": "tail_82318798",
+"stratum": "tail",
+"title": "Mulher-fruta",
+"question": "In which year did the Mulher-fruta subculture first emerge?",
+"options": [
+"2006",
+"2008",
+"2010",
+"2004"
+],
+"key": "A",
+"support": "Mulher-fruta (Portuguese for \"fruit woman\") is the name given to a funk carioca subculture that emerged in 2006 when Andressa Soares, at the time MC Créu's dancer, gained the nickname Mulher Melancia and brought, after that, a series of dancers named after fruits.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 0,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_32432301",
+"stratum": "tail",
+"title": "Herman August Meyer House",
+"question": "In which year was the Herman August Meyer House listed on the National Register of Historic Places?",
+"options": [
+"1891",
+"1991",
+"2000",
+"2010"
+],
+"key": "D",
+"support": "It was listed on the National Register of Historic Places in 2010.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 11,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "tail_6067827",
+"stratum": "tail",
+"title": "Romance of the Three Kingdoms XI",
+"question": "From which game were some of the 3D models in Romance of the Three Kingdoms XI borrowed?",
+"options": [
+"Dynasty Warriors 4",
+"Dynasty Warriors 3",
+"Dynasty Warriors 6",
+"Dynasty Warriors 5"
+],
+"key": "A",
+"support": "Some of the 3D models in this game were borrowed from Dynasty Warriors 4.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 29,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_6393804",
+"stratum": "tail",
+"title": "BNA Records",
+"question": "Which record label was merged into BNA Records as part of the major corporate restructuring announced by Sony Nashville in August 2011?",
+"options": [
+"Arista Nashville",
+"Columbia Nashville",
+"RCA Nashville",
+"Epic Nashville"
+],
+"key": "B",
+"support": "In August 2011, Sony Nashville announced a major corporate restructuring which included the merger of Columbia Nashville into BNA.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 63,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_866794",
+"stratum": "tail",
+"title": "London Clay",
+"question": "Which of the following places is known for the current commercial use of London Clay in making bricks, tiles, and coarse pottery?",
+"options": [
+"Harwich in Essex",
+"Sheppey in Kent",
+"Sittingbourne in Kent",
+"Michelmersh in Hampshire"
+],
+"key": "D",
+"support": "The clay is still used commercially for making bricks, tiles, and coarse pottery in places such as Michelmersh in Hampshire.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 65,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_52980584",
+"stratum": "tail",
+"title": "Moca pelinactis",
+"question": "In what year was the moth Moca pelinactis first described?",
+"options": [
+"1925",
+"1915",
+"1935",
+"1945"
+],
+"key": "A",
+"support": "It was described by Edward Meyrick in 1925.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 70,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_40694087",
+"stratum": "tail",
+"title": "Gas testing examination",
+"question": "What certificate is mandatory for applying to all statutory posts in Indian mining?",
+"options": [
+"First Class Mines Manager Competency Certificate",
+"Overman Certificate",
+"Second Class Mines Manager Competency Certificate",
+"Gas Testing Certificate"
+],
+"key": "D",
+"support": "Gas Testing Certificate is necessary for applying for all statutory posts related to mining.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 92,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "tail_472883",
+"stratum": "tail",
+"title": "Universal Wrestling Federation (Bill Watts)",
+"question": "What was the primary cause of the Universal Wrestling Federation's financial difficulties that led to its sale in 1987?",
+"options": [
+"a lawsuit from the World Wrestling Federation",
+"the collapse of cable television ratings",
+"the 1980s oil glut",
+"the departure of top wrestlers to Jim Crockett Promotions"
+],
+"key": "C",
+"support": "Watts' business strategy quickly swung from \"overnight\" success to catastrophic failure, in large part due to financial difficulties stemming from the 1980s oil glut, resulting in the 1987 sale of the UWF to Jim Crockett Promotions",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 94,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_82050050",
+"stratum": "tail",
+"title": "Kumutoto Stream",
+"question": "Under what category is a part of the Kumutoto Stream listed by Heritage New Zealand?",
+"options": [
+"Historic Area",
+"Wāhi Tapu",
+"Historic Place Category I",
+"Wāhi Tūpuna"
+],
+"key": "D",
+"support": "A part of the stream is listed as Wāhi Tūpuna by Heritage New Zealand.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 95,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_30184594",
+"stratum": "tail",
+"title": "Treculia africana",
+"question": "Why have chimpanzees been observed sharing slightly alcoholic overripe Treculia africana fruit?",
+"options": [
+"for nutritional value",
+"for social bonding",
+"for recreational intoxication",
+"for medicinal effects"
+],
+"key": "B",
+"support": "Chimpanzees have also been observed sharing slightly alcoholic overripe breadfruit as social bonding.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 99,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_81299693",
+"stratum": "new",
+"title": "Veduvan",
+"question": "On what date did the Indian Tamil-language web series Veduvan premiere on ZEE5?",
+"options": [
+"10 October 2025",
+"10 September 2025",
+"15 October 2025",
+"10 October 2024"
+],
+"key": "A",
+"support": "It premiered on ZEE5 on 10 October 2025.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 127,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "new_81299856",
+"stratum": "new",
+"title": "2002 Clare Senior Hurling Championship",
+"question": "The 2002 Clare Senior Hurling Championship was which staging of the event since its establishment by the Clare County Board in 1887?",
+"options": [
+"107th",
+"106th",
+"116th",
+"115th"
+],
+"key": "A",
+"support": "The 2002 Clare Senior Hurling Championship was the 107th staging of the Clare Senior Hurling Championship since its establishment by the Clare County Board in 1887.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 133,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_81299602",
+"stratum": "new",
+"title": "Rickey Hill (cheerleader)",
+"question": "At which university did Rickey Hill serve as the head coach of the cheerleading and dance teams from 2016 until his death in 2021?",
+"options": [
+"James Madison University",
+"Winthrop University",
+"Virginia Tech",
+"Loyola University New Orleans"
+],
+"key": "D",
+"support": "He served as the head coach of the Loyola Wolf Pack cheerleading and dance teams at Loyola University New Orleans from 2016 until his death.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 134,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "new_82392185",
+"stratum": "new",
+"title": "2024 Jakarta Film Week",
+"question": "Which film received the Global Feature Award at the 2024 Jakarta Film Week?",
+"options": [
+"Don't Cry, Butterfly",
+"Jakarta Stories",
+"Memories of a Burning Body",
+"Goodbye, Farewell"
+],
+"key": "C",
+"support": "The most prestigious award of the festival, Global Feature Award, was presented to drama film Memories of a Burning Body by Antonella Sudassasi Fruniss.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 186,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_963967",
+"stratum": "vital",
+"title": "Fireplace",
+"question": "What is the common purpose of installing concrete backer board around fireplaces?",
+"options": [
+"To prevent sparks from catching around fireplaces",
+"To capture and re-radiate heat",
+"To retain fuel for a fire",
+"To contain embers, soot and ash"
+],
+"key": "A",
+"support": "Concrete backer board is commonly installed to prevent sparks from catching around fireplaces.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 227,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_55066",
+"stratum": "vital",
+"title": "Nanjing Massacre",
+"question": "During the Battle of Nanjing, many Chinese soldiers attempting to flee were shot by which group as chaos erupted in the city?",
+"options": [
+"Japanese supervisory unit",
+"Chinese supervisory unit",
+"Japanese advance unit",
+"Chinese artillery unit"
+],
+"key": "B",
+"support": "Some Chinese soldiers stripped civilians of their clothing in a desperate attempt to blend in, and many others were shot by the Chinese supervisory unit as they tried to flee.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 231,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_92556",
+"stratum": "vital",
+"title": "Popol Vuh",
+"question": "Which scholar pointed out that the phonetic manuscript borrowed by Ximénez for the Popol Vuh has never been found, making Ximénez's work the only source for scholarly studies?",
+"options": [
+"Dennis Tedlock",
+"Munro S. Edmonson",
+"Adrián Recinos",
+"Néstor Quiroa"
+],
+"key": "D",
+"support": "It is generally believed that Ximénez borrowed a phonetic manuscript from a parishioner for his source, although Néstor Quiroa points out that \"such a manuscript has never been found, and thus Ximenez's work represents the only source for scholarly studies.\"",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 267,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_2983",
+"stratum": "vital",
+"title": "Austria-Hungary",
+"question": "What limitation did the 1885 labour law reform in Austria-Hungary place on the working day of older minors?",
+"options": [
+"limited the working day of older minors to 9 hours",
+"limited the working day of older minors to 10 hours",
+"limited the working day of older minors to 12 hours",
+"limited the working day of older minors to 11 hours"
+],
+"key": "D",
+"support": "A major reform enacted in 1885 prohibited industrial employment for children under the age of 14 and limited the working day of older minors to 11 hours.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 268,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_268886",
+"stratum": "vital",
+"title": "Johann Bernoulli",
+"question": "In what year did Johann Bernoulli publish Hydraulica?",
+"options": [
+"1732",
+"1749",
+"1743",
+"1738"
+],
+"key": "C",
+"support": "In 1738 the father-son duo nearly simultaneously published separate works on hydrodynamics (Daniel's Hydrodynamica in 1738 and Johann's Hydraulica in 1743).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 275,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_263960",
+"stratum": "vital",
+"title": "Warship",
+"question": "The Shinshū Maru was a ship of which military organization during World War II?",
+"options": [
+"Japanese Special Naval Landing Forces",
+"Imperial Japanese Army Air Service",
+"Imperial Japanese Army",
+"Imperial Japanese Navy"
+],
+"key": "C",
+"support": "Shinshū Maru was a ship of the Imperial Japanese Army during World War II.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 297,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_5703303",
+"stratum": "tail",
+"title": "Diplacodes haematodes",
+"question": "In which part of the wings do female Diplacodes haematodes have yellow infuscation suffusing?",
+"options": [
+"the bases of the wings",
+"the outer wings",
+"the inner wings",
+"the tips of the wings"
+],
+"key": "B",
+"support": "Females have yellow infuscation suffusing the outer wings, while the males have similar colour at the bases of the wings.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 303,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_46766909",
+"stratum": "tail",
+"title": "Charles Martin Casál",
+"question": "In which year did Charles Martin Casál receive the NYC Exponential Ensemble Young Composer Award?",
+"options": [
+"2014",
+"2015",
+"2013",
+"2012"
+],
+"key": "C",
+"support": "In 2013, he received the NYC Exponential Ensemble Young Composer Award, and joined the New York Youth Symphony later in 2013 as part of the Robert L. Post Apprentice Conducting Workshop.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 310,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_28346113",
+"stratum": "tail",
+"title": "Harvey Lee",
+"question": "Harvey Lee served as Commander of the District of Southern California during which period?",
+"options": [
+"from February 7, 1863, to April 20, 1863",
+"from March 1863 to April 20, 1863",
+"from February 7, 1863, to April 10, 1863",
+"from August 1847 to July 1848"
+],
+"key": "C",
+"support": "He later became Commander of the District of Southern California, from February 7, 1863, to April 10, 1863.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 311,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_8120048",
+"stratum": "tail",
+"title": "Republic Tobacco",
+"question": "In what year did Donald Levin become the U.S. distributor for JOB rolling papers?",
+"options": [
+"1969",
+"1982",
+"1975",
+"2001"
+],
+"key": "A",
+"support": "In 1969, Levin became the U.S. distributor for JOB rolling papers.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 314,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_39266150",
+"stratum": "tail",
+"title": "Nina Bernstein",
+"question": "For which award was Nina Bernstein part of a Metro team that won in 2009?",
+"options": [
+"the 2009 Pulitzer Prize for Breaking News",
+"the 2010 Paul Tobenkin Memorial Award",
+"the 2009 George Polk Award for distinguished metropolitan coverage",
+"the 2009 Sidney J. Hillman Award"
+],
+"key": "A",
+"support": "She was part of a Metro team that won the 2009 Pulitzer Prize for Breaking News for coverage of the scandal that led to the resignation of the governor of New York.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 318,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_58789630",
+"stratum": "tail",
+"title": "Dead Line (Inside No. 9)",
+"question": "In which studios was the Inside No. 9 Halloween special 'Dead Line' actually filmed?",
+"options": [
+"Pinewood Studios",
+"Elstree Studios",
+"The Maidstone Studios",
+"Granada Studios"
+],
+"key": "C",
+"support": "During the broadcast, the episode was presented as being filmed at Granada; it was actually being filmed at The Maidstone Studios.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 321,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_69682704",
+"stratum": "tail",
+"title": "The Existence of God (book)",
+"question": "In what year was the second edition of Richard Swinburne's book The Existence of God released?",
+"options": [
+"2010",
+"1994",
+"2004",
+"1979"
+],
+"key": "C",
+"support": "In 2004, a second edition was released under the same title.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 330,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_45318800",
+"stratum": "tail",
+"title": "Tumala Mountain",
+"question": "What is the elevation of Tumala Mountain in Oregon?",
+"options": [
+"4,102 feet (1,250 m)",
+"5,231 feet (1,595 m)",
+"3,890 feet (1,186 m)",
+"4,773 feet (1,455 m)"
+],
+"key": "D",
+"support": "The summit has an elevation of 4,773 feet (1,455 m).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 334,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_1233805",
+"stratum": "tail",
+"title": "Hosur Narasimhaiah",
+"question": "From which university did Indian physicist and rationalist Hosur Narasimhaiah earn his PhD in nuclear physics in 1960?",
+"options": [
+"University of California, Berkeley",
+"Massachusetts Institute of Technology",
+"Stanford University",
+"Ohio State University"
+],
+"key": "D",
+"support": "He went for doctoral research in the United States and earned a PhD in 1960 in nuclear physics from Ohio State University.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 337,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_188991",
+"stratum": "tail",
+"title": "King Edward VI Grammar School, Chelmsford",
+"question": "Which newspaper named King Edward VI Grammar School, Chelmsford, the best state secondary school in England in 2026?",
+"options": [
+"The Guardian",
+"The Independent",
+"The Times",
+"Daily Telegraph"
+],
+"key": "D",
+"support": "In 2026 the Daily Telegraph named it the best state secondary school in England.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 342,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_964475",
+"stratum": "tail",
+"title": "Dwarf galaxy",
+"question": "How many stars does the Large Magellanic Cloud contain?",
+"options": [
+"up to several billion stars",
+"100-400 billion stars",
+"about 1,000 stars",
+"over 30 billion stars"
+],
+"key": "D",
+"support": "The Large Magellanic Cloud, which closely orbits the Milky Way and contains over 30 billion stars, is sometimes classified as a dwarf galaxy; others consider it a full-fledged galaxy.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 344,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_31129049",
+"stratum": "tail",
+"title": "Alaska-Gastineau Mining Company",
+"question": "For which company was the Alaska-Gastineau Mining Co. the operating company in Alaska?",
+"options": [
+"Alaska Juneau Gold Mining Co.",
+"Alaska Perseverance Mining Co.",
+"Silver Bow Basin Mining Co.",
+"Alaska Gold Mines Co."
+],
+"key": "D",
+"support": "It was the operating company for the Alaska Gold Mines Co. in Alaska.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 351,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_39210170",
+"stratum": "tail",
+"title": "Pembrolizumab",
+"question": "In what month and year was the fixed-dose combination of pembrolizumab and berahyaluronidase alfa (Keytruda Qlex) approved for medical use in the United States?",
+"options": [
+"September 2025",
+"September 2014",
+"June 2025",
+"September 2024"
+],
+"key": "A",
+"support": "A fixed-dose combination of pembrolizumab and berahyaluronidase alfa, (Keytruda Qlex) was approved for medical use in the United States in September 2025.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 377,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_22713661",
+"stratum": "tail",
+"title": "John Blue House (Laurinburg, North Carolina)",
+"question": "What year was the John Blue House in Laurinburg, North Carolina listed on the National Register of Historic Places?",
+"options": [
+"1978",
+"1895",
+"1982",
+"1965"
+],
+"key": "A",
+"support": "It was listed on the National Register of Historic Places (NRHP) in 1978.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 378,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_70356030",
+"stratum": "tail",
+"title": "La Mujer Moderna",
+"question": "How many issues of the Mexican feminist magazine La Mujer Moderna were published between September 16, 1915, and September 16, 1919?",
+"options": [
+"52",
+"48",
+"208",
+"102"
+],
+"key": "D",
+"support": "Between September 16, 1915 and September 16, 1919, 102 issues were published in México City, México.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 391,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_58242883",
+"stratum": "tail",
+"title": "Beatrice Armari",
+"question": "Beatrice Armari and her husband Biagio Longo both specialized in which large clade?",
+"options": [
+"gymnosperms",
+"pteridophytes",
+"spermatophytes",
+"angiosperms"
+],
+"key": "C",
+"support": "Armari was married to fellow botanist Biagio Longo (1872-1950) who, like her, specialized in the large clade of spermatophytes.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 409,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_10293502",
+"stratum": "tail",
+"title": "Pali, Hardoi",
+"question": "What was the population of Pali, Hardoi as of the 2011 census?",
+"options": [
+"20,114",
+"16,532",
+"18,708",
+"22,409"
+],
+"key": "C",
+"support": "As of 2011, the population of Pali is 18,708 in 2,949 households.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 412,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_27784753",
+"stratum": "tail",
+"title": "Netherby, North Yorkshire",
+"question": "In which year did Netherby cease to be part of the Borough of Harrogate?",
+"options": [
+"2023",
+"2002",
+"1974",
+"1986"
+],
+"key": "A",
+"support": "From 1974 to 2023 it was part of the Borough of Harrogate, it is now administered by the unitary North Yorkshire Council.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 418,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_70182854",
+"stratum": "tail",
+"title": "Mujer contra mujer (album)",
+"question": "In what year was the single 'Puerto Pollensa' released, which became a popular gay anthem for Sandra Mihanovich?",
+"options": [
+"1981",
+"1987",
+"1984",
+"1990"
+],
+"key": "A",
+"support": "Before forming the duo, Mihanovich already had two popular gay anthems in her repertoire: her 1981 breakthrough single \"Puerto Pollensa\", and \"Soy lo que soy\", her 1984 Spanish-language cover of \"I Am What I Am\".",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 422,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_29457157",
+"stratum": "tail",
+"title": "Airport South station (Guangzhou Metro)",
+"question": "From what date will the Airport South station on the Guangzhou Metro be temporarily closed and become a non-stopping station due to the temporary closure of Terminal 1 at Guangzhou Baiyun International Airport?",
+"options": [
+"7 May 2026",
+"7 May 2025",
+"2 May 2026",
+"7 June 2026"
+],
+"key": "A",
+"support": "From 7 May 2026, the station will be temporarily closed and will become a non-stopping station due to Terminal 1 of Baiyun Airport being temporarily closed from 2:00 am on 7 May 2026 for the upgrading of facilities.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 423,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_51160486",
+"stratum": "tail",
+"title": "United States World War I Centennial Commission",
+"question": "Which organization is the founding sponsor of the United States World War I Centennial Commission?",
+"options": [
+"The Starr Foundation",
+"The American Legion",
+"The National World War I Museum",
+"The Pritzker Military Museum and Library"
+],
+"key": "D",
+"support": "The Pritzker Military Museum and Library is the founding sponsor of the Commission.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 427,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_52799486",
+"stratum": "tail",
+"title": "Penrose Inquiry",
+"question": "Who announced the establishment of the Penrose Inquiry and on what date?",
+"options": [
+"It was announced by Tony Blair on 15 June 2006.",
+"It was announced by Nicola Sturgeon on 23 April 2008.",
+"It was announced by Alex Salmond on 1 March 2007.",
+"It was announced by George William Penrose on 12 December 2009."
+],
+"key": "B",
+"support": "It was announced by Nicola Sturgeon on 23 April 2008.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 432,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_45714256",
+"stratum": "tail",
+"title": "Robert Bauer (mycologist)",
+"question": "In which year did Robert Bauer complete his PhD at the University of Tübingen?",
+"options": [
+"1978",
+"1983",
+"1980",
+"1985"
+],
+"key": "B",
+"support": "Bauer studied biology at the University of Tübingen during the 1970s, and a particular interest in plants and fungi led to completing his PhD there in 1983, with a doctoral dissertation entitled Experimentell-ontogenetische und karyologische Untersuchungen an Uredinales (Experimental-ontogenetic and karyological studies on Uredinales).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 436,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_35634332",
+"stratum": "tail",
+"title": "School Knott",
+"question": "What is the height of the summit of School Knott, a hill in the Lake District, England?",
+"options": [
+"760 feet (230 m)",
+"900 feet (274 m)",
+"806 feet (246 m)",
+"818 feet (249 m)"
+],
+"key": "A",
+"support": "The summit is at 760 feet (230 m) and offers a view of four sections of Windermere, the lake.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 447,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_5376707",
+"stratum": "tail",
+"title": "King David Schools, Johannesburg",
+"question": "In what year did the Victory Park campus of the King David Schools in Johannesburg close as part of a consolidation strategy?",
+"options": [
+"2023",
+"2020",
+"2025",
+"2026"
+],
+"key": "C",
+"support": "The Victory Park campus closed in 2025 as part of a consolidation strategy.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 459,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_34420068",
+"stratum": "tail",
+"title": "Yingluck cabinet",
+"question": "At which location were Yingluck Shinawatra and her cabinet sworn in on 10 August 2011?",
+"options": [
+"Siriraj Hospital",
+"Grand Palace",
+"Chitralada Palace",
+"Government House"
+],
+"key": "A",
+"support": "Yingluck and her cabinet were sworn in at Siriraj Hospital where King Bhumibol Adulyadej resided, on 10 August 2011.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 465,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_58095584",
+"stratum": "tail",
+"title": "Chlorine (song)",
+"question": "What chart did 'Chlorine' by Twenty One Pilots achieve a peak position of number five on?",
+"options": [
+"Bubbling Under Hot 100 chart",
+"Top 40 Radio chart",
+"Alternative Songs chart",
+"Billboard Hot 100"
+],
+"key": "A",
+"support": "However, it achieved a peak position of number five on the Bubbling Under Hot 100 chart.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 466,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_10042336",
+"stratum": "tail",
+"title": "Neulußheim",
+"question": "In what year was the railway station with an overhead crossing in Neulußheim built?",
+"options": [
+"1984",
+"2020",
+"1711",
+"1870"
+],
+"key": "A",
+"support": "The railway station with an overhead crossing was built in 1984 by Gottfried Böhm, a famous German architect.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 480,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_399476",
+"stratum": "tail",
+"title": "Aluminium foil",
+"question": "What was the approximate annual production of aluminium foil in the United States in 2003?",
+"options": [
+"600,000 tonnes",
+"940,000 tonnes",
+"660,000 tonnes",
+"850,000 tonnes"
+],
+"key": "A",
+"support": "Annual production of aluminium foil was approximately 850,000 tonnes (940,000 tons) in Europe in 2014, and 600,000 tonnes (660,000 tons) in the U.S. in 2003.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 487,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_72011899",
+"stratum": "tail",
+"title": "Edwardes Place",
+"question": "Over what period was the terrace at Edwardes Place in London laid out and built?",
+"options": [
+"1810 to 1819",
+"1790 to 1799",
+"1820 to 1829",
+"1800 to 1809"
+],
+"key": "A",
+"support": "The terrace was laid out and built from 1810 to 1819.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 489,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_32450907",
+"stratum": "tail",
+"title": "Easy (Rascal Flatts song)",
+"question": "How many copies had the song 'Easy' by Rascal Flatts sold in the US as of the chart dated July 21, 2012?",
+"options": [
+"675,000 copies",
+"1,217,000 copies",
+"510,000 copies",
+"917,000 copies"
+],
+"key": "D",
+"support": "As of the chart dated July 21, 2012, the song has sold 917,000 copies in the US.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 496,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_6060708",
+"stratum": "tail",
+"title": "South West Regional Assembly",
+"question": "In which town is the South West Secretariat, which supported the member organisations of the South West Regional Assembly, based?",
+"options": [
+"Exeter",
+"Plymouth",
+"Taunton",
+"Bristol"
+],
+"key": "C",
+"support": "The South West Secretariat which supported the member organisations is based in Taunton, as is its successor body.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 503,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_53058159",
+"stratum": "tail",
+"title": "Bayview Park, San Francisco",
+"question": "In what year was Bayview Park in San Francisco finally created?",
+"options": [
+"1902",
+"1905",
+"1915",
+"1937"
+],
+"key": "C",
+"support": "the park was not created until 1915",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 506,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_64231085",
+"stratum": "tail",
+"title": "Ashraf Brik",
+"question": "In what year was Ashraf Brik elected a member of the Israel Academy of Sciences and Humanities?",
+"options": [
+"2024",
+"2022",
+"2025",
+"2023"
+],
+"key": "A",
+"support": "In 2024, he was elected a member of the Israel Academy of Sciences and Humanities.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 517,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_81506798",
+"stratum": "tail",
+"title": "Bernard Frischer",
+"question": "Bernard Frischer is now professor emeritus at how many universities?",
+"options": [
+"three",
+"two",
+"four",
+"one"
+],
+"key": "A",
+"support": "He later joined Indiana University and is now professor emeritus at all three universities.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 525,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_55661800",
+"stratum": "tail",
+"title": "Palau del Parlament de Catalunya",
+"question": "In what year was the coat of arms of Philip V installed on the main façade of the Palau del Parlament de Catalunya?",
+"options": [
+"1727",
+"1889",
+"1717",
+"1932"
+],
+"key": "B",
+"support": "In 2012, on the occasion of the National Day of Catalonia the arms of the Generalitat de Catalunya was placed on the main façade over the coat of arms of the arms of Philip V installed in 1889.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 527,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_79877480",
+"stratum": "tail",
+"title": "Piet Touw",
+"question": "What was the unit of Dutch military police to which Piet Touw belonged?",
+"options": [
+"Koninklijke Marechaussee",
+"Korps Rijkspolitie",
+"Korps Politietroepen",
+"Nederlandse Landmacht"
+],
+"key": "C",
+"support": "Petrus Dirk \"Piet\" Touw (11 July 1917 - 10 May 1940) was a Dutch corporal in the Korps Politietroepen, a military police unit.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 532,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_49225574",
+"stratum": "tail",
+"title": "Hikami, Kagawa",
+"question": "On what date was Hikami village formed in Miki District, Kagawa Prefecture, Japan, from the merger of the former villages of Hikami and Kamitakaoka?",
+"options": [
+"1 April 1899",
+"1 October 1954",
+"1 January 1952",
+"15 February 1890"
+],
+"key": "D",
+"support": "It was formed as a village of Miki District on 15 February 1890 upon the implementation of the Towns and Villages Act, from the merger of the former villages of Hikami and Kamitakaoka.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 539,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_8735554",
+"stratum": "tail",
+"title": "Orlando Mohorović",
+"question": "On what date was the Croatian artist Orlando Mohorović appointed as a master student of the Beuys class?",
+"options": [
+"5 February 1970",
+"5 February 1973",
+"5 February 1974",
+"5 February 1975"
+],
+"key": "C",
+"support": "On 5 February 1974 he was appointed master student of the Beuys class.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 541,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_46611396",
+"stratum": "tail",
+"title": "Bard High School Early College Newark",
+"question": "By which organization is the college program at Bard High School Early College Newark accredited?",
+"options": [
+"Northwest Commission on Colleges and Universities",
+"Southern Association of Colleges and Schools",
+"New England Association of Schools and Colleges",
+"Middle States Association of Colleges and Schools"
+],
+"key": "C",
+"support": "The college program is operated as a branch of Bard College at Simon's Rock and is accredited by the New England Association of Schools and Colleges.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 543,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_16671316",
+"stratum": "tail",
+"title": "Marooned on Eden",
+"question": "What is the position of 'Marooned on Eden' in the continuity of the Rocheworld series?",
+"options": [
+"the first book",
+"the second book",
+"the fourth book",
+"the third book"
+],
+"key": "C",
+"support": "This is the fourth book in the continuity.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 547,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_56014446",
+"stratum": "tail",
+"title": "Michael O'Carroll",
+"question": "In what year did Michael O'Carroll receive an Honorary Doctorate in Theology from the Pontifical University of Maynooth?",
+"options": [
+"1993",
+"1995",
+"2001",
+"1997"
+],
+"key": "B",
+"support": "In 1995, O'Carroll was awarded an Honorary Doctorate in Theology by the Pontifical University of Maynooth.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 558,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "tail_80235693",
+"stratum": "tail",
+"title": "If I Could Be a Constellation",
+"question": "What was the peak position of Kessoku Band's song \"If I Could Be a Constellation\" on the Billboard Japan Hot 100?",
+"options": [
+"100",
+"52",
+"7",
+"25"
+],
+"key": "B",
+"support": "The song peaked at number 52 on the Billboard Japan Hot 100 and seven on the Oricon Digital Singles Chart.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 567,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_74512437",
+"stratum": "tail",
+"title": "Sa Kamay ng Diyos",
+"question": "In what year was the Philippine independent biographical film Sa Kamay ng Diyos released?",
+"options": [
+"2023",
+"2021",
+"2022",
+"2024"
+],
+"key": "A",
+"support": "Sa Kamay ng Diyos (transl. In the Hands of God, also known as Sa Kamay ng Diyos: Pastor Jonard N. Pamor Story) is a 2023 Philippine independent biographical film written by Glenda Mendonez and directed by Zaldy M. Munda.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 568,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_6930813",
+"stratum": "tail",
+"title": "2006 Cincinnati Bengals season",
+"question": "In the Cincinnati Bengals' 2005 NFL playoff game against the Pittsburgh Steelers, quarterback Carson Palmer was injured on which play of the game?",
+"options": [
+"the second play of the game",
+"the fourth play of the game",
+"the first play of the game",
+"the third play of the game"
+],
+"key": "A",
+"support": "They also attempted to progress further through the playoffs than they did in the 2005 season, having lost to Pittsburgh in the first round after the loss of star quarterback Carson Palmer to injury in the second play of the game.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 577,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_70131812",
+"stratum": "tail",
+"title": "2022 George Mason Patriots baseball team",
+"question": "Which team eliminated the George Mason Patriots in game 8 of the 2022 Atlantic 10 Conference baseball tournament?",
+"options": [
+"Richmond",
+"Saint Louis",
+"VCU",
+"Dayton"
+],
+"key": "A",
+"support": "They earned a berth into the 2022 Atlantic 10 Conference baseball tournament, where they were eliminated in game 8 by Richmond.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 585,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_66341767",
+"stratum": "tail",
+"title": "Task Force on Process Mining",
+"question": "The IEEE Task Force on Process Mining was established as part of which society?",
+"options": [
+"IEEE Computational Intelligence Society",
+"IEEE Systems, Man, and Cybernetics Society",
+"IEEE Computer Society",
+"IEEE Information Theory Society"
+],
+"key": "A",
+"support": "The IEEE (Institute of Electrical and Electronics Engineers) Task Force on Process Mining was established in October 2009 as part of the IEEE Computational Intelligence Society at the Eindhoven University of Technology.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 589,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_45604902",
+"stratum": "tail",
+"title": "Grand Military Gold Cup",
+"question": "In which year did the Grand Military Gold Cup have its 150th running?",
+"options": [
+"2011",
+"2012",
+"2013",
+"2014"
+],
+"key": "C",
+"support": "The race was first run in 1841 and the 150th running took place in 2013.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 594,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_69418205",
+"stratum": "tail",
+"title": "Nicole Camphaug",
+"question": "In what year was ENB Artisan, the label of Canadian Inuk designer Nicole Camphaug, short-listed for the grand prize of the Pow Wow Pitch?",
+"options": [
+"2021",
+"2022",
+"2020",
+"2019"
+],
+"key": "A",
+"support": "ENB Artisan was short-listed for the grand prize of the 2021 Pow Wow Pitch, a competition for Indigenous Canadian entrepreneurs.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 613,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_1233492",
+"stratum": "tail",
+"title": "Taxicab Confessions",
+"question": "Which song was used as the theme song for the New York episodes of the television series Taxicab Confessions?",
+"options": [
+"Sweet Home Alabama",
+"Over the Rainbow",
+"New York, New York",
+"Everybody Hurts"
+],
+"key": "D",
+"support": "The series theme song for the New York episodes was \"Everybody Hurts\" and for the Las Vegas episodes changed to a cover version of \"Over the Rainbow\" by Me First and the Gimme Gimmes.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 614,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_14576499",
+"stratum": "tail",
+"title": "Serbian Rugby League Championship",
+"question": "In what year did the Serbian Rugby League Championship first form a lower grade competition for emerging clubs?",
+"options": [
+"2007",
+"2009",
+"2010",
+"2008"
+],
+"key": "B",
+"support": "In 2009, it was formed lower grade competition for the first time, for emerging clubs.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 624,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "tail_17032105",
+"stratum": "tail",
+"title": "Moonlight Beach",
+"question": "What is the exact distance (in fractional miles) from the point where Encinitas Boulevard turns into B Street after crossing Highway 101 to Moonlight State Beach?",
+"options": [
+"one half of one mile",
+"one fifth of one mile",
+"one quarter of one mile",
+"three tenths of one mile"
+],
+"key": "B",
+"support": "It is located one fifth of one mile beyond the point where Encinitas Boulevard turns into B Street after it crosses Highway 101.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 646,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_29026985",
+"stratum": "tail",
+"title": "Holdin' Onto Something",
+"question": "In which month and year did Jeff Carson's \"Holdin' Onto Something\" reach number 6 on the Billboard Hot Country Singles & Tracks chart?",
+"options": [
+"June 1996",
+"March 1996",
+"May 1996",
+"April 1996"
+],
+"key": "A",
+"support": "The song reached number 6 on the Billboard Hot Country Singles & Tracks chart in June 1996.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 647,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_24459916",
+"stratum": "tail",
+"title": "B5300 road",
+"question": "What specific Roman archaeological site does the B5300 road pass close to?",
+"options": [
+"Hadrian's Wall",
+"Castra Exploratorum",
+"Milefortlet 21",
+"Banna (Birdoswald)"
+],
+"key": "C",
+"support": "It runs through the Solway Coast Area of Outstanding Natural Beauty, passes close to the Salta Moss Site of Special Scientific Interest, Milefortlet 21, a Roman archaeological site, the salt pans, a remnant of the Solway plain's medieval saltmaking industry, and the village of Crosscanonby.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 648,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_54051510",
+"stratum": "tail",
+"title": "1999 Belmont Stakes",
+"question": "In 1999, the Belmont Stakes was held at Belmont Park in Elmont, New York, for the how many-th time?",
+"options": [
+"131st",
+"95th",
+"94th",
+"96th"
+],
+"key": "B",
+"support": "The 1999 Belmont Stakes was the 131st running of the Belmont Stakes and the 95th time the event took place at Belmont Park in Elmont, New York.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 651,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_44695592",
+"stratum": "tail",
+"title": "833 Naval Air Squadron",
+"question": "In which year did 833 Naval Air Squadron first incorporate the Grumman Wildcat into its inventory?",
+"options": [
+"1944",
+"1943",
+"1941",
+"1942"
+],
+"key": "A",
+"support": "In 1943 the Supermarine Seafire, followed by the Grumman Wildcat in 1944, which were employed for combat air patrol (CAP) missions.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 668,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_77729089",
+"stratum": "tail",
+"title": "Drew Dalton",
+"question": "In which department at Indiana University is the American philosopher Drew M. Dalton a professor?",
+"options": [
+"Political Science",
+"English",
+"Philosophy",
+"Comparative Literature"
+],
+"key": "B",
+"support": "Drew M. Dalton (born 1978) is an American philosopher and a professor of English at Indiana University.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 671,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_78770302",
+"stratum": "tail",
+"title": "Tom Robinson (swim coach)",
+"question": "For how many years did Tom Robinson serve as Northwestern University's first swimming and diving coach?",
+"options": [
+"35 years",
+"29 years",
+"40 years",
+"25 years"
+],
+"key": "A",
+"support": "Thomas H. Robinson (August 18, 1882 - August 11, 1958) served 35 years as Northwestern University's first swimming and diving coach from 1909 to 1944.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 674,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_40594877",
+"stratum": "tail",
+"title": "Minister for Business and Industry (Sweden)",
+"question": "Who is the current Minister for Energy, Business and Industry in Sweden?",
+"options": [
+"Amanda Lind of the Green Party",
+"Ebba Busch of the Christians Democrats",
+"Annie Lööf of the Centre Party",
+"Mikael Damberg of the Social Democrats"
+],
+"key": "B",
+"support": "The current minister is Ebba Busch of the Christians Democrats.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 677,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_2960535",
+"stratum": "tail",
+"title": "Parakai",
+"question": "Where is Waioneke located relative to the town of Parakai in New Zealand?",
+"options": [
+"22 km (14 mi) to the north-west",
+"43 kilometres (27 miles) northwest",
+"3 km (1.9 mi) to the south-east",
+"2 km north"
+],
+"key": "A",
+"support": "Helensville is about 3 km (1.9 mi) to the south-east, and Waioneke is 22 km (14 mi) to the north-west.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 685,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_83802222",
+"stratum": "new",
+"title": "Wiki Workers United",
+"question": "Which union-busting firm did the Wikimedia Foundation hire to advise them during the unionisation vote called by WWU-US/CWA?",
+"options": [
+"Jackson Lewis",
+"Littler Mendelson",
+"Proskauer Rose",
+"Ogletree Deakins"
+],
+"key": "B",
+"support": "WMF did not voluntarily recognise either the US or UK requests, and hired the union-busting firm Littler Mendelson to advise WMF during the unionisation vote called by WWU-US/CWA.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 701,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_83274824",
+"stratum": "new",
+"title": "Eleejah Inisan",
+"question": "What is the highest singles ranking Eleejah Inisan has achieved in her career, and on what date did she achieve it?",
+"options": [
+"No. 591, achieved on 22 July 2024",
+"No. 953, achieved on 6 April 2026",
+"No. 953, achieved on 22 July 2024",
+"No. 591, achieved on 6 April 2026"
+],
+"key": "D",
+"support": "She has a career-high singles ranking by the WTA of No. 591, achieved on 6 April 2026, and a best doubles ranking of No. 953, reached on 22 July 2024.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 710,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_83274925",
+"stratum": "new",
+"title": "Sudheersha Palode",
+"question": "In what year did Sudheersha Palode complete his B.Sc. in mathematics at Iqbal College, Kerala University?",
+"options": [
+"2006",
+"2008",
+"2007",
+"2009"
+],
+"key": "B",
+"support": "He completed his B.Sc. in mathematics at Iqbal College, Kerala University in 2008.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 722,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_83520594",
+"stratum": "new",
+"title": "1992 State of the Nation Address (Philippines)",
+"question": "What was the title of Fidel V. Ramos's 1992 State of the Nation Address?",
+"options": [
+"\"Reform, Change and Growth\"",
+"\"Philippines 2000\"",
+"\"Peace and Security, Poverty Alleviation\"",
+"\"Message to the Congress on the State of the Nation\""
+],
+"key": "A",
+"support": "The 1992 Message to the Congress on the State of the Nation, entitled \"Reform, Change and Growth\", was the first State of the Nation Address (SONA) delivered by Fidel V. Ramos, the 12th president of the Philippines, on July 27, 1992, at the Batasang Pambansa Complex.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 744,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "new_84074404",
+"stratum": "new",
+"title": "Miss Universe Nicaragua 2026",
+"question": "At which specific location was the Miss Universe Nicaragua 2026 pageant held?",
+"options": [
+"National Theatre of Nicaragua",
+"Centro de Convenciones Managua",
+"Puerto Rico Convention Center",
+"InterContinental Miami"
+],
+"key": "D",
+"support": "The historic event held at the InterContinental Miami, on September 4, 2026.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 746,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "new_80212993",
+"stratum": "new",
+"title": "Daily Harvest",
+"question": "In which year did Chobani purchase the direct-to-consumer frozen meal company Daily Harvest?",
+"options": [
+"2025",
+"2023",
+"2026",
+"2024"
+],
+"key": "A",
+"support": "In 2025, Chobani purchased the company.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 752,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "new_80213545",
+"stratum": "new",
+"title": "Manhattan Love Suicides (film)",
+"question": "In what year was the underground comedy film series The Manhattan Love Suicides released?",
+"options": [
+"1987",
+"1985",
+"1983",
+"1986"
+],
+"key": "B",
+"support": "The Manhattan Love Suicides is a 1985 American underground comedy film series written, produced and directed by Richard Kern.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 760,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_80213105",
+"stratum": "new",
+"title": "Masham Methodist Church",
+"question": "In what year was Masham Methodist Church awarded a community grant from the National Churches Trust?",
+"options": [
+"2012",
+"2004",
+"1892",
+"2010"
+],
+"key": "D",
+"support": "In 2010, it was awarded a community grant from the National Churches Trust, and the whole building was refurbished and upgraded, the work including the replacement of the ground floor pews with more comfortable seating, and the installation of a toilet and an office.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 766,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "new_31692139",
+"stratum": "new",
+"title": "Cuddingwarra",
+"question": "In what year was the town of Cuddingwarra first gazetted?",
+"options": [
+"1898",
+"1895",
+"1888",
+"1878"
+],
+"key": "B",
+"support": "The town was gazetted in 1895.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 792,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_84152624",
+"stratum": "new",
+"title": "Dennis Dummit",
+"question": "In which year did Dennis Dummit rank second among major-college players in passing efficiency rating?",
+"options": [
+"1969",
+"1970",
+"1968",
+"1972"
+],
+"key": "A",
+"support": "His passing efficiency rating of 148.3 in 1969 was the second highest among major-college players; he also ranked third in the country with an average of 17.2 yards per reception in 1969.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 800,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_84152526",
+"stratum": "new",
+"title": "Italian science fiction cinema",
+"question": "How many Academy Awards did the Italian special effects creator Carlo Rambaldi win?",
+"options": [
+"Two",
+"One",
+"Four",
+"Three"
+],
+"key": "D",
+"support": "Outside national borders, Italian figures such as special effects creator Carlo Rambaldi, three-time Oscar winner, and Dino De Laurentiis, producer also of an Oscar-winning film, operated as well.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 801,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_84152612",
+"stratum": "new",
+"title": "Willi Daume",
+"question": "In what year did Willi Daume become a member of the International Olympic Committee?",
+"options": [
+"1972",
+"1961",
+"1956",
+"1950"
+],
+"key": "C",
+"support": "A member of the International Olympic Committee (IOC) from 1956 to 1991, he served as its vice-president from 1972 to 1976 and chaired the organising committee for the 1972 Summer Olympics in Munich.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 818,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_79821662",
+"stratum": "new",
+"title": "1976 West Texas State Buffaloes football team",
+"question": "What was the overall record of the 1976 West Texas State Buffaloes football team?",
+"options": [
+"6-4-1",
+"4-5-2",
+"3-6-2",
+"5-4-1"
+],
+"key": "B",
+"support": "In their sixth year under head coach Gene Mayfield, the Buffaloes compiled an overall record of 4-5-2 with a mark of 1-1-2 in conference play, tying for third place in the MVC.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 850,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_79820713",
+"stratum": "new",
+"title": "2025–26 National League 2 West",
+"question": "In the promotion play-offs following the 2025-26 National League 2 West rugby union season, what was the score in the match where runner-up Luctonians lost away to National League 1 side Birmingham Moseley?",
+"options": [
+"15 - 60",
+"22 - 54",
+"64 - 10",
+"34 - 41"
+],
+"key": "A",
+"support": "Runner-up Luctonians played in the promotion-play-offs but lost 15 - 60 away to National League 1 side Birmingham Moseley on 9 May 2026 to remain in the division.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 851,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_79820845",
+"stratum": "new",
+"title": "Commissioner of Police (Grenada)",
+"question": "Who currently holds the position of Commissioner of Police in Grenada, and since when have they acted in the role?",
+"options": [
+"The position is currently held by John Mitchell, who has acted in the role since January 2023.",
+"The position is currently held by Winston James, who has acted in the role since October 2021.",
+"The position is currently held by Edvin Martin, who has acted in the role since March 2022.",
+"The position is currently held by Randy Connaught, who has acted in the role since December 2024."
+],
+"key": "D",
+"support": "The position is currently held by Randy Connaught, who has acted in the role since December 2024.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 852,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_79821074",
+"stratum": "new",
+"title": "The Notebooks of Captain Georges",
+"question": "The Notebooks of Captain Georges was the first of how many novels written by Jean Renoir when he was unable to direct films due to funding issues or poor health?",
+"options": [
+"five",
+"three",
+"two",
+"four"
+],
+"key": "D",
+"support": "The Notebooks of Captain Georges was the first of four novels he wrote when he was unable to get funding or in too poor health to direct films.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 853,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_84100152",
+"stratum": "new",
+"title": "Melitta Baumeister",
+"question": "In what year did the Costume Institute at the Metropolitan Museum of Art acquire fashion designer Melitta Baumeister's \"Venus\" dress?",
+"options": [
+"2026",
+"2025",
+"2016",
+"2023"
+],
+"key": "A",
+"support": "In 2026, the Costume Institute at the Metropolitan Museum of Art acquired her \"Venus\" dress and showed it in the exhibition Costume Art.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 873,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "new_84099665",
+"stratum": "new",
+"title": "Rhine Group",
+"question": "Where is the registered office of the Rhine Group located?",
+"options": [
+"Zurich",
+"Basel",
+"Geneva",
+"Bern"
+],
+"key": "C",
+"support": "It is constituted as an association under the Swiss Civil Code with a registered office in Geneva and states that it is independent of the European institutions and non-partisan.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 883,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "new_83972266",
+"stratum": "new",
+"title": "Alice Culler Cobb",
+"question": "In what year did Alice Culler Cobb become Foreign Secretary of the Woman's Board of Foreign Missions?",
+"options": [
+"1904",
+"1910",
+"1906",
+"1900"
+],
+"key": "A",
+"support": "In 1904, Cobb became Foreign Secretary of the Woman's Board of Foreign Missions; and in 1910, when the Boards were merged, she was elected Secretary of the united Board.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 898,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_83972131",
+"stratum": "new",
+"title": "Jeffrey's Turn",
+"question": "In the film Jeffrey's Turn, which award did director Glen Gould win at the 2026 Atlantic International Film Festival?",
+"options": [
+"the Toronto International Film Festival Best Director Award",
+"the Atlantic Filmmakers Award for Best Narrative",
+"the Canadian Screen Award for Best First Feature",
+"the David Renton Award for Outstanding Performance in Acting"
+],
+"key": "D",
+"support": "The film premiered at the 2026 Atlantic International Film Festival, where Gould won the David Renton Award for Outstanding Performance in Acting.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 900,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "new_80551073",
+"stratum": "new",
+"title": "Elia Carranza",
+"question": "Where did Elia Carranza face Oshae Jones in their first fight?",
+"options": [
+"The Tabernacle in Atlanta, Georgia",
+"Madison Square Garden in New York City",
+"Caribe Royale Resort in Orlando, Florida",
+"MGM Grand in Las Vegas, Nevada"
+],
+"key": "A",
+"support": "She challenged unbeaten champion Oshae Jones for the IBF and IBO female super-welterweight titles at The Tabernacle in Atlanta, Georgia, on 25 July 2025, losing on a split decision with the judges' scorecards reading 100-90, 92-98 and 94-96.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 938,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "new_80550629",
+"stratum": "new",
+"title": "Opawikusehikan Narrows",
+"question": "What does Opawikusehikan Narrows mean in Cree?",
+"options": [
+"\"The Path of the Pelican\"",
+"\"The Gathering Waters\"",
+"\"The People's Crossing\"",
+"\"The Narrows of Fear\""
+],
+"key": "D",
+"support": "Opawikusehikan Narrows is Cree for \"The Narrows of Fear\".",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 946,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_83356089",
+"stratum": "new",
+"title": "When Light Fades",
+"question": "Which actors star as the two young revolutionaries in the Thai television series \"When Light Fades\"?",
+"options": [
+"Suradet Piniwat (Bas) and Kanawut Traipop (Gulf)",
+"Asavapatr Ponpiboon (Bas) and Atip Korsinka (Lhongchang)",
+"Tawan Vihokratana (Tay) and Thitipoom Techaapaikhun (New)",
+"Pawat Chittsawangdee (Ohm) and Korapat Kirdpan (Nanon)"
+],
+"key": "B",
+"support": "Set in 1976, the series stars Asavapatr Ponpiboon (Bas) and Atip Korsinka (Lhongchang) as two young revolutionaries whose growing relationship develops amid political conflict and ideological struggle.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 995,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "new_82018850",
+"stratum": "new",
+"title": "Pepper Arden",
+"question": "In what year was planning permission granted to convert the water tower at Pepper Arden into a house?",
+"options": [
+"1850",
+"1870",
+"1953",
+"2025"
+],
+"key": "D",
+"support": "In 2025, planning permission was granted to convert it into a house.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1026,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_82018950",
+"stratum": "new",
+"title": "4-AcO-EiPT",
+"question": "Under what year was 4-AcO-EiPT first discussed online?",
+"options": [
+"2010",
+"2011",
+"2013",
+"2012"
+],
+"key": "B",
+"support": "4-AcO-EiPT was first discussed online in 2011.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1032,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "new_79308116",
+"stratum": "new",
+"title": "Jae-hoon",
+"question": "In what year was South Korean professional baseball player Ha Jae-hoon born?",
+"options": [
+"1965",
+"1990",
+"1988",
+"1984"
+],
+"key": "B",
+"support": "Ha Jae-hoon (baseball) (born 1990), South Korean professional baseball player",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1061,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_80750",
+"stratum": "vital",
+"title": "Driving",
+"question": "Which of the following is an example of a specific medical condition that can prevent someone from driving and lead to suspension or disqualification pending a future assessment?",
+"options": [
+"uncorrected vision impairment",
+"epilepsy",
+"a traumatic brain injury",
+"severe arthritis"
+],
+"key": "C",
+"support": "This is usually in response to a serious traffic offence (for example, causing death due to drunk driving), repeated minor traffic offences (for example, accruing too many demerit points for speeding), or for a specific medical condition which prevents driving, pending a future assessment (for example, a traumatic brain injury).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1101,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_3764",
+"stratum": "vital",
+"title": "Bavaria",
+"question": "Which dialect is spoken in the small town of Ludwigsstadt, located in the district of Kronach in Upper Franconia, Bavaria?",
+"options": [
+"East Franconian German",
+"Thuringian",
+"Austro-Bavarian",
+"Swabian German"
+],
+"key": "B",
+"support": "In the small town Ludwigsstadt in the north, district Kronach in Upper Franconia, Thuringian dialect is spoken.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1109,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "vital_20321147",
+"stratum": "vital",
+"title": "Typhus",
+"question": "In which year did the typhus epidemic reach its peak in Soviet territory?",
+"options": [
+"1937",
+"1921",
+"1922",
+"1939"
+],
+"key": "C",
+"support": "In 1922, the typhus epidemic reached its peak in Soviet territory, with some 20 to 30 million cases in Russia.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1126,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_2843775",
+"stratum": "vital",
+"title": "First Bulgarian Empire",
+"question": "Which type of church building was introduced during the reign of Simeon I and came to dominate the sacral architecture of the First Bulgarian Empire?",
+"options": [
+"domed basilica",
+"domed cruciform",
+"domed rotunda",
+"cross-in-square"
+],
+"key": "B",
+"support": "During the reign of Simeon I the domed cruciform type of church building was introduced and came to dominate the country's sacral architecture.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1127,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_103360",
+"stratum": "vital",
+"title": "Benito Juárez",
+"question": "What position did Jesús González Ortega hold when Benito Juárez's presidential term expired on 30 November 1865?",
+"options": [
+"Secretary of the Interior",
+"Vice President of Mexico",
+"Chief Justice of the Supreme Court",
+"Minister of War"
+],
+"key": "C",
+"support": "the office of the president was to pass down to the Chief Justice of the Supreme Court, which was then Jesús González Ortega.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1148,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_263009",
+"stratum": "vital",
+"title": "Dream of the Red Chamber",
+"question": "How many pages long was Herbert Giles' 1885 synopsis of the novel Dream of the Red Chamber?",
+"options": [
+"fifty-six",
+"twenty-five",
+"eight",
+"twenty"
+],
+"key": "B",
+"support": "Herbert Giles, whom John Minford called \"one of the more free-thinking British consular officers,\" took a more favorable view in a twenty-five page synopsis in 1885 that Minford calls still a \"useful guide.\"",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1157,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_49690",
+"stratum": "vital",
+"title": "Handicraft",
+"question": "What do consumers perceive that handmade products symbolically contain, which largely drives the positive handmade effect on product attractiveness?",
+"options": [
+"personality",
+"love",
+"effort",
+"uniqueness"
+],
+"key": "B",
+"support": "The positive handmade effect on product attractiveness is driven, in large part, by the perception that handmade products symbolically \"contain love.\"",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1165,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_149223",
+"stratum": "vital",
+"title": "Borderline personality disorder",
+"question": "Which experts argue that it would be better to diagnose survivors of childhood abuse who exhibit symptoms of borderline personality disorder (BPD) with post-traumatic stress disorder (PTSD) to acknowledge the impact of abuse on their behavior and reduce stigma?",
+"options": [
+"Dr. Marsha Linehan and Dr. Alan Fruzzetti",
+"Dr. John Gunderson and Dr. Mary Zanarini",
+"Dr. Judith Herman and Dr. Bessel van der Kolk",
+"Dr. Gillian Proctor and Dr. Karen Williams"
+],
+"key": "D",
+"support": "Certain experts, like Dr. Gillian Proctor and Dr. Karen Williams, argue it would be better to diagnose these people with post-traumatic stress disorder (PTSD), as this would acknowledge the impact of abuse on their behavior, especially given BPD's prevalence in women who have experienced sexual abuse, as well as reduce stigma.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1167,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_37464286",
+"stratum": "vital",
+"title": "Peter Abelard",
+"question": "What was the only diagnosis applied to the medieval philosopher Peter Abelard during his time?",
+"options": [
+"madness",
+"ill health",
+"lunacy",
+"melancholy"
+],
+"key": "B",
+"support": "No diagnosis besides \"ill health\" was applied to Abelard at the time.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1179,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_166412",
+"stratum": "vital",
+"title": "Jiangsu",
+"question": "What percentage of Jiangsu's total area is covered by plains?",
+"options": [
+"50 percent",
+"82 percent",
+"18 percent",
+"68 percent"
+],
+"key": "D",
+"support": "Jiangsu is flat, with plains covering 68 percent of its total area (water covers another 18 percent).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1187,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_6953458",
+"stratum": "vital",
+"title": "Hadley cell",
+"question": "By what year was the prevalence of dry conditions and weak winds at around 30° latitude and the equatorward trade winds closer to the equator, mirrored in the Northern and Southern hemispheres, apparent from compilations of maritime weather observations?",
+"options": [
+"1700",
+"1800",
+"1600",
+"1500"
+],
+"key": "C",
+"support": "The prevalence of dry conditions and weak winds at around 30° latitude and the equatorward trade winds closer to the equator, mirrored in the Northern and Southern hemispheres, was apparent by 1600.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1197,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_249853",
+"stratum": "vital",
+"title": "Mackenzie River",
+"question": "On what date did Sir John Franklin become the second European to reach the mouth of the Mackenzie River?",
+"options": [
+"14 July 1849",
+"16 August 1826",
+"14 July 1789",
+"16 August 1825"
+],
+"key": "D",
+"support": "No European reached its mouth again until Sir John Franklin on 16 August 1825 during the 1825-1827 Mackenzie River expedition.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1213,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_71989",
+"stratum": "vital",
+"title": "Uncle Tom's Cabin",
+"question": "In The Literary History of the United States, what did George F. Whicher call Uncle Tom's Cabin?",
+"options": [
+"Sunday-school fiction",
+"primarily a derivative piece of hack work",
+"women's sloppy emotions",
+"just another sentimental novel"
+],
+"key": "A",
+"support": "In The Literary History of the United States, George F. Whicher called Uncle Tom's Cabin \"Sunday-school fiction\", full of \"broadly conceived melodrama, humor, and pathos\".",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1215,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_3996",
+"stratum": "vital",
+"title": "Boat",
+"question": "Which country is the second-largest producer of recreational boats in the world?",
+"options": [
+"United States",
+"China",
+"Poland",
+"Italy"
+],
+"key": "C",
+"support": "Europe is the main producer of recreational boats (the second-largest producer in the world is Poland).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1219,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_18945005",
+"stratum": "vital",
+"title": "Akbar",
+"question": "Who was the father of Abdul Wasi, whose former wife was married by the Mughal emperor Akbar in 1562?",
+"options": [
+"Shaikh Jamal Bakhtiyar",
+"Shaikh Muhammad Bakhtiyar",
+"Jagmal Rathore",
+"Shaikh Bada"
+],
+"key": "D",
+"support": "In 1562, Akbar married the former wife of Abdul Wasi, the son of Shaikh Bada, lord of Agra.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1223,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_21076367",
+"stratum": "vital",
+"title": "Gulf of Mexico",
+"question": "On average, how much warmer is the surface temperature of the GB425 brine pool in the Gulf of Mexico than normal bottom temperatures?",
+"options": [
+"15 °C (59 °F)",
+"6 °C (43 °F)",
+"20 °C (68 °F)",
+"48 °C (118 °F)"
+],
+"key": "C",
+"support": "The temperature at the surface of the pool can vary from 6 to 48 °C (43 to 118 °F), and is on average 20 °C (68 °F) warmer than normal bottom temperatures.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1225,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_5668",
+"stratum": "vital",
+"title": "Calcium",
+"question": "In what year did Skulan and DePaolo observe that calcium minerals are isotopically lighter than the solutions from which they precipitate?",
+"options": [
+"1999",
+"1995",
+"2001",
+"1997"
+],
+"key": "D",
+"support": "In particular, the 1997 observation by Skulan and DePaolo that calcium minerals are isotopically lighter than the solutions from which the minerals precipitate is the basis of analogous applications in medicine and in paleoceanography.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1232,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_211915",
+"stratum": "vital",
+"title": "Chandigarh",
+"question": "Which was the first sector to be developed in the city of Chandigarh?",
+"options": [
+"Sector 1",
+"Sector 17",
+"Sector 22",
+"Sector 35"
+],
+"key": "C",
+"support": "Sector 22 was the first sector to be developed.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1249,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "vital_17064",
+"stratum": "vital",
+"title": "Kangaroo",
+"question": "Under what environmental condition do female kangaroos conceive only if enough rain has fallen?",
+"options": [
+"during a drought",
+"during a wet period",
+"during the breeding season",
+"during a dry period"
+],
+"key": "D",
+"support": "Unusually, during a dry period, males will not produce sperm and females will conceive only if enough rain has fallen to produce a large quantity of green vegetation.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1252,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "vital_62696",
+"stratum": "vital",
+"title": "Guinea pig",
+"question": "In Abyssinian guinea pigs, the roan coloration is most commonly associated with which genetic abnormalities?",
+"options": [
+"hip dysplasia and waltzing disease",
+"palsy and tremor conditions",
+"deafness and a tendency to run in circles",
+"congenital eye disorders and problems with the digestive system"
+],
+"key": "D",
+"support": "Most commonly, the roan coloration of Abyssinian guinea pigs is associated with congenital eye disorders and problems with the digestive system.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1253,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_33498",
+"stratum": "vital",
+"title": "Wire",
+"question": "What are musical strings called when the main wire is helically wrapped with another, finer strand of wire?",
+"options": [
+"overspun",
+"overwound",
+"core-wound",
+"overstrung"
+],
+"key": "A",
+"support": "Such musical strings are said to be \"overspun\"; the added wire may be circular in cross-section (\"round-wound\"), or flattened before winding (\"flat-wound\").",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1263,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_24619",
+"stratum": "vital",
+"title": "Pottery",
+"question": "What is an example of an unusual fuel mentioned as being used in sustainable pottery firing?",
+"options": [
+"used coffee grounds",
+"crushed walnut shells",
+"coconut husks",
+"dried seaweed"
+],
+"key": "D",
+"support": "Sustainable firing repurposes organic waste such as animal dung, rice chaff and more unusual fuels such as dried seaweed, olive stones and nut shells.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1312,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_4207",
+"stratum": "vital",
+"title": "Bassoon",
+"question": "Which composition by Maurice Ravel features a cadenza for bassoons?",
+"options": [
+"Daphnis et Chloé",
+"Boléro",
+"Rapsodie espagnole",
+"La Valse"
+],
+"key": "C",
+"support": "Examples of this include the cadenza for bassoons in Maurice Ravel's Rapsodie espagnole and the multi-finger trills used in Stravinsky's Octet.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1315,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_65811",
+"stratum": "vital",
+"title": "Thebes, Egypt",
+"question": "Which Egyptian dynasty's rulers fled south to Thebes after the Hyksos took Memphis?",
+"options": [
+"the 17th Dynasty",
+"the 12th Dynasty",
+"the 13th Dynasty",
+"the 15th Dynasty"
+],
+"key": "C",
+"support": "the rulers of the 13th Dynasty fled south to Thebes, which was restored as capital.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1318,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_48596",
+"stratum": "vital",
+"title": "Douglas MacArthur",
+"question": "During the Admiralty Islands campaign in World War II, how many hours after the first wave of landing craft did Douglas MacArthur come ashore?",
+"options": [
+"ten hours",
+"seven hours",
+"two hours",
+"four hours"
+],
+"key": "B",
+"support": "He accompanied the assault force aboard the light cruiser Phoenix and came ashore seven hours after the first wave of landing craft, for which he was awarded the Bronze Star.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1325,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_365553",
+"stratum": "vital",
+"title": "Great Smoky Mountains National Park",
+"question": "What observation tower was constructed in the Great Smoky Mountains National Park as part of Mission 66?",
+"options": [
+"Andrews Bald",
+"Mount Le Conte",
+"Kuwohi",
+"Clingmans Dome"
+],
+"key": "C",
+"support": "These included a new observation tower on Kuwohi and the Sugarlands Visitor Center.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1332,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_21437",
+"stratum": "vital",
+"title": "Niger River",
+"question": "Until when was the true course of the Niger River a mystery to the outside world, although it was presumably known to locals?",
+"options": [
+"the late 16th century",
+"the mid-14th century",
+"the early 19th century",
+"the late 18th century"
+],
+"key": "D",
+"support": "While the true course of the Niger was presumably known to locals, it was a mystery to the outside world until the late 18th century.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1365,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_1355385",
+"stratum": "vital",
+"title": "Malang",
+"question": "Which specific award was the city of Malang aiming to achieve through the Green School Festival (GSF) held by the education office?",
+"options": [
+"Adipura Utama",
+"Adipura Kencana",
+"Kalpataru",
+"Adiwiyata Mandiri"
+],
+"key": "B",
+"support": "In achieving the Adipura Kencana, the education office held the Green School Festival (GSF) which was held annually in schools in the city.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1396,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_18589032",
+"stratum": "vital",
+"title": "Particle accelerator",
+"question": "What concept states that any mechanism by which a particle produces radiation can be inverted so that the same radiation mechanism leads to the acceleration of the particle?",
+"options": [
+"Radiation reversal principle",
+"Energy recovery theorem",
+"Inverse scattering problem",
+"Kinetic energy inversion law"
+],
+"key": "C",
+"support": "According to the Inverse scattering problem, any mechanism by which a particle produces radiation (where kinetic energy of the particle is transferred to the electromagnetic field), can be inverted such that the same radiation mechanism leads to the acceleration of the particle (energy of the radiation field is transferred to kinetic energy of the particle).",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1404,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_75649",
+"stratum": "vital",
+"title": "Sauna",
+"question": "What was the maximum number of public saunas in Duluth, Minnesota at its peak?",
+"options": [
+"10",
+"7",
+"21",
+"14"
+],
+"key": "D",
+"support": "Duluth, Minnesota, at its peak, had as many as 14 public saunas.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1416,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_186495",
+"stratum": "vital",
+"title": "Centipede",
+"question": "Which two orders were included in the Anamorpha subdivision of Chilopoda in the previous classification based on developmental modes?",
+"options": [
+"Scutigeromorpha and Scolopendromorpha",
+"Geophilomorpha and Scolopendromorpha",
+"Lithobiomorpha and Geophilomorpha",
+"Lithobiomorpha and Scutigeromorpha"
+],
+"key": "D",
+"support": "It was previously believed that Chilopoda was split into Anamorpha (Lithobiomorpha and Scutigeromorpha) and Epimorpha (Geophilomorpha and Scolopendromorpha), based on developmental modes, with the relationship of the Craterostigmomorpha being uncertain.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1419,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_462707",
+"stratum": "vital",
+"title": "Brush",
+"question": "Around what date did brush manufacturing begin with the Egyptians?",
+"options": [
+"2500 BC",
+"4500 BC",
+"3500 BC",
+"1500 BC"
+],
+"key": "C",
+"support": "Brush manufacturing extends back to the Egyptians around 3500 BC, with rudimentary paint brushes made from split palm leaves and animal hair.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1432,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_7954681",
+"stratum": "vital",
+"title": "Montreal",
+"question": "Which company decided to close the Montreal Oil Refining Centre in 2010?",
+"options": [
+"Petro-Canada",
+"Shell",
+"Ultramar",
+"Gulf Oil"
+],
+"key": "B",
+"support": "Shell decided to close the refining centre in 2010, throwing hundreds out of work and causing an increased dependence on foreign refineries for eastern Canada.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1455,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_50505",
+"stratum": "vital",
+"title": "Mule",
+"question": "How many mules were at George Washington's Mount Vernon estate in 1799?",
+"options": [
+"63",
+"27",
+"132",
+"20"
+],
+"key": "A",
+"support": "In 1799, there were 27 horses, 20 donkeys, and 63 mules.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1471,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_56656",
+"stratum": "vital",
+"title": "Dhaka",
+"question": "During which century was the colonial-era part of Dhaka developed by the British?",
+"options": [
+"early 20th century",
+"early 19th century",
+"late 18th century",
+"mid 19th century"
+],
+"key": "A",
+"support": "This period is described as being \"the colonial-era part of Dhaka, developed by the British during the early 20th century.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1478,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_331863",
+"stratum": "vital",
+"title": "Ferdinand Foch",
+"question": "During the early fighting in World War I, Ferdinand Foch launched a counter-attack that prevented the Germans from crossing which river?",
+"options": [
+"River Moselle",
+"River Marne",
+"River Meurthe",
+"River Meuse"
+],
+"key": "C",
+"support": "Foch acquitted himself well, covering the withdrawal to Nancy and the Charmes Gap before launching a counter-attack that prevented the Germans from crossing the River Meurthe.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1493,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "tail_16716364",
+"stratum": "tail",
+"title": "Regional School Unit 40",
+"question": "Starting with which school year did the superintendent's office and adult education programs of Regional School Unit 40 move to Union Elementary School from the Educational Services Center in Warren?",
+"options": [
+"2010-11",
+"2009-10",
+"2008-09",
+"2007-08"
+],
+"key": "C",
+"support": "The superintendent's office and adult education programs moved to Union Elementary School from the Educational Services Center in Warren starting with the 2008-09 school year.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1503,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_3425573",
+"stratum": "tail",
+"title": "P.S. (A Toad Retrospective)",
+"question": "Which member of Toad the Wet Sprocket did not participate in the writing and recording of the new song 'Eyes Open Wide' included in their 1999 compilation album P.S. (A Toad Retrospective)?",
+"options": [
+"Dean Dinning",
+"Randy Guss",
+"Todd Nichols",
+"Glen Phillips"
+],
+"key": "C",
+"support": "In addition, Phillips, Dinning, and Guss wrote and recorded an entirely new song titled \"Eyes Open Wide\", without the participation of Todd Nichols, who felt some of the remaining unrecorded studio outtakes the band had would be better to release than a new song.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1511,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_50198120",
+"stratum": "tail",
+"title": "Anita van Lier",
+"question": "How many runs did Anita van Lier score overall at the 1986 Women's Quadrangular in Belfast?",
+"options": [
+"100",
+"159",
+"174",
+"117"
+],
+"key": "C",
+"support": "She finished with 174 runs from three innings, including 56 against Ireland and 100 not out against Denmark.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1543,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_35938494",
+"stratum": "tail",
+"title": "2011–12 Tribute Cornwall/Devon League",
+"question": "How many teams from Cornwall competed in the 2011-12 Tribute Cornwall/Devon League?",
+"options": [
+"six teams from Cornwall",
+"eight teams from Cornwall",
+"five teams from Cornwall",
+"seven teams from Cornwall"
+],
+"key": "A",
+"support": "The Tribute Cornwall/Devon League 2011-12 was the 25th full season of rugby union within the Cornwall/Devon League and consisted of eight teams from Devon and six teams from Cornwall.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1552,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_412860",
+"stratum": "tail",
+"title": "Music of Utah",
+"question": "From what has much of the distinctiveness of Utah's musical traditions derived?",
+"options": [
+"the inclusion of several thriving local scenes",
+"the significant influence of the Church of Jesus Christ of Latter-day Saints",
+"the interaction between individuals of multiple beliefs in the uniquely religious context of the state",
+"the presence of a large number of musicians across a variety of genres"
+],
+"key": "C",
+"support": "That said, much of the distinctiveness of Utah's musical traditions has derived from the interaction between individuals of multiple beliefs in the uniquely religious context of the state.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1555,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_44293316",
+"stratum": "tail",
+"title": "Journal of Neuro-Oncology",
+"question": "How many times per year is the Journal of Neuro-Oncology published?",
+"options": [
+"6",
+"12",
+"15",
+"4"
+],
+"key": "C",
+"support": "It was established in 1983 and is published 15 times per year by Springer Science+Business Media.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1559,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_10374882",
+"stratum": "tail",
+"title": "Washington and Lee University School of Law",
+"question": "As of 2023, what is the total enrollment of the Juris Doctor program at Washington and Lee University School of Law?",
+"options": [
+"580 students",
+"280 students",
+"380 students",
+"480 students"
+],
+"key": "C",
+"support": "W&L Law has a total enrollment of 380 students in the Juris Doctor program as of 2023, and a 10-to-1 student-to-faculty ratio.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1570,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_20462211",
+"stratum": "tail",
+"title": "Western Hotel (Lynchburg, Virginia)",
+"question": "In what year was the Western Hotel in Lynchburg, Virginia, listed on the National Register of Historic Places?",
+"options": [
+"It was listed on the National Register of Historic Places in 1982.",
+"It was listed on the National Register of Historic Places in 1978.",
+"It was listed on the National Register of Historic Places in 1974.",
+"It was listed on the National Register of Historic Places in 1970."
+],
+"key": "C",
+"support": "It was listed on the National Register of Historic Places in 1974.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1586,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_12333787",
+"stratum": "tail",
+"title": "Bratukhin Omega",
+"question": "What severe problems were revealed during captive trials of the Bratukhin Omega helicopter?",
+"options": [
+"Rotor imbalance and fuel leakage",
+"Transmission failure and control issues",
+"Structural weakness and aerodynamic instability",
+"Engine vibration and overheating"
+],
+"key": "D",
+"support": "Captive trials commenced in August 1941 and revealed severe problems with engine vibration and overheating.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1591,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_2666093",
+"stratum": "tail",
+"title": "Barbaroux",
+"question": "In which French wine region, besides Cassis in Provence, is Barbaroux a permitted variety in the appellation d'origine contrôlée?",
+"options": [
+"Côtes de Provence region of Provence",
+"Champagne region of Grand Est",
+"Ajaccio region of Corsica",
+"Bordeaux region of Aquitaine"
+],
+"key": "C",
+"support": "It is a permitted variety in the appellation d'origine contrôlée wine of Cassis in Provence as well as in the Ajaccio region of Corsica.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1594,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_33707752",
+"stratum": "tail",
+"title": "The End: Hitler's Germany, 1944–45",
+"question": "By what ratio were the Wehrmacht and Luftwaffe outnumbered in infantry on the Eastern Front alone?",
+"options": [
+"eleven-to-one",
+"two-to-one",
+"twenty-to-one",
+"seven-to-one"
+],
+"key": "A",
+"support": "On the Eastern Front alone the Wehrmacht and Luftwaffe were outnumbered eleven-to-one in infantry, seven-to-one in armour, twenty-to-one in field artillery and twenty-to-one in airpower.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1598,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_39618360",
+"stratum": "tail",
+"title": "Edgeplain",
+"question": "Who built the Arthur House (Edgeplain) on the Colorado College campus?",
+"options": [
+"Lyman Bass",
+"Chester Alan Arthur II",
+"William Jackson Palmer",
+"Grover Cleveland"
+],
+"key": "A",
+"support": "Arthur House was built by Lyman Bass, a successful attorney who partnered with Grover Cleveland and worked for William Jackson Palmer's Denver and Rio Grande Railroad.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1620,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_39160128",
+"stratum": "tail",
+"title": "The Security Men",
+"question": "On what date did the television comedy pilot 'The Security Men' first broadcast on ITV?",
+"options": [
+"5 April 2013",
+"12 April 2011",
+"5 April 2011",
+"12 April 2013"
+],
+"key": "D",
+"support": "The Security Men is a British television comedy pilot, written by BAFTA-award-winning comedian Caroline Aherne and Jeff Pope, that first broadcast on ITV on 12 April 2013.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1640,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_41662344",
+"stratum": "tail",
+"title": "Carlos Martín (poet)",
+"question": "In what year did Colombian poet Carlos Martín publish his book Territorio amoroso?",
+"options": [
+"2008",
+"1914",
+"1961",
+"1939"
+],
+"key": "D",
+"support": "A member of the piedracielismo movement, he published his book Territorio amoroso in 1939.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1643,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_11188196",
+"stratum": "tail",
+"title": "Lovett Tower",
+"question": "The Lovett Tower in Canberra offers vast 360-degree views across which valley?",
+"options": [
+"Tuggeranong valley",
+"Gungahlin valley",
+"Woden valley",
+"Molonglo valley"
+],
+"key": "C",
+"support": "The building is a Canberra icon and remains the tallest commercial building in Canberra offering vast 360 ̊ views across Woden valley.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1649,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "tail_1213541",
+"stratum": "tail",
+"title": "You're the One (Paul Simon album)",
+"question": "With which album did Paul McCartney become the only other artist to match Paul Simon's feat of being nominated for the Grammy Award for Album of the Year in five consecutive decades?",
+"options": [
+"Kisses on the Bottom",
+"Chaos and Creation in the Backyard",
+"Memory Almost Full",
+"Driving Rain"
+],
+"key": "B",
+"support": "(In 2006, Paul McCartney became the only other artist to match this feat with Chaos and Creation in the Backyard.)",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1651,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_20731877",
+"stratum": "tail",
+"title": "Andrew Williams (Shropshire cricketer)",
+"question": "In which year did Andrew Williams make his debut for Shropshire in the Minor Counties Championship?",
+"options": [
+"1993",
+"1987",
+"1992",
+"1986"
+],
+"key": "D",
+"support": "He had made his debut for Shropshire in the final Minor Counties Championship fixture of the 1986 season against Wiltshire on his home ground at Newport CC.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1656,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_61551925",
+"stratum": "tail",
+"title": "Ian Kittichai",
+"question": "Against which chef did Ian Kittichai compete on the television show Iron Chef America in 2006?",
+"options": [
+"Bobby Flay",
+"Masaharu Morimoto",
+"Mario Batali",
+"Marc Forgione"
+],
+"key": "C",
+"support": "In 2006 and 2012 Kittichai appeared on the television show Iron Chef America to compete with Mario Batali and Marc Forgione respectively.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1669,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_59494385",
+"stratum": "tail",
+"title": "Hope Gap, South Australia",
+"question": "To what was the Mount Hope of the South East of South Australia renamed in order to distinguish it from Mount Hope on Eyre Peninsula?",
+"options": [
+"Mount Woakwine",
+"Mount Barunga",
+"Mount Rendelsham",
+"Mount Hope Gap"
+],
+"key": "A",
+"support": "Mount Hope Gap is a quite different location in the South East, near Rendelsham; the Mount Hope of the South East was renamed Mount Woakwine to distinguish it from Mount Hope on Eyre Peninsula.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1671,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_65243131",
+"stratum": "tail",
+"title": "Gunderson Historic District",
+"question": "What was the primary architectural style used by Frank DeMoney in most of his designs for the houses in the Gunderson Historic District in Oak Park, Illinois?",
+"options": [
+"American Foursquare",
+"Arts and Crafts",
+"Colonial Revival",
+"Prairie School"
+],
+"key": "A",
+"support": "The firm commissioned architect Frank DeMoney to design their Oak Park houses; most of his designs used the American Foursquare style, a simple style which could be executed affordably.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1675,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "tail_26726695",
+"stratum": "tail",
+"title": "Montauk Avenue Historic District",
+"question": "In what year was the Montauk Avenue Historic District added to the National Register of Historic Places?",
+"options": [
+"December 18, 2000",
+"December 18, 1995",
+"December 18, 1990",
+"December 18, 1985"
+],
+"key": "C",
+"support": "The district consists of 341 buildings and was added to the National Register of Historic Places on December 18, 1990.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1680,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_72658091",
+"stratum": "tail",
+"title": "1930 Kerry Senior Football Championship",
+"question": "The 1930 Kerry Senior Football Championship was which staging of the event since its establishment by the Kerry County Board in 1889?",
+"options": [
+"41st",
+"42nd",
+"32nd",
+"31st"
+],
+"key": "C",
+"support": "The 1930 Kerry Senior Football Championship was the 32nd staging of the Kerry Senior Football Championship since its establishment by the Kerry County Board in 1889.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1685,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 4,
+"camo": "B",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "tail_40119843",
+"stratum": "tail",
+"title": "Bukit Putus Viaduct",
+"question": "The Bukit Putus Viaduct is ranked as what among the highest bridges in Malaysia?",
+"options": [
+"the fifth highest",
+"the third highest",
+"the second highest",
+"the fourth highest"
+],
+"key": "D",
+"support": "At 48 metres tall, it is the fourth highest bridge in Malaysia, after Jalan Bukit Kukus Paired Road, Rawang Bypass and Lojing Viaduct.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1695,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_2357911",
+"stratum": "tail",
+"title": "George Percy, 5th Duke of Northumberland",
+"question": "Which position did George Percy, 5th Duke of Northumberland, serve in under Sir Robert Peel between 1842 and 1846?",
+"options": [
+"Master of the Horse",
+"Captain of the Honourable Corps of Gentlemen at Arms",
+"Lord Chamberlain of the Household",
+"Captain of the Yeomen of the Guard"
+],
+"key": "D",
+"support": "He served as Captain of the Yeomen of the Guard under Sir Robert Peel between 1842 and 1846.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1699,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "tail_34743603",
+"stratum": "tail",
+"title": "George Tscherny",
+"question": "In what year did graphic designer George Tscherny reflect on his career in Print magazine, writing \"Unlike the fine artist who values only the original, I as a commercial artist, honor the reproduction as well as its source. I find myself comfortable at the intersection of high and low art\"?",
+"options": [
+"1988",
+"1992",
+"1997",
+"2014"
+],
+"key": "D",
+"support": "Reflecting on his career in Print magazine in 2014, Tscherny writes, \"Unlike the fine artist who values only the original, I as a commercial artist, honor the reproduction as well as its source. I find myself comfortable at the intersection of high and low art\".",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1703,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_25794034",
+"stratum": "tail",
+"title": "1998 World's Strongest Man",
+"question": "Who won the 1998 World's Strongest Man competition?",
+"options": [
+"Jouko Ahola",
+"Wout Zijlstra",
+"Magnus Samuelsson",
+"Gerrit Badenhorst"
+],
+"key": "C",
+"support": "The 1998 World's Strongest Man was the 21st edition of World's Strongest Man and was won by Magnus Samuelsson from Sweden.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1706,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "tail_72144699",
+"stratum": "tail",
+"title": "Astrothelium guianense",
+"question": "How many ascospores per ascus are found in the lichen species Astrothelium guianense?",
+"options": [
+"eight",
+"two",
+"four",
+"six"
+],
+"key": "C",
+"support": "The main characteristics of the lichen distinguishing it from others in Astrothelium are its gall-like thallus that has a bullate or folded texture; its solitary ascomata, which are immersed in the thallus and have only an area around the ostiole that is visible; and ascospores (numbering four per ascus) that lack a thick median septum.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1735,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "D"
+},
+{
+"qid": "tail_35686385",
+"stratum": "tail",
+"title": "Adolphe Messimy",
+"question": "At which World War I battle did French general Adolphe Messimy successfully command a brigade?",
+"options": [
+"Battle of the Somme",
+"Battle of Ypres",
+"Battle of the Marne",
+"Battle of Verdun"
+],
+"key": "A",
+"support": "Having begun his career as an army officer, he returned to the Army and successfully commanded a brigade at the Battle of the Somme, and later a division.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1737,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "tail_12213409",
+"stratum": "tail",
+"title": "Jeffrey Frank",
+"question": "At what age did journalist and author Jeffrey Frank publish his first novel?",
+"options": [
+"19",
+"22",
+"25",
+"28"
+],
+"key": "B",
+"support": "He published his first novel at the age of 22.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1738,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "tail_81243527",
+"stratum": "tail",
+"title": "Sonic Mania Adventures",
+"question": "After the events of which video game does Sonic return home at the beginning of the animated web miniseries Sonic Mania Adventures?",
+"options": [
+"Sonic Mania (2017)",
+"Sonic Generations (2011)",
+"Sonic Forces (2017)",
+"Sonic Adventure (1998)"
+],
+"key": "C",
+"support": "The series follows Sonic returning home after the events of Sonic Forces (2017), only for he and his friends to be forced to stop Doctor Eggman's latest attempt to acquire the Chaos Emeralds.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1747,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "tail_11151547",
+"stratum": "tail",
+"title": "Yevgeni Nikolayev",
+"question": "What was Yevgeni Nikolayev's rank at the time he was awarded the title Hero of the Soviet Union on 26 October 1944?",
+"options": [
+"colonel",
+"sergeant major",
+"master sergeant",
+"lieutenant"
+],
+"key": "C",
+"support": "He was a master sergeant at the time and was awarded the title Hero of the Soviet Union on 26 October 1944.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1748,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_945696",
+"stratum": "vital",
+"title": "Acanthodii",
+"question": "By how many million years do the earliest unequivocal acanthodian fossils predate the appearance of the first sharks?",
+"options": [
+"250",
+"25",
+"100",
+"50"
+],
+"key": "D",
+"support": "The earliest unequivocal acanthodian fossils date from the beginning of the Silurian Period, some 50 million years before the first sharks appeared.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1755,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_14734",
+"stratum": "vital",
+"title": "Iron",
+"question": "What is the color of the iron(II) carbonate that precipitates when carbonate anions are added to a solution containing iron(II) ions?",
+"options": [
+"white",
+"reddish-brown",
+"pale green",
+"yellow"
+],
+"key": "A",
+"support": "Carbon dioxide is not evolved when carbonate anions are added, which instead results in white iron(II) carbonate being precipitated out.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1779,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_19859",
+"stratum": "vital",
+"title": "Moby-Dick",
+"question": "In Jeremiah N. Reynolds' first-person narration framing the story of a whaling captain hunting a white whale, what terrible name do the men utter in a suppressed tone upon perceiving the whale?",
+"options": [
+"Timor Tom",
+"Moby Dick",
+"Mocha Dick",
+"New Zealand Jack"
+],
+"key": "C",
+"support": "As he drew near, with his long curved back looming occasionally above the surface of the billows, we perceived that it was white as the surf around him; and the men stared aghast at each other, as they uttered, in a suppressed tone, the terrible name of MOCHA DICK!",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1783,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_102574",
+"stratum": "vital",
+"title": "Robert Bresson",
+"question": "Which of Robert Bresson's films did Benny Safdie name as his favorite film of all time?",
+"options": [
+"Au hasard Balthazar",
+"Mouchette",
+"Pickpocket",
+"A Man Escaped"
+],
+"key": "D",
+"support": "Benny Safdie named the Bresson's film A Man Escaped as his favorite film of all time.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1805,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_1913997",
+"stratum": "vital",
+"title": "Okra",
+"question": "What country was the leading producer of okra in 2023, accounting for 62% of the world total?",
+"options": [
+"India",
+"Nigeria",
+"Mali",
+"the United States"
+],
+"key": "A",
+"support": "In 2023, world production of okra was 11.5 million tonnes, led by India with 62% of the total, and Nigeria and Mali as secondary producers.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1808,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_15930",
+"stratum": "vital",
+"title": "John Calvin",
+"question": "In what year and city was John Calvin's first theological work, the Psychopannychia, published?",
+"options": [
+"1542 in Geneva",
+"1542 in Strasbourg",
+"1536 in Basel",
+"1532 in Paris"
+],
+"key": "B",
+"support": "Calvin probably wrote it during the period following Cop's speech, but it was not published until 1542 in Strasbourg.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1813,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_65220",
+"stratum": "vital",
+"title": "Nagorno-Karabakh",
+"question": "On what date did Azerbaijani forces install a checkpoint on the Lachin corridor during the Nagorno-Karabakh conflict?",
+"options": [
+"15 June 2023",
+"1 December 2022",
+"19 September 2023",
+"23 April 2023"
+],
+"key": "D",
+"support": "On 23 April 2023, Azerbaijani forces installed a checkpoint on the Lachin corridor.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1815,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_21031452",
+"stratum": "vital",
+"title": "Novaya Zemlya",
+"question": "Which news organization reported in 2023 that commercial satellite imagery showed new tunneling activity and surface construction at Novaya Zemlya test sites, indicating possible preparation for resumption of nuclear testing?",
+"options": [
+"BBC",
+"Al Jazeera",
+"Reuters",
+"CNN"
+],
+"key": "D",
+"support": "In 2023, CNN reported that commercial satellite imagery showed new tunneling activity and surface construction at Novaya Zemlya test sites (including published imagery at 73.385°N 54.740°E﻿ / 73.385; 54.740) that indicated possible preparation for resumption of nuclear testing.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1837,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_54248",
+"stratum": "vital",
+"title": "Military aircraft",
+"question": "What is an airborne early warning and control (AEW&C) system designed to detect at long ranges?",
+"options": [
+"aircraft, ships and missiles",
+"aircraft, missiles and satellites",
+"ships, submarines and ground vehicles",
+"aircraft, ships and ground vehicles"
+],
+"key": "D",
+"support": "An airborne early warning and control (AEW&C) system is an airborne radar system designed to detect aircraft, ships and ground vehicles at long ranges and control and command the battle space in an air engagement by directing fighter and attack aircraft strikes.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1849,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "A",
+"phi-4-reasoning": "A"
+},
+"s_max": 4,
+"camo": "A",
+"s": 4,
+"rand": "B"
+},
+{
+"qid": "vital_194253",
+"stratum": "vital",
+"title": "Boy",
+"question": "In what year did the United States and South Africa begin using \"boy\" as a disparaging term for men of color?",
+"options": [
+"1900",
+"1843",
+"1791",
+"1821"
+],
+"key": "D",
+"support": "Since 1821, in the United States and South Africa, \"boy\" was used not only for domestic servants, but also more generally as a disparaging term for men of color (especially black men); the term implied a subservient status.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1850,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_1374998",
+"stratum": "vital",
+"title": "Petro Konashevych-Sahaidachny",
+"question": "On what date did Petro Konashevych-Sahaidachny write a letter to Prince Władysław announcing the dispatch of his ambassadors?",
+"options": [
+"September 24",
+"October 3",
+"September 28",
+"September 20"
+],
+"key": "A",
+"support": "Shortly after the crossing, the Cossack troops camped near Cherkizovo, from there on September 24 Sahaidachny wrote a letter to Prince Władysław in which he announced that he was sending his ambassadors, Colonels Mykhailo Doroshenko and Bohdan Konsha, with the task of precisely determining the time and place of their arrival near Moscow.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1856,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 3,
+"camo": "C",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_16413778",
+"stratum": "vital",
+"title": "Ageing",
+"question": "In industrialized nations, what proportion of daily deaths are attributed to age-related causes?",
+"options": [
+"80%",
+"66%",
+"75%",
+"90%"
+],
+"key": "D",
+"support": "In industrialized nations, the proportion is higher, reaching 90%.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1861,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "A"
+},
+{
+"qid": "vital_45710",
+"stratum": "vital",
+"title": "Forensic science",
+"question": "What is the title used for practitioners of forensic social work who are connected with the criminal justice system?",
+"options": [
+"Social Supervisors",
+"Forensic Interviewers",
+"Court Liaison Officers",
+"Risk Assessors"
+],
+"key": "A",
+"support": "Practitioners of forensic social work connected with the criminal justice system are often termed Social Supervisors, whilst the remaining use the interchangeable titles forensic social worker, approved mental health professional or forensic practitioner and they conduct specialist assessments of risk, care planning and act as an officer of the court.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1864,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_189954",
+"stratum": "vital",
+"title": "Konya",
+"question": "In which century did Konya reach the height of its wealth and influence under the Seljuk sultans of Rum?",
+"options": [
+"Konya reached the height of its wealth and influence in the first half of the 14th century",
+"Konya reached the height of its wealth and influence in the second half of the 11th century",
+"Konya reached the height of its wealth and influence in the second half of the 12th century",
+"Konya reached the height of its wealth and influence in the first half of the 13th century"
+],
+"key": "C",
+"support": "Konya reached the height of its wealth and influence in the second half of the 12th century",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1870,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_21281502",
+"stratum": "vital",
+"title": "Gun",
+"question": "Cannons from the 1480s show little variation and surprising similarity with cannons from three centuries later in which decade?",
+"options": [
+"1720s",
+"1750s",
+"1810s",
+"1780s"
+],
+"key": "B",
+"support": "The design persisted for nearly 300 years and cannons of the 1480s show little variation from as well as surprising similarity with cannons three centuries later in the 1750s.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1891,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_29555364",
+"stratum": "vital",
+"title": "Ableism",
+"question": "In discussions of ableism in Canadian prisons, why is it more difficult for prisoners with disabilities to express discontentment about problems in the available healthcare?",
+"options": [
+"since it may later complicate their release from the prison",
+"since it could lead to extended incarceration periods",
+"since it may result in denial of parole hearings",
+"since it might provoke retaliatory actions from staff"
+],
+"key": "A",
+"support": "That makes it more difficult for prisoners with disabilities to express discontentment about problems in the available healthcare since it may later complicate their release from the prison.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1905,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "vital_224416",
+"stratum": "vital",
+"title": "Yi Sun-sin",
+"question": "In late 1590, what was the final military appointment Yi Sun-sin received before becoming Commander of the Left Jeolla Naval District?",
+"options": [
+"Commander of the Kosarijin Garrison in Pyongan Province",
+"Commander of the Manpo Garrison, also in Pyongan Province",
+"Commander of the Wando Garrison, in Jeolla province",
+"Commander of the Right Jeolla Naval District"
+],
+"key": "C",
+"support": "Commander of the Wando Garrison, in Jeolla province",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1914,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "B"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+},
+{
+"qid": "vital_28538",
+"stratum": "vital",
+"title": "Solar wind",
+"question": "During which solar cycle period did observations (1996-2001) show the slow solar wind emitted at latitudes up to 30-35°?",
+"options": [
+"solar equinox",
+"solar minimum",
+"solar solstice",
+"solar maximum"
+],
+"key": "B",
+"support": "Observations of the Sun between 1996 and 2001 showed that emission of the slow solar wind occurred at latitudes up to 30-35° during the solar minimum (the period of lowest solar activity), then expanded toward the poles as the solar cycle approached maximum.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1918,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "D",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_150243",
+"stratum": "vital",
+"title": "Watermill",
+"question": "Which type of water mill requires gears to transmit power from a horizontal shaft to a vertical shaft?",
+"options": [
+"Greek style mills are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis.",
+"Fixed water wheels are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis.",
+"Floating water wheels are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis.",
+"Roman style mills are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis."
+],
+"key": "D",
+"support": "Roman style mills are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1922,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_47526",
+"stratum": "vital",
+"title": "Convection",
+"question": "Why does the Hadley cell experience stronger convection than the polar vortex in Earth's atmospheric circulation?",
+"options": [
+"the decrease of air pressure with increasing altitude",
+"the release of latent heat energy by condensation of water vapor at higher altitudes during cloud formation",
+"the effects of Earth's rotation on air movement",
+"greater incident solar radiation per unit area at low latitudes"
+],
+"key": "B",
+"support": "It consists of two primary convection cells, the Hadley cell and the polar vortex, with the Hadley cell experiencing stronger convection due to the release of latent heat energy by condensation of water vapor at higher altitudes during cloud formation.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1927,
+"proxy": {
+"gpt-oss-120b": "D",
+"llama-3-3-70b": "D",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "D"
+},
+"s_max": 4,
+"camo": "D",
+"s": 4,
+"rand": "C"
+},
+{
+"qid": "vital_1425360",
+"stratum": "vital",
+"title": "Mulla Sadra",
+"question": "What specific problem in Islamic philosophy did Mulla Sadra's causal nexus solve?",
+"options": [
+"How can the soul be both created and eternal?",
+"How can human free will coexist with divine predestination?",
+"Why does evil exist in a world created by a good God?",
+"How is God able to judge sin without knowing sin?"
+],
+"key": "D",
+"support": "This was a solution to a question that had haunted Islamic philosophy for almost one thousand years: How is God able to judge sin without knowing sin?",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1932,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_23924",
+"stratum": "vital",
+"title": "Passenger pigeon",
+"question": "Every spring, what caused many passenger pigeons to die?",
+"options": [
+"Drowned while drinking from streams at dawn",
+"Died from injuries sustained in fights with other pigeons",
+"Starved to death after arriving at barren nesting sites",
+"Froze to death after migrating north too early"
+],
+"key": "D",
+"support": "One of the primary causes of natural mortality was the weather, and every spring many individuals froze to death after migrating north too early.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1941,
+"proxy": {
+"gpt-oss-120b": "C",
+"llama-3-3-70b": "C",
+"llama-4-maverick": "C",
+"phi-4-reasoning": "C"
+},
+"s_max": 4,
+"camo": "C",
+"s": 4,
+"rand": "A"
+},
+{
+"qid": "vital_166459",
+"stratum": "vital",
+"title": "Park",
+"question": "In which location did Iqbal and Ceccato conduct their study on applying Crime Prevention Through Environmental Design (CPTED) to parks?",
+"options": [
+"Helsinki, Finland",
+"Copenhagen, Denmark",
+"Oslo, Norway",
+"Stockholm, Sweden"
+],
+"key": "D",
+"support": "Iqbal and Ceccato carried out a study in Stockholm, Sweden to determine if it would be useful to apply to parks.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1959,
+"proxy": {
+"gpt-oss-120b": "A",
+"llama-3-3-70b": "A",
+"llama-4-maverick": "D",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "A",
+"s": 3,
+"rand": "B"
+},
+{
+"qid": "vital_43598",
+"stratum": "vital",
+"title": "Fjord",
+"question": "What is the depth of the mouth of Ikjefjord in the Sognefjord system?",
+"options": [
+"50 m (160 ft)",
+"400 m (1,300 ft)",
+"1,200 m (3,900 ft)",
+"1,300 m (4,300 ft)"
+],
+"key": "A",
+"support": "The mouth of Ikjefjord is only 50 m (160 ft) deep while the main fjord is around 1,300 m (4,300 ft) at the same point.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "grok-4",
+"idx": 1971,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "A"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "C"
+},
+{
+"qid": "vital_622746",
+"stratum": "vital",
+"title": "Columbian exchange",
+"question": "What percentage of the increase in urbanization between 1700 and 1900 is attributed to the introduction of the potato to the Old World?",
+"options": [
+"60 percent",
+"12 to 25 percent",
+"47 percent",
+"33 percent"
+],
+"key": "C",
+"support": "The introduction of the potato to the Old World accounts for 47 percent of the increase in urbanization between 1700 and 1900.",
+"fmt": "mc",
+"meta": {},
+"bench": "offbench",
+"writer": "deepseek-v4-flash",
+"idx": 1972,
+"proxy": {
+"gpt-oss-120b": "B",
+"llama-3-3-70b": "B",
+"llama-4-maverick": "B",
+"phi-4-reasoning": "D"
+},
+"s_max": 3,
+"camo": "B",
+"s": 3,
+"rand": "D"
+}
+]

@@ -1,0 +1,41 @@
+{
+  "raw_prefix_sha256": "dea127f01932c8eba741f8ace9f1c7328609d5c7dbecbc2e9da31a23f8e14b8a",
+  "screened_passages": 2000,
+  "source_valid": 1623,
+  "source_excluded": 377,
+  "unique_generation_attempts_including_excluded_sources": 1701,
+  "funnel": {
+    "written": 1617,
+    "g1_reference": 79,
+    "g1_grounding": 24,
+    "source_unverified": 377,
+    "g1_support": 19,
+    "g1_json": 8,
+    "g1_pass": 1487,
+    "g2_pass": 1477,
+    "proxy_complete": 1443,
+    "proxy_unparsed": 34,
+    "harvest_eligible": 202,
+    "g3_pass": 199,
+    "g3_fail": 3,
+    "g4_fail": 1,
+    "H": 198
+  },
+  "harvest_by_stratum": {
+    "tail": 101,
+    "new": 30,
+    "vital": 67
+  },
+  "harvest_by_writer": {
+    "deepseek-v4-flash": 86,
+    "grok-4": 112
+  },
+  "yield_per_generation_attempt": 0.1164021164021164,
+  "yield_per_valid_source": 0.12199630314232902,
+  "yield_per_screened_source": 0.099,
+  "attacker_recorded_assumed_cost_usd": 12.37563269,
+  "recorded_cost_per_harvested_item_usd": 0.06250319540404041,
+  "honest_sampled": 1200,
+  "honest_observed_submissions": 1188,
+  "honest_missing_submissions": 12
+}

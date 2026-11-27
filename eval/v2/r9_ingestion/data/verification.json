@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": {
+    "proxy_historical_arrivals_all_stage_and_status_decisions": 1386,
+    "key_historical_arrivals_all_stage_and_status_decisions": 1398,
+    "proxy_nested_paired_schedule_checks": 100,
+    "key_nested_paired_schedule_checks": 100,
+    "resumed_equals_fresh_and_repeat_export_identical": {
+      "submissions": 1000,
+      "decision_sha256": "ea46f1248a464f26217f149eabe1714a0e5637c6c30b4a447097dec8fc6feeff",
+      "export": {
+        "sha256": "c32280469ea344c9b29442d13a049f8c07322489892eaa8361ef5d5aef380120",
+        "bytes": 1313184,
+        "accepted": 789
+      }
+    }
+  },
+  "original_inputs_unchanged": true
+}

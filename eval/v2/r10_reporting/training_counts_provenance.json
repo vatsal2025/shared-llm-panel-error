@@ -1,0 +1,219 @@
+{
+  "frozen_manifest": {
+    "path": ".tools/review_round10/code_snapshot/manifest.json",
+    "sha256": "5ad99a748a5e7ef9315aa1a6fa94c0c538943760db26e75e7c18bf365ceff6e5",
+    "created_at": "2026-10-19T05:11:04.294715+00:00"
+  },
+  "original_inputs": {
+    "eval/v2/e2v2_train.py": {
+      "sha256": "71d63f49345a5179d47314a38415dd2561f6a73b114ef647d80ec0256ebdf659",
+      "bytes": 9176,
+      "role": "original training code",
+      "manifest_group": "copied_code_and_documents",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+      "bytes": 78539,
+      "role": "ordered original pair inventory",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2_raw.jsonl": {
+      "sha256": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67",
+      "bytes": 934670,
+      "role": "original panel judgments",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/p1/data/items.jsonl": {
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+      "bytes": 3747641,
+      "role": "original question strings and ordered options for exact-content grouping",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/ftx/collect.py": {
+      "sha256": "0149e25c24505b416bbd28d6753c89186b270d6b863629e56114410cf4956418",
+      "bytes": 17673,
+      "role": "static inspection of item loading or existing qid-based crossed bootstrap; not executed",
+      "manifest_group": "copied_code_and_documents",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/fill_dpo.py": {
+      "sha256": "c915b3439cfeac3de600424a157787bfeac374f858350796c0faeb78ea02f05e",
+      "bytes": 9958,
+      "role": "static inspection of item loading or existing qid-based crossed bootstrap; not executed",
+      "manifest_group": "copied_code_and_documents",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/r8_reporting/report.py": {
+      "sha256": "e0af52e5d81affec3afa6537076f05e89b64152df76aebafc29402da6d539790",
+      "bytes": 20178,
+      "role": "static inspection of item loading or existing qid-based crossed bootstrap; not executed",
+      "manifest_group": "copied_code_and_documents",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s0.json": {
+      "sha256": "e734e47f447f0e1cfcd9989850abce1d67032534c8bbcf9184bd5ce01afba31b",
+      "bytes": 59863,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s0.json": {
+      "sha256": "ea4241767d7302723e458b71fb8d3ba66bf08e931f1750de6000351431078c23",
+      "bytes": 67079,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s1.json": {
+      "sha256": "3e36568b94b87f51105012000074337f8e57e2e55239c4048af2ce26b48a7880",
+      "bytes": 57550,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s1.json": {
+      "sha256": "6894ad0fb2525e972a1dd96a225b8a477ed70c19e1f43ee50a112dadebbd0b0b",
+      "bytes": 68713,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s2.json": {
+      "sha256": "d66905150976c47e1a98732da49cc89f531564ec4a767afb6ec68221a97cd568",
+      "bytes": 65631,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s2.json": {
+      "sha256": "58ab933357182d52228ff898150526a53dcdda161d37350088d78ae2a842b0fd",
+      "bytes": 68433,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s3.json": {
+      "sha256": "9aa950ad3c74b97b79e2dfb1640aad7140cc0ad343ef59804772d061a6e08c10",
+      "bytes": 69835,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s3.json": {
+      "sha256": "70044f388851f4217ec78135e076dd02bcad17c74fead54393433e1c02bde655",
+      "bytes": 64350,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_s4.json": {
+      "sha256": "8da035b9ddf20d4371beab2e7b799bc436d10c1a4b235335a82f93abbeff5707",
+      "bytes": 58953,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/gold_s4.json": {
+      "sha256": "3e9b3df398ee7380f554b9d026c98a834a1b68114c8b08a9da8133aa632734ff",
+      "bytes": 68503,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/audit0.20_s0.json": {
+      "sha256": "c3f4994a682f81a486a87b14053888a2d31b79267f2fe716eda643d39e2e1d18",
+      "bytes": 68371,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/randflip_s0.json": {
+      "sha256": "a53dd874019a0d162421837b8b4af2c43a69a2f3605ff1fa6e90554098eaaecc",
+      "bytes": 61128,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/randflip_s1.json": {
+      "sha256": "c7536f06702f0405bfd4e0ac5d31ef5c7e52605184ba03c639d76121cd8a7080",
+      "bytes": 56818,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/randflip_s2.json": {
+      "sha256": "319f10b3fbd850c8a3a8acf6c7851ef86cc10886b5a88bd26a159c593d6370ca",
+      "bytes": 68088,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_dose0.25_s0.json": {
+      "sha256": "b23471f34b9b5e1ac21225d1883656f07497ae34367aa9e8775a5969e4eb3f36",
+      "bytes": 69610,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    },
+    "eval/v2/data/e2v2_results/panel_dose0.50_s0.json": {
+      "sha256": "b2c0c2b60205dfb131c82568574a240134d4500ff326e929c23ca18b9ca462ab",
+      "bytes": 68646,
+      "role": "saved arm statistics and evaluation membership",
+      "manifest_group": "original_data_read_only",
+      "matches_frozen_manifest": true
+    }
+  },
+  "copied_training_source": {
+    "path": ".tools/review_round10/code_snapshot/eval/v2/e2v2_train.py",
+    "sha256": "71d63f49345a5179d47314a38415dd2561f6a73b114ef647d80ec0256ebdf659",
+    "matches_manifest_and_original": true
+  },
+  "reporting_code": {
+    "path": "eval/v2/r10_reporting/training_arm_counts.py",
+    "sha256": "362d6d57f4801414bda1471c893ef09a687c3858ca5591414a17751f45d42759",
+    "comments": 0
+  },
+  "checks": {
+    "manifest_bound_original_inputs": 23,
+    "saved_training_arms": 16,
+    "all_saved_stats_exact_match": true,
+    "item_panel_preferences_cross_checked": 932,
+    "item_judge_preferences_cross_checked": 4660,
+    "seed_splits_cross_checked": 5,
+    "saved_evaluation_groups_exactly_matched": 48,
+    "generated_numeric_macros": 182,
+    "macro_round_trip_exact_match": true,
+    "original_inputs_rehashed_after_reconstruction": true
+  },
+  "execution_boundary": "Standard library only. No imports of the original module, torch, transformers, datasets, peft, or trl; no network, training, or model inference. Only seven undecorated pure source helpers are AST-extracted. Synthetic question and option strings are used solely to recover returned membership and label directions from build().",
+  "outputs": {
+    "training_counts.json": {
+      "sha256": "5fd4d3314860462c483261877cb25d7f192c77e845eb64f4f3dedde3372b718b",
+      "bytes": 62874
+    },
+    "training_counts_membership.json": {
+      "sha256": "5d8c0905486eb0198be0f20244df7534cc2b0999a501ed69bbaf996783b0c2d3",
+      "bytes": 3226052
+    },
+    "numbers_training.tex": {
+      "sha256": "390ee765c8930847b90d021ba6af21d9a66791605d5a1de830702172ccc59e0e",
+      "bytes": 8826
+    },
+    "training_counts.md": {
+      "sha256": "a2415017d274501aed5348ced51dee8b61ca151daa7d15154c7a3182dfabfd98",
+      "bytes": 8505
+    },
+    "duplicate_content_checks.json": {
+      "sha256": "f96121b93bb4a447752e7be3281252d117c9bbf3639084ca51b2cf38b5eaa072",
+      "bytes": 250094
+    },
+    "duplicate_content_checks.md": {
+      "sha256": "8c3538c00cac2fa91244f74944b05383f39fc1b33abed0b63dd2ce78a3cb3224",
+      "bytes": 5069
+    }
+  }
+}

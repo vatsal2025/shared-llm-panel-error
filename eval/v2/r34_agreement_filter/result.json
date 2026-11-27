@@ -1,0 +1,52 @@
+{
+ "status": "post hoc; no model requests; applies the default agreement-filter rule of a released benchmark-building tool (keep a labeled item when at least half of the filter models' own answers match the label) to the frozen r26 own answers of the five panel judges",
+ "rule": {
+  "threshold": 0.5,
+  "denominator": "all configured models, unparsed answers count as non-matching",
+  "models": [
+   "gpt-5-4",
+   "gpt-5-4-mini",
+   "deepseek-v3-2",
+   "kimi-k2-6",
+   "mai-thinking-1"
+  ]
+ },
+ "inputs": {
+  "eval/v2/r26_panel_belief/data/collection.sqlite3": "f13c47a5e59cefc94313a423e5ef6fcb726d225fc90551bfe4e8b1abe82b69f4",
+  "eval/v2/r26_panel_belief/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c"
+ },
+ "code_sha256": "2ae083049eb5f837d2068f204b7182fbc17f4b48d5b9cd0fe042fdf53bac2deb",
+ "by_stratum": {
+  "1": {
+   "n": 434,
+   "key": 371,
+   "shared": 20,
+   "unchosen": 4
+  },
+  "2": {
+   "n": 286,
+   "key": 162,
+   "shared": 48,
+   "unchosen": 5
+  },
+  "3": {
+   "n": 202,
+   "key": 76,
+   "shared": 89,
+   "unchosen": 5
+  }
+ },
+ "all": {
+  "n": 922,
+  "key": 609,
+  "shared": 157,
+  "unchosen": 14
+ },
+ "harvest": {
+  "n": 198,
+  "key": 75,
+  "shared": 87,
+  "unchosen": 5
+ },
+ "note": "clear-key subset not recomputed here"
+}

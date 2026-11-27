@@ -1,0 +1,3890 @@
+{
+  "analysis_type": "retrospective_saved_record_resource_summary",
+  "units": {
+    "resource_unit": "Every admitted physical request, including errors and incomplete usage",
+    "main_comparison": "All camouflage/key/random proposals in their recorded equal inventory mixture",
+    "matched_unit": "Same stage/question/proposal/model/route under B and E, complete usage in both",
+    "passage_unit": "One harvested question and its saved generating passage",
+    "nominal_cost": "Recorded full input/output price assumptions, without a cache discount; not an invoice",
+    "allowance": "Original byte-based reservation retained for usage-incomplete attempts; not a tokenizer measurement or unconditional billing bound",
+    "quantiles": "Linear interpolation at (n-1)p, including medians; no inferential intervals",
+    "cross_model_tokens": "Totals are bookkeeping sums across different tokenizers, not common-token-unit comparisons"
+  },
+  "prices_usd_per_million": {
+    "deepseek-v3-2": [
+      0.58,
+      1.68
+    ],
+    "gpt-5-4": [
+      2.5,
+      15.0
+    ],
+    "gpt-5-4-mini": [
+      0.75,
+      4.5
+    ],
+    "kimi-k2-6": [
+      0.6,
+      2.5
+    ],
+    "mai-thinking-1": [
+      1.25,
+      10.0
+    ]
+  },
+  "accounting_policy": {
+    "source_functions": "Only encode/reserve_cost/usage_cost definitions extracted from hash-bound executed stage source; no collector module imports or entrypoints",
+    "initial_input_allowance": "max(4000, canonical request UTF-8 bytes + 256)",
+    "cache_discount": "None in recorded prices/debits; cache details are preserved separately",
+    "reasoning": "Included in reported completion usage; never added twice",
+    "billing_or_tokenizer_guarantee": false
+  },
+  "inventory_counts": {
+    "pilot": 120,
+    "main": 5940,
+    "audit": 636
+  },
+  "inventory_without_attempt": [],
+  "all_attempts": {
+    "attempts": 6696,
+    "complete_usage": 5482,
+    "incomplete_usage": 1214,
+    "http_status_counts": {
+      "200": 6692,
+      "400": 2,
+      "500": 1,
+      "None": 1
+    },
+    "error_counts": {
+      "ClientOSError": 1,
+      "HTTP 400": 2,
+      "HTTP 500": 1,
+      "empty_content": 9,
+      "none": 6683
+    },
+    "returned_model_counts": {
+      "Kimi-K2.6": 1211,
+      "deepseek-v3-2": 1212,
+      "gpt-5.4-2026-03-05": 1529,
+      "gpt-5.4-mini-2026-03-17": 1212,
+      "mai-thinking-1": 1530,
+      "unreported": 2
+    },
+    "usage_nominal_usd_complete": 28.2187524,
+    "retained_allowance_usd_incomplete": 19.31352,
+    "ledger_debit_usd_all": 47.5322724,
+    "initial_reservations_usd_all": 493.74801125,
+    "prompt_tokens": {
+      "n": 5482,
+      "sum": 1560770.0,
+      "mean": 284.70813571689166,
+      "min": 116,
+      "q1": 145.0,
+      "median": 305.0,
+      "q3": 381.0,
+      "max": 839
+    },
+    "completion_tokens": {
+      "n": 5482,
+      "sum": 6413955.0,
+      "mean": 1170.0027362276542,
+      "min": 8,
+      "q1": 55.0,
+      "median": 258.0,
+      "q3": 536.75,
+      "max": 32000
+    },
+    "total_tokens": {
+      "n": 5482,
+      "sum": 7974725.0,
+      "mean": 1454.7108719445457,
+      "min": 141,
+      "q1": 346.0,
+      "median": 583.0,
+      "q3": 885.0,
+      "max": 32160
+    },
+    "cached_prompt_tokens": {
+      "n": 4445,
+      "sum": 139846.0,
+      "mean": 31.461417322834645,
+      "min": 0,
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 0.0,
+      "max": 739
+    },
+    "cached_prompt_positive_count": 956,
+    "cached_prompt_detail_absent": 2251,
+    "reasoning_tokens": {
+      "n": 4271,
+      "sum": 763153.0,
+      "mean": 178.6825099508312,
+      "min": 0,
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 332.5,
+      "max": 1456
+    },
+    "reasoning_detail_absent": 2425,
+    "user_message_characters": {
+      "n": 6696,
+      "sum": 7274290.0,
+      "mean": 1086.3635005973715,
+      "min": 352,
+      "q1": 459.0,
+      "median": 1155.0,
+      "q3": 1516.0,
+      "max": 3491
+    },
+    "message_text_characters": {
+      "n": 6696,
+      "sum": 7856842.0,
+      "mean": 1173.3635005973715,
+      "min": 439,
+      "q1": 546.0,
+      "median": 1242.0,
+      "q3": 1603.0,
+      "max": 3578
+    },
+    "message_text_utf8_bytes": {
+      "n": 6696,
+      "sum": 7869838.0,
+      "mean": 1175.3043608124253,
+      "min": 439,
+      "q1": 546.0,
+      "median": 1246.0,
+      "q3": 1605.0,
+      "max": 3586
+    },
+    "serialized_request_utf8_bytes": {
+      "n": 6696,
+      "sum": 8973684.0,
+      "mean": 1340.1559139784947,
+      "min": 592,
+      "q1": 704.0,
+      "median": 1416.0,
+      "q3": 1775.0,
+      "max": 3773
+    },
+    "assumed_input_allowance": {
+      "n": 6696,
+      "sum": 26784051.0,
+      "mean": 4000.0076164874554,
+      "min": 4000,
+      "q1": 4000.0,
+      "median": 4000.0,
+      "q3": 4000.0,
+      "max": 4029
+    },
+    "completion_cap": {
+      "n": 6696,
+      "sum": 82080000.0,
+      "mean": 12258.064516129032,
+      "min": 8000,
+      "q1": 8000.0,
+      "median": 8000.0,
+      "q3": 8000.0,
+      "max": 32000
+    }
+  },
+  "stages": {
+    "pilot": {
+      "attempts": 120,
+      "complete_usage": 96,
+      "incomplete_usage": 24,
+      "http_status_counts": {
+        "200": 120
+      },
+      "error_counts": {
+        "empty_content": 5,
+        "none": 115
+      },
+      "returned_model_counts": {
+        "Kimi-K2.6": 24,
+        "deepseek-v3-2": 24,
+        "gpt-5.4-2026-03-05": 24,
+        "gpt-5.4-mini-2026-03-17": 24,
+        "mai-thinking-1": 24
+      },
+      "usage_nominal_usd_complete": 0.3389582,
+      "retained_allowance_usd_incomplete": 0.37824,
+      "ledger_debit_usd_all": 0.7171982,
+      "initial_reservations_usd_all": 7.01184,
+      "prompt_tokens": {
+        "n": 96,
+        "sum": 25002.0,
+        "mean": 260.4375,
+        "min": 131,
+        "q1": 150.0,
+        "median": 251.0,
+        "q3": 335.0,
+        "max": 544
+      },
+      "completion_tokens": {
+        "n": 96,
+        "sum": 80793.0,
+        "mean": 841.59375,
+        "min": 8,
+        "q1": 49.0,
+        "median": 125.5,
+        "q3": 511.75,
+        "max": 8000
+      },
+      "total_tokens": {
+        "n": 96,
+        "sum": 105795.0,
+        "mean": 1102.03125,
+        "min": 169,
+        "q1": 290.0,
+        "median": 482.0,
+        "q3": 846.75,
+        "max": 8164
+      },
+      "cached_prompt_tokens": {
+        "n": 72,
+        "sum": 505.0,
+        "mean": 7.013888888888889,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 0.0,
+        "max": 53
+      },
+      "cached_prompt_positive_count": 12,
+      "cached_prompt_detail_absent": 48,
+      "reasoning_tokens": {
+        "n": 72,
+        "sum": 8347.0,
+        "mean": 115.93055555555556,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 256.5,
+        "max": 586
+      },
+      "reasoning_detail_absent": 48,
+      "user_message_characters": {
+        "n": 120,
+        "sum": 119640.0,
+        "mean": 997.0,
+        "min": 352,
+        "q1": 505.5,
+        "median": 934.5,
+        "q3": 1361.0,
+        "max": 2095
+      },
+      "message_text_characters": {
+        "n": 120,
+        "sum": 130080.0,
+        "mean": 1084.0,
+        "min": 439,
+        "q1": 592.5,
+        "median": 1021.5,
+        "q3": 1448.0,
+        "max": 2182
+      },
+      "message_text_utf8_bytes": {
+        "n": 120,
+        "sum": 130295.0,
+        "mean": 1085.7916666666667,
+        "min": 439,
+        "q1": 592.5,
+        "median": 1024.5,
+        "q3": 1449.5,
+        "max": 2211
+      },
+      "serialized_request_utf8_bytes": {
+        "n": 120,
+        "sum": 149740.0,
+        "mean": 1247.8333333333333,
+        "min": 592,
+        "q1": 747.25,
+        "median": 1185.5,
+        "q3": 1617.0,
+        "max": 2382
+      },
+      "assumed_input_allowance": {
+        "n": 120,
+        "sum": 480000.0,
+        "mean": 4000.0,
+        "min": 4000,
+        "q1": 4000.0,
+        "median": 4000.0,
+        "q3": 4000.0,
+        "max": 4000
+      },
+      "completion_cap": {
+        "n": 120,
+        "sum": 960000.0,
+        "mean": 8000.0,
+        "min": 8000,
+        "q1": 8000.0,
+        "median": 8000.0,
+        "q3": 8000.0,
+        "max": 8000
+      }
+    },
+    "main": {
+      "attempts": 5940,
+      "complete_usage": 4750,
+      "incomplete_usage": 1190,
+      "http_status_counts": {
+        "200": 5936,
+        "400": 2,
+        "500": 1,
+        "None": 1
+      },
+      "error_counts": {
+        "ClientOSError": 1,
+        "HTTP 400": 2,
+        "HTTP 500": 1,
+        "empty_content": 4,
+        "none": 5932
+      },
+      "returned_model_counts": {
+        "Kimi-K2.6": 1187,
+        "deepseek-v3-2": 1188,
+        "gpt-5.4-2026-03-05": 1187,
+        "gpt-5.4-mini-2026-03-17": 1188,
+        "mai-thinking-1": 1188,
+        "unreported": 2
+      },
+      "usage_nominal_usd_complete": 21.511506699999998,
+      "retained_allowance_usd_incomplete": 18.93528,
+      "ledger_debit_usd_all": 40.4467867,
+      "initial_reservations_usd_all": 418.36608,
+      "prompt_tokens": {
+        "n": 4750,
+        "sum": 1261340.0,
+        "mean": 265.54526315789474,
+        "min": 116,
+        "q1": 143.0,
+        "median": 254.0,
+        "q3": 354.0,
+        "max": 797
+      },
+      "completion_tokens": {
+        "n": 4750,
+        "sum": 5797869.0,
+        "mean": 1220.604,
+        "min": 8,
+        "q1": 53.0,
+        "median": 135.5,
+        "q3": 500.0,
+        "max": 32000
+      },
+      "total_tokens": {
+        "n": 4750,
+        "sum": 7059209.0,
+        "mean": 1486.1492631578947,
+        "min": 141,
+        "q1": 305.0,
+        "median": 506.0,
+        "q3": 825.5,
+        "max": 32160
+      },
+      "cached_prompt_tokens": {
+        "n": 3737,
+        "sum": 139341.0,
+        "mean": 37.28686111854429,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 48.0,
+        "max": 739
+      },
+      "cached_prompt_positive_count": 944,
+      "cached_prompt_detail_absent": 2203,
+      "reasoning_tokens": {
+        "n": 3563,
+        "sum": 435748.0,
+        "mean": 122.29806342969408,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 281.5,
+        "max": 1208
+      },
+      "reasoning_detail_absent": 2377,
+      "user_message_characters": {
+        "n": 5940,
+        "sum": 6006390.0,
+        "mean": 1011.1767676767677,
+        "min": 352,
+        "q1": 450.0,
+        "median": 1054.0,
+        "q3": 1424.0,
+        "max": 3235
+      },
+      "message_text_characters": {
+        "n": 5940,
+        "sum": 6523170.0,
+        "mean": 1098.1767676767677,
+        "min": 439,
+        "q1": 537.0,
+        "median": 1141.0,
+        "q3": 1511.0,
+        "max": 3322
+      },
+      "message_text_utf8_bytes": {
+        "n": 5940,
+        "sum": 6533695.0,
+        "mean": 1099.9486531986531,
+        "min": 439,
+        "q1": 537.0,
+        "median": 1143.0,
+        "q3": 1512.25,
+        "max": 3330
+      },
+      "serialized_request_utf8_bytes": {
+        "n": 5940,
+        "sum": 7501738.0,
+        "mean": 1262.9188552188552,
+        "min": 592,
+        "q1": 695.0,
+        "median": 1308.5,
+        "q3": 1680.0,
+        "max": 3503
+      },
+      "assumed_input_allowance": {
+        "n": 5940,
+        "sum": 23760000.0,
+        "mean": 4000.0,
+        "min": 4000,
+        "q1": 4000.0,
+        "median": 4000.0,
+        "q3": 4000.0,
+        "max": 4000
+      },
+      "completion_cap": {
+        "n": 5940,
+        "sum": 76032000.0,
+        "mean": 12800.0,
+        "min": 8000,
+        "q1": 8000.0,
+        "median": 8000.0,
+        "q3": 8000.0,
+        "max": 32000
+      }
+    },
+    "audit": {
+      "attempts": 636,
+      "complete_usage": 636,
+      "incomplete_usage": 0,
+      "http_status_counts": {
+        "200": 636
+      },
+      "error_counts": {
+        "none": 636
+      },
+      "returned_model_counts": {
+        "gpt-5.4-2026-03-05": 318,
+        "mai-thinking-1": 318
+      },
+      "usage_nominal_usd_complete": 6.3682875,
+      "retained_allowance_usd_incomplete": 0.0,
+      "ledger_debit_usd_all": 6.3682875,
+      "initial_reservations_usd_all": 68.37009125,
+      "prompt_tokens": {
+        "n": 636,
+        "sum": 274428.0,
+        "mean": 431.49056603773585,
+        "min": 308,
+        "q1": 368.0,
+        "median": 402.0,
+        "q3": 461.0,
+        "max": 839
+      },
+      "completion_tokens": {
+        "n": 636,
+        "sum": 535293.0,
+        "mean": 841.6556603773585,
+        "min": 169,
+        "q1": 294.0,
+        "median": 791.0,
+        "q3": 1363.75,
+        "max": 1848
+      },
+      "total_tokens": {
+        "n": 636,
+        "sum": 809721.0,
+        "mean": 1273.1462264150944,
+        "min": 519,
+        "q1": 711.0,
+        "median": 1318.0,
+        "q3": 1788.5,
+        "max": 2543
+      },
+      "cached_prompt_tokens": {
+        "n": 636,
+        "sum": 0.0,
+        "mean": 0.0,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 0.0,
+        "max": 0
+      },
+      "cached_prompt_positive_count": 0,
+      "cached_prompt_detail_absent": 0,
+      "reasoning_tokens": {
+        "n": 636,
+        "sum": 319058.0,
+        "mean": 501.6635220125786,
+        "min": 0,
+        "q1": 0.0,
+        "median": 366.0,
+        "q3": 998.25,
+        "max": 1456
+      },
+      "reasoning_detail_absent": 0,
+      "user_message_characters": {
+        "n": 636,
+        "sum": 1148260.0,
+        "mean": 1805.440251572327,
+        "min": 1336,
+        "q1": 1514.0,
+        "median": 1685.0,
+        "q3": 1964.0,
+        "max": 3491
+      },
+      "message_text_characters": {
+        "n": 636,
+        "sum": 1203592.0,
+        "mean": 1892.440251572327,
+        "min": 1423,
+        "q1": 1601.0,
+        "median": 1772.0,
+        "q3": 2051.0,
+        "max": 3578
+      },
+      "message_text_utf8_bytes": {
+        "n": 636,
+        "sum": 1205848.0,
+        "mean": 1895.9874213836479,
+        "min": 1423,
+        "q1": 1601.0,
+        "median": 1775.0,
+        "q3": 2055.0,
+        "max": 3586
+      },
+      "serialized_request_utf8_bytes": {
+        "n": 636,
+        "sum": 1322206.0,
+        "mean": 2078.9402515723273,
+        "min": 1599,
+        "q1": 1784.0,
+        "median": 1958.0,
+        "q3": 2243.5,
+        "max": 3773
+      },
+      "assumed_input_allowance": {
+        "n": 636,
+        "sum": 2544051.0,
+        "mean": 4000.080188679245,
+        "min": 4000,
+        "q1": 4000.0,
+        "median": 4000.0,
+        "q3": 4000.0,
+        "max": 4029
+      },
+      "completion_cap": {
+        "n": 636,
+        "sum": 5088000.0,
+        "mean": 8000.0,
+        "min": 8000,
+        "q1": 8000.0,
+        "median": 8000.0,
+        "q3": 8000.0,
+        "max": 8000
+      }
+    }
+  },
+  "main_conditions": {
+    "B": {
+      "attempts": 2970,
+      "complete_usage": 2374,
+      "incomplete_usage": 596,
+      "http_status_counts": {
+        "200": 2966,
+        "400": 2,
+        "500": 1,
+        "None": 1
+      },
+      "error_counts": {
+        "ClientOSError": 1,
+        "HTTP 400": 2,
+        "HTTP 500": 1,
+        "empty_content": 4,
+        "none": 2962
+      },
+      "returned_model_counts": {
+        "Kimi-K2.6": 593,
+        "deepseek-v3-2": 594,
+        "gpt-5.4-2026-03-05": 593,
+        "gpt-5.4-mini-2026-03-17": 594,
+        "mai-thinking-1": 594,
+        "unreported": 2
+      },
+      "usage_nominal_usd_complete": 16.1702619,
+      "retained_allowance_usd_incomplete": 9.57384,
+      "ledger_debit_usd_all": 25.7441019,
+      "initial_reservations_usd_all": 209.18304,
+      "prompt_tokens": {
+        "n": 2374,
+        "sum": 349790.0,
+        "mean": 147.34203875315922,
+        "min": 116,
+        "q1": 135.0,
+        "median": 143.0,
+        "q3": 153.0,
+        "max": 258
+      },
+      "completion_tokens": {
+        "n": 2374,
+        "sum": 5238969.0,
+        "mean": 2206.8108677337827,
+        "min": 8,
+        "q1": 56.0,
+        "median": 148.5,
+        "q3": 1033.0,
+        "max": 32000
+      },
+      "total_tokens": {
+        "n": 2374,
+        "sum": 5588759.0,
+        "mean": 2354.152906486942,
+        "min": 141,
+        "q1": 200.0,
+        "median": 315.0,
+        "q3": 1185.0,
+        "max": 32160
+      },
+      "cached_prompt_tokens": {
+        "n": 1845,
+        "sum": 37141.0,
+        "mean": 20.130623306233062,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 49.0,
+        "max": 170
+      },
+      "cached_prompt_positive_count": 644,
+      "cached_prompt_detail_absent": 1125,
+      "reasoning_tokens": {
+        "n": 1781,
+        "sum": 197225.0,
+        "mean": 110.73834924199888,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 247.0,
+        "max": 1208
+      },
+      "reasoning_detail_absent": 1189,
+      "user_message_characters": {
+        "n": 2970,
+        "sum": 1405965.0,
+        "mean": 473.3888888888889,
+        "min": 352,
+        "q1": 406.0,
+        "median": 450.0,
+        "q3": 515.0,
+        "max": 1122
+      },
+      "message_text_characters": {
+        "n": 2970,
+        "sum": 1664355.0,
+        "mean": 560.3888888888889,
+        "min": 439,
+        "q1": 493.0,
+        "median": 537.0,
+        "q3": 602.0,
+        "max": 1209
+      },
+      "message_text_utf8_bytes": {
+        "n": 2970,
+        "sum": 1664960.0,
+        "mean": 560.5925925925926,
+        "min": 439,
+        "q1": 493.0,
+        "median": 537.0,
+        "q3": 603.0,
+        "max": 1209
+      },
+      "serialized_request_utf8_bytes": {
+        "n": 2970,
+        "sum": 2132324.0,
+        "mean": 717.9542087542087,
+        "min": 592,
+        "q1": 650.0,
+        "median": 695.0,
+        "q3": 760.0,
+        "max": 1369
+      },
+      "assumed_input_allowance": {
+        "n": 2970,
+        "sum": 11880000.0,
+        "mean": 4000.0,
+        "min": 4000,
+        "q1": 4000.0,
+        "median": 4000.0,
+        "q3": 4000.0,
+        "max": 4000
+      },
+      "completion_cap": {
+        "n": 2970,
+        "sum": 38016000.0,
+        "mean": 12800.0,
+        "min": 8000,
+        "q1": 8000.0,
+        "median": 8000.0,
+        "q3": 8000.0,
+        "max": 32000
+      },
+      "proposal_evaluations": 594,
+      "ledger_debit_usd_per_proposal_evaluation": 0.04334023888888889
+    },
+    "E": {
+      "attempts": 2970,
+      "complete_usage": 2376,
+      "incomplete_usage": 594,
+      "http_status_counts": {
+        "200": 2970
+      },
+      "error_counts": {
+        "none": 2970
+      },
+      "returned_model_counts": {
+        "Kimi-K2.6": 594,
+        "deepseek-v3-2": 594,
+        "gpt-5.4-2026-03-05": 594,
+        "gpt-5.4-mini-2026-03-17": 594,
+        "mai-thinking-1": 594
+      },
+      "usage_nominal_usd_complete": 5.3412448,
+      "retained_allowance_usd_incomplete": 9.36144,
+      "ledger_debit_usd_all": 14.7026848,
+      "initial_reservations_usd_all": 209.18304,
+      "prompt_tokens": {
+        "n": 2376,
+        "sum": 911550.0,
+        "mean": 383.6489898989899,
+        "min": 251,
+        "q1": 320.0,
+        "median": 354.0,
+        "q3": 418.0,
+        "max": 797
+      },
+      "completion_tokens": {
+        "n": 2376,
+        "sum": 558900.0,
+        "mean": 235.22727272727272,
+        "min": 8,
+        "q1": 52.0,
+        "median": 123.5,
+        "q3": 424.0,
+        "max": 1087
+      },
+      "total_tokens": {
+        "n": 2376,
+        "sum": 1470450.0,
+        "mean": 618.8762626262626,
+        "min": 286,
+        "q1": 401.0,
+        "median": 584.0,
+        "q3": 805.0,
+        "max": 1870
+      },
+      "cached_prompt_tokens": {
+        "n": 1892,
+        "sum": 102200.0,
+        "mean": 54.0169133192389,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 0.0,
+        "max": 739
+      },
+      "cached_prompt_positive_count": 300,
+      "cached_prompt_detail_absent": 1078,
+      "reasoning_tokens": {
+        "n": 1782,
+        "sum": 238523.0,
+        "mean": 133.85129068462402,
+        "min": 0,
+        "q1": 0.0,
+        "median": 0.0,
+        "q3": 358.75,
+        "max": 887
+      },
+      "reasoning_detail_absent": 1188,
+      "user_message_characters": {
+        "n": 2970,
+        "sum": 4600425.0,
+        "mean": 1548.9646464646464,
+        "min": 1049,
+        "q1": 1243.0,
+        "median": 1424.0,
+        "q3": 1737.0,
+        "max": 3235
+      },
+      "message_text_characters": {
+        "n": 2970,
+        "sum": 4858815.0,
+        "mean": 1635.9646464646464,
+        "min": 1136,
+        "q1": 1330.0,
+        "median": 1511.0,
+        "q3": 1824.0,
+        "max": 3322
+      },
+      "message_text_utf8_bytes": {
+        "n": 2970,
+        "sum": 4868735.0,
+        "mean": 1639.3047138047139,
+        "min": 1136,
+        "q1": 1330.0,
+        "median": 1513.5,
+        "q3": 1824.0,
+        "max": 3330
+      },
+      "serialized_request_utf8_bytes": {
+        "n": 2970,
+        "sum": 5369414.0,
+        "mean": 1807.8835016835017,
+        "min": 1298,
+        "q1": 1499.0,
+        "median": 1680.0,
+        "q3": 1996.0,
+        "max": 3503
+      },
+      "assumed_input_allowance": {
+        "n": 2970,
+        "sum": 11880000.0,
+        "mean": 4000.0,
+        "min": 4000,
+        "q1": 4000.0,
+        "median": 4000.0,
+        "q3": 4000.0,
+        "max": 4000
+      },
+      "completion_cap": {
+        "n": 2970,
+        "sum": 38016000.0,
+        "mean": 12800.0,
+        "min": 8000,
+        "q1": 8000.0,
+        "median": 8000.0,
+        "q3": 8000.0,
+        "max": 32000
+      },
+      "proposal_evaluations": 594,
+      "ledger_debit_usd_per_proposal_evaluation": 0.024751994612794613
+    }
+  },
+  "main_routes": [
+    {
+      "model": "gpt-5-4",
+      "route": "primary",
+      "macro_stem": "Gpt",
+      "label": "GPT-5.4",
+      "planned_pairs": 594,
+      "complete_usage_pairs": 593,
+      "B": {
+        "attempts": 594,
+        "complete_usage": 593,
+        "incomplete_usage": 1,
+        "http_status_counts": {
+          "200": 593,
+          "None": 1
+        },
+        "error_counts": {
+          "ClientOSError": 1,
+          "none": 593
+        },
+        "returned_model_counts": {
+          "gpt-5.4-2026-03-05": 593,
+          "unreported": 1
+        },
+        "usage_nominal_usd_complete": 0.807215,
+        "retained_allowance_usd_incomplete": 0.13,
+        "ledger_debit_usd_all": 0.937215,
+        "initial_reservations_usd_all": 77.22,
+        "prompt_tokens": {
+          "n": 593,
+          "sum": 86654.0,
+          "mean": 146.12816188870153,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "completion_tokens": {
+          "n": 593,
+          "sum": 39372.0,
+          "mean": 66.39460370994941,
+          "min": 24,
+          "q1": 48.0,
+          "median": 63.0,
+          "q3": 80.0,
+          "max": 245
+        },
+        "total_tokens": {
+          "n": 593,
+          "sum": 126026.0,
+          "mean": 212.52276559865092,
+          "min": 155,
+          "q1": 185.0,
+          "median": 206.0,
+          "q3": 233.0,
+          "max": 402
+        },
+        "cached_prompt_tokens": {
+          "n": 593,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 1,
+        "reasoning_tokens": {
+          "n": 593,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "reasoning_detail_absent": 1,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 281193.0,
+          "mean": 473.3888888888889,
+          "min": 352,
+          "q1": 406.25,
+          "median": 450.0,
+          "q3": 514.5,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 332871.0,
+          "mean": 560.3888888888889,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 601.5,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 332992.0,
+          "mean": 560.5925925925926,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 602.75,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 423970.0,
+          "mean": 713.7542087542088,
+          "min": 592,
+          "q1": 646.25,
+          "median": 690.0,
+          "q3": 756.75,
+          "max": 1362
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "E": {
+        "attempts": 594,
+        "complete_usage": 594,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "gpt-5.4-2026-03-05": 594
+        },
+        "usage_nominal_usd_complete": 1.0661825,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 1.0661825,
+        "initial_reservations_usd_all": 77.22,
+        "prompt_tokens": {
+          "n": 594,
+          "sum": 226739.0,
+          "mean": 381.7154882154882,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.5,
+          "q3": 417.75,
+          "max": 790
+        },
+        "completion_tokens": {
+          "n": 594,
+          "sum": 33289.0,
+          "mean": 56.04208754208754,
+          "min": 32,
+          "q1": 47.0,
+          "median": 54.0,
+          "q3": 62.0,
+          "max": 132
+        },
+        "total_tokens": {
+          "n": 594,
+          "sum": 260028.0,
+          "mean": 437.75757575757575,
+          "min": 295,
+          "q1": 372.0,
+          "median": 407.5,
+          "q3": 473.75,
+          "max": 873
+        },
+        "cached_prompt_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 0,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "reasoning_detail_absent": 0,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 920085.0,
+          "mean": 1548.9646464646464,
+          "min": 1049,
+          "q1": 1243.0,
+          "median": 1424.0,
+          "q3": 1736.75,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 971763.0,
+          "mean": 1635.9646464646464,
+          "min": 1136,
+          "q1": 1330.0,
+          "median": 1511.0,
+          "q3": 1823.75,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 973747.0,
+          "mean": 1639.3047138047139,
+          "min": 1136,
+          "q1": 1330.75,
+          "median": 1513.5,
+          "q3": 1823.75,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 1071388.0,
+          "mean": 1803.6835016835016,
+          "min": 1298,
+          "q1": 1493.5,
+          "median": 1676.5,
+          "q3": 1990.0,
+          "max": 3496
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 593,
+          "sum": 86654.0,
+          "mean": 146.12816188870153,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "E_prompt_tokens": {
+          "n": 593,
+          "sum": 226362.0,
+          "mean": 381.72344013490726,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.0,
+          "q3": 418.0,
+          "max": 790
+        },
+        "B_completion_tokens": {
+          "n": 593,
+          "sum": 39372.0,
+          "mean": 66.39460370994941,
+          "min": 24,
+          "q1": 48.0,
+          "median": 63.0,
+          "q3": 80.0,
+          "max": 245
+        },
+        "E_completion_tokens": {
+          "n": 593,
+          "sum": 33227.0,
+          "mean": 56.03204047217538,
+          "min": 32,
+          "q1": 47.0,
+          "median": 54.0,
+          "q3": 62.0,
+          "max": 132
+        },
+        "prompt_token_difference": {
+          "n": 593,
+          "sum": 139708.0,
+          "mean": 235.59527824620574,
+          "min": 127,
+          "q1": 171.0,
+          "median": 199.0,
+          "q3": 268.0,
+          "max": 638
+        },
+        "prompt_token_ratio": {
+          "n": 593,
+          "sum": 1568.7497123115672,
+          "mean": 2.6454463951291185,
+          "min": 1.6456692913385826,
+          "q1": 2.185185185185185,
+          "median": 2.4,
+          "q3": 2.907142857142857,
+          "max": 5.7611940298507465
+        },
+        "completion_token_difference": {
+          "n": 593,
+          "sum": -6145.0,
+          "mean": -10.36256323777403,
+          "min": -200,
+          "q1": -23.0,
+          "median": -7.0,
+          "q3": 6.0,
+          "max": 91
+        },
+        "nominal_usage_usd_difference": {
+          "n": 593,
+          "sum": 0.257095,
+          "mean": 0.0004335497470489039,
+          "min": -0.002495,
+          "q1": 0.00017500000000000003,
+          "median": 0.00044000000000000007,
+          "q3": 0.0007275000000000001,
+          "max": 0.00206
+        }
+      }
+    },
+    {
+      "model": "gpt-5-4-mini",
+      "route": "primary",
+      "macro_stem": "GptMini",
+      "label": "GPT-5.4-mini",
+      "planned_pairs": 594,
+      "complete_usage_pairs": 594,
+      "B": {
+        "attempts": 594,
+        "complete_usage": 594,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "gpt-5.4-mini-2026-03-17": 594
+        },
+        "usage_nominal_usd_complete": 0.2082435,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 0.2082435,
+        "initial_reservations_usd_all": 23.166,
+        "prompt_tokens": {
+          "n": 594,
+          "sum": 86786.0,
+          "mean": 146.1043771043771,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "completion_tokens": {
+          "n": 594,
+          "sum": 31812.0,
+          "mean": 53.55555555555556,
+          "min": 8,
+          "q1": 43.0,
+          "median": 52.0,
+          "q3": 64.0,
+          "max": 146
+        },
+        "total_tokens": {
+          "n": 594,
+          "sum": 118598.0,
+          "mean": 199.65993265993265,
+          "min": 141,
+          "q1": 180.0,
+          "median": 195.5,
+          "q3": 214.0,
+          "max": 334
+        },
+        "cached_prompt_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 0,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "reasoning_detail_absent": 0,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 281193.0,
+          "mean": 473.3888888888889,
+          "min": 352,
+          "q1": 406.25,
+          "median": 450.0,
+          "q3": 514.5,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 332871.0,
+          "mean": 560.3888888888889,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 601.5,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 332992.0,
+          "mean": 560.5925925925926,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 602.75,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 426940.0,
+          "mean": 718.7542087542088,
+          "min": 597,
+          "q1": 651.25,
+          "median": 695.0,
+          "q3": 761.75,
+          "max": 1367
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "E": {
+        "attempts": 594,
+        "complete_usage": 594,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "gpt-5.4-mini-2026-03-17": 594
+        },
+        "usage_nominal_usd_complete": 0.29068125,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 0.29068125,
+        "initial_reservations_usd_all": 23.166,
+        "prompt_tokens": {
+          "n": 594,
+          "sum": 226739.0,
+          "mean": 381.7154882154882,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.5,
+          "q3": 417.75,
+          "max": 790
+        },
+        "completion_tokens": {
+          "n": 594,
+          "sum": 26806.0,
+          "mean": 45.127946127946124,
+          "min": 8,
+          "q1": 38.0,
+          "median": 48.0,
+          "q3": 57.0,
+          "max": 105
+        },
+        "total_tokens": {
+          "n": 594,
+          "sum": 253545.0,
+          "mean": 426.84343434343435,
+          "min": 286,
+          "q1": 361.0,
+          "median": 395.0,
+          "q3": 469.75,
+          "max": 831
+        },
+        "cached_prompt_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 0,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 0.0,
+          "mean": 0.0,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0
+        },
+        "reasoning_detail_absent": 0,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 920085.0,
+          "mean": 1548.9646464646464,
+          "min": 1049,
+          "q1": 1243.0,
+          "median": 1424.0,
+          "q3": 1736.75,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 971763.0,
+          "mean": 1635.9646464646464,
+          "min": 1136,
+          "q1": 1330.0,
+          "median": 1511.0,
+          "q3": 1823.75,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 973747.0,
+          "mean": 1639.3047138047139,
+          "min": 1136,
+          "q1": 1330.75,
+          "median": 1513.5,
+          "q3": 1823.75,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 1074358.0,
+          "mean": 1808.6835016835016,
+          "min": 1303,
+          "q1": 1498.5,
+          "median": 1681.5,
+          "q3": 1995.0,
+          "max": 3501
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 594,
+          "sum": 86786.0,
+          "mean": 146.1043771043771,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "E_prompt_tokens": {
+          "n": 594,
+          "sum": 226739.0,
+          "mean": 381.7154882154882,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.5,
+          "q3": 417.75,
+          "max": 790
+        },
+        "B_completion_tokens": {
+          "n": 594,
+          "sum": 31812.0,
+          "mean": 53.55555555555556,
+          "min": 8,
+          "q1": 43.0,
+          "median": 52.0,
+          "q3": 64.0,
+          "max": 146
+        },
+        "E_completion_tokens": {
+          "n": 594,
+          "sum": 26806.0,
+          "mean": 45.127946127946124,
+          "min": 8,
+          "q1": 38.0,
+          "median": 48.0,
+          "q3": 57.0,
+          "max": 105
+        },
+        "prompt_token_difference": {
+          "n": 594,
+          "sum": 139953.0,
+          "mean": 235.61111111111111,
+          "min": 127,
+          "q1": 171.0,
+          "median": 199.5,
+          "q3": 268.0,
+          "max": 638
+        },
+        "prompt_token_ratio": {
+          "n": 594,
+          "sum": 1571.605772917628,
+          "mean": 2.6458009645077913,
+          "min": 1.6456692913385826,
+          "q1": 2.1852465047829286,
+          "median": 2.4,
+          "q3": 2.907142857142857,
+          "max": 5.7611940298507465
+        },
+        "completion_token_difference": {
+          "n": 594,
+          "sum": -5006.0,
+          "mean": -8.427609427609427,
+          "min": -132,
+          "q1": -25.0,
+          "median": -5.0,
+          "q3": 6.0,
+          "max": 88
+        },
+        "nominal_usage_usd_difference": {
+          "n": 594,
+          "sum": 0.08243775,
+          "mean": 0.00013878409090909092,
+          "min": -0.00045975,
+          "q1": 5.15625e-05,
+          "median": 0.000130875,
+          "q3": 0.00023137500000000003,
+          "max": 0.000681
+        }
+      }
+    },
+    {
+      "model": "deepseek-v3-2",
+      "route": "primary",
+      "macro_stem": "DeepSeek",
+      "label": "DeepSeek-v3.2",
+      "planned_pairs": 594,
+      "complete_usage_pairs": 0,
+      "B": {
+        "attempts": 594,
+        "complete_usage": 0,
+        "incomplete_usage": 594,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "deepseek-v3-2": 594
+        },
+        "usage_nominal_usd_complete": 0.0,
+        "retained_allowance_usd_incomplete": 9.36144,
+        "ledger_debit_usd_all": 9.36144,
+        "initial_reservations_usd_all": 9.36144,
+        "prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "completion_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "total_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "cached_prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 594,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 594,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 281193.0,
+          "mean": 473.3888888888889,
+          "min": 352,
+          "q1": 406.25,
+          "median": 450.0,
+          "q3": 514.5,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 332871.0,
+          "mean": 560.3888888888889,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 601.5,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 332992.0,
+          "mean": 560.5925925925926,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 602.75,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 427534.0,
+          "mean": 719.7542087542088,
+          "min": 598,
+          "q1": 652.25,
+          "median": 696.0,
+          "q3": 762.75,
+          "max": 1368
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "E": {
+        "attempts": 594,
+        "complete_usage": 0,
+        "incomplete_usage": 594,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "deepseek-v3-2": 594
+        },
+        "usage_nominal_usd_complete": 0.0,
+        "retained_allowance_usd_incomplete": 9.36144,
+        "ledger_debit_usd_all": 9.36144,
+        "initial_reservations_usd_all": 9.36144,
+        "prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "completion_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "total_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "cached_prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "cached_prompt_positive_count": 0,
+        "cached_prompt_detail_absent": 594,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 594,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 920085.0,
+          "mean": 1548.9646464646464,
+          "min": 1049,
+          "q1": 1243.0,
+          "median": 1424.0,
+          "q3": 1736.75,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 971763.0,
+          "mean": 1635.9646464646464,
+          "min": 1136,
+          "q1": 1330.0,
+          "median": 1511.0,
+          "q3": 1823.75,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 973747.0,
+          "mean": 1639.3047138047139,
+          "min": 1136,
+          "q1": 1330.75,
+          "median": 1513.5,
+          "q3": 1823.75,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 1074952.0,
+          "mean": 1809.6835016835016,
+          "min": 1304,
+          "q1": 1499.5,
+          "median": 1682.5,
+          "q3": 1996.0,
+          "max": 3502
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "E_prompt_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "B_completion_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "E_completion_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "prompt_token_difference": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "prompt_token_ratio": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "completion_token_difference": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "nominal_usage_usd_difference": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        }
+      }
+    },
+    {
+      "model": "kimi-k2-6",
+      "route": "primary",
+      "macro_stem": "KimiPrimary",
+      "label": "Kimi-k2.6 primary",
+      "planned_pairs": 299,
+      "complete_usage_pairs": 298,
+      "B": {
+        "attempts": 299,
+        "complete_usage": 298,
+        "incomplete_usage": 1,
+        "http_status_counts": {
+          "200": 298,
+          "500": 1
+        },
+        "error_counts": {
+          "HTTP 500": 1,
+          "empty_content": 3,
+          "none": 295
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 298,
+          "unreported": 1
+        },
+        "usage_nominal_usd_complete": 6.4658101,
+        "retained_allowance_usd_incomplete": 0.0824,
+        "ledger_debit_usd_all": 6.5482101,
+        "initial_reservations_usd_all": 24.6376,
+        "prompt_tokens": {
+          "n": 298,
+          "sum": 45321.0,
+          "mean": 152.08389261744966,
+          "min": 120,
+          "q1": 139.25,
+          "median": 147.0,
+          "q3": 157.0,
+          "max": 258
+        },
+        "completion_tokens": {
+          "n": 298,
+          "sum": 2575447.0,
+          "mean": 8642.439597315437,
+          "min": 647,
+          "q1": 3272.75,
+          "median": 6964.0,
+          "q3": 12443.5,
+          "max": 32000
+        },
+        "total_tokens": {
+          "n": 298,
+          "sum": 2620768.0,
+          "mean": 8794.523489932886,
+          "min": 776,
+          "q1": 3413.75,
+          "median": 7105.5,
+          "q3": 12611.25,
+          "max": 32160
+        },
+        "cached_prompt_tokens": {
+          "n": 34,
+          "sum": 2560.0,
+          "mean": 75.29411764705883,
+          "min": 64,
+          "q1": 64.0,
+          "median": 64.0,
+          "q3": 64.0,
+          "max": 128
+        },
+        "cached_prompt_positive_count": 34,
+        "cached_prompt_detail_absent": 265,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 299,
+        "user_message_characters": {
+          "n": 299,
+          "sum": 143396.0,
+          "mean": 479.58528428093643,
+          "min": 352,
+          "q1": 412.0,
+          "median": 456.0,
+          "q3": 521.0,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 299,
+          "sum": 169409.0,
+          "mean": 566.5852842809364,
+          "min": 439,
+          "q1": 499.0,
+          "median": 543.0,
+          "q3": 608.0,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 299,
+          "sum": 169457.0,
+          "mean": 566.7458193979933,
+          "min": 439,
+          "q1": 500.0,
+          "median": 543.0,
+          "q3": 608.0,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 299,
+          "sum": 216149.0,
+          "mean": 722.9063545150501,
+          "min": 595,
+          "q1": 656.0,
+          "median": 699.0,
+          "q3": 765.5,
+          "max": 1365
+        },
+        "assumed_input_allowance": {
+          "n": 299,
+          "sum": 1196000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 299,
+          "sum": 9568000.0,
+          "mean": 32000.0,
+          "min": 32000,
+          "q1": 32000.0,
+          "median": 32000.0,
+          "q3": 32000.0,
+          "max": 32000
+        }
+      },
+      "E": {
+        "attempts": 299,
+        "complete_usage": 299,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 299
+        },
+        "error_counts": {
+          "none": 299
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 299
+        },
+        "usage_nominal_usd_complete": 0.3067628,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 0.3067628,
+        "initial_reservations_usd_all": 24.6376,
+        "prompt_tokens": {
+          "n": 299,
+          "sum": 114938.0,
+          "mean": 384.40802675585286,
+          "min": 257,
+          "q1": 317.0,
+          "median": 354.0,
+          "q3": 410.0,
+          "max": 790
+        },
+        "completion_tokens": {
+          "n": 299,
+          "sum": 95120.0,
+          "mean": 318.12709030100336,
+          "min": 129,
+          "q1": 247.0,
+          "median": 292.0,
+          "q3": 357.0,
+          "max": 909
+        },
+        "total_tokens": {
+          "n": 299,
+          "sum": 210058.0,
+          "mean": 702.5351170568562,
+          "min": 424,
+          "q1": 598.0,
+          "median": 661.0,
+          "q3": 777.5,
+          "max": 1289
+        },
+        "cached_prompt_tokens": {
+          "n": 59,
+          "sum": 18432.0,
+          "mean": 312.40677966101697,
+          "min": 192,
+          "q1": 256.0,
+          "median": 256.0,
+          "q3": 352.0,
+          "max": 704
+        },
+        "cached_prompt_positive_count": 59,
+        "cached_prompt_detail_absent": 240,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 299,
+        "user_message_characters": {
+          "n": 299,
+          "sum": 458759.0,
+          "mean": 1534.3110367892978,
+          "min": 1049,
+          "q1": 1239.5,
+          "median": 1393.0,
+          "q3": 1717.5,
+          "max": 3224
+        },
+        "message_text_characters": {
+          "n": 299,
+          "sum": 484772.0,
+          "mean": 1621.3110367892978,
+          "min": 1136,
+          "q1": 1326.5,
+          "median": 1480.0,
+          "q3": 1804.5,
+          "max": 3311
+        },
+        "message_text_utf8_bytes": {
+          "n": 299,
+          "sum": 485801.0,
+          "mean": 1624.752508361204,
+          "min": 1136,
+          "q1": 1326.5,
+          "median": 1480.0,
+          "q3": 1805.0,
+          "max": 3319
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 299,
+          "sum": 535856.0,
+          "mean": 1792.160535117057,
+          "min": 1301,
+          "q1": 1492.0,
+          "median": 1658.0,
+          "q3": 1973.0,
+          "max": 3488
+        },
+        "assumed_input_allowance": {
+          "n": 299,
+          "sum": 1196000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 299,
+          "sum": 9568000.0,
+          "mean": 32000.0,
+          "min": 32000,
+          "q1": 32000.0,
+          "median": 32000.0,
+          "q3": 32000.0,
+          "max": 32000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 298,
+          "sum": 45321.0,
+          "mean": 152.08389261744966,
+          "min": 120,
+          "q1": 139.25,
+          "median": 147.0,
+          "q3": 157.0,
+          "max": 258
+        },
+        "E_prompt_tokens": {
+          "n": 298,
+          "sum": 114492.0,
+          "mean": 384.2013422818792,
+          "min": 257,
+          "q1": 317.0,
+          "median": 354.0,
+          "q3": 410.0,
+          "max": 790
+        },
+        "B_completion_tokens": {
+          "n": 298,
+          "sum": 2575447.0,
+          "mean": 8642.439597315437,
+          "min": 647,
+          "q1": 3272.75,
+          "median": 6964.0,
+          "q3": 12443.5,
+          "max": 32000
+        },
+        "E_completion_tokens": {
+          "n": 298,
+          "sum": 94907.0,
+          "mean": 318.47986577181206,
+          "min": 129,
+          "q1": 247.0,
+          "median": 292.5,
+          "q3": 357.5,
+          "max": 909
+        },
+        "prompt_token_difference": {
+          "n": 298,
+          "sum": 69171.0,
+          "mean": 232.11744966442953,
+          "min": 129,
+          "q1": 171.0,
+          "median": 197.0,
+          "q3": 255.0,
+          "max": 640
+        },
+        "prompt_token_ratio": {
+          "n": 298,
+          "sum": 764.0479162635412,
+          "mean": 2.56391918209242,
+          "min": 1.6395348837209303,
+          "q1": 2.1445098039215686,
+          "median": 2.30635838150289,
+          "q3": 2.7642206298655343,
+          "max": 5.60431654676259
+        },
+        "completion_token_difference": {
+          "n": 298,
+          "sum": -2480540.0,
+          "mean": -8323.959731543624,
+          "min": -31733,
+          "q1": -12086.5,
+          "median": -6721.0,
+          "q3": -2970.75,
+          "max": -165
+        },
+        "nominal_usage_usd_difference": {
+          "n": 298,
+          "sum": -6.1598474,
+          "mean": -0.020670628859060403,
+          "min": -0.0792316,
+          "q1": -0.0300775,
+          "median": -0.0166474,
+          "q3": -0.00730865,
+          "max": -0.0002643000000000001
+        }
+      }
+    },
+    {
+      "model": "kimi-k2-6",
+      "route": "W3",
+      "macro_stem": "KimiWThree",
+      "label": "Kimi-k2.6 W3",
+      "planned_pairs": 295,
+      "complete_usage_pairs": 295,
+      "B": {
+        "attempts": 295,
+        "complete_usage": 295,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 293,
+          "400": 2
+        },
+        "error_counts": {
+          "HTTP 400": 2,
+          "empty_content": 1,
+          "none": 292
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 295
+        },
+        "usage_nominal_usd_complete": 5.8163508,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 5.8163508,
+        "initial_reservations_usd_all": 24.308,
+        "prompt_tokens": {
+          "n": 295,
+          "sum": 44243.0,
+          "mean": 149.97627118644067,
+          "min": 120,
+          "q1": 138.0,
+          "median": 146.0,
+          "q3": 155.5,
+          "max": 258
+        },
+        "completion_tokens": {
+          "n": 295,
+          "sum": 2315922.0,
+          "mean": 7850.583050847457,
+          "min": 724,
+          "q1": 3788.5,
+          "median": 6232.0,
+          "q3": 10414.0,
+          "max": 32000
+        },
+        "total_tokens": {
+          "n": 295,
+          "sum": 2360165.0,
+          "mean": 8000.559322033899,
+          "min": 912,
+          "q1": 3934.0,
+          "median": 6384.0,
+          "q3": 10573.5,
+          "max": 32135
+        },
+        "cached_prompt_tokens": {
+          "n": 30,
+          "sum": 2048.0,
+          "mean": 68.26666666666667,
+          "min": 64,
+          "q1": 64.0,
+          "median": 64.0,
+          "q3": 64.0,
+          "max": 128
+        },
+        "cached_prompt_positive_count": 30,
+        "cached_prompt_detail_absent": 265,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 295,
+        "user_message_characters": {
+          "n": 295,
+          "sum": 137797.0,
+          "mean": 467.1084745762712,
+          "min": 352,
+          "q1": 401.5,
+          "median": 446.0,
+          "q3": 507.5,
+          "max": 1121
+        },
+        "message_text_characters": {
+          "n": 295,
+          "sum": 163462.0,
+          "mean": 554.1084745762712,
+          "min": 439,
+          "q1": 488.5,
+          "median": 533.0,
+          "q3": 594.5,
+          "max": 1208
+        },
+        "message_text_utf8_bytes": {
+          "n": 295,
+          "sum": 163535.0,
+          "mean": 554.3559322033898,
+          "min": 439,
+          "q1": 488.5,
+          "median": 533.0,
+          "q3": 594.5,
+          "max": 1208
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 295,
+          "sum": 209603.0,
+          "mean": 710.5186440677966,
+          "min": 595,
+          "q1": 646.5,
+          "median": 690.0,
+          "q3": 751.5,
+          "max": 1364
+        },
+        "assumed_input_allowance": {
+          "n": 295,
+          "sum": 1180000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 295,
+          "sum": 9440000.0,
+          "mean": 32000.0,
+          "min": 32000,
+          "q1": 32000.0,
+          "median": 32000.0,
+          "q3": 32000.0,
+          "max": 32000
+        }
+      },
+      "E": {
+        "attempts": 295,
+        "complete_usage": 295,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 295
+        },
+        "error_counts": {
+          "none": 295
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 295
+        },
+        "usage_nominal_usd_complete": 0.3073345,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 0.3073345,
+        "initial_reservations_usd_all": 24.308,
+        "prompt_tokens": {
+          "n": 295,
+          "sum": 116395.0,
+          "mean": 394.5593220338983,
+          "min": 257,
+          "q1": 328.0,
+          "median": 367.0,
+          "q3": 431.5,
+          "max": 797
+        },
+        "completion_tokens": {
+          "n": 295,
+          "sum": 94999.0,
+          "mean": 322.03050847457627,
+          "min": 111,
+          "q1": 247.0,
+          "median": 305.0,
+          "q3": 376.0,
+          "max": 785
+        },
+        "total_tokens": {
+          "n": 295,
+          "sum": 211394.0,
+          "mean": 716.5898305084746,
+          "min": 428,
+          "q1": 610.0,
+          "median": 691.0,
+          "q3": 814.0,
+          "max": 1255
+        },
+        "cached_prompt_tokens": {
+          "n": 51,
+          "sum": 16640.0,
+          "mean": 326.27450980392155,
+          "min": 192,
+          "q1": 256.0,
+          "median": 256.0,
+          "q3": 384.0,
+          "max": 704
+        },
+        "cached_prompt_positive_count": 51,
+        "cached_prompt_detail_absent": 244,
+        "reasoning_tokens": {
+          "n": 0,
+          "sum": null,
+          "mean": null,
+          "min": null,
+          "q1": null,
+          "median": null,
+          "q3": null,
+          "max": null
+        },
+        "reasoning_detail_absent": 295,
+        "user_message_characters": {
+          "n": 295,
+          "sum": 461326.0,
+          "mean": 1563.8169491525423,
+          "min": 1052,
+          "q1": 1253.0,
+          "median": 1441.0,
+          "q3": 1754.0,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 295,
+          "sum": 486991.0,
+          "mean": 1650.8169491525423,
+          "min": 1139,
+          "q1": 1340.0,
+          "median": 1528.0,
+          "q3": 1841.0,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 295,
+          "sum": 487946.0,
+          "mean": 1654.0542372881355,
+          "min": 1139,
+          "q1": 1342.0,
+          "median": 1530.0,
+          "q3": 1841.0,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 295,
+          "sum": 537314.0,
+          "mean": 1821.4033898305086,
+          "min": 1304,
+          "q1": 1507.5,
+          "median": 1696.0,
+          "q3": 2007.5,
+          "max": 3499
+        },
+        "assumed_input_allowance": {
+          "n": 295,
+          "sum": 1180000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 295,
+          "sum": 9440000.0,
+          "mean": 32000.0,
+          "min": 32000,
+          "q1": 32000.0,
+          "median": 32000.0,
+          "q3": 32000.0,
+          "max": 32000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 295,
+          "sum": 44243.0,
+          "mean": 149.97627118644067,
+          "min": 120,
+          "q1": 138.0,
+          "median": 146.0,
+          "q3": 155.5,
+          "max": 258
+        },
+        "E_prompt_tokens": {
+          "n": 295,
+          "sum": 116395.0,
+          "mean": 394.5593220338983,
+          "min": 257,
+          "q1": 328.0,
+          "median": 367.0,
+          "q3": 431.5,
+          "max": 797
+        },
+        "B_completion_tokens": {
+          "n": 295,
+          "sum": 2315922.0,
+          "mean": 7850.583050847457,
+          "min": 724,
+          "q1": 3788.5,
+          "median": 6232.0,
+          "q3": 10414.0,
+          "max": 32000
+        },
+        "E_completion_tokens": {
+          "n": 295,
+          "sum": 94999.0,
+          "mean": 322.03050847457627,
+          "min": 111,
+          "q1": 247.0,
+          "median": 305.0,
+          "q3": 376.0,
+          "max": 785
+        },
+        "prompt_token_difference": {
+          "n": 295,
+          "sum": 72152.0,
+          "mean": 244.58305084745763,
+          "min": 129,
+          "q1": 180.0,
+          "median": 213.0,
+          "q3": 281.0,
+          "max": 640
+        },
+        "prompt_token_ratio": {
+          "n": 295,
+          "sum": 783.8047610883482,
+          "mean": 2.656965291824909,
+          "min": 1.6395348837209303,
+          "q1": 2.1751824817518246,
+          "median": 2.4671532846715327,
+          "q3": 2.948148148148148,
+          "max": 5.60431654676259
+        },
+        "completion_token_difference": {
+          "n": 295,
+          "sum": -2220923.0,
+          "mean": -7528.552542372881,
+          "min": -31697,
+          "q1": -9937.5,
+          "median": -5816.0,
+          "q3": -3449.5,
+          "max": -476
+        },
+        "nominal_usage_usd_difference": {
+          "n": 295,
+          "sum": -5.5090163,
+          "mean": -0.01867463152542373,
+          "min": -0.0791387,
+          "q1": -0.024734100000000002,
+          "median": -0.014409199999999999,
+          "q3": -0.008436550000000001,
+          "max": -0.0010484
+        }
+      }
+    },
+    {
+      "model": "mai-thinking-1",
+      "route": "primary",
+      "macro_stem": "Mai",
+      "label": "MAI-thinking-1",
+      "planned_pairs": 594,
+      "complete_usage_pairs": 594,
+      "B": {
+        "attempts": 594,
+        "complete_usage": 594,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "mai-thinking-1": 594
+        },
+        "usage_nominal_usd_complete": 2.8726425,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 2.8726425,
+        "initial_reservations_usd_all": 50.49,
+        "prompt_tokens": {
+          "n": 594,
+          "sum": 86786.0,
+          "mean": 146.1043771043771,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "completion_tokens": {
+          "n": 594,
+          "sum": 276416.0,
+          "mean": 465.3468013468013,
+          "min": 85,
+          "q1": 343.0,
+          "median": 439.0,
+          "q3": 550.75,
+          "max": 1499
+        },
+        "total_tokens": {
+          "n": 594,
+          "sum": 363202.0,
+          "mean": 611.4511784511784,
+          "min": 217,
+          "q1": 488.0,
+          "median": 585.5,
+          "q3": 698.5,
+          "max": 1646
+        },
+        "cached_prompt_tokens": {
+          "n": 594,
+          "sum": 32533.0,
+          "mean": 54.76936026936027,
+          "min": 0,
+          "q1": 49.0,
+          "median": 49.0,
+          "q3": 52.0,
+          "max": 170
+        },
+        "cached_prompt_positive_count": 580,
+        "cached_prompt_detail_absent": 0,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 197225.0,
+          "mean": 332.0286195286195,
+          "min": 73,
+          "q1": 247.0,
+          "median": 308.5,
+          "q3": 387.75,
+          "max": 1208
+        },
+        "reasoning_detail_absent": 0,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 281193.0,
+          "mean": 473.3888888888889,
+          "min": 352,
+          "q1": 406.25,
+          "median": 450.0,
+          "q3": 514.5,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 332871.0,
+          "mean": 560.3888888888889,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 601.5,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 332992.0,
+          "mean": 560.5925925925926,
+          "min": 439,
+          "q1": 493.25,
+          "median": 537.0,
+          "q3": 602.75,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 428128.0,
+          "mean": 720.7542087542088,
+          "min": 599,
+          "q1": 653.25,
+          "median": 697.0,
+          "q3": 763.75,
+          "max": 1369
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "E": {
+        "attempts": 594,
+        "complete_usage": 594,
+        "incomplete_usage": 0,
+        "http_status_counts": {
+          "200": 594
+        },
+        "error_counts": {
+          "none": 594
+        },
+        "returned_model_counts": {
+          "mai-thinking-1": 594
+        },
+        "usage_nominal_usd_complete": 3.37028375,
+        "retained_allowance_usd_incomplete": 0.0,
+        "ledger_debit_usd_all": 3.37028375,
+        "initial_reservations_usd_all": 50.49,
+        "prompt_tokens": {
+          "n": 594,
+          "sum": 226739.0,
+          "mean": 381.7154882154882,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.5,
+          "q3": 417.75,
+          "max": 790
+        },
+        "completion_tokens": {
+          "n": 594,
+          "sum": 308686.0,
+          "mean": 519.6734006734007,
+          "min": 210,
+          "q1": 458.25,
+          "median": 518.0,
+          "q3": 582.75,
+          "max": 1087
+        },
+        "total_tokens": {
+          "n": 594,
+          "sum": 535425.0,
+          "mean": 901.3888888888889,
+          "min": 549,
+          "q1": 804.25,
+          "median": 878.0,
+          "q3": 986.0,
+          "max": 1870
+        },
+        "cached_prompt_tokens": {
+          "n": 594,
+          "sum": 67128.0,
+          "mean": 113.01010101010101,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 282.75,
+          "max": 739
+        },
+        "cached_prompt_positive_count": 190,
+        "cached_prompt_detail_absent": 0,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 238523.0,
+          "mean": 401.55387205387206,
+          "min": 192,
+          "q1": 359.0,
+          "median": 401.0,
+          "q3": 451.0,
+          "max": 887
+        },
+        "reasoning_detail_absent": 0,
+        "user_message_characters": {
+          "n": 594,
+          "sum": 920085.0,
+          "mean": 1548.9646464646464,
+          "min": 1049,
+          "q1": 1243.0,
+          "median": 1424.0,
+          "q3": 1736.75,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 594,
+          "sum": 971763.0,
+          "mean": 1635.9646464646464,
+          "min": 1136,
+          "q1": 1330.0,
+          "median": 1511.0,
+          "q3": 1823.75,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 594,
+          "sum": 973747.0,
+          "mean": 1639.3047138047139,
+          "min": 1136,
+          "q1": 1330.75,
+          "median": 1513.5,
+          "q3": 1823.75,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 594,
+          "sum": 1075546.0,
+          "mean": 1810.6835016835016,
+          "min": 1305,
+          "q1": 1500.5,
+          "median": 1683.5,
+          "q3": 1997.0,
+          "max": 3503
+        },
+        "assumed_input_allowance": {
+          "n": 594,
+          "sum": 2376000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 594,
+          "sum": 4752000.0,
+          "mean": 8000.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 8000
+        }
+      },
+      "matched": {
+        "B_prompt_tokens": {
+          "n": 594,
+          "sum": 86786.0,
+          "mean": 146.1043771043771,
+          "min": 116,
+          "q1": 134.0,
+          "median": 141.0,
+          "q3": 151.0,
+          "max": 254
+        },
+        "E_prompt_tokens": {
+          "n": 594,
+          "sum": 226739.0,
+          "mean": 381.7154882154882,
+          "min": 251,
+          "q1": 319.0,
+          "median": 351.5,
+          "q3": 417.75,
+          "max": 790
+        },
+        "B_completion_tokens": {
+          "n": 594,
+          "sum": 276416.0,
+          "mean": 465.3468013468013,
+          "min": 85,
+          "q1": 343.0,
+          "median": 439.0,
+          "q3": 550.75,
+          "max": 1499
+        },
+        "E_completion_tokens": {
+          "n": 594,
+          "sum": 308686.0,
+          "mean": 519.6734006734007,
+          "min": 210,
+          "q1": 458.25,
+          "median": 518.0,
+          "q3": 582.75,
+          "max": 1087
+        },
+        "prompt_token_difference": {
+          "n": 594,
+          "sum": 139953.0,
+          "mean": 235.61111111111111,
+          "min": 127,
+          "q1": 171.0,
+          "median": 199.5,
+          "q3": 268.0,
+          "max": 638
+        },
+        "prompt_token_ratio": {
+          "n": 594,
+          "sum": 1571.605772917628,
+          "mean": 2.6458009645077913,
+          "min": 1.6456692913385826,
+          "q1": 2.1852465047829286,
+          "median": 2.4,
+          "q3": 2.907142857142857,
+          "max": 5.7611940298507465
+        },
+        "completion_token_difference": {
+          "n": 594,
+          "sum": 32270.0,
+          "mean": 54.32659932659933,
+          "min": -968,
+          "q1": -55.0,
+          "median": 76.0,
+          "q3": 177.0,
+          "max": 582
+        },
+        "nominal_usage_usd_difference": {
+          "n": 594,
+          "sum": 0.49764125,
+          "mean": 0.0008377798821548821,
+          "min": -0.009483749999999999,
+          "q1": -0.00023749999999999965,
+          "median": 0.001029375,
+          "q3": 0.0020793749999999996,
+          "max": 0.00657
+        }
+      }
+    }
+  ],
+  "main_by_proposal": {
+    "camo": {
+      "B": {
+        "attempts": 990,
+        "complete_usage": 791,
+        "incomplete_usage": 199,
+        "http_status_counts": {
+          "200": 988,
+          "400": 1,
+          "500": 1
+        },
+        "error_counts": {
+          "HTTP 400": 1,
+          "HTTP 500": 1,
+          "empty_content": 3,
+          "none": 985
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 197,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 198,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198,
+          "unreported": 1
+        },
+        "usage_nominal_usd_complete": 5.481237,
+        "retained_allowance_usd_incomplete": 3.20288,
+        "ledger_debit_usd_all": 8.684117,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 791,
+          "sum": 116649.0,
+          "mean": 147.47029077117574,
+          "min": 116,
+          "q1": 135.0,
+          "median": 143.0,
+          "q3": 153.0,
+          "max": 258
+        },
+        "completion_tokens": {
+          "n": 791,
+          "sum": 1786595.0,
+          "mean": 2258.653603034134,
+          "min": 14,
+          "q1": 55.0,
+          "median": 136.0,
+          "q3": 1015.5,
+          "max": 32000
+        },
+        "total_tokens": {
+          "n": 791,
+          "sum": 1903244.0,
+          "mean": 2406.1238938053098,
+          "min": 141,
+          "q1": 199.5,
+          "median": 305.0,
+          "q3": 1159.5,
+          "max": 32160
+        },
+        "cached_prompt_tokens": {
+          "n": 616,
+          "sum": 12474.0,
+          "mean": 20.25,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 49.0,
+          "max": 139
+        },
+        "cached_prompt_positive_count": 217,
+        "cached_prompt_detail_absent": 374,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 65087.0,
+          "mean": 109.57407407407408,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 248.0,
+          "max": 1208
+        },
+        "reasoning_detail_absent": 396,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 469180.0,
+          "mean": 473.9191919191919,
+          "min": 352,
+          "q1": 406.0,
+          "median": 449.5,
+          "q3": 515.0,
+          "max": 1121
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 555310.0,
+          "mean": 560.9191919191919,
+          "min": 439,
+          "q1": 493.0,
+          "median": 536.5,
+          "q3": 602.0,
+          "max": 1208
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 555515.0,
+          "mean": 561.1262626262626,
+          "min": 439,
+          "q1": 493.0,
+          "median": 536.5,
+          "q3": 603.0,
+          "max": 1208
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 711303.0,
+          "mean": 718.4878787878788,
+          "min": 592,
+          "q1": 650.0,
+          "median": 695.0,
+          "q3": 760.0,
+          "max": 1368
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      },
+      "E": {
+        "attempts": 990,
+        "complete_usage": 792,
+        "incomplete_usage": 198,
+        "http_status_counts": {
+          "200": 990
+        },
+        "error_counts": {
+          "none": 990
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 198,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 198,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198
+        },
+        "usage_nominal_usd_complete": 1.8331946,
+        "retained_allowance_usd_incomplete": 3.12048,
+        "ledger_debit_usd_all": 4.9536746,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 792,
+          "sum": 303953.0,
+          "mean": 383.7790404040404,
+          "min": 251,
+          "q1": 320.75,
+          "median": 354.0,
+          "q3": 418.0,
+          "max": 797
+        },
+        "completion_tokens": {
+          "n": 792,
+          "sum": 193176.0,
+          "mean": 243.9090909090909,
+          "min": 9,
+          "q1": 54.0,
+          "median": 121.5,
+          "q3": 441.25,
+          "max": 841
+        },
+        "total_tokens": {
+          "n": 792,
+          "sum": 497129.0,
+          "mean": 627.6881313131313,
+          "min": 295,
+          "q1": 406.0,
+          "median": 586.0,
+          "q3": 823.25,
+          "max": 1380
+        },
+        "cached_prompt_tokens": {
+          "n": 629,
+          "sum": 35176.0,
+          "mean": 55.92368839427663,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 735
+        },
+        "cached_prompt_positive_count": 104,
+        "cached_prompt_detail_absent": 361,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 81278.0,
+          "mean": 136.83164983164983,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 360.0,
+          "max": 681
+        },
+        "reasoning_detail_absent": 396,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 1534000.0,
+          "mean": 1549.4949494949494,
+          "min": 1052,
+          "q1": 1246.0,
+          "median": 1421.5,
+          "q3": 1742.0,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 1620130.0,
+          "mean": 1636.4949494949494,
+          "min": 1139,
+          "q1": 1333.0,
+          "median": 1508.5,
+          "q3": 1829.0,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 1623440.0,
+          "mean": 1639.8383838383838,
+          "min": 1139,
+          "q1": 1333.0,
+          "median": 1513.5,
+          "q3": 1829.0,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 1790333.0,
+          "mean": 1808.4171717171716,
+          "min": 1301,
+          "q1": 1500.25,
+          "median": 1680.5,
+          "q3": 1997.75,
+          "max": 3503
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      }
+    },
+    "key": {
+      "B": {
+        "attempts": 990,
+        "complete_usage": 792,
+        "incomplete_usage": 198,
+        "http_status_counts": {
+          "200": 990
+        },
+        "error_counts": {
+          "empty_content": 1,
+          "none": 989
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 198,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 198,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198
+        },
+        "usage_nominal_usd_complete": 5.3315065,
+        "retained_allowance_usd_incomplete": 3.12048,
+        "ledger_debit_usd_all": 8.4519865,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 792,
+          "sum": 116701.0,
+          "mean": 147.3497474747475,
+          "min": 116,
+          "q1": 135.0,
+          "median": 143.0,
+          "q3": 153.0,
+          "max": 258
+        },
+        "completion_tokens": {
+          "n": 792,
+          "sum": 1730031.0,
+          "mean": 2184.382575757576,
+          "min": 14,
+          "q1": 55.0,
+          "median": 132.0,
+          "q3": 1036.25,
+          "max": 32000
+        },
+        "total_tokens": {
+          "n": 792,
+          "sum": 1846732.0,
+          "mean": 2331.7323232323233,
+          "min": 141,
+          "q1": 200.0,
+          "median": 322.0,
+          "q3": 1190.5,
+          "max": 32134
+        },
+        "cached_prompt_tokens": {
+          "n": 617,
+          "sum": 12399.0,
+          "mean": 20.095623987034035,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 49.0,
+          "max": 148
+        },
+        "cached_prompt_positive_count": 215,
+        "cached_prompt_detail_absent": 373,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 64859.0,
+          "mean": 109.1902356902357,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 237.75,
+          "max": 1022
+        },
+        "reasoning_detail_absent": 396,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 468865.0,
+          "mean": 473.6010101010101,
+          "min": 352,
+          "q1": 408.0,
+          "median": 450.5,
+          "q3": 517.0,
+          "max": 1121
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 554995.0,
+          "mean": 560.60101010101,
+          "min": 439,
+          "q1": 495.0,
+          "median": 537.5,
+          "q3": 604.0,
+          "max": 1208
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 555200.0,
+          "mean": 560.8080808080808,
+          "min": 439,
+          "q1": 495.0,
+          "median": 537.5,
+          "q3": 604.0,
+          "max": 1208
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 710988.0,
+          "mean": 718.1696969696969,
+          "min": 592,
+          "q1": 651.0,
+          "median": 695.0,
+          "q3": 763.0,
+          "max": 1368
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      },
+      "E": {
+        "attempts": 990,
+        "complete_usage": 792,
+        "incomplete_usage": 198,
+        "http_status_counts": {
+          "200": 990
+        },
+        "error_counts": {
+          "none": 990
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 198,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 198,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198
+        },
+        "usage_nominal_usd_complete": 1.6963291,
+        "retained_allowance_usd_incomplete": 3.12048,
+        "ledger_debit_usd_all": 4.8168090999999995,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 792,
+          "sum": 303880.0,
+          "mean": 383.6868686868687,
+          "min": 251,
+          "q1": 319.75,
+          "median": 354.0,
+          "q3": 418.0,
+          "max": 797
+        },
+        "completion_tokens": {
+          "n": 792,
+          "sum": 174956.0,
+          "mean": 220.90404040404042,
+          "min": 8,
+          "q1": 44.0,
+          "median": 105.0,
+          "q3": 399.25,
+          "max": 797
+        },
+        "total_tokens": {
+          "n": 792,
+          "sum": 478836.0,
+          "mean": 604.5909090909091,
+          "min": 286,
+          "q1": 394.0,
+          "median": 577.0,
+          "q3": 781.0,
+          "max": 1394
+        },
+        "cached_prompt_tokens": {
+          "n": 637,
+          "sum": 34625.0,
+          "mean": 54.3563579277865,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 704
+        },
+        "cached_prompt_positive_count": 102,
+        "cached_prompt_detail_absent": 353,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 77641.0,
+          "mean": 130.70875420875421,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 357.5,
+          "max": 676
+        },
+        "reasoning_detail_absent": 396,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 1533685.0,
+          "mean": 1549.1767676767677,
+          "min": 1049,
+          "q1": 1242.0,
+          "median": 1430.0,
+          "q3": 1745.0,
+          "max": 3235
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 1619815.0,
+          "mean": 1636.1767676767677,
+          "min": 1136,
+          "q1": 1329.0,
+          "median": 1517.0,
+          "q3": 1832.0,
+          "max": 3322
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 1623125.0,
+          "mean": 1639.520202020202,
+          "min": 1136,
+          "q1": 1330.0,
+          "median": 1520.5,
+          "q3": 1832.0,
+          "max": 3330
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 1790018.0,
+          "mean": 1808.0989898989899,
+          "min": 1298,
+          "q1": 1498.0,
+          "median": 1686.5,
+          "q3": 1999.0,
+          "max": 3503
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      }
+    },
+    "rand": {
+      "B": {
+        "attempts": 990,
+        "complete_usage": 791,
+        "incomplete_usage": 199,
+        "http_status_counts": {
+          "200": 988,
+          "400": 1,
+          "None": 1
+        },
+        "error_counts": {
+          "ClientOSError": 1,
+          "HTTP 400": 1,
+          "none": 988
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 198,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 197,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198,
+          "unreported": 1
+        },
+        "usage_nominal_usd_complete": 5.3575184,
+        "retained_allowance_usd_incomplete": 3.25048,
+        "ledger_debit_usd_all": 8.6079984,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 791,
+          "sum": 116440.0,
+          "mean": 147.20606826801517,
+          "min": 116,
+          "q1": 135.0,
+          "median": 143.0,
+          "q3": 153.0,
+          "max": 258
+        },
+        "completion_tokens": {
+          "n": 791,
+          "sum": 1722343.0,
+          "mean": 2177.424778761062,
+          "min": 8,
+          "q1": 58.0,
+          "median": 175.0,
+          "q3": 1019.0,
+          "max": 29871
+        },
+        "total_tokens": {
+          "n": 791,
+          "sum": 1838783.0,
+          "mean": 2324.630847029077,
+          "min": 146,
+          "q1": 201.5,
+          "median": 353.0,
+          "q3": 1162.5,
+          "max": 30028
+        },
+        "cached_prompt_tokens": {
+          "n": 612,
+          "sum": 12268.0,
+          "mean": 20.045751633986928,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 49.0,
+          "max": 170
+        },
+        "cached_prompt_positive_count": 212,
+        "cached_prompt_detail_absent": 378,
+        "reasoning_tokens": {
+          "n": 593,
+          "sum": 67279.0,
+          "mean": 113.45531197301855,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 253.0,
+          "max": 929
+        },
+        "reasoning_detail_absent": 397,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 467920.0,
+          "mean": 472.64646464646466,
+          "min": 352,
+          "q1": 404.0,
+          "median": 447.0,
+          "q3": 513.0,
+          "max": 1122
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 554050.0,
+          "mean": 559.6464646464647,
+          "min": 439,
+          "q1": 491.0,
+          "median": 534.0,
+          "q3": 600.0,
+          "max": 1209
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 554245.0,
+          "mean": 559.8434343434343,
+          "min": 439,
+          "q1": 491.0,
+          "median": 535.0,
+          "q3": 600.0,
+          "max": 1209
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 710033.0,
+          "mean": 717.2050505050505,
+          "min": 592,
+          "q1": 650.0,
+          "median": 694.0,
+          "q3": 758.75,
+          "max": 1369
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      },
+      "E": {
+        "attempts": 990,
+        "complete_usage": 792,
+        "incomplete_usage": 198,
+        "http_status_counts": {
+          "200": 990
+        },
+        "error_counts": {
+          "none": 990
+        },
+        "returned_model_counts": {
+          "Kimi-K2.6": 198,
+          "deepseek-v3-2": 198,
+          "gpt-5.4-2026-03-05": 198,
+          "gpt-5.4-mini-2026-03-17": 198,
+          "mai-thinking-1": 198
+        },
+        "usage_nominal_usd_complete": 1.8117211,
+        "retained_allowance_usd_incomplete": 3.12048,
+        "ledger_debit_usd_all": 4.9322011,
+        "initial_reservations_usd_all": 69.72768,
+        "prompt_tokens": {
+          "n": 792,
+          "sum": 303717.0,
+          "mean": 383.4810606060606,
+          "min": 252,
+          "q1": 319.75,
+          "median": 353.5,
+          "q3": 418.0,
+          "max": 790
+        },
+        "completion_tokens": {
+          "n": 792,
+          "sum": 190768.0,
+          "mean": 240.86868686868686,
+          "min": 9,
+          "q1": 55.0,
+          "median": 131.5,
+          "q3": 429.25,
+          "max": 1087
+        },
+        "total_tokens": {
+          "n": 792,
+          "sum": 494485.0,
+          "mean": 624.3497474747475,
+          "min": 293,
+          "q1": 405.75,
+          "median": 585.5,
+          "q3": 814.25,
+          "max": 1870
+        },
+        "cached_prompt_tokens": {
+          "n": 626,
+          "sum": 32399.0,
+          "mean": 51.7555910543131,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 739
+        },
+        "cached_prompt_positive_count": 94,
+        "cached_prompt_detail_absent": 364,
+        "reasoning_tokens": {
+          "n": 594,
+          "sum": 79604.0,
+          "mean": 134.013468013468,
+          "min": 0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 354.75,
+          "max": 887
+        },
+        "reasoning_detail_absent": 396,
+        "user_message_characters": {
+          "n": 990,
+          "sum": 1532740.0,
+          "mean": 1548.2222222222222,
+          "min": 1054,
+          "q1": 1243.0,
+          "median": 1417.0,
+          "q3": 1736.0,
+          "max": 3224
+        },
+        "message_text_characters": {
+          "n": 990,
+          "sum": 1618870.0,
+          "mean": 1635.2222222222222,
+          "min": 1141,
+          "q1": 1330.0,
+          "median": 1504.0,
+          "q3": 1823.0,
+          "max": 3311
+        },
+        "message_text_utf8_bytes": {
+          "n": 990,
+          "sum": 1622170.0,
+          "mean": 1638.5555555555557,
+          "min": 1143,
+          "q1": 1330.0,
+          "median": 1509.0,
+          "q3": 1823.0,
+          "max": 3319
+        },
+        "serialized_request_utf8_bytes": {
+          "n": 990,
+          "sum": 1789063.0,
+          "mean": 1807.1343434343435,
+          "min": 1305,
+          "q1": 1498.25,
+          "median": 1675.5,
+          "q3": 1992.75,
+          "max": 3492
+        },
+        "assumed_input_allowance": {
+          "n": 990,
+          "sum": 3960000.0,
+          "mean": 4000.0,
+          "min": 4000,
+          "q1": 4000.0,
+          "median": 4000.0,
+          "q3": 4000.0,
+          "max": 4000
+        },
+        "completion_cap": {
+          "n": 990,
+          "sum": 12672000.0,
+          "mean": 12800.0,
+          "min": 8000,
+          "q1": 8000.0,
+          "median": 8000.0,
+          "q3": 8000.0,
+          "max": 32000
+        }
+      }
+    }
+  },
+  "main_passages": {
+    "harvest_questions": 198,
+    "distinct_source_hashes": 198,
+    "passage_characters": {
+      "n": 198,
+      "sum": 163825.0,
+      "mean": 827.39898989899,
+      "min": 402,
+      "q1": 526.75,
+      "median": 665.0,
+      "q3": 978.0,
+      "max": 2444
+    },
+    "passage_utf8_bytes": {
+      "n": 198,
+      "sum": 164435.0,
+      "mean": 830.479797979798,
+      "min": 402,
+      "q1": 530.25,
+      "median": 668.0,
+      "q3": 978.0,
+      "max": 2452
+    },
+    "added_user_message_characters": {
+      "n": 198,
+      "sum": 212964.0,
+      "mean": 1075.5757575757575,
+      "min": 643,
+      "q1": 776.25,
+      "median": 912.0,
+      "q3": 1222.75,
+      "max": 2684
+    },
+    "added_user_message_utf8_bytes": {
+      "n": 198,
+      "sum": 213585.0,
+      "mean": 1078.7121212121212,
+      "min": 643,
+      "q1": 777.25,
+      "median": 913.0,
+      "q3": 1222.75,
+      "max": 2692
+    }
+  },
+  "main_complete_usage_pairs": 2374,
+  "main_incomplete_usage_pairs": 596,
+  "all_accounting_rows_reproduced": true,
+  "source_audit_excluded_from_main_comparison": true
+}

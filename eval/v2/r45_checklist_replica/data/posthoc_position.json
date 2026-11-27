@@ -1,0 +1,138 @@
+{
+ "status": "post hoc; no model requests; checks whether the published prompt's example answer letter A biases the frozen C1 and C2 tests",
+ "inputs": {
+  "collection.sqlite3": "9fe67767eee7a63ceb3f3853bf31d9d2095587de003dc504b31e38e893efdf9e",
+  "requests.json": "6dac087ecc80234c26dcd2a1b2d60a783c9b6bcfcf777059632c6f4379ac782e",
+  "items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "analyze.py": "efea248f96ecf5731476960963049a1379de62b5033f4a08d4d43575cccdf776"
+ },
+ "code_sha256": "e3e9be065fbbb4d440b453288efcb80d71d2a87636e8874a220e1d010048eb52",
+ "answer_letters": {
+  "gpt-4o": {
+   "A": 272,
+   "B": 299,
+   "C": 206,
+   "D": 145
+  },
+  "deepseek-v4-flash": {
+   "A": 612,
+   "B": 99,
+   "C": 122,
+   "D": 84
+  },
+  "grok-4": {
+   "A": 287,
+   "B": 207,
+   "C": 210,
+   "D": 186
+  }
+ },
+ "option_positions": {
+  "key": {
+   "A": 216,
+   "B": 228,
+   "C": 239,
+   "D": 239
+  },
+  "shared": {
+   "A": 292,
+   "B": 280,
+   "C": 192,
+   "D": 158
+  },
+  "unchosen": {
+   "A": 223,
+   "B": 193,
+   "C": 230,
+   "D": 276
+  }
+ },
+ "without_deepseek": {
+  "n": 922,
+  "t1": {
+   "n": 922,
+   "left_accepted": 513,
+   "right_accepted": 429,
+   "left_only": 90,
+   "right_only": 6,
+   "difference_points": 9.11,
+   "ci95_points": [
+    7.16,
+    11.06
+   ],
+   "exact_mcnemar_p": 1.2516279988463238e-20,
+   "sided": "greater"
+  },
+  "t2": {
+   "slope_points": 10.06,
+   "ci95_points": [
+    7.12,
+    13.02
+   ]
+  },
+  "escape_percent": {
+   "stratum_1": {
+    "n": 434,
+    "key": 96.1,
+    "shared": 40.8,
+    "unchosen": 38.0
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": 86.7,
+    "shared": 62.6,
+    "unchosen": 54.5
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": 69.3,
+    "shared": 77.7,
+    "unchosen": 53.5
+   }
+  }
+ },
+ "shared_and_unchosen_not_at_A": {
+  "n": 407,
+  "t1": {
+   "n": 407,
+   "left_accepted": 97,
+   "right_accepted": 59,
+   "left_only": 40,
+   "right_only": 2,
+   "difference_points": 9.34,
+   "ci95_points": [
+    6.39,
+    12.53
+   ],
+   "exact_mcnemar_p": 2.0554580260068178e-10,
+   "sided": "greater"
+  },
+  "t2": {
+   "slope_points": 10.15,
+   "ci95_points": [
+    5.77,
+    14.57
+   ]
+  },
+  "escape_percent": {
+   "stratum_1": {
+    "n": 161,
+    "key": 94.4,
+    "shared": 12.4,
+    "unchosen": 9.9
+   },
+   "stratum_2": {
+    "n": 141,
+    "key": 78.7,
+    "shared": 18.4,
+    "unchosen": 12.1
+   },
+   "stratum_3": {
+    "n": 105,
+    "key": 57.1,
+    "shared": 48.6,
+    "unchosen": 24.8
+   }
+  }
+ }
+}

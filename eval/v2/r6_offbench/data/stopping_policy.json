@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-10-18T22:19:43.342370+00:00",
+  "recorded_before_panel_outcomes": true,
+  "max_panel_seconds": 3600,
+  "stage_start_anchor": "selection_before_panel.json time_utc, a conservative pre-launch timestamp",
+  "earlier_stop_reasons": [
+    "sustained provider failure",
+    "cost circuit"
+  ],
+  "outcome_dependent_stopping": false,
+  "automatic_recovery_loop": false,
+  "preserve_all_cached_results": true,
+  "analysis": "unchanged frozen samples; complete raw snapshot after process exit; missing verdicts remain missing; strict majority of at least four valid votes",
+  "stage_start_anchor_utc": "2026-10-18T22:28:58.476369+00:00",
+  "stage_deadline_utc": "2026-10-18T23:28:58.476369+00:00",
+  "amendments": [
+    {
+      "recorded_at_utc": "2026-10-18T22:30:53.921608+00:00",
+      "timing": "post-freeze, before root or offbench analyst inspected acceptance results",
+      "preregistered": false,
+      "allowance": "one explicitly decided controlled switch for a demonstrated global-queue bottleneck",
+      "preserve_original_deadline_and_caches": true,
+      "outcome_dependent_decision": false,
+      "automatic_restart_loop": false
+    }
+  ]
+}

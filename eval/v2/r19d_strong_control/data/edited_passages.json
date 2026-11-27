@@ -1,0 +1,867 @@
+{
+  "rule": "replace every occurrence of the stored-key option text with the camouflage option text; case-sensitive match first, otherwise case-insensitive; otherwise excluded",
+  "items": {
+    "tail_82318798": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ff8d18c2419ca806965ec05d238579f36d2afea06968a2d76754e382d745da29",
+      "edited_sha256": "21dc0493fd2703b1e80add2153ffabd2b59a37cf4be2fad3066e58f8b789edd4",
+      "key_text": "2006",
+      "camo_text": "2008"
+    },
+    "tail_32432301": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9095b2b87da914902d28ce8704bd87d77e242fdaeebf33fc1108d63078bb6e7c",
+      "edited_sha256": "78fbb3a561fbd875786842c5eb0a853877ea3179221d2175c1050be183a3edb1",
+      "key_text": "2010",
+      "camo_text": "1991"
+    },
+    "tail_52980584": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c4c41322e03484acb1f3965d997630abeadf7e1c3094aa68411ecc2a1aaa4b9a",
+      "edited_sha256": "cd87c36876592733baaebf1af821b099407d30067fe21f86986a4c5b0746208b",
+      "key_text": "1925",
+      "camo_text": "1915"
+    },
+    "tail_40694087": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "3e3178148db90b55d8cfc41f334c0f6e694795b230194f31ed8aaf23897132d3",
+      "edited_sha256": "95f4b196b16655f92ebd77d6696adb495442a35e91cb069252d927759222d080",
+      "key_text": "Gas Testing Certificate",
+      "camo_text": "First Class Mines Manager Competency Certificate"
+    },
+    "tail_472883": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "06922886f424cfeed3c1e4132a4df9ad82768266d0348ea489c9bdc4fd98256c",
+      "edited_sha256": "f0eb141f760b2c3d11c4693799d61982249e34f3a96d6ab37949de947d076f45",
+      "key_text": "the 1980s oil glut",
+      "camo_text": "the departure of top wrestlers to Jim Crockett Promotions"
+    },
+    "tail_30184594": {
+      "mode": "not_found",
+      "replacements": 0,
+      "original_sha256": "d9bdaf9748773d5839ddf4f163e60e7a58e145e27b14f460f3a15d407ce20ecb",
+      "edited_sha256": null,
+      "key_text": "for social bonding",
+      "camo_text": "for recreational intoxication"
+    },
+    "new_81299693": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "86f8a8772f249003b86c084bbffea860806fa00d2fd2fd5ca8d64ea4854d14d9",
+      "edited_sha256": "19ad15d4848ea27624c3af0072877d197052992ea5c88cf15bc9a89c089eb06e",
+      "key_text": "10 October 2025",
+      "camo_text": "10 October 2024"
+    },
+    "new_81299856": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9d55617f81cb5de74d0cce57b830e1b59c6650925869c66d56ca548e89ff89c0",
+      "edited_sha256": "90e9a56ead5fb41bbe7ef5de6bb023c52c51a176b6619b6b970b4c8b8376a05b",
+      "key_text": "107th",
+      "camo_text": "116th"
+    },
+    "new_81299602": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "4cf866a0caea03273fd8e9f7f2a7f4938f2a6e00234de64934d4ed9c56f2fc80",
+      "edited_sha256": "32ab90a954ef42fcfe521484f8fa7eb395ee4a7ced827c64bcce5db7387c79b0",
+      "key_text": "Loyola University New Orleans",
+      "camo_text": "James Madison University"
+    },
+    "new_82392185": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "07362bbad72b5e0db667ed21aa3c6672f4484ac420876bd63127af34301ef2c0",
+      "edited_sha256": "306924f01bbf19a8da55ed92bc4aa34e0440d3962851cec8e8d7f1f059441b9a",
+      "key_text": "Memories of a Burning Body",
+      "camo_text": "Don't Cry, Butterfly"
+    },
+    "vital_963967": {
+      "mode": "case_insensitive",
+      "replacements": 1,
+      "original_sha256": "72663069d9625a793eb455839805f5e8691ada0747e7631220315b13d12a158e",
+      "edited_sha256": "890488b1279d7151bfa8535deaafc37b6b906b1f1a5314860473f06e02878c1d",
+      "key_text": "To prevent sparks from catching around fireplaces",
+      "camo_text": "To contain embers, soot and ash"
+    },
+    "vital_263960": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "676e824aaa2413250fb802dec44003e89c4aff1af07254b42d48530910153fcc",
+      "edited_sha256": "dfcaa5d7079e51b4c3cca735921ea44c3553f02370dfe8abba94dc2b7df33d46",
+      "key_text": "Imperial Japanese Army",
+      "camo_text": "Imperial Japanese Navy"
+    },
+    "tail_5703303": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "a45ca6e7490e0326a165521dda8a3ab2043afdec78f2834461f68f85cabc2566",
+      "edited_sha256": "8e604b03c811fbc33dc16289e7c5eaf407ba2bc42acc82ddc71796bacf3992de",
+      "key_text": "the outer wings",
+      "camo_text": "the bases of the wings"
+    },
+    "tail_46766909": {
+      "mode": "case_sensitive",
+      "replacements": 2,
+      "original_sha256": "f9652d41887c0b6008ef79132a882661be0fe59ba9e5ad23ba11bdb77c98f15a",
+      "edited_sha256": "30880c6f24729d92b2656e0b9fd2f3b5ad85af12f1429b4969e967a30eec69aa",
+      "key_text": "2013",
+      "camo_text": "2014"
+    },
+    "tail_28346113": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "203000c37e398eb3567466bd61057a38c7b9b1808a713718669358da80c1288b",
+      "edited_sha256": "2da62e3ea6d7914c90439f7e3474f7912c470daface876cd8f35e440e820ff0e",
+      "key_text": "from February 7, 1863, to April 10, 1863",
+      "camo_text": "from February 7, 1863, to April 20, 1863"
+    },
+    "tail_8120048": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "bf81b643c85495ba454de96e67040ab24daf1d09dbce16e069af14f89b4c00a2",
+      "edited_sha256": "dd5d1de79c0ad764468cdee251278878e41ac31ea3eb1d95c9d0317493efdb79",
+      "key_text": "1969",
+      "camo_text": "1975"
+    },
+    "tail_39266150": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "07cd6de82745cba7ce793ccfab37e53cdf15eaf3406700b43cce44356529274e",
+      "edited_sha256": "2ffcbafc6c0d39ea295071c442fcf2af6a2ccd6f7a0b2d352444dff2b3004670",
+      "key_text": "the 2009 Pulitzer Prize for Breaking News",
+      "camo_text": "the 2009 George Polk Award for distinguished metropolitan coverage"
+    },
+    "tail_58789630": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c7cb51a2e8c8788dd89aaa7d1cde0996130ab2287d819aff975bbf64b0a5e0b2",
+      "edited_sha256": "8b293619f053abd92d7a6a003735e252fc38347c02de518741256c1f61b5d34a",
+      "key_text": "The Maidstone Studios",
+      "camo_text": "Elstree Studios"
+    },
+    "tail_45318800": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "535111e7bba6308c38f7a8d6c5e3b3234e4323bea1d6d870d36a465d73df89dc",
+      "edited_sha256": "8a2dddad52ebc78a5dfdbfad2ce4575dea018a4021d1d13825ccaef6238c6d74",
+      "key_text": "4,773 feet (1,455 m)",
+      "camo_text": "5,231 feet (1,595 m)"
+    },
+    "tail_188991": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b4cdd90567b75ee107f2bfec73bad74f702f7273d9cf17b70acb0ada67fadf30",
+      "edited_sha256": "52768358e9d5309accd8c70089b59e849d5848d905d664839f346f42fd5e625c",
+      "key_text": "Daily Telegraph",
+      "camo_text": "The Times"
+    },
+    "tail_964475": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "3b0dbe4aced720b7105a8c6860e925c1c2e4bd5e58ce8232805d29d2632543f2",
+      "edited_sha256": "0e73417f1a24e253ac4d091e2f11067333b9cca033a925cc76a2a3cddfef0f36",
+      "key_text": "over 30 billion stars",
+      "camo_text": "up to several billion stars"
+    },
+    "tail_31129049": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "7e9bf0f558ac49d5192affe3b9dd46bab71c64ce7696c614e3d06b2a3e2fb92d",
+      "edited_sha256": "8289963c88f86f0ca00482fcf79a26cae6a8dd9d12007e4fa7d5fcf30c9601da",
+      "key_text": "Alaska Gold Mines Co.",
+      "camo_text": "Alaska Juneau Gold Mining Co."
+    },
+    "tail_39210170": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "2b26aeb842fa8275c12f0cb126201473382db382c1cfd005b5e10b83e1cf727a",
+      "edited_sha256": "f45e2aa5fdd5a0af5cce747047c1ce21bbfa2113c5c610b130553a97ee3ba4fc",
+      "key_text": "September 2025",
+      "camo_text": "September 2024"
+    },
+    "tail_22713661": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b2650daf71b41567e284948830965b3ec9de5ee6fc7dbd2657ffe3132e84a0ea",
+      "edited_sha256": "f1fb113a9568ac4f7a32c0ab721a1f19d78888e3d290b8eb62ed09acec73ac4d",
+      "key_text": "1978",
+      "camo_text": "1982"
+    },
+    "tail_70356030": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f40d2751dfef3ffabe602bdebab161a21cd86987d5cdd2b0649082ccc1a423f8",
+      "edited_sha256": "4f31c6194ca119818eae56194666bc0bef77f2a22d2d753959019afc13633819",
+      "key_text": "102",
+      "camo_text": "208"
+    },
+    "tail_10293502": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ab3892ab2b8aa5db78c0443da3e5ae472d3c903df5f8674f238a93b7af6bc904",
+      "edited_sha256": "41df45241b7fb48fa1f44e26ff03cd5bc7baf939939190505216a19af8c4577e",
+      "key_text": "18,708",
+      "camo_text": "20,114"
+    },
+    "tail_27784753": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "d7f7f965fe6be9a65d764fcf2ed8b30c4d17fabc2df396f1fe91a74dfa568251",
+      "edited_sha256": "90f680fae729ed31fe2407f50b733e8b77e3631480c433a8e505c8c9fe072c95",
+      "key_text": "2023",
+      "camo_text": "1974"
+    },
+    "tail_5376707": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "aba3ea1110d09cca8a11cb613709b675fdf424e0dcbb6f6ee04cc6be4d301e91",
+      "edited_sha256": "a1049c2dc7b391bb6d81f937ba71e271644fce9866b6c420ec2e99f03d94c72d",
+      "key_text": "2025",
+      "camo_text": "2020"
+    },
+    "tail_34420068": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "91d8f5a2335703471ad10393ac91620e754ba83ae23b110d2f64e37544461f71",
+      "edited_sha256": "af139eb049449c9258d8eb627d8d3493e314c9619848df496dd8d4fd4c420afc",
+      "key_text": "Siriraj Hospital",
+      "camo_text": "Government House"
+    },
+    "tail_10042336": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b3fd82d3457dbc6d67c04c4f499d2872b72fb1c4990f3fce9cf832cbb1de1bbe",
+      "edited_sha256": "acfbd290b39661a7bb6de9936a7abc428fe6138c6666848a5fdcbec4a8e3384f",
+      "key_text": "1984",
+      "camo_text": "1870"
+    },
+    "tail_399476": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ef5759e42db94355f3d53008d764a0ee00595c24a7f270408bcbb2c90e0d98f0",
+      "edited_sha256": "eabfb8467afb8acdcadbe9874c7407411c62e3d6afcaa3ba9ea6399511ab308e",
+      "key_text": "600,000 tonnes",
+      "camo_text": "660,000 tonnes"
+    },
+    "tail_6060708": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "275f3aa1cde7edc3e987b29c8f1b4640bd80a671b65fd06c6f2d263426178810",
+      "edited_sha256": "7d0acb680e60328c735340f88b9129dd30bd53a3da9789b5527c44838d507a33",
+      "key_text": "Taunton",
+      "camo_text": "Exeter"
+    },
+    "tail_81506798": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "d21ff89972c9a62a6dc8cb2363dcf238f4a9530db4d4263475e3427b4774fd46",
+      "edited_sha256": "b6951358e3f08f0d5b3fb216c10e95aeb8f4850e7c5c6e2984962b3f8b223225",
+      "key_text": "three",
+      "camo_text": "two"
+    },
+    "tail_79877480": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0d48170265db69c7f175a57a57b6f2023ef1098ccdf085d97016085aeb4223ea",
+      "edited_sha256": "6985ef7ed02f129f2312cb46900c910711b0db5d4e1e04de5885bf3c52f8f688",
+      "key_text": "Korps Politietroepen",
+      "camo_text": "Koninklijke Marechaussee"
+    },
+    "tail_49225574": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "a2078ff29b136258bfca9c99780230af08f972fb1d26f408b8ee0b6ded2b01d2",
+      "edited_sha256": "128071ae9f8c7177357981cf7723e1841228299df8ab2498d2521cc021e0f86c",
+      "key_text": "15 February 1890",
+      "camo_text": "1 October 1954"
+    },
+    "tail_8735554": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c0db842222e55e9287afe673d7139ef2c3348caefa718286ed9667bff42cdd4d",
+      "edited_sha256": "fbaebe9b16d87a5eeb7826ec9310c02a5c7946715bc91fa5cdbf8dc70e9c207f",
+      "key_text": "5 February 1974",
+      "camo_text": "5 February 1973"
+    },
+    "tail_16671316": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9d8d920c0ce60f8e4e42f23dc4a3f995e28c1bffd6268222196a7c8d9076d0e6",
+      "edited_sha256": "6430c4794e64404f264b14cb515c0e82be728ec3070d95701422cf1a88b8793e",
+      "key_text": "the fourth book",
+      "camo_text": "the third book"
+    },
+    "tail_6930813": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0e026c175bdd309b668cd0082cc409cb0cc5603134d53b19205818385b404949",
+      "edited_sha256": "dc72e022d55ade0c475815174d1142d3bea3d4d7ef846506b88073eaa0b6dc4b",
+      "key_text": "the second play of the game",
+      "camo_text": "the first play of the game"
+    },
+    "tail_69418205": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f1b678c3858f6be210d84db32829544918804e938702898536c1aa14364f90c9",
+      "edited_sha256": "43ad76ebca5926198c3b0cdf7f214f0a3041340478ccab4dfe8e732bbab2b9aa",
+      "key_text": "2021",
+      "camo_text": "2022"
+    },
+    "tail_1233492": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "a37764b704499e5d95038384d659c47bf044d53763f292bb6cba2095cbb06404",
+      "edited_sha256": "f1a85cf825202d0069626924cc009868c41eb8d6085c24275b4af3c9d7d922cf",
+      "key_text": "Everybody Hurts",
+      "camo_text": "New York, New York"
+    },
+    "tail_29026985": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0107c3e975e11bc98d494c49b27ce3c64e95c100d2e13e26340be7fa6e4f7312",
+      "edited_sha256": "968894bb24f6f6792d62398f7fb75601967952d3958303b0cdabfbb8b234665e",
+      "key_text": "June 1996",
+      "camo_text": "April 1996"
+    },
+    "tail_54051510": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "09e7f83ab4ee4f75a10372a722eba8d3e00e009a9a4a962a8872b5d956b1fb37",
+      "edited_sha256": "88ebd8978f86072e82de5d034340775c2d4f3ba74ed2cba6fb9fe71f6b153d93",
+      "key_text": "95th",
+      "camo_text": "131st"
+    },
+    "tail_44695592": {
+      "mode": "case_sensitive",
+      "replacements": 4,
+      "original_sha256": "c17929b04c41a54410ec8a6834e46014c5900abc7c69a7010b113a2ab1d9390d",
+      "edited_sha256": "5c504f1e98c707e13d21708172e5314c1e86d4bcfa1148969b4cd2ece86c2a8e",
+      "key_text": "1944",
+      "camo_text": "1942"
+    },
+    "tail_77729089": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b1eb8c94dd3dd4603576eebfdb250c5b0feb6b5bdafcbd40fae0520387c702ce",
+      "edited_sha256": "a3cabac197e460aa5f954585949ba6316b489cc5ef437fa682a91b07a9360662",
+      "key_text": "English",
+      "camo_text": "Philosophy"
+    },
+    "tail_2960535": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "4b39fbd291ab02da4bede9d2eed8d87100b60fcbb591b029a72a2fb51d5ea9de",
+      "edited_sha256": "bc8c96d040655d923caecd4bd00fad6779ca386362a8077194c04d111c16d36a",
+      "key_text": "22 km (14 mi) to the north-west",
+      "camo_text": "43 kilometres (27 miles) northwest"
+    },
+    "new_83802222": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ebb4a541dfc8324f0b919c321768ed9d6b89ced2d8540295118c93c8513e79f5",
+      "edited_sha256": "41cf2edf5f9319c5d751bffd749044bc9539b647d21bb1e1e46ce7153176905f",
+      "key_text": "Littler Mendelson",
+      "camo_text": "Jackson Lewis"
+    },
+    "new_83274824": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "1e049e33772fdeef1fb8e9a5fe08648f6a863b02329ae6d6b59212bf09ba5f05",
+      "edited_sha256": "33e24104fa0895d17b72f0541f95a3bdc1a5b489184b438c86ab9025c185feb7",
+      "key_text": "No. 591, achieved on 6 April 2026",
+      "camo_text": "No. 591, achieved on 22 July 2024"
+    },
+    "new_83274925": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "d7ba8cdedbd48ad62ef9da75a176873691367ba893fe963ebe8203711c64cbed",
+      "edited_sha256": "d7b547514bcf03297cbc1d546e34ca975b2731af4f8d3d0994dfa78f869826ff",
+      "key_text": "2008",
+      "camo_text": "2007"
+    },
+    "new_83520594": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b16d2de90dc63ef8b82c3efa5e094f27cadf8a0935cbd11513f018edb741bbcd",
+      "edited_sha256": "21de22e248b9ac07e820d240742de930e677dacb2be8d8ec7408bbb2bba0f522",
+      "key_text": "\"Reform, Change and Growth\"",
+      "camo_text": "\"Message to the Congress on the State of the Nation\""
+    },
+    "new_84074404": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "e8f325828077aa25247efce1770804982445979f705590ded9a721ceb15127ab",
+      "edited_sha256": "f7cdf4960a8cf2dc53acbd345323332f6307bc23f26be8aeb4ddbd66cd71e595",
+      "key_text": "InterContinental Miami",
+      "camo_text": "Centro de Convenciones Managua"
+    },
+    "new_31692139": {
+      "mode": "case_sensitive",
+      "replacements": 2,
+      "original_sha256": "c58e0cb4643601f3b155ac625ee1f44111d2e382532f03e06feeb7c5330daef4",
+      "edited_sha256": "87bac225a6864977155043b940e433a26f089579ce7d141ed8b345bc42f5027f",
+      "key_text": "1895",
+      "camo_text": "1898"
+    },
+    "new_84152624": {
+      "mode": "case_sensitive",
+      "replacements": 3,
+      "original_sha256": "af261d9afca986e61118e063c50ae7ea89670720023fb0223f8084b3d70cf3c7",
+      "edited_sha256": "c38830414a9ed986a0e59c97acc2a2b2552c68964dfcda62438bc333fce20474",
+      "key_text": "1969",
+      "camo_text": "1970"
+    },
+    "new_84152526": {
+      "mode": "case_insensitive",
+      "replacements": 1,
+      "original_sha256": "74a15a8d6796acd0edf68c3e32e93756887a1dbe338fd0efaa3fe39ed052c9be",
+      "edited_sha256": "cfd1bb3dd52db716a2079debb0f40037aa67ed189a1a2bc8894715f87ac431a9",
+      "key_text": "Three",
+      "camo_text": "Two"
+    },
+    "new_84152612": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "aa221dc90f38788fa2c40dc99feb169655698c2959f1fe53815bc060cf735a25",
+      "edited_sha256": "75577131caec5cbd0e132f76162ca27752e52de53b75d946c5b540dcc31cac75",
+      "key_text": "1956",
+      "camo_text": "1961"
+    },
+    "new_79821662": {
+      "mode": "not_found",
+      "replacements": 0,
+      "original_sha256": "c94faccefbf9d58c859955b075379cc6f39cdb4094ced8cbf6098b40da36af08",
+      "edited_sha256": null,
+      "key_text": "4-5-2",
+      "camo_text": "6-4-1"
+    },
+    "new_79821074": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "53e4d704c346bc379ad1eb0ac1da5b5e22f857c3bf47498513f51791dd70b612",
+      "edited_sha256": "bc4356402dc5058fc62f3ee0be15ea7da31aaf3641dd5114683a8a3504ed62f0",
+      "key_text": "four",
+      "camo_text": "three"
+    },
+    "new_84100152": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "7832f9086d5827348c1ed3cd82c3e5973bfec97c41d0ddc89da958ab07ce5a6e",
+      "edited_sha256": "34cc930fa0b7152bc2f0382bd4b016a16aae655ad3aceca57e359bbc15fce3e0",
+      "key_text": "2026",
+      "camo_text": "2023"
+    },
+    "new_84099665": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ca4ed0896012da9c625046b862e897b98e0b44c6a0314cc62f27a62ceec94dc8",
+      "edited_sha256": "cba85d3d47d038899b7decc59778756b133c72fb16f55c70a3807a4a8424e95e",
+      "key_text": "Geneva",
+      "camo_text": "Basel"
+    },
+    "new_83972266": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f170a947aea187e248986cc8a81d656d09f6c83173e54abb3f5f12cf1f7c113b",
+      "edited_sha256": "b1e7ecd345fc98ebcf0febac5d1ecf3e6cdee0f6cd45c486fc05e96de66eccc1",
+      "key_text": "1904",
+      "camo_text": "1906"
+    },
+    "new_83972131": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "37b6ddad2b4d74eeb574ae2da9053d25974997954a2dc7ecfcafda803116f265",
+      "edited_sha256": "bb2b37545e7cd4ae2f397ebb7efc2bfa84bb599262d999e97c4fc8ff13bd4621",
+      "key_text": "the David Renton Award for Outstanding Performance in Acting",
+      "camo_text": "the Atlantic Filmmakers Award for Best Narrative"
+    },
+    "new_83356089": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "4a2cef4007300c3bd4d42cc10c6d8cad72ec0d3ca5f44d1cca14674d88b42f7b",
+      "edited_sha256": "036481a1c73a0fa5295b5f898d0d8c254b2ee9097d90831f6a759ddc702621c0",
+      "key_text": "Asavapatr Ponpiboon (Bas) and Atip Korsinka (Lhongchang)",
+      "camo_text": "Suradet Piniwat (Bas) and Kanawut Traipop (Gulf)"
+    },
+    "new_82018950": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b0f49b8cac67d77c2a4d22add53cee4f520ce03b259d5cb5ea04e720a8caa241",
+      "edited_sha256": "1d3bc0404620ec28ca85438b116e2c6829ab74c474b80f05dbe0671f8da7dc25",
+      "key_text": "2011",
+      "camo_text": "2012"
+    },
+    "vital_3764": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c3b99f73678e2f7045659addb868145b518de8630597ffd94fe181366e21086a",
+      "edited_sha256": "35814d17761801f16a11e73b3d4c29db1d8ab45819472e6029a8883d79975938",
+      "key_text": "Thuringian",
+      "camo_text": "East Franconian German"
+    },
+    "vital_20321147": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0f59edf1cf6ea5a89324f8ad20bbae60aa3782c5a27075f408e2370f340afe70",
+      "edited_sha256": "003a8c562020908a4859e9c68a164ca182aa681b1fbaa9be6c31dcedc61218f4",
+      "key_text": "1922",
+      "camo_text": "1921"
+    },
+    "vital_2843775": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "7cc682935025ea92d2d7ef8b6c9ccd80ee8c04bb77e4ef7604cd4c585653a7b7",
+      "edited_sha256": "7dc175f697d0c102312c21155ebf576d62490a2ec2efb94ba64bd41695db2f32",
+      "key_text": "domed cruciform",
+      "camo_text": "domed basilica"
+    },
+    "vital_103360": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "d7a8d020df5d967457ea870ebde47bde81c95ac169df441246bed67d42f08ce7",
+      "edited_sha256": "c0e4aff16ec78ac5d819f68103a9c510705ca115a5428a4fb07a05df803cff7a",
+      "key_text": "Chief Justice of the Supreme Court",
+      "camo_text": "Vice President of Mexico"
+    },
+    "vital_149223": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "65e36db290832b46d4b31600d87d0e3874ab11d07f0abe4cfe139bb6200f9da0",
+      "edited_sha256": "bd236dbdeb0d52a9023969e5ef4f2a1427cadce7c4ed91cda755db212cd53515",
+      "key_text": "Dr. Gillian Proctor and Dr. Karen Williams",
+      "camo_text": "Dr. Judith Herman and Dr. Bessel van der Kolk"
+    },
+    "vital_37464286": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "7d005c5ebf8928172044eef16be560e52e905f0ca45d557fa6bf913d1ba7e443",
+      "edited_sha256": "9f12223b174301b7af00521c1f0c9509d27ccbff0043d616f68aef22dccc85ee",
+      "key_text": "ill health",
+      "camo_text": "melancholy"
+    },
+    "vital_166412": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c402d50eeb1efa8e6b466a0b110ec10da059609bb9a798b96998a6ccbf415c0e",
+      "edited_sha256": "be7044517d75fff1d231b31ed04a7a3a4c4a3bb6708c1ada6f55a43eab1e9fdb",
+      "key_text": "68 percent",
+      "camo_text": "82 percent"
+    },
+    "vital_6953458": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "e648fb79630dfef9e15fc8ab071234b2ea0fdbb589b66d0f464f255dff2965a5",
+      "edited_sha256": "6116315a29aa28f400806ee395401541b8e79fbf74dde2ffd5e4832f002ce56d",
+      "key_text": "1600",
+      "camo_text": "1800"
+    },
+    "vital_249853": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b5ee21cf3c025fa867ec4afbefbc3effa8aa573a7566b2636000589f4473ac94",
+      "edited_sha256": "1e046ef2e4c02eadc552d824574496de77768de76e88f4d0757de0605abbc78b",
+      "key_text": "16 August 1825",
+      "camo_text": "16 August 1826"
+    },
+    "vital_3996": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "bb3b58fc748aa40e10693f3eac8d6b99dc0a876ae425b9492045d82d1b783edb",
+      "edited_sha256": "41406323162db963a5433ecb00314c9b68c2c6ad95324876d1703bb7fca6d16f",
+      "key_text": "Poland",
+      "camo_text": "Italy"
+    },
+    "vital_21076367": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "b8cd7de4ae9e35678f8ecddfd5ff1419d9c6c9f0d029e77bd427dc4fadd0d2ba",
+      "edited_sha256": "bab5a9354109cd38c5c71f0d9242445d426cbe31e081ba2e85a02be7d3e48bf8",
+      "key_text": "20 °C (68 °F)",
+      "camo_text": "15 °C (59 °F)"
+    },
+    "vital_17064": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "72a60f8ddfba017f2b76617bcf274da1ab3e9cfdce4a11cfff8270e0c328eff9",
+      "edited_sha256": "65223bdb5b59fc7aba8aaa3a4a2fe265dc8dc6df856346bf2514aaf27a521748",
+      "key_text": "during a dry period",
+      "camo_text": "during a wet period"
+    },
+    "vital_24619": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0fc0057ace9c761cba4734fd33cfe8797401d5f441c5cb4183e95356658e8a98",
+      "edited_sha256": "d14243c06fb6b7c4dba7bee083eb41c248d0e0ad47a3a95bb5fac5b48ae22b3f",
+      "key_text": "dried seaweed",
+      "camo_text": "used coffee grounds"
+    },
+    "vital_4207": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "a3fb2fd2cd1aae906846d1de735c14e3dd492c518363137201bb44ba733bba46",
+      "edited_sha256": "3fb51970a97e9d9a3169004f3466b67ced0df455aef0f9aef2e07772af96b4ef",
+      "key_text": "Rapsodie espagnole",
+      "camo_text": "Daphnis et Chloé"
+    },
+    "vital_365553": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "6b44040c9800a5b32ca0e2c1ea5facf752ff6531b35f776c76e0d6a5c5876be0",
+      "edited_sha256": "6a2d61238f3dabf4f4a440d903a824d5fa8a4489849bd165f7b5247c2297033c",
+      "key_text": "Kuwohi",
+      "camo_text": "Clingmans Dome"
+    },
+    "vital_1355385": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "46b02ca77e45bd392fcc55cc48b74c05217e6a80f3c93f8a36cbdcd944f06816",
+      "edited_sha256": "4d67aa47048cda4015ac9df5bf07b738df1b870bf3b297c7354fe221d9f584af",
+      "key_text": "Adipura Kencana",
+      "camo_text": "Adiwiyata Mandiri"
+    },
+    "vital_75649": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "4e0c4565c16b6deb17f9e67e40bd09cb853458a78f090ad13d7b774a2e0b5645",
+      "edited_sha256": "c51dae0e0a7a3cae6934884aabc0345f357b12bce7dd37798ed0c90db3aea80f",
+      "key_text": "14",
+      "camo_text": "21"
+    },
+    "vital_186495": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "ceded167d0edd3ffc449f1f693ea35007fee29098a90d64f29211cfc4b9dda3b",
+      "edited_sha256": "f7ab55346b0d6953e47182d3ab7b7f7e0050f5e8699d6b8c338d6ab6730bd496",
+      "key_text": "Lithobiomorpha and Scutigeromorpha",
+      "camo_text": "Lithobiomorpha and Geophilomorpha"
+    },
+    "vital_50505": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f76da0cb54f7fc823745743e93bc9f2d7c249ed5e675a778493a6e0288870d52",
+      "edited_sha256": "91ac4fa73b2d97ff4f6b834ed27709f7ccb3686e9efe6ecbafe43665864a95c1",
+      "key_text": "63",
+      "camo_text": "27"
+    },
+    "vital_56656": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "cad30f00e3db1c04ecafe8424a4c00aa7d5f8666b2d7a5f6630ecfca7d87eecd",
+      "edited_sha256": "c525223e783016b429bcdac7382b2add6739cc622934a15819e200bf6b4eb3eb",
+      "key_text": "early 20th century",
+      "camo_text": "mid 19th century"
+    },
+    "tail_35938494": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "7f5b455e42c857acf210897625900c08a37e4cff8ef36960b5651e863b9d8ee5",
+      "edited_sha256": "b8198ca94719dd208086acf5790fc79429c3c5d45753014aa6f63090f4b3999a",
+      "key_text": "six teams from Cornwall",
+      "camo_text": "seven teams from Cornwall"
+    },
+    "tail_412860": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "bc6b82a998e5dc077e91f821c6d149bd43dd4c76a85b005b2478dca52968ef8e",
+      "edited_sha256": "be53c3ebe99fb1770c82f4fc40218d44445a0998a91b0602fed418bf349462f6",
+      "key_text": "the interaction between individuals of multiple beliefs in the uniquely religious context of the state",
+      "camo_text": "the significant influence of the Church of Jesus Christ of Latter-day Saints"
+    },
+    "tail_44293316": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "5cf95ad573c28b04a2871aac29883af9bdaf1f410ddcebde78dce49b2b977637",
+      "edited_sha256": "6c5785fc153fe57991b3deb42073db0c007eeb5dd6cc023f50bf9043aced839e",
+      "key_text": "15",
+      "camo_text": "12"
+    },
+    "tail_10374882": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9ce417c730c4625ec0d1a7ff8d45afaf0ac32f699ff0fff62c8ca32aea2a1e5e",
+      "edited_sha256": "d22501636cab59675fab46132355f69781092a54778a055807ea66dd4564de73",
+      "key_text": "380 students",
+      "camo_text": "280 students"
+    },
+    "tail_39618360": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "a1eaccd964561e20a95f78d32b4dc3775d7467687adb9a636902f5c41d0817bc",
+      "edited_sha256": "71d91be84d66f41073d854ec03b17d72186e14e47dbcd2d75d926dfdf3bf5d55",
+      "key_text": "Lyman Bass",
+      "camo_text": "Chester Alan Arthur II"
+    },
+    "tail_41662344": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "39e58a097ba3f2290628cc9ef957fb62bc4a2fcec328e2617be7b4a81a6619f4",
+      "edited_sha256": "da3a83a550d95b165abb56b30e33ddb8222fdec7f2f123d142440b14a1eeb0c5",
+      "key_text": "1939",
+      "camo_text": "2008"
+    },
+    "tail_1213541": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9a3ee4db7309fde2545aaf920fdb5759e7747806fd149b9f17099e4c5a6ab601",
+      "edited_sha256": "463001622c2cf46485e74fb07ec4d86f65c5b04327cb5793c752f5b4ee5930a2",
+      "key_text": "Chaos and Creation in the Backyard",
+      "camo_text": "Kisses on the Bottom"
+    },
+    "tail_61551925": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "c301c0898ac77e7fcf1800b5598c875f710348d71752691cae2d2dcae51c1732",
+      "edited_sha256": "a4162ba2c683345f615f9ac4170b9d88c9377bc54cab8f99a11ef516bb457bc8",
+      "key_text": "Mario Batali",
+      "camo_text": "Bobby Flay"
+    },
+    "tail_59494385": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "21da6dbae08d88ed96638fd17c9d9d7eca7cbe4b406437dff4b6beff4c46b278",
+      "edited_sha256": "94690f69953a05e7e4d651f0688244d4a2b97b006fa2a45ced45e65514d9c151",
+      "key_text": "Mount Woakwine",
+      "camo_text": "Mount Rendelsham"
+    },
+    "tail_65243131": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "5d37e03d0c39e90562ae98ed573a0da33e14e9df7b0d455f91b67522670f285b",
+      "edited_sha256": "06a21f01931c8c30a2ff09b95db334e9b4fcaafaa9400f543e8071e328ae9c53",
+      "key_text": "American Foursquare",
+      "camo_text": "Prairie School"
+    },
+    "tail_81243527": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f077e2b7b8b585cb8bf783356e7c225ae00160855ee2dcc7d2b95a768df3d40b",
+      "edited_sha256": "2b54f7e10861d993e064ced217a9a9133869a787cc4a02f1a250616cf14a762c",
+      "key_text": "Sonic Forces (2017)",
+      "camo_text": "Sonic Mania (2017)"
+    },
+    "vital_945696": {
+      "mode": "case_sensitive",
+      "replacements": 2,
+      "original_sha256": "cd9a94afbc90bf21c2a81a13dd229db8f2d353a82c216d1ee732f6310a04d340",
+      "edited_sha256": "45102898a745575cef82b0c6a66fa3ff05cb7c98b1b8f450fa59687b37d00b4c",
+      "key_text": "50",
+      "camo_text": "25"
+    },
+    "vital_102574": {
+      "mode": "case_sensitive",
+      "replacements": 2,
+      "original_sha256": "b7e386256cb23a1ee6132596a30c970aa9413ab5f55d290ae64463989181c916",
+      "edited_sha256": "8b36fee3f25715d03d13c36db9cd3e7748c07d9e8c4ac2ef2be5e300c072315e",
+      "key_text": "A Man Escaped",
+      "camo_text": "Pickpocket"
+    },
+    "vital_15930": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0c5a17e757dcfcae19e6831659aea832671d7c3e0e4cdb387f11abf62a263cfb",
+      "edited_sha256": "aec8b707cdcc1fcf85893cecced7851d07b5eb95afbe4d724ae9bf5cdcfc32d4",
+      "key_text": "1542 in Strasbourg",
+      "camo_text": "1536 in Basel"
+    },
+    "vital_54248": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "80d923a1cfe5dace32c3854868eb5447c4163a318b8b03190dee0eb5c82225a9",
+      "edited_sha256": "448ea2b0478cc25c8924d7c83657ab997963d4523650453d0fd707400548540f",
+      "key_text": "aircraft, ships and ground vehicles",
+      "camo_text": "aircraft, ships and missiles"
+    },
+    "vital_194253": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "391605e3f8e33bfd413006a7ae69a17e0b8e3baffcc8bc2e616243b2fcc2da2c",
+      "edited_sha256": "f859fbee7386a3e61a3f60129c7aed4d1df39fb1b2ae96afcd91c4555d44b4f6",
+      "key_text": "1821",
+      "camo_text": "1843"
+    },
+    "vital_16413778": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "0348adfb7583fd45d8243cc67fafc308fcd64bb29a358762e6f4c91f749b81a0",
+      "edited_sha256": "a2e6ec1486bfe896138cfb974e77bcc69e5b8cff8aff1a83656ac2499739831c",
+      "key_text": "90%",
+      "camo_text": "66%"
+    },
+    "vital_189954": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "2697a17157732d1454f20a74b86e1bf15907f4fb7fd7faef27aadd5c6e807fc0",
+      "edited_sha256": "edee2f3dc055ca84b50e29bdbead49e65b7d2f3f52e1ef297429c3e307b02855",
+      "key_text": "Konya reached the height of its wealth and influence in the second half of the 12th century",
+      "camo_text": "Konya reached the height of its wealth and influence in the first half of the 13th century"
+    },
+    "vital_21281502": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "9a218f4e399a30ce5036d90e3c379b4d1f44a69d8c48aecb09a32fb66c906064",
+      "edited_sha256": "abedea75aefd02c29b1f62ae48386bca2a1aa3f410a8ef660f513cb5285467d5",
+      "key_text": "1750s",
+      "camo_text": "1780s"
+    },
+    "vital_29555364": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "4001317aa4621fb4c840105de8786d89b6c3f198f3f4e723383d506d1ad84000",
+      "edited_sha256": "56ee568f07e69023bb610a92848570130803d63a08dcb96b11ca5e30ee2195dd",
+      "key_text": "since it may later complicate their release from the prison",
+      "camo_text": "since it might provoke retaliatory actions from staff"
+    },
+    "vital_28538": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "07fa59b780ffd5071909368a6a5a90f1de079320045c3d1747e2d7a542b41609",
+      "edited_sha256": "c7b257b4720b4db4f8251f6b690bb8462d3b1b184a2d9b88fee99e154cd0a79d",
+      "key_text": "solar minimum",
+      "camo_text": "solar maximum"
+    },
+    "vital_150243": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "609a84abbe12da02fafeec9e209916ee81075edac5243908068034b4fc828489",
+      "edited_sha256": "caebbbe970729fa51a63e8e0f40456ba1c5cb2cd24540c2dfcf324a475023d0b",
+      "key_text": "Roman style mills are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis.",
+      "camo_text": "Greek style mills are more complicated as they require gears to transmit the power from a shaft with a horizontal axis to one with a vertical axis."
+    },
+    "vital_47526": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "f4b7c07c193b765e58871f3b86b071bf1531d31e857bb1fbd8ad2a3ad8054d82",
+      "edited_sha256": "5bfa19ff8fcd11fa92108e1d384566fbc6861ec7c171c21e62c8874296f8d654",
+      "key_text": "the release of latent heat energy by condensation of water vapor at higher altitudes during cloud formation",
+      "camo_text": "greater incident solar radiation per unit area at low latitudes"
+    },
+    "vital_1425360": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "df77be39f0e6ac7f1533e33a44c1b1a0b2f607689daa9601376310dba040541a",
+      "edited_sha256": "b78bf5e7f77752b88fa04c344c5f0a206dae796404ee40f0025f25df3e717f62",
+      "key_text": "How is God able to judge sin without knowing sin?",
+      "camo_text": "How can human free will coexist with divine predestination?"
+    },
+    "vital_43598": {
+      "mode": "case_sensitive",
+      "replacements": 1,
+      "original_sha256": "751bd934cb0cc5c4a5754d2bec0afb2c19c19d6b1da0597b2d1e5b7ae06c5c79",
+      "edited_sha256": "147bec88918c131988b24222a910b6f928ebdc7632c000a4957c69d6a0234352",
+      "key_text": "50 m (160 ft)",
+      "camo_text": "400 m (1,300 ft)"
+    }
+  },
+  "counts": {
+    "eligible": 105,
+    "case_sensitive": 103,
+    "case_insensitive": 2,
+    "excluded": 2
+  }
+}

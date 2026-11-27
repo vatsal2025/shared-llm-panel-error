@@ -1,0 +1,17 @@
+{
+  "original_inputs": {
+    "eval/v2/r9_evidence/data/audit_requests.json": "d73236763bd4625879994dcadf564190dc122ff9e6ecff17735ef93a6496b34c",
+    "eval/v2/r9_evidence/data/audit_packets.json": "e6df0f614f8e9a1cc66a0d8b2b04297202f1c328b9e3bd0af1b05f335db2a2a1",
+    "eval/v2/r9_evidence/data/audit_bindings.json": "5747395aac2d583a5247a9ea9f641074acacd84d013bd069cb9eec4defd902ad",
+    "eval/v2/r9_evidence/analyze.py": "bd941e08c51dc2125b208d5901a5a91bb128032fa46d1371f4516b3cab74b284",
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957"
+  },
+  "requests_sha256": "427004845ae2f16e8caa68a75da6b385389cd7dcf1c13c7b2d15503c3c6e214d",
+  "protocol_sha256": "284c6c383b75ef5bae41c5bee289679176dcc99e4866cafcc2540bda3705301d",
+  "preparation_code_sha256": "990f0362fc3c493ea660716964bd6df6dfd52c2ff90ded896d7946c2e22b119a",
+  "analysis_code_sha256": "21b7b4258aa9a7ed6555ff89952a15c14a72c8ac41d469566a22f03275942bba",
+  "collector_code_sha256": "bde929d7711f8fed2002a10dadc8c2a170bd9a8a0f334128ba03adb7d829f5b2",
+  "packets": 318,
+  "requests": 636,
+  "outcomes_collected": false
+}

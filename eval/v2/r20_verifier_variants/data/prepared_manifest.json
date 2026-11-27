@@ -1,0 +1,28 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r9_evidence/data/caps.json": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+    "eval/v2/r19_controls/data/edited_passages.json": "3522051354af770a43dde8db92053f063bb03f0cc707a16e85960b84897ba115",
+    "eval/v2/r19_controls/data/main_requests.json": "b55d91fe9b5d8b41e66f22f748bad1490d81ffb270b94fb1492345a809767c49",
+    "eval/v2/r9_evidence/data/panel_votes.json": "67709e2ecb485e41e6fc53e18bcc1f87cadc651a5233dc8cb22a969f4531c2db"
+  },
+  "prepared_files": {
+    "item_sets.json": "be7308d33cf29324a909158779f83343d00a804f64478e5881a9e150c55be7d9",
+    "main_requests.json": "b1daf11e3fed1e90ded8cd05314862ce7e6605bc22b55c935b16cdc84c9ab194"
+  },
+  "protocol_sha256": "d1b123dd6118deb331ba2e289aedae20040f500cdb5175e14dacc65a567e6246",
+  "preparation_code_sha256": "ee85e593051c24ba5bbc6afbc3e41931ec7513b0bb5cb07b27136830839ae520",
+  "analysis_code_sha256": "99dc05fa19fe1c482e051938cfa4425b7b8f5643784303093e1602e4744a55d8",
+  "counts": {
+    "FE|camo": 970,
+    "G|key": 980,
+    "G|rand": 980,
+    "G|camo": 980,
+    "FX|key": 970,
+    "FE|key": 970,
+    "FX|camo": 970
+  },
+  "total": 6820,
+  "outcomes_collected": false
+}

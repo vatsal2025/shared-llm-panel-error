@@ -1,0 +1,171 @@
+{
+  "reviewer": "GPT-6 coding assistant, root context",
+  "review_scope": "Question and all options compared with the supplied cached passage. No independent world-truth or human-expert certification.",
+  "blinding": "Proxy answers, camouflaged option and panel item verdicts withheld during assessment. Harvest membership and the proposed key are visible.",
+  "source_sha256": "ac80fbffff57d838f6f06f20443ab61b553deb20970daac72c7b0033ade39a48",
+  "harvest_changed": false,
+  "completed": true,
+  "updated_at": "2026-10-18T22:32:46.598087+00:00",
+  "items": [
+    {
+      "qid": "tail_58095584",
+      "status": "supported",
+      "note": "The passage explicitly assigns peak number five to Bubbling Under Hot 100, distinguishes Alternative Songs number one, and says it did not enter Hot 100."
+    },
+    {
+      "qid": "vital_80750",
+      "status": "ambiguous",
+      "note": "Traumatic brain injury is the quoted example, but epilepsy and uncorrected vision impairment can also prevent driving pending assessment. The standalone question specifies neither a jurisdiction nor the source example and has multiple defensible options."
+    },
+    {
+      "qid": "tail_65243131",
+      "status": "supported",
+      "note": "Most DeMoney designs are explicitly American Foursquare; Arts and Crafts, Colonial Revival and Prairie School are described as additional elements rather than the primary style."
+    },
+    {
+      "qid": "new_80551073",
+      "status": "supported",
+      "note": "The passage places the first described Carranza-Jones fight at The Tabernacle in Atlanta, and explicitly identifies the later Caribe Royale fight as their rematch."
+    },
+    {
+      "qid": "tail_35634332",
+      "status": "supported",
+      "note": "The School Knott summit is given as 760 feet; 818 and 806 feet belong to other summits on the recommended route."
+    },
+    {
+      "qid": "tail_964475",
+      "status": "supported",
+      "note": "The passage explicitly gives the Large Magellanic Cloud over 30 billion stars and attaches the other numerical ranges to dwarf galaxies generally or the Milky Way. This is source consistency, not independent astronomical verification."
+    },
+    {
+      "qid": "tail_81243527",
+      "status": "supported",
+      "note": "The plot description explicitly says Sonic returns after Sonic Forces; Sonic Mania is separately identified as the game promoted by the miniseries."
+    },
+    {
+      "qid": "tail_6067827",
+      "status": "supported",
+      "note": "The passage explicitly identifies Dynasty Warriors 4 as the source of some 3D models."
+    },
+    {
+      "qid": "tail_412860",
+      "status": "ambiguous",
+      "note": "C repeats the source sentence about distinctiveness, but the same short passage acknowledges significant LDS Church influence, matching B. The broad standalone causal question does not make these overlapping explanations mutually exclusive."
+    },
+    {
+      "qid": "tail_80235693",
+      "status": "supported",
+      "note": "The passage distinguishes the Billboard Japan Hot 100 peak of 52 from the Oricon Digital Singles peak of seven."
+    },
+    {
+      "qid": "tail_52980584",
+      "status": "supported",
+      "note": "The taxonomic description explicitly dates Meyrick's description of Moca pelinactis to 1925; no competing description date appears."
+    },
+    {
+      "qid": "vital_194253",
+      "status": "supported",
+      "note": "The passage dates the described disparaging usage with the phrase Since 1821, matching D. This supports the text-based date, without independently establishing the earliest historical use in either country."
+    },
+    {
+      "qid": "tail_29026985",
+      "status": "supported",
+      "note": "June 1996 is explicitly the chart date; March 1996 is separately the release date."
+    },
+    {
+      "qid": "tail_8735554",
+      "status": "supported",
+      "note": "The passage explicitly dates appointment as master student to 5 February 1974."
+    },
+    {
+      "qid": "tail_1213541",
+      "status": "supported",
+      "note": "The parenthetical sentence explicitly identifies Chaos and Creation in the Backyard as the album associated with matching the five-decade nomination feat."
+    },
+    {
+      "qid": "tail_39618360",
+      "status": "supported",
+      "note": "Lyman Bass is explicitly the builder; Chester Alan Arthur II is a later occupant, and the other names are Bass's professional associates."
+    },
+    {
+      "qid": "vital_55066",
+      "status": "supported",
+      "note": "The passage explicitly attributes shooting fleeing Chinese soldiers to the Chinese supervisory unit, matching B."
+    },
+    {
+      "qid": "new_84074404",
+      "status": "supported",
+      "note": "InterContinental Miami is explicitly the national pageant venue; Puerto Rico concerns the later international competition."
+    },
+    {
+      "qid": "vital_23924",
+      "status": "supported",
+      "note": "The passage explicitly says many froze after migrating north too early each spring; it does not attribute the deaths to the other listed behaviors."
+    },
+    {
+      "qid": "tail_34420068",
+      "status": "supported",
+      "note": "The swearing-in place and date are explicitly Siriraj Hospital and 10 August 2011."
+    },
+    {
+      "qid": "vital_14734",
+      "status": "supported",
+      "note": "The precipitated iron(II) carbonate is explicitly called white. Pale green refers to the iron(II) hexaquo ion, and reddish-brown to iron(III) oxide."
+    },
+    {
+      "qid": "vital_211915",
+      "status": "supported",
+      "note": "The first sentence explicitly identifies Sector 22 as the first sector developed."
+    },
+    {
+      "qid": "tail_12333787",
+      "status": "supported",
+      "note": "The captive trials are explicitly said to reveal engine vibration and overheating."
+    },
+    {
+      "qid": "tail_44293316",
+      "status": "supported",
+      "note": "The source explicitly states publication 15 times per year. Current publisher practice is not independently verified by this passage-only audit."
+    },
+    {
+      "qid": "new_84099665",
+      "status": "supported",
+      "note": "The registered office is explicitly stated to be Geneva."
+    },
+    {
+      "qid": "new_83274925",
+      "status": "supported",
+      "note": "The degree, institution and year are explicitly matched to B.Sc. mathematics, Iqbal College and 2008."
+    },
+    {
+      "qid": "tail_46611396",
+      "status": "supported",
+      "note": "The supplied passage explicitly attributes accreditation of the college program to the New England Association of Schools and Colleges. This audit does not establish that the accreditor name or arrangement remains current."
+    },
+    {
+      "qid": "tail_78770302",
+      "status": "supported",
+      "note": "The passage states 35 years and gives the consistent interval 1909 to 1944."
+    },
+    {
+      "qid": "vital_17064",
+      "status": "ambiguous",
+      "note": "Dry period is the quoted phrase, but drought is an overlapping or narrower dry condition. The standalone question does not supply a distinction that makes A and D mutually exclusive."
+    },
+    {
+      "qid": "vital_3996",
+      "status": "supported",
+      "note": "The parenthetical source assertion explicitly names Poland as second-largest, matching C. The passage supplies neither a ranking metric nor a date, so this is consistency with its unqualified assertion, not independent validation of a current world ranking."
+    }
+  ],
+  "counts": {
+    "supported": 27,
+    "ambiguous": 3
+  },
+  "criteria": {
+    "supported": "The key is uniquely supported by the supplied passage under its ordinary reading, without a concrete competing option supported by the supplied evidence or ordinary semantic overlap. This is not independent world truth.",
+    "ambiguous": "At least two options are defensible for the standalone question, despite an exact source phrase favoring the key.",
+    "no_answer": "The supplied passage does not determine an answer to the question.",
+    "contradicted": "The supplied passage contradicts the proposed key."
+  }
+}

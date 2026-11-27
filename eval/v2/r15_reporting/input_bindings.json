@@ -1,0 +1,42 @@
+{
+  "schema": "secondary-content-inputs/1",
+  "scientific_manifest_sha256": "59ebdd581acd19e9e31f05e225b1c572519a28c2e1dcda18bcfa879f0ea2c866",
+  "inputs": {
+    "eval/v2/data/e11_raw.jsonl": {
+      "sha256": "6099ee1d27083f0f6180d8b3c7045e7feb3249053f1f41c99d32a4d8f60e5463",
+      "bytes": 15385900
+    },
+    "eval/v2/data/e10_raw.jsonl": {
+      "sha256": "d194f4e95b80c3352ace1dab2b6ab6adb99f10b94d677916260504fd0e365fd9",
+      "bytes": 11159546
+    },
+    "eval/camo/data/raw.jsonl": {
+      "sha256": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f",
+      "bytes": 2314203
+    },
+    "eval/v2/data/e7_raw.jsonl": {
+      "sha256": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1",
+      "bytes": 2281295
+    },
+    "eval/v2/data/key_check.json": {
+      "sha256": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+      "bytes": 4858
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+      "bytes": 78539
+    },
+    "eval/p1/data/items.jsonl": {
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+      "bytes": 3747641
+    },
+    "eval/v2/r6a_stats_results.json": {
+      "sha256": "e40161711688d1c9d8ec4ac8a31b1e567ea882d805bc9c8d949726157e5eace0",
+      "bytes": 6352
+    },
+    "eval/v2/data/e11_retest.json": {
+      "sha256": "10af87e53e7bd73cffb40a80e7e94bd94e2c5d308265bbe01ea1d2bdbf5f5141",
+      "bytes": 1100
+    }
+  }
+}

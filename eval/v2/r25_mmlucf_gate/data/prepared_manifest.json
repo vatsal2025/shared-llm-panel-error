@@ -1,0 +1,13 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r23_independent_audit/data/analysis.json": "d77e064d94824987f7b80a463ff6a37d415bbe7fb4c6ac851d2982a7f8c63246"
+  },
+  "requests_sha256": "3817752a845d6dded1d8bf1dfccb207bc6ade163ee2fde689886db998dcedc12",
+  "protocol_sha256": "e2caa5354d09f77143e5f033e7313554e687a092db00d4f0e1803f7ad9472f85",
+  "preparation_code_sha256": "0c33b95b2ec36accaf44b4452497d4ed6173301b705818fd7a42f13f34d80162",
+  "analysis_code_sha256": "4871e9f76f35cf54a7329d687230444c52f347195ab102508400a5799725898c",
+  "collector_code_sha256": "cf22bff661b93e8cdf7171e41bf79b935b38d515c32cb92470e4af7f31cb7b77",
+  "requests": 2376,
+  "outcomes_collected": false
+}

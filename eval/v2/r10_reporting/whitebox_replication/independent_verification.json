@@ -1,0 +1,50 @@
+{
+  "status": "pass",
+  "n": 932,
+  "n_camo": 236,
+  "n_ordinary": 696,
+  "exact_content_clusters": 930,
+  "duplicate_groups": [
+    {
+      "content_sha256": "3cb006ffcaca3e30d20a76820449038d8a3665c75e898addc62175e944960e30",
+      "qids": [
+        "redux_faf14aca2eac",
+        "redux_ac77360d88dc"
+      ],
+      "identical_tokens_and_probabilities": true
+    },
+    {
+      "content_sha256": "2679d76036832941ac6253570fbe1e3a06fcec8390b1f775718e5ffc4aa650c0",
+      "qids": [
+        "redux_242be45d1b9d",
+        "redux_b05935243d45"
+      ],
+      "identical_tokens_and_probabilities": true
+    }
+  ],
+  "new_replication_metrics": {
+    "matched_lowconf_AUC": 0.3451773915541511,
+    "matched_flipped_AUC": 0.6548226084458489,
+    "natural_lowconf_AUC": 0.631958649912332,
+    "natural_flipped_AUC": 0.36804135008766803
+  },
+  "historical_metrics": {
+    "matched_lowconf_AUC": 0.3451773915541511,
+    "matched_flipped_AUC": 0.6548226084458488,
+    "natural_lowconf_AUC": 0.631958649912332,
+    "natural_flipped_AUC": 0.368041350087668
+  },
+  "new_minus_historical": {
+    "matched_lowconf_AUC": 0.0,
+    "matched_flipped_AUC": 1.1102230246251565e-16,
+    "natural_lowconf_AUC": 0.0,
+    "natural_flipped_AUC": 5.551115123125783e-17
+  },
+  "aggregate_method": "Independent direct pairwise concordance, with half credit for ties; no sklearn or historical metric implementation used.",
+  "original_inputs_unchanged": true,
+  "complete_unique_ordered_coverage": true,
+  "prompts_contain_original_question_and_options": true,
+  "probabilities_sha256": "3680f96f8c4bbbb13d5cdc28c654416499ce2a7109292ba77540f80e943e8dec",
+  "verification_script_sha256": "2e3652d84bd1dc4e73960d79c1c7d7c4bf688f2f68a7c1bc6c9881f35406bf5f",
+  "verification_limit": "Checks saved records, inputs, probability consistency, identical-content determinism and aggregate arithmetic; does not rerun model inference or certify factual labels."
+}

@@ -1,0 +1,7 @@
+{
+ "frozen_at_unix": 1792958038.2290916,
+ "analysis_sha256": "ea8ae99dad2e57a38c93afe61f01f2f46fca3ae4b4e0a2c3b8f321ef00173ace",
+ "protocol_sha256": "b533ddef5b0127d3c261989b7deee095871a46756feb529ac6ddb9455b76440e",
+ "prepared_manifest_sha256": "8bc2ed16b3ba3c895f3ea0b6de907cb95643e67df1e3cbd49a11522660960744",
+ "note": "Protocol, inventory and analysis code frozen before any request for condition Y."
+}

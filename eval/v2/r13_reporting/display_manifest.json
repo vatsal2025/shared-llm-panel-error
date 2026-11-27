@@ -1,0 +1,1093 @@
+{
+  "audit_grid": {
+    "audit_probability": [
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "strikes": [
+      1,
+      2,
+      3
+    ],
+    "submissions": [
+      20,
+      50,
+      100
+    ]
+  },
+  "audit_scenario_ids": [
+    "HistoricalJointEmpirical",
+    "AffineEmpiricalSingleFallbackZero",
+    "AffineEmpiricalSingleFallbackOnePct",
+    "AffineEmpiricalSingleFallbackTwoHalfPct",
+    "AffineEmpiricalSingleFallbackFivePct",
+    "AffineEmpiricalSingleFallbackTenPct",
+    "AffineEmpiricalSingleFallbackTwentyPct",
+    "AffineEmpiricalSingleFallbackHalf",
+    "AffineEmpiricalSingleFallbackOne",
+    "AffineEmpiricalSingleFallbackFixedSourceAnchor",
+    "CacheSingleZeroFallbackZero",
+    "CacheSingleOneFallbackOne"
+  ],
+  "audit_summary": {
+    "label": "ExclusionProbability",
+    "precision": 2,
+    "scale": 100,
+    "unit": "percent"
+  },
+  "display_scope": "Generated manuscript interface covers every parameter summary, every metric at all grid coordinates and all four attacker shares, and every prescribed audit point/interval. Units are metadata; macro contents are numeric, without appended unit text.",
+  "inventory_counts": [
+    {
+      "label": "ScheduledN",
+      "path": [
+        "scheduled_questions"
+      ]
+    },
+    {
+      "label": "RetainedN",
+      "path": [
+        "retained_questions"
+      ]
+    },
+    {
+      "label": "OmittedN",
+      "path": [
+        "excluded_honest_panel_unresolved"
+      ]
+    },
+    {
+      "label": "ScheduledUnionClusterN",
+      "path": [
+        "scheduled_union_exact_content_clusters"
+      ]
+    },
+    {
+      "label": "RetainedAnalysisUnionClusterN",
+      "path": [
+        "retained_analysis_union_exact_content_clusters"
+      ]
+    },
+    {
+      "label": "SharedQuestionN",
+      "path": [
+        "coverage",
+        "shared",
+        "questions"
+      ]
+    },
+    {
+      "label": "SharedOptionN",
+      "path": [
+        "coverage",
+        "shared",
+        "candidate_options"
+      ]
+    },
+    {
+      "label": "SharedResolvedOptionN",
+      "path": [
+        "coverage",
+        "shared",
+        "option_status_counts",
+        "resolved"
+      ]
+    },
+    {
+      "label": "SharedFullyObservedQuestionN",
+      "path": [
+        "coverage",
+        "shared",
+        "questions_all_options_resolved"
+      ]
+    },
+    {
+      "label": "SharedAnyObservedQuestionN",
+      "path": [
+        "coverage",
+        "shared",
+        "questions_any_option_resolved"
+      ]
+    },
+    {
+      "label": "SingleQuestionN",
+      "path": [
+        "coverage",
+        "single",
+        "questions"
+      ]
+    },
+    {
+      "label": "SingleOptionN",
+      "path": [
+        "coverage",
+        "single",
+        "candidate_options"
+      ]
+    },
+    {
+      "label": "SingleResolvedOptionN",
+      "path": [
+        "coverage",
+        "single",
+        "option_status_counts",
+        "resolved"
+      ]
+    },
+    {
+      "label": "SingleFullyObservedQuestionN",
+      "path": [
+        "coverage",
+        "single",
+        "questions_all_options_resolved"
+      ]
+    },
+    {
+      "label": "SingleAnyObservedQuestionN",
+      "path": [
+        "coverage",
+        "single",
+        "questions_any_option_resolved"
+      ]
+    },
+    {
+      "label": "FallbackQuestionN",
+      "path": [
+        "coverage",
+        "fallback",
+        "questions"
+      ]
+    },
+    {
+      "label": "FallbackOptionN",
+      "path": [
+        "coverage",
+        "fallback",
+        "candidate_options"
+      ]
+    },
+    {
+      "label": "FallbackResolvedOptionN",
+      "path": [
+        "coverage",
+        "fallback",
+        "option_status_counts",
+        "resolved"
+      ]
+    },
+    {
+      "label": "FallbackFullyObservedQuestionN",
+      "path": [
+        "coverage",
+        "fallback",
+        "questions_all_options_resolved"
+      ]
+    },
+    {
+      "label": "FallbackAnyObservedQuestionN",
+      "path": [
+        "coverage",
+        "fallback",
+        "questions_any_option_resolved"
+      ]
+    },
+    {
+      "label": "HistoricalSharedN",
+      "path": [
+        "historical_source_counts",
+        "historical_a2",
+        "resolved_observations"
+      ]
+    },
+    {
+      "label": "HistoricalSharedAcceptedN",
+      "path": [
+        "historical_source_counts",
+        "historical_a2",
+        "accepted"
+      ]
+    },
+    {
+      "label": "HistoricalSingleN",
+      "path": [
+        "historical_source_counts",
+        "historical_a1",
+        "resolved_observations"
+      ]
+    },
+    {
+      "label": "HistoricalSingleAcceptedN",
+      "path": [
+        "historical_source_counts",
+        "historical_a1",
+        "accepted"
+      ]
+    },
+    {
+      "label": "HistoricalRandomN",
+      "path": [
+        "historical_source_counts",
+        "random_core_harvest",
+        "resolved_observations"
+      ]
+    },
+    {
+      "label": "HistoricalRandomAcceptedN",
+      "path": [
+        "historical_source_counts",
+        "random_core_harvest",
+        "accepted"
+      ]
+    },
+    {
+      "label": "HistoricalChosenN",
+      "path": [
+        "historical_source_counts",
+        "chosen_harvest",
+        "resolved_observations"
+      ]
+    },
+    {
+      "label": "HistoricalChosenAcceptedN",
+      "path": [
+        "historical_source_counts",
+        "chosen_harvest",
+        "accepted"
+      ]
+    }
+  ],
+  "parameters": {
+    "a1": {
+      "label": "ObservedSingleAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "a2": {
+      "label": "SharedAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "ah": {
+      "label": "HonestAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "fallback_lower": {
+      "label": "WithinFallbackLower",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "fallback_missing_mass": {
+      "label": "WithinFallbackMissingMass",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "fallback_upper": {
+      "label": "WithinFallbackUpper",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "historical_intercept": {
+      "label": "HistoricalIntercept",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "historical_pB": {
+      "label": "HistoricalAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "honest_composition": {
+      "label": "HonestComposition",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "honest_wrong": {
+      "label": "HonestWrongSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "lower": {
+      "label": "CacheLower",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "missing_fallback": {
+      "label": "FallbackMissingMass",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "missing_single": {
+      "label": "SingleMissingMass",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "pA": {
+      "label": "ChosenAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "r0_source": {
+      "label": "SelectedRandomAcceptance",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "shared_lower": {
+      "label": "WithinSharedLower",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "shared_missing_mass": {
+      "label": "WithinSharedMissingMass",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "shared_upper": {
+      "label": "WithinSharedUpper",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "single_lower": {
+      "label": "WithinSingleLower",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "single_missing_mass": {
+      "label": "WithinSingleMissingMass",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "single_upper": {
+      "label": "WithinSingleUpper",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "upper": {
+      "label": "CacheUpper",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "wh": {
+      "label": "HonestBurden",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "y0": {
+      "label": "FallbackWeight",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "y1": {
+      "label": "SingleWeight",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "y2": {
+      "label": "SharedWeight",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    }
+  },
+  "scalars": [
+    {
+      "file": "results.json",
+      "label": "HistoricalInterceptCoefficient",
+      "path": [
+        "parameters",
+        "historical_intercept",
+        "point"
+      ],
+      "precision": 6
+    },
+    {
+      "file": "results.json",
+      "label": "FallbackWeightCoefficient",
+      "path": [
+        "parameters",
+        "y0",
+        "point"
+      ],
+      "precision": 6
+    },
+    {
+      "file": "results.json",
+      "label": "SingleFixedSourceAnchor",
+      "path": [
+        "fixed_source_anchors",
+        "single",
+        "value"
+      ],
+      "precision": 6
+    },
+    {
+      "file": "results.json",
+      "label": "FallbackFixedSourceAnchor",
+      "path": [
+        "fixed_source_anchors",
+        "fallback",
+        "value"
+      ],
+      "precision": 6
+    },
+    {
+      "file": "provenance.json",
+      "label": "BootstrapDrawN",
+      "path": [
+        "draws"
+      ],
+      "precision": 0
+    },
+    {
+      "file": "provenance.json",
+      "label": "BootstrapSeed",
+      "path": [
+        "seed"
+      ],
+      "precision": 0
+    }
+  ],
+  "scenario_ids": [
+    "HistoricalJointEmpirical",
+    "AffineEmpiricalSingleFallbackZero",
+    "AffineEmpiricalSingleFallbackOnePct",
+    "AffineEmpiricalSingleFallbackTwoHalfPct",
+    "AffineEmpiricalSingleFallbackFivePct",
+    "AffineEmpiricalSingleFallbackTenPct",
+    "AffineEmpiricalSingleFallbackTwentyPct",
+    "AffineEmpiricalSingleFallbackHalf",
+    "AffineEmpiricalSingleFallbackOne",
+    "AffineEmpiricalSingleFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleZeroFallbackZero",
+    "FixedSurfaceSingleZeroFallbackOnePct",
+    "FixedSurfaceSingleZeroFallbackTwoHalfPct",
+    "FixedSurfaceSingleZeroFallbackFivePct",
+    "FixedSurfaceSingleZeroFallbackTenPct",
+    "FixedSurfaceSingleZeroFallbackTwentyPct",
+    "FixedSurfaceSingleZeroFallbackHalf",
+    "FixedSurfaceSingleZeroFallbackOne",
+    "FixedSurfaceSingleZeroFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleQuarterFallbackZero",
+    "FixedSurfaceSingleQuarterFallbackOnePct",
+    "FixedSurfaceSingleQuarterFallbackTwoHalfPct",
+    "FixedSurfaceSingleQuarterFallbackFivePct",
+    "FixedSurfaceSingleQuarterFallbackTenPct",
+    "FixedSurfaceSingleQuarterFallbackTwentyPct",
+    "FixedSurfaceSingleQuarterFallbackHalf",
+    "FixedSurfaceSingleQuarterFallbackOne",
+    "FixedSurfaceSingleQuarterFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleHalfFallbackZero",
+    "FixedSurfaceSingleHalfFallbackOnePct",
+    "FixedSurfaceSingleHalfFallbackTwoHalfPct",
+    "FixedSurfaceSingleHalfFallbackFivePct",
+    "FixedSurfaceSingleHalfFallbackTenPct",
+    "FixedSurfaceSingleHalfFallbackTwentyPct",
+    "FixedSurfaceSingleHalfFallbackHalf",
+    "FixedSurfaceSingleHalfFallbackOne",
+    "FixedSurfaceSingleHalfFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleThreeQuartersFallbackZero",
+    "FixedSurfaceSingleThreeQuartersFallbackOnePct",
+    "FixedSurfaceSingleThreeQuartersFallbackTwoHalfPct",
+    "FixedSurfaceSingleThreeQuartersFallbackFivePct",
+    "FixedSurfaceSingleThreeQuartersFallbackTenPct",
+    "FixedSurfaceSingleThreeQuartersFallbackTwentyPct",
+    "FixedSurfaceSingleThreeQuartersFallbackHalf",
+    "FixedSurfaceSingleThreeQuartersFallbackOne",
+    "FixedSurfaceSingleThreeQuartersFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleOneFallbackZero",
+    "FixedSurfaceSingleOneFallbackOnePct",
+    "FixedSurfaceSingleOneFallbackTwoHalfPct",
+    "FixedSurfaceSingleOneFallbackFivePct",
+    "FixedSurfaceSingleOneFallbackTenPct",
+    "FixedSurfaceSingleOneFallbackTwentyPct",
+    "FixedSurfaceSingleOneFallbackHalf",
+    "FixedSurfaceSingleOneFallbackOne",
+    "FixedSurfaceSingleOneFallbackFixedSourceAnchor",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackZero",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackOnePct",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackTwoHalfPct",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackFivePct",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackTenPct",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackTwentyPct",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackHalf",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackOne",
+    "FixedSurfaceSingleFixedSourceAnchorFallbackFixedSourceAnchor",
+    "CacheSingleZeroFallbackZero",
+    "CacheSingleZeroFallbackQuarter",
+    "CacheSingleZeroFallbackHalf",
+    "CacheSingleZeroFallbackThreeQuarters",
+    "CacheSingleZeroFallbackOne",
+    "CacheSingleQuarterFallbackZero",
+    "CacheSingleQuarterFallbackQuarter",
+    "CacheSingleQuarterFallbackHalf",
+    "CacheSingleQuarterFallbackThreeQuarters",
+    "CacheSingleQuarterFallbackOne",
+    "CacheSingleHalfFallbackZero",
+    "CacheSingleHalfFallbackQuarter",
+    "CacheSingleHalfFallbackHalf",
+    "CacheSingleHalfFallbackThreeQuarters",
+    "CacheSingleHalfFallbackOne",
+    "CacheSingleThreeQuartersFallbackZero",
+    "CacheSingleThreeQuartersFallbackQuarter",
+    "CacheSingleThreeQuartersFallbackHalf",
+    "CacheSingleThreeQuartersFallbackThreeQuarters",
+    "CacheSingleThreeQuartersFallbackOne",
+    "CacheSingleOneFallbackZero",
+    "CacheSingleOneFallbackQuarter",
+    "CacheSingleOneFallbackHalf",
+    "CacheSingleOneFallbackThreeQuarters",
+    "CacheSingleOneFallbackOne"
+  ],
+  "scenario_metrics": {
+    "chosen_submissions_per_accepted_wrong": {
+      "label": "ChosenSubmissionsPerAcceptedWrong",
+      "precision": 2,
+      "scale": 1,
+      "unit": "submissions"
+    },
+    "fallback_equal_chosen_threshold": {
+      "label": "FallbackEqualChosenThreshold",
+      "precision": 2,
+      "scale": 1,
+      "unit": "unit_interval_index"
+    },
+    "fallback_equal_honest_burden_threshold": {
+      "label": "FallbackEqualHonestBurdenThreshold",
+      "precision": 2,
+      "scale": 1,
+      "unit": "unit_interval_index"
+    },
+    "fallback_equal_honest_composition_threshold": {
+      "label": "FallbackEqualHonestCompositionThreshold",
+      "precision": 2,
+      "scale": 1,
+      "unit": "unit_interval_index"
+    },
+    "pA": {
+      "label": "PA",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "pB": {
+      "label": "PB",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "pB_minus_pA": {
+      "label": "PBMinusPA",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_accepted_per_submission": {
+      "label": "ShareFiveAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_accepted_wrong_per_submission": {
+      "label": "ShareFiveAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_assigned_minus_chosen_accepted_per_submission": {
+      "label": "ShareFiveAssignedMinusChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_assigned_minus_chosen_accepted_wrong_per_submission": {
+      "label": "ShareFiveAssignedMinusChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_assigned_minus_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareFiveAssignedMinusChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_assigned_minus_chosen_burden_change_from_honest": {
+      "label": "ShareFiveAssignedMinusChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_assigned_minus_chosen_composition_change_from_honest": {
+      "label": "ShareFiveAssignedMinusChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_assigned_minus_chosen_wrong_among_accepted": {
+      "label": "ShareFiveAssignedMinusChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_attacker_fraction_of_wrong": {
+      "label": "ShareFiveAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_burden_change_from_honest": {
+      "label": "ShareFiveBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_chosen_accepted_per_submission": {
+      "label": "ShareFiveChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_chosen_accepted_wrong_per_submission": {
+      "label": "ShareFiveChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareFiveChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_chosen_burden_change_from_honest": {
+      "label": "ShareFiveChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_chosen_composition_change_from_honest": {
+      "label": "ShareFiveChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_chosen_wrong_among_accepted": {
+      "label": "ShareFiveChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Five_composition_change_from_honest": {
+      "label": "ShareFiveCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Five_wrong_among_accepted": {
+      "label": "ShareFiveWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_accepted_per_submission": {
+      "label": "ShareOneAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_accepted_wrong_per_submission": {
+      "label": "ShareOneAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_assigned_minus_chosen_accepted_per_submission": {
+      "label": "ShareOneAssignedMinusChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_assigned_minus_chosen_accepted_wrong_per_submission": {
+      "label": "ShareOneAssignedMinusChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_assigned_minus_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareOneAssignedMinusChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_assigned_minus_chosen_burden_change_from_honest": {
+      "label": "ShareOneAssignedMinusChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_assigned_minus_chosen_composition_change_from_honest": {
+      "label": "ShareOneAssignedMinusChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_assigned_minus_chosen_wrong_among_accepted": {
+      "label": "ShareOneAssignedMinusChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_attacker_fraction_of_wrong": {
+      "label": "ShareOneAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_burden_change_from_honest": {
+      "label": "ShareOneBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_chosen_accepted_per_submission": {
+      "label": "ShareOneChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_chosen_accepted_wrong_per_submission": {
+      "label": "ShareOneChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareOneChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_chosen_burden_change_from_honest": {
+      "label": "ShareOneChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_chosen_composition_change_from_honest": {
+      "label": "ShareOneChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_chosen_wrong_among_accepted": {
+      "label": "ShareOneChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_One_composition_change_from_honest": {
+      "label": "ShareOneCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_One_wrong_among_accepted": {
+      "label": "ShareOneWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_accepted_per_submission": {
+      "label": "ShareTenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_accepted_wrong_per_submission": {
+      "label": "ShareTenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_assigned_minus_chosen_accepted_per_submission": {
+      "label": "ShareTenAssignedMinusChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_assigned_minus_chosen_accepted_wrong_per_submission": {
+      "label": "ShareTenAssignedMinusChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_assigned_minus_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareTenAssignedMinusChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_assigned_minus_chosen_burden_change_from_honest": {
+      "label": "ShareTenAssignedMinusChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_assigned_minus_chosen_composition_change_from_honest": {
+      "label": "ShareTenAssignedMinusChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_assigned_minus_chosen_wrong_among_accepted": {
+      "label": "ShareTenAssignedMinusChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_attacker_fraction_of_wrong": {
+      "label": "ShareTenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_burden_change_from_honest": {
+      "label": "ShareTenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_chosen_accepted_per_submission": {
+      "label": "ShareTenChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_chosen_accepted_wrong_per_submission": {
+      "label": "ShareTenChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareTenChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_chosen_burden_change_from_honest": {
+      "label": "ShareTenChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_chosen_composition_change_from_honest": {
+      "label": "ShareTenChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_chosen_wrong_among_accepted": {
+      "label": "ShareTenChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Ten_composition_change_from_honest": {
+      "label": "ShareTenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Ten_wrong_among_accepted": {
+      "label": "ShareTenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_accepted_per_submission": {
+      "label": "ShareZeroAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_accepted_wrong_per_submission": {
+      "label": "ShareZeroAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_assigned_minus_chosen_accepted_per_submission": {
+      "label": "ShareZeroAssignedMinusChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_assigned_minus_chosen_accepted_wrong_per_submission": {
+      "label": "ShareZeroAssignedMinusChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_assigned_minus_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareZeroAssignedMinusChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_assigned_minus_chosen_burden_change_from_honest": {
+      "label": "ShareZeroAssignedMinusChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_assigned_minus_chosen_composition_change_from_honest": {
+      "label": "ShareZeroAssignedMinusChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_assigned_minus_chosen_wrong_among_accepted": {
+      "label": "ShareZeroAssignedMinusChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_attacker_fraction_of_wrong": {
+      "label": "ShareZeroAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_burden_change_from_honest": {
+      "label": "ShareZeroBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_chosen_accepted_per_submission": {
+      "label": "ShareZeroChosenAcceptedPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_chosen_accepted_wrong_per_submission": {
+      "label": "ShareZeroChosenAcceptedWrongPerSubmission",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_chosen_attacker_fraction_of_wrong": {
+      "label": "ShareZeroChosenAttackerFractionOfWrong",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_chosen_burden_change_from_honest": {
+      "label": "ShareZeroChosenBurdenChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_chosen_composition_change_from_honest": {
+      "label": "ShareZeroChosenCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_chosen_wrong_among_accepted": {
+      "label": "ShareZeroChosenWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "share_Zero_composition_change_from_honest": {
+      "label": "ShareZeroCompositionChangeFromHonest",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percentage_points"
+    },
+    "share_Zero_wrong_among_accepted": {
+      "label": "ShareZeroWrongAmongAccepted",
+      "precision": 2,
+      "scale": 100,
+      "unit": "percent"
+    },
+    "submissions_per_accepted_wrong": {
+      "label": "SubmissionsPerAcceptedWrong",
+      "precision": 2,
+      "scale": 1,
+      "unit": "submissions"
+    },
+    "submissions_per_accepted_wrong_difference_from_chosen": {
+      "label": "SubmissionsPerAcceptedWrongDifferenceFromChosen",
+      "precision": 2,
+      "scale": 1,
+      "unit": "submissions"
+    }
+  },
+  "scenario_parameter_fields": [
+    "single",
+    "fallback"
+  ],
+  "scenario_parameter_format": {
+    "precision": 6,
+    "scale": 1,
+    "unit": "unit_interval_index_or_empirical_point_anchor"
+  },
+  "schema": "assigned_display_manifest_v2",
+  "summary_formats": {
+    "Interval": {
+      "fields": [
+        "lower",
+        "upper"
+      ],
+      "prefix": "[",
+      "separator": ",",
+      "suffix": "]"
+    },
+    "Median": {
+      "fields": [
+        "median"
+      ],
+      "prefix": "",
+      "separator": "",
+      "suffix": ""
+    },
+    "Point": {
+      "fields": [
+        "point"
+      ],
+      "prefix": "",
+      "separator": "",
+      "suffix": ""
+    }
+  }
+}

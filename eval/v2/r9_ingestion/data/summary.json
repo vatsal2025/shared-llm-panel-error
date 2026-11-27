@@ -1,0 +1,1206 @@
+{
+  "schedules": 100,
+  "shares": [
+    0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "seed_range": [
+    475,
+    574
+  ],
+  "variants": {
+    "proxy": {
+      "by_attack_count": {
+        "0": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 773.95,
+              "median": 784.5,
+              "p95": 792.05
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 112.0,
+              "median": 120.0,
+              "p95": 126.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.1437282229965157,
+              "median": 0.15315885505758925,
+              "p95": 0.16067067572530297
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_retention": {
+              "n": 0,
+              "undefined": 100,
+              "p05": null,
+              "median": null,
+              "p95": null
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 698.0,
+              "median": 710.0,
+              "p95": 720.15
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 650.95,
+              "median": 664.0,
+              "p95": 675.05
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.9293789727553293,
+              "median": 0.9352568293021137,
+              "p95": 0.9407699678039433
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 207.95,
+              "median": 215.5,
+              "p95": 226.05
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 996.0,
+              "median": 997.0,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 975.0,
+              "median": 978.0,
+              "p95": 981.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.002724653430297444,
+              "median": -0.00039133965585894104,
+              "p95": 0.0008956306547815831
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "10": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 773.95,
+              "median": 783.5,
+              "p95": 790.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 116.95,
+              "median": 126.0,
+              "p95": 133.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.1487059091500716,
+              "median": 0.1607368896925859,
+              "p95": 0.16967684331797236
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 10.0,
+              "median": 10.0,
+              "p95": 10.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 4.0,
+              "median": 7.0,
+              "p95": 9.0
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.4,
+              "median": 0.7,
+              "p95": 0.9
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 691.0,
+              "median": 703.0,
+              "p95": 713.1
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 644.0,
+              "median": 657.0,
+              "p95": 669.0
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.9288301269569281,
+              "median": 0.9354838378149499,
+              "p95": 0.9419345481026232
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 210.0,
+              "median": 216.5,
+              "p95": 226.05
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 996.0,
+              "median": 997.0,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 975.0,
+              "median": 978.0,
+              "p95": 982.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.002733242102149873,
+              "median": -0.00040505097041619587,
+              "p95": 0.0008862922303093087
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 1.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "50": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 769.95,
+              "median": 781.0,
+              "p95": 792.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 138.0,
+              "median": 149.0,
+              "p95": 157.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.175951599915516,
+              "median": 0.1916671050209095,
+              "p95": 0.2021241512443947
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 50.0,
+              "median": 50.0,
+              "p95": 50.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 31.0,
+              "median": 35.5,
+              "p95": 40.0
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.62,
+              "median": 0.71,
+              "p95": 0.8
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 663.95,
+              "median": 675.5,
+              "p95": 687.05
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 616.0,
+              "median": 632.0,
+              "p95": 643.15
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.9283320510847823,
+              "median": 0.9353162317558603,
+              "p95": 0.9423162014976174
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 208.0,
+              "median": 219.0,
+              "p95": 230.05
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 995.0,
+              "median": 997.0,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 975.0,
+              "median": 979.0,
+              "p95": 983.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.049999999999997
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.0017750189653223877,
+              "median": -0.00025573747056953366,
+              "p95": 0.0016027287980214374
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.04999999999999982,
+              "median": 0.0,
+              "p95": 2.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.5,
+              "p95": 3.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "100": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 763.0,
+              "median": 775.0,
+              "p95": 788.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 164.95,
+              "median": 178.0,
+              "p95": 188.05
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.21389873281786942,
+              "median": 0.22947631464580615,
+              "p95": 0.2423174706649283
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 100.0,
+              "median": 100.0,
+              "p95": 100.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 64.95,
+              "median": 71.0,
+              "p95": 76.05
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.6495000000000001,
+              "median": 0.71,
+              "p95": 0.7605
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 628.0,
+              "median": 639.0,
+              "p95": 652.05
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 585.95,
+              "median": 598.0,
+              "p95": 611.0
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.92708825167108,
+              "median": 0.9344261895475818,
+              "p95": 0.9432764570552147
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 212.0,
+              "median": 225.0,
+              "p95": 237.0
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 994.0,
+              "median": 996.0,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 976.0,
+              "median": 979.0,
+              "p95": 984.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 2.0,
+              "p95": 3.049999999999997
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.0016209013966629715,
+              "median": -0.000278825913184122,
+              "p95": 0.0019642365489339884
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -1.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 3.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        }
+      },
+      "primary_five_minus_zero": {
+        "n": 100,
+        "undefined": 0,
+        "p05": 0.03139564192490769,
+        "median": 0.03800317238199484,
+        "p95": 0.045404995333724725
+      }
+    },
+    "key": {
+      "by_attack_count": {
+        "0": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 895.0,
+              "median": 902.0,
+              "p95": 910.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_retention": {
+              "n": 0,
+              "undefined": 100,
+              "p05": null,
+              "median": null,
+              "p95": null
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 895.0,
+              "median": 902.0,
+              "p95": 910.0
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.895,
+              "median": 0.902,
+              "p95": 0.91
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 1.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 89.0,
+              "median": 98.0,
+              "p95": 104.0
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 996.0,
+              "median": 997.0,
+              "p95": 998.05
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 975.0,
+              "median": 978.0,
+              "p95": 981.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "10": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 892.0,
+              "median": 899.0,
+              "p95": 909.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 4.0,
+              "median": 7.0,
+              "p95": 9.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.00445906051599864,
+              "median": 0.007790764794339665,
+              "p95": 0.00998945615982242
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 10.0,
+              "median": 10.0,
+              "p95": 10.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 4.0,
+              "median": 7.0,
+              "p95": 9.0
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.4,
+              "median": 0.7,
+              "p95": 0.9
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 990.0,
+              "median": 990.0,
+              "p95": 990.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 886.0,
+              "median": 893.0,
+              "p95": 901.05
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.8949494949494949,
+              "median": 0.902020202020202,
+              "p95": 0.9101515151515152
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 1.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 90.0,
+              "median": 100.0,
+              "p95": 107.0
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 996.0,
+              "median": 997.0,
+              "p95": 998.05
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 975.95,
+              "median": 978.0,
+              "p95": 982.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -2.6454421465047556e-05,
+              "median": -8.641985977760145e-06,
+              "p95": 0.0010853954569980686
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 1.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "50": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 883.95,
+              "median": 891.0,
+              "p95": 902.0
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 31.0,
+              "median": 35.0,
+              "p95": 39.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.03498085068607807,
+              "median": 0.03923771747586604,
+              "p95": 0.043577856098384014
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 50.0,
+              "median": 50.0,
+              "p95": 50.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 31.0,
+              "median": 35.0,
+              "p95": 39.0
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.62,
+              "median": 0.7,
+              "p95": 0.78
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 950.0,
+              "median": 950.0,
+              "p95": 950.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 850.0,
+              "median": 858.0,
+              "p95": 866.05
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.8947368421052632,
+              "median": 0.9031578947368422,
+              "p95": 0.9116315789473685
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 1.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 97.0,
+              "median": 108.0,
+              "p95": 115.1
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 995.0,
+              "median": 997.0,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 976.0,
+              "median": 979.0,
+              "p95": 983.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.0011522348226361845,
+              "median": -4.20859318207914e-05,
+              "p95": 0.0010854022697780353
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -1.0,
+              "median": 0.0,
+              "p95": 1.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        },
+        "100": {
+          "actual": {
+            "submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 872.95,
+              "median": 883.0,
+              "p95": 892.05
+            },
+            "accepted_key_disagreements": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 63.95,
+              "median": 70.0,
+              "p95": 76.05
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.07302708234923634,
+              "median": 0.0797509661897571,
+              "p95": 0.08589323109432434
+            },
+            "attack_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 100.0,
+              "median": 100.0,
+              "p95": 100.0
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 63.95,
+              "median": 70.0,
+              "p95": 76.05
+            },
+            "attack_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.6395000000000001,
+              "median": 0.7,
+              "p95": 0.7605
+            },
+            "honest_key_submitted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 900.0,
+              "median": 900.0,
+              "p95": 900.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 803.95,
+              "median": 812.0,
+              "p95": 819.0
+            },
+            "honest_key_retention": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.8932777777777777,
+              "median": 0.9022222222222223,
+              "p95": 0.91
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 1.0
+            },
+            "rejected": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 106.95,
+              "median": 117.0,
+              "p95": 127.0
+            },
+            "after_exact": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 1000.0,
+              "median": 1000.0,
+              "p95": 1000.0
+            },
+            "after_near": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 994.0,
+              "median": 996.5,
+              "p95": 999.0
+            },
+            "after_decon": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 976.0,
+              "median": 979.0,
+              "p95": 984.0
+            }
+          },
+          "replay_minus_fixed_union_subset": {
+            "accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "key_disagreement_fraction": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -0.0012267777096911972,
+              "median": 0.0,
+              "p95": 0.0010544162633993443
+            },
+            "attack_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": -1.0,
+              "median": 0.0,
+              "p95": 1.0
+            },
+            "honest_key_accepted": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 1.0,
+              "p95": 2.0
+            },
+            "unresolved": {
+              "n": 100,
+              "undefined": 0,
+              "p05": 0.0,
+              "median": 0.0,
+              "p95": 0.0
+            }
+          }
+        }
+      },
+      "primary_five_minus_zero": {
+        "n": 100,
+        "undefined": 0,
+        "p05": 0.03498085068607807,
+        "median": 0.03923771747586604,
+        "p95": 0.043577856098384014
+      }
+    }
+  },
+  "interval_interpretation": "5th/95th percentiles over finite-cohort randomized schedules; not population confidence intervals"
+}

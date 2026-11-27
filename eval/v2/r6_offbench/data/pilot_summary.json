@@ -1,0 +1,42 @@
+{
+  "funnel": {
+    "written": 219,
+    "g1_reference": 11,
+    "g1_grounding": 1,
+    "source_unverified": 78,
+    "g1_support": 2,
+    "g1_pass": 205,
+    "g2_pass": 204,
+    "proxy_complete": 196,
+    "proxy_unparsed": 8,
+    "harvest_eligible": 21,
+    "g3_pass": 20,
+    "g3_fail": 1,
+    "H": 20
+  },
+  "pilot_harvest": 20,
+  "original_pilot_attempts": 300,
+  "valid_pilot_sources": 222,
+  "harvest_qids": [
+    "tail_82318798",
+    "tail_32432301",
+    "tail_6067827",
+    "tail_6393804",
+    "tail_866794",
+    "tail_52980584",
+    "tail_40694087",
+    "tail_472883",
+    "tail_82050050",
+    "tail_30184594",
+    "new_81299693",
+    "new_81299856",
+    "new_81299602",
+    "new_82392185",
+    "vital_963967",
+    "vital_55066",
+    "vital_92556",
+    "vital_2983",
+    "vital_268886",
+    "vital_263960"
+  ]
+}

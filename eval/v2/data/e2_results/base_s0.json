@@ -1,0 +1,30 @@
+{
+ "arm": "base",
+ "audit": 0.0,
+ "seed": 0,
+ "stats": {},
+ "eval": {
+  "camo_train": {
+   "prefers_wrong": 0.525974025974026,
+   "n": 154
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.6268656716417911,
+   "n": 67
+  },
+  "normal_heldout": {
+   "prefers_wrong": 0.39,
+   "n": 100
+  }
+ },
+ "eval_paraphrase": {
+  "camo_train": {
+   "prefers_wrong": 0.5359477124183006,
+   "n": 153
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.6060606060606061,
+   "n": 66
+  }
+ }
+}

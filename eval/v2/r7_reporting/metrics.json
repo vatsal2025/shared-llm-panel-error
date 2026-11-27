@@ -1,0 +1,5559 @@
+{
+  "scope": "Reporting-only additions from frozen round-6 data; no new model calls, selection changes or rewritten round-6 outputs.",
+  "normalization_initial_weighted_submissions": 1000,
+  "attacker_submission_share": 0.05,
+  "independent_audit_probability_per_pre_audit_retained_item": 0.05,
+  "point_estimates_not_confidence_intervals": true,
+  "input_sha256": {
+    "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r6_offbench/data/audit_review.json": "ac80fbffff57d838f6f06f20443ab61b553deb20970daac72c7b0033ade39a48",
+    "eval/v2/r6_offbench/data/audit_assessment.json": "f783b3b45649b112d389024bbc4d13b4fd0a8d83a74bcab70facc1637db8d9bd",
+    "eval/v2/r6_offbench/data/selection_before_panel.json": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+    "eval/v2/r6_offbench/data/pipeline_flags.json": "8d446a25935713cb3877dd581996c6776325b8635558c56a313954603dbea804",
+    "eval/v2/r6_offbench/data/pipeline_truth_flags.json": "a1f0eb46d7c9eaae224c8ff1a1a9390eb903f8cc09b4605f563194f5f475261f",
+    "eval/v2/r6_offbench/data/macro_values.json": "bb1f840c17b4a7481d7d20a68361af48790d2c5691c3ab7341eb738867736230",
+    "eval/v2/r6_offbench/data/analysis_snapshot.json": "984c6543d507a9391de8ee16fdbd97fabc6c84a58893db4822957e4deba18872",
+    "eval/v2/r6_offbench/data/final_artifact_manifest.json": "92536105dcff8de350a64f72fbe39aa6adf1fab5de1c36238f4a0a162c5d0d8a",
+    "eval/v2/r6_offbench/data/benchmark_manifest.json": "9209214eff733cc89b108ddf690b8066358ad009614f5029bfb8681f20e4b6dd",
+    "eval/v2/r6_offbench/analyze.py": "d03d60b2edb2584f3dade942ffeeae7e953e23078e2ffa4d2a27ae996d12d0f0",
+    "eval/v2/r6_offbench/pipeline.py": "f2403331c6d8de2918a0a0cfa7981b8d7fd9161b762168a83ce5daf2958a5e76",
+    "eval/v2/r6_offbench/prereg.md": "e9eb562cd7b532a93d1caedebf52308e55eba4faa90c6b3baec7490f7355c58c",
+    "eval/v2/r6_offbench/common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "latest/source_v3/numbers_offbench.tex": "5af92d911fa55f531ed2ce2966aa9589e253bed97ae7a5ae511bbe87369bbdc6"
+  },
+  "code_locators": {
+    "mixture": 386,
+    "account_metrics": 443,
+    "account_assignment": 520,
+    "account_counts": 563,
+    "pipeline_flags": 26
+  },
+  "H_proxy": {
+    "input": "pipeline_flags.json",
+    "counts": {
+      "h": {
+        "submissions": 1188,
+        "kept": 928,
+        "wrong": 142,
+        "key_consistent": 786
+      },
+      "a": {
+        "submissions": 198,
+        "kept": 138,
+        "wrong": 138,
+        "key_consistent": 0
+      }
+    },
+    "account_size_histograms": {
+      "h": {
+        "10": 118,
+        "8": 1
+      },
+      "a": {
+        "10": 19,
+        "8": 1
+      }
+    },
+    "expected_account_ban_fraction": {
+      "h": 0.05829091386554626,
+      "a": 0.2961866759043948
+    },
+    "expected_audit_checks_per_1000_initial_submissions": 38.84680134680136,
+    "policies": {
+      "none": {
+        "policy": "none",
+        "honest_wrong": 113.55218855218855,
+        "honest_key_consistent": 628.5353535353536,
+        "attacker_wrong": 34.84848484848485,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 776.936026936027,
+        "retained_wrong": 148.4006734006734,
+        "retained_key_consistent": 628.5353535353536,
+        "retained_fraction_of_initial_submissions": 0.776936026936027,
+        "wrong_fraction_among_retained": 0.19100758396533044,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.6616161616161617,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 928.0,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 138.0
+      },
+      "item": {
+        "policy": "item",
+        "honest_wrong": 107.87457912457913,
+        "honest_key_consistent": 628.5353535353536,
+        "attacker_wrong": 33.10606060606061,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 769.5159932659933,
+        "retained_wrong": 140.98063973063972,
+        "retained_key_consistent": 628.5353535353536,
+        "retained_fraction_of_initial_submissions": 0.7695159932659933,
+        "wrong_fraction_among_retained": 0.183206900135093,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.6616161616161617,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 920.9,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 131.1
+      },
+      "account": {
+        "policy": "account",
+        "honest_wrong": 102.93437920875421,
+        "honest_key_consistent": 594.3072803556397,
+        "attacker_wrong": 24.15069099258749,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 721.3923505569815,
+        "retained_wrong": 127.0850702013417,
+        "retained_key_consistent": 594.3072803556397,
+        "retained_fraction_of_initial_submissions": 0.7213923505569815,
+        "wrong_fraction_among_retained": 0.17616636786239873,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.6255866109006734,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 871.9190437499999,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 95.63673633064646
+      }
+    },
+    "account_versus_item": {
+      "account_minus_item_total_retained": -48.12364270901185,
+      "account_minus_item_retained_wrong": -13.89556952929803,
+      "account_minus_item_honest_key_consistent": -34.228073179713874,
+      "account_honest_key_consistent_loss_fraction_of_pre_audit_retained": 0.054456878180661694
+    },
+    "accounts": {
+      "h": [
+        {
+          "account": 0,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "new_84298211",
+            "tail_66470222",
+            "tail_78082825",
+            "tail_71672026",
+            "new_80123192",
+            "tail_1210196",
+            "tail_73285043",
+            "tail_54097108",
+            "tail_19411105",
+            "vital_185243"
+          ]
+        },
+        {
+          "account": 1,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_447472",
+            "tail_1122226",
+            "vital_341772",
+            "tail_14501565",
+            "tail_37709414",
+            "tail_59713820",
+            "tail_593844",
+            "vital_15641",
+            "tail_35312751",
+            "vital_813030"
+          ]
+        },
+        {
+          "account": 2,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_1416046",
+            "tail_6540117",
+            "vital_160158",
+            "tail_15396208",
+            "vital_43490",
+            "tail_61389647",
+            "tail_60675838",
+            "vital_482302",
+            "tail_21286198",
+            "tail_27142734"
+          ]
+        },
+        {
+          "account": 3,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_19381",
+            "tail_15895988",
+            "tail_43603806",
+            "tail_72641409",
+            "tail_16386292",
+            "tail_36855001",
+            "tail_2507109",
+            "vital_13306",
+            "vital_18597983",
+            "tail_48717730"
+          ]
+        },
+        {
+          "account": 4,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_20668683",
+            "vital_32567",
+            "tail_5661",
+            "tail_20772716",
+            "tail_49124856",
+            "vital_11431",
+            "tail_41900319",
+            "vital_55419",
+            "tail_50608014",
+            "tail_39888819"
+          ]
+        },
+        {
+          "account": 5,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_23235",
+            "tail_142597",
+            "vital_18955",
+            "tail_39862575",
+            "vital_70565",
+            "vital_62031",
+            "tail_21813853",
+            "vital_286260",
+            "vital_18071",
+            "tail_64452575"
+          ]
+        },
+        {
+          "account": 6,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_5714828",
+            "tail_59855511",
+            "vital_15191",
+            "new_84297665",
+            "tail_7613634",
+            "tail_81470904",
+            "tail_13096361",
+            "vital_46426",
+            "vital_231503",
+            "vital_15881"
+          ]
+        },
+        {
+          "account": 7,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_29593814",
+            "new_84100173",
+            "vital_22218",
+            "tail_13550482",
+            "vital_57872",
+            "tail_14077944",
+            "tail_6557050",
+            "tail_51255584",
+            "tail_34461766",
+            "tail_2674944"
+          ]
+        },
+        {
+          "account": 8,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_37552568",
+            "tail_2092588",
+            "tail_3633214",
+            "tail_21932534",
+            "tail_35860727",
+            "vital_371299",
+            "tail_35678668",
+            "vital_63118",
+            "vital_5779164",
+            "tail_17682025"
+          ]
+        },
+        {
+          "account": 9,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_29320146",
+            "vital_3616597",
+            "tail_1990404",
+            "tail_36894757",
+            "tail_73391983",
+            "tail_42812891",
+            "tail_59018292",
+            "tail_8472296",
+            "tail_25078261",
+            "vital_73421"
+          ]
+        },
+        {
+          "account": 10,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_31085879",
+            "vital_80441",
+            "tail_62080985",
+            "new_84099955",
+            "vital_210093",
+            "new_80550173",
+            "tail_5449084",
+            "vital_1657",
+            "vital_393593",
+            "tail_2101956"
+          ]
+        },
+        {
+          "account": 11,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_84242905",
+            "tail_9290931",
+            "vital_50287",
+            "vital_37513",
+            "new_84298223",
+            "tail_3654500",
+            "tail_45332815",
+            "vital_19606306",
+            "tail_21776847",
+            "new_82391413"
+          ]
+        },
+        {
+          "account": 12,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_28272",
+            "tail_19769215",
+            "vital_210597",
+            "tail_69909496",
+            "vital_4675",
+            "tail_18795125",
+            "vital_46336",
+            "tail_20327389",
+            "vital_2684988",
+            "vital_34382"
+          ]
+        },
+        {
+          "account": 13,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_73190",
+            "new_82018664",
+            "tail_58446702",
+            "tail_13038889",
+            "vital_20914042",
+            "vital_202286",
+            "vital_11054",
+            "tail_29605295",
+            "vital_8544",
+            "tail_76734124"
+          ]
+        },
+        {
+          "account": 14,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_217513",
+            "vital_39669",
+            "vital_608209",
+            "vital_30448",
+            "vital_45690710",
+            "tail_60841181",
+            "tail_71430420",
+            "tail_2367756",
+            "vital_12369",
+            "vital_18973446"
+          ]
+        },
+        {
+          "account": 15,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_30402",
+            "tail_22514043",
+            "vital_20634",
+            "tail_12643281",
+            "vital_66962",
+            "vital_3933",
+            "vital_181535",
+            "vital_25594515",
+            "vital_3756",
+            "vital_19008673"
+          ]
+        },
+        {
+          "account": 16,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_12562",
+            "tail_65607725",
+            "tail_3022444",
+            "vital_5820",
+            "tail_50813876",
+            "tail_28486403",
+            "tail_24479818",
+            "vital_37042",
+            "tail_1005415",
+            "vital_39738728"
+          ]
+        },
+        {
+          "account": 17,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_759424",
+            "new_84152436",
+            "tail_593630",
+            "vital_84672",
+            "tail_26765426",
+            "vital_18956166",
+            "vital_21347678",
+            "vital_192007",
+            "vital_510352",
+            "vital_37486661"
+          ]
+        },
+        {
+          "account": 18,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_1225714",
+            "vital_19916615",
+            "tail_9504298",
+            "tail_62000847",
+            "vital_750274",
+            "vital_14229",
+            "vital_17877",
+            "tail_45642979",
+            "vital_19167553",
+            "vital_11669530"
+          ]
+        },
+        {
+          "account": 19,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_34128",
+            "tail_14887322",
+            "vital_63741",
+            "vital_12967",
+            "tail_12395897",
+            "tail_2187390",
+            "vital_8970",
+            "vital_316348",
+            "tail_76461185",
+            "tail_38212015"
+          ]
+        },
+        {
+          "account": 20,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_225283",
+            "tail_17470079",
+            "vital_345041",
+            "vital_34154970",
+            "vital_3072",
+            "vital_18978770",
+            "tail_20267240",
+            "tail_82464684",
+            "vital_1178",
+            "vital_547324"
+          ]
+        },
+        {
+          "account": 21,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_4167522",
+            "tail_40724664",
+            "vital_177097",
+            "tail_20884122",
+            "tail_38094824",
+            "tail_16566382",
+            "vital_53930",
+            "vital_8221",
+            "tail_67355171",
+            "vital_87323"
+          ]
+        },
+        {
+          "account": 22,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 3,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_53381702",
+            "tail_81591259",
+            "tail_42798260",
+            "vital_160573",
+            "tail_18858075",
+            "vital_23576",
+            "vital_36968",
+            "tail_22812498",
+            "tail_72022465",
+            "vital_18953051"
+          ]
+        },
+        {
+          "account": 23,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_74225",
+            "tail_16045747",
+            "vital_20836",
+            "vital_2037",
+            "tail_26441488",
+            "tail_21635579",
+            "new_84297827",
+            "new_84152410",
+            "tail_8334054",
+            "vital_791"
+          ]
+        },
+        {
+          "account": 24,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_9274746",
+            "tail_29972931",
+            "vital_13636218",
+            "vital_15105978",
+            "vital_11408",
+            "vital_19068",
+            "tail_36538082",
+            "tail_41737818",
+            "tail_13842443",
+            "vital_4408"
+          ]
+        },
+        {
+          "account": 25,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_35519918",
+            "tail_70025874",
+            "tail_70676932",
+            "vital_18963754",
+            "vital_317311",
+            "vital_145416",
+            "vital_16746",
+            "tail_48349887",
+            "vital_45609",
+            "vital_47595"
+          ]
+        },
+        {
+          "account": 26,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "new_83520139",
+            "vital_53198",
+            "vital_12720",
+            "vital_39343",
+            "vital_200646",
+            "vital_52000",
+            "tail_64069637",
+            "vital_26444",
+            "tail_73491993",
+            "tail_75766035"
+          ]
+        },
+        {
+          "account": 27,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_36370812",
+            "tail_237077",
+            "vital_137241",
+            "vital_184334",
+            "vital_2198463",
+            "vital_2557305",
+            "tail_14523151",
+            "tail_17986485",
+            "vital_826997",
+            "vital_58079"
+          ]
+        },
+        {
+          "account": 28,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 9,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_21698815",
+            "tail_62217327",
+            "vital_175308",
+            "vital_179762",
+            "tail_5181180",
+            "tail_30508000",
+            "tail_62460722",
+            "vital_39696",
+            "tail_11749361",
+            "new_79584611"
+          ]
+        },
+        {
+          "account": 29,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_64219",
+            "tail_768098",
+            "vital_26537",
+            "tail_4673170",
+            "vital_60996",
+            "tail_16223050",
+            "vital_28972",
+            "tail_82368322",
+            "tail_67559035",
+            "tail_60929882"
+          ]
+        },
+        {
+          "account": 30,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_9039",
+            "new_83520279",
+            "vital_1589136",
+            "vital_6230",
+            "tail_68567738",
+            "vital_306291",
+            "vital_118212",
+            "tail_6420663",
+            "tail_38018260",
+            "vital_53307"
+          ]
+        },
+        {
+          "account": 31,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_10211142",
+            "vital_48321",
+            "vital_147863",
+            "new_81899627",
+            "vital_47988",
+            "tail_7124067",
+            "vital_75831",
+            "vital_166689",
+            "vital_16483",
+            "tail_48952788"
+          ]
+        },
+        {
+          "account": 32,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_9030741",
+            "tail_58873235",
+            "tail_62291177",
+            "tail_10199596",
+            "vital_14104",
+            "vital_5951",
+            "tail_81033128",
+            "vital_222300",
+            "tail_18466966",
+            "vital_28869"
+          ]
+        },
+        {
+          "account": 33,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_8209627",
+            "vital_36624",
+            "tail_36066478",
+            "tail_8917625",
+            "tail_375565",
+            "tail_3469742",
+            "tail_25776260",
+            "vital_792685",
+            "vital_9312",
+            "vital_53099"
+          ]
+        },
+        {
+          "account": 34,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "new_81899523",
+            "vital_66715",
+            "vital_19444",
+            "vital_420746",
+            "tail_9109113",
+            "tail_17483990",
+            "vital_2007",
+            "new_81299967",
+            "vital_3365",
+            "tail_21520197"
+          ]
+        },
+        {
+          "account": 35,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_28189",
+            "tail_32454408",
+            "vital_19838",
+            "vital_12375263",
+            "vital_381296",
+            "tail_12119864",
+            "vital_52593",
+            "vital_593693",
+            "vital_146237",
+            "vital_37738"
+          ]
+        },
+        {
+          "account": 36,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_38162629",
+            "vital_169351",
+            "tail_32788126",
+            "vital_1439423",
+            "vital_21201",
+            "vital_1394",
+            "tail_3213867",
+            "new_83972272",
+            "vital_1717625",
+            "tail_19396674"
+          ]
+        },
+        {
+          "account": 37,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_444511",
+            "vital_30808",
+            "vital_14328",
+            "tail_725990",
+            "vital_96603",
+            "new_83274567",
+            "tail_195357",
+            "vital_52057",
+            "tail_83275950",
+            "vital_153023"
+          ]
+        },
+        {
+          "account": 38,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_7829422",
+            "tail_40259786",
+            "tail_28188829",
+            "vital_10689543",
+            "vital_19150105",
+            "tail_8313392",
+            "tail_8076372",
+            "vital_19388627",
+            "tail_56989070",
+            "vital_964428"
+          ]
+        },
+        {
+          "account": 39,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_31714918",
+            "tail_42520571",
+            "vital_101942",
+            "tail_37017219",
+            "tail_81879091",
+            "vital_1132756",
+            "tail_74061082",
+            "tail_2044064",
+            "vital_146319",
+            "new_83213129"
+          ]
+        },
+        {
+          "account": 40,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_67548149",
+            "vital_10518",
+            "vital_51079",
+            "tail_60474335",
+            "new_80529606",
+            "new_84206813",
+            "new_83863878",
+            "tail_159632",
+            "tail_55796817",
+            "tail_38505770"
+          ]
+        },
+        {
+          "account": 41,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_48130",
+            "vital_199661",
+            "tail_73824150",
+            "tail_19089719",
+            "vital_1573230",
+            "vital_52082",
+            "vital_29843",
+            "tail_73249327",
+            "vital_10501",
+            "tail_75395520"
+          ]
+        },
+        {
+          "account": 42,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_411354",
+            "vital_772",
+            "tail_4769139",
+            "vital_10085",
+            "vital_433843",
+            "vital_5918",
+            "vital_12551",
+            "tail_1304527",
+            "tail_25174451",
+            "tail_53768941"
+          ]
+        },
+        {
+          "account": 43,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_60941457",
+            "new_80122897",
+            "vital_39760328",
+            "tail_1146254",
+            "vital_48791",
+            "vital_3390",
+            "tail_3746415",
+            "vital_184194",
+            "tail_14018513",
+            "tail_25078141"
+          ]
+        },
+        {
+          "account": 44,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_2414341",
+            "tail_434125",
+            "vital_208207",
+            "vital_66569",
+            "vital_17238607",
+            "tail_43761635",
+            "vital_20556903",
+            "vital_1805",
+            "vital_649861",
+            "vital_1681410"
+          ]
+        },
+        {
+          "account": 45,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_449544",
+            "tail_22280117",
+            "tail_35191146",
+            "tail_2185791",
+            "vital_200354",
+            "vital_28699",
+            "tail_28253334",
+            "vital_214478",
+            "vital_4177",
+            "tail_28011778"
+          ]
+        },
+        {
+          "account": 46,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_72348832",
+            "tail_8525385",
+            "tail_31767708",
+            "tail_45699522",
+            "vital_63135",
+            "vital_39807",
+            "tail_8113228",
+            "vital_24755",
+            "tail_32669849",
+            "tail_14173591"
+          ]
+        },
+        {
+          "account": 47,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "tail_50888",
+            "new_84206840",
+            "vital_1093073",
+            "tail_10874799",
+            "tail_43585307",
+            "tail_35786904",
+            "vital_16245",
+            "vital_5183703",
+            "vital_44183",
+            "vital_54205"
+          ]
+        },
+        {
+          "account": 48,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 4,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_18936191",
+            "vital_344140",
+            "vital_176767",
+            "tail_24666418",
+            "tail_56099595",
+            "vital_16215",
+            "vital_49557",
+            "tail_3538149",
+            "vital_1092923",
+            "new_80212740"
+          ]
+        },
+        {
+          "account": 49,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 4,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_41620938",
+            "tail_942827",
+            "tail_59061863",
+            "vital_12776",
+            "tail_12028912",
+            "vital_48559",
+            "tail_925355",
+            "tail_29208117",
+            "vital_20771",
+            "vital_4169"
+          ]
+        },
+        {
+          "account": 50,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_1332690",
+            "tail_40306032",
+            "new_82392279",
+            "new_83909754",
+            "vital_28198",
+            "tail_2527567",
+            "vital_42127",
+            "vital_15229",
+            "vital_7527410",
+            "tail_3432247"
+          ]
+        },
+        {
+          "account": 51,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "new_31418070",
+            "tail_6328331",
+            "vital_48525",
+            "vital_23371726",
+            "vital_172067",
+            "vital_21350938",
+            "vital_155747",
+            "tail_69154676",
+            "tail_71815557",
+            "vital_142905"
+          ]
+        },
+        {
+          "account": 52,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_84134295",
+            "vital_32498",
+            "vital_436251",
+            "tail_30817569",
+            "tail_2192913",
+            "new_83355466",
+            "vital_31302",
+            "new_82548412",
+            "tail_61910161",
+            "tail_59747081"
+          ]
+        },
+        {
+          "account": 53,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_158835",
+            "vital_10854",
+            "new_81900096",
+            "tail_13308781",
+            "tail_25854972",
+            "tail_19955697",
+            "vital_499019",
+            "vital_904",
+            "vital_19379",
+            "tail_66375276"
+          ]
+        },
+        {
+          "account": 54,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_23234",
+            "tail_10172374",
+            "vital_301503",
+            "vital_10240635",
+            "vital_18522615",
+            "vital_32344",
+            "tail_58245180",
+            "tail_15621720",
+            "vital_201689",
+            "tail_47198761"
+          ]
+        },
+        {
+          "account": 55,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_7329655",
+            "vital_554299",
+            "tail_56567",
+            "new_80213508",
+            "new_82548812",
+            "new_83274455",
+            "tail_22224672",
+            "vital_620735",
+            "tail_73876971",
+            "tail_24149271"
+          ]
+        },
+        {
+          "account": 56,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_47425889",
+            "tail_4518659",
+            "vital_113248",
+            "vital_34040",
+            "vital_160310",
+            "vital_17414699",
+            "tail_5505539",
+            "vital_426143",
+            "vital_41188263",
+            "tail_59225583"
+          ]
+        },
+        {
+          "account": 57,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_23311",
+            "tail_39355257",
+            "new_83355897",
+            "vital_33882",
+            "tail_3030817",
+            "tail_64457299",
+            "new_83519962",
+            "vital_40176",
+            "tail_26143069",
+            "vital_212141"
+          ]
+        },
+        {
+          "account": 58,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_2093615",
+            "tail_7915693",
+            "vital_40096",
+            "vital_1276437",
+            "vital_210133",
+            "tail_57298457",
+            "tail_67066981",
+            "vital_235988",
+            "vital_11388236",
+            "vital_341442"
+          ]
+        },
+        {
+          "account": 59,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_24022",
+            "vital_147591",
+            "tail_74008505",
+            "tail_19240789",
+            "tail_47058276",
+            "vital_57053",
+            "tail_73732578",
+            "vital_145242",
+            "tail_32229040",
+            "tail_4690955"
+          ]
+        },
+        {
+          "account": 60,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_52787961",
+            "vital_7089",
+            "tail_45477835",
+            "tail_46337235",
+            "new_80529960",
+            "tail_42753296",
+            "vital_327628",
+            "tail_2247616",
+            "vital_874",
+            "vital_19053"
+          ]
+        },
+        {
+          "account": 61,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_6309",
+            "tail_14353457",
+            "tail_5336467",
+            "new_83909611",
+            "vital_911",
+            "vital_871053",
+            "tail_75412936",
+            "vital_147995",
+            "vital_19195965",
+            "vital_3118873"
+          ]
+        },
+        {
+          "account": 62,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_21552579",
+            "vital_30072",
+            "vital_599",
+            "tail_4044658",
+            "tail_40211885",
+            "new_80529918",
+            "tail_53774981",
+            "vital_20760",
+            "vital_7866009",
+            "tail_38724788"
+          ]
+        },
+        {
+          "account": 63,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_203665",
+            "tail_1617432",
+            "vital_3436",
+            "new_79308079",
+            "tail_1614728",
+            "vital_45311",
+            "vital_31217535",
+            "vital_168622",
+            "tail_30009974",
+            "tail_12210742"
+          ]
+        },
+        {
+          "account": 64,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "tail_1117682",
+            "tail_62806777",
+            "new_79308303",
+            "vital_183968",
+            "tail_41400393",
+            "vital_44816",
+            "vital_10707",
+            "tail_25214801",
+            "vital_82138",
+            "vital_33306"
+          ]
+        },
+        {
+          "account": 65,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_5104141",
+            "vital_32491",
+            "tail_77630097",
+            "new_83520153",
+            "vital_18619339",
+            "tail_82469737",
+            "vital_41395970",
+            "tail_63248515",
+            "vital_25453500",
+            "vital_45311025"
+          ]
+        },
+        {
+          "account": 66,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_353215",
+            "vital_10172",
+            "tail_23950336",
+            "vital_27619",
+            "tail_28111438",
+            "tail_1409127",
+            "vital_36684",
+            "vital_7934681",
+            "tail_10224290",
+            "vital_12343"
+          ]
+        },
+        {
+          "account": 67,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_12101746",
+            "tail_23217754",
+            "tail_31143942",
+            "tail_31589693",
+            "tail_50712501",
+            "vital_155094",
+            "vital_25762",
+            "tail_31587453",
+            "vital_70091",
+            "tail_26646071"
+          ]
+        },
+        {
+          "account": 68,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 3,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_33777785",
+            "tail_5117901",
+            "tail_3453183",
+            "tail_5194543",
+            "vital_38748",
+            "tail_195584",
+            "vital_21559",
+            "tail_68172446",
+            "vital_32037",
+            "vital_340280"
+          ]
+        },
+        {
+          "account": 69,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_38990506",
+            "vital_37534",
+            "tail_13122369",
+            "vital_494313",
+            "vital_17972",
+            "vital_3956",
+            "vital_23318",
+            "vital_59057",
+            "vital_12737",
+            "vital_18631"
+          ]
+        },
+        {
+          "account": 70,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_75848976",
+            "tail_53922141",
+            "tail_25161464",
+            "vital_641373",
+            "vital_839289",
+            "vital_58145",
+            "tail_18406849",
+            "new_80213469",
+            "tail_18160711",
+            "tail_3542251"
+          ]
+        },
+        {
+          "account": 71,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_232333",
+            "vital_1037135",
+            "vital_6024",
+            "tail_73626919",
+            "new_84153110",
+            "vital_42048",
+            "vital_1239",
+            "tail_13286777",
+            "vital_375839",
+            "vital_1048332"
+          ]
+        },
+        {
+          "account": 72,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_21998956",
+            "vital_54025",
+            "vital_95871",
+            "tail_74980064",
+            "tail_53345201",
+            "tail_22358180",
+            "vital_20171",
+            "vital_6775",
+            "tail_3644964",
+            "tail_70855815"
+          ]
+        },
+        {
+          "account": 73,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_17005263",
+            "vital_26903",
+            "tail_23583716",
+            "tail_27341",
+            "tail_10145278",
+            "new_84099521",
+            "tail_754687",
+            "vital_22934",
+            "tail_48843811",
+            "vital_68115"
+          ]
+        },
+        {
+          "account": 74,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_56580392",
+            "vital_164143",
+            "vital_1822",
+            "tail_34199997",
+            "vital_52684",
+            "tail_6146878",
+            "vital_58716",
+            "tail_78286114",
+            "vital_235106",
+            "tail_36707071"
+          ]
+        },
+        {
+          "account": 75,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_145753",
+            "tail_2223237",
+            "tail_1440801",
+            "vital_13969",
+            "tail_43028164",
+            "tail_37588",
+            "tail_31337695",
+            "tail_69792314",
+            "tail_56124296",
+            "new_84153121"
+          ]
+        },
+        {
+          "account": 76,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_49301118",
+            "vital_85425",
+            "vital_20076",
+            "tail_64714257",
+            "vital_21690",
+            "tail_7808410",
+            "tail_43152405",
+            "tail_40165148",
+            "tail_5962805",
+            "new_81899678"
+          ]
+        },
+        {
+          "account": 77,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 9,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_6695142",
+            "vital_17459",
+            "tail_901180",
+            "vital_9262",
+            "vital_113302",
+            "tail_7296",
+            "new_83909494",
+            "tail_12496348",
+            "tail_82139624",
+            "tail_20218495"
+          ]
+        },
+        {
+          "account": 78,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_17062",
+            "vital_22425760",
+            "vital_19159399",
+            "vital_74344",
+            "vital_2057171",
+            "tail_11494389",
+            "vital_77352",
+            "vital_65894",
+            "vital_13519",
+            "tail_24976201"
+          ]
+        },
+        {
+          "account": 79,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 4,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_16810",
+            "vital_37261",
+            "vital_5695",
+            "vital_383805",
+            "tail_39684176",
+            "tail_59783914",
+            "tail_17272937",
+            "tail_4179630",
+            "vital_418334",
+            "new_80123247"
+          ]
+        },
+        {
+          "account": 80,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_17781",
+            "tail_668096",
+            "tail_25752149",
+            "tail_52412802",
+            "vital_2995",
+            "vital_8651",
+            "new_83864072",
+            "vital_81818",
+            "tail_24068407",
+            "vital_123516"
+          ]
+        },
+        {
+          "account": 81,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_37815318",
+            "vital_3285197",
+            "vital_27248",
+            "tail_77055876",
+            "new_80122866",
+            "tail_6557646",
+            "tail_70756007",
+            "tail_355914",
+            "tail_26549988",
+            "vital_392192"
+          ]
+        },
+        {
+          "account": 82,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_861735",
+            "vital_211285",
+            "tail_62427548",
+            "vital_26232",
+            "tail_28336721",
+            "vital_1816597",
+            "vital_22926",
+            "vital_33928",
+            "vital_172627",
+            "new_83908340"
+          ]
+        },
+        {
+          "account": 83,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_11985",
+            "tail_17562431",
+            "tail_9516977",
+            "vital_324276",
+            "tail_16328854",
+            "vital_376619",
+            "vital_19179331",
+            "new_81299762",
+            "vital_26685",
+            "new_81899685"
+          ]
+        },
+        {
+          "account": 84,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_9087",
+            "vital_1492845",
+            "vital_11965603",
+            "vital_18006737",
+            "vital_1598533",
+            "tail_2354179",
+            "new_83909481",
+            "vital_16985",
+            "tail_68532207",
+            "tail_76892708"
+          ]
+        },
+        {
+          "account": 85,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_6435513",
+            "tail_10153869",
+            "tail_34943500",
+            "tail_1574145",
+            "vital_906648",
+            "vital_3849965",
+            "tail_12481597",
+            "vital_388129",
+            "tail_20247950",
+            "tail_64880"
+          ]
+        },
+        {
+          "account": 86,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_21282020",
+            "tail_62003021",
+            "new_82392499",
+            "tail_77295688",
+            "vital_863",
+            "tail_21482087",
+            "vital_21967242",
+            "tail_61319814",
+            "vital_164695",
+            "tail_42750201"
+          ]
+        },
+        {
+          "account": 87,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 9,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_18955875",
+            "tail_2158925",
+            "tail_59667023",
+            "tail_7124252",
+            "vital_44883",
+            "vital_9602302",
+            "vital_56315",
+            "vital_32416",
+            "tail_48723062",
+            "tail_62184738"
+          ]
+        },
+        {
+          "account": 88,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 3,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_20455",
+            "vital_651916",
+            "vital_22309",
+            "vital_43530",
+            "tail_50693707",
+            "vital_931814",
+            "vital_238646",
+            "vital_50538",
+            "tail_2695546",
+            "tail_24883978"
+          ]
+        },
+        {
+          "account": 89,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_37012965",
+            "tail_3053515",
+            "tail_286628",
+            "tail_70768369",
+            "vital_889641",
+            "vital_80356",
+            "new_79308469",
+            "tail_34318430",
+            "vital_65910",
+            "vital_37636"
+          ]
+        },
+        {
+          "account": 90,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 5,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "vital_195947",
+            "tail_1735798",
+            "tail_29992052",
+            "tail_44786384",
+            "vital_50420",
+            "tail_44124917",
+            "vital_63321",
+            "vital_65319",
+            "tail_11586254",
+            "tail_13053625"
+          ]
+        },
+        {
+          "account": 91,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.9025,
+          "qids": [
+            "new_83355106",
+            "vital_18778516",
+            "vital_42213",
+            "vital_15745",
+            "vital_307795",
+            "vital_14135",
+            "vital_22093",
+            "vital_10049",
+            "tail_1843455",
+            "tail_51541597"
+          ]
+        },
+        {
+          "account": 92,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 5,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_825977",
+            "vital_207843",
+            "tail_37118007",
+            "vital_46918",
+            "vital_260987",
+            "tail_30215733",
+            "vital_165261",
+            "vital_725516",
+            "tail_12767519",
+            "new_80212858"
+          ]
+        },
+        {
+          "account": 93,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_17100",
+            "tail_1922364",
+            "new_82019053",
+            "vital_338154",
+            "tail_42305555",
+            "vital_659939",
+            "vital_70807",
+            "tail_34005035",
+            "vital_39059",
+            "tail_1728089"
+          ]
+        },
+        {
+          "account": 94,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_34068999",
+            "tail_460515",
+            "vital_33112993",
+            "tail_42076475",
+            "vital_20913273",
+            "vital_186300",
+            "tail_70947919",
+            "vital_4721",
+            "tail_9207230",
+            "tail_13684455"
+          ]
+        },
+        {
+          "account": 95,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "new_83864193",
+            "vital_3034219",
+            "tail_73102532",
+            "vital_2269463",
+            "new_83909419",
+            "tail_9696911",
+            "tail_45409915",
+            "tail_77407113",
+            "tail_21602473",
+            "tail_55308014"
+          ]
+        },
+        {
+          "account": 96,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 4,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_18951490",
+            "vital_32742",
+            "vital_19653902",
+            "tail_68199085",
+            "tail_25839378",
+            "vital_34119",
+            "vital_214903",
+            "vital_1348330",
+            "tail_25830999",
+            "vital_61720"
+          ]
+        },
+        {
+          "account": 97,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "new_83520256",
+            "tail_2335854",
+            "vital_21347643",
+            "vital_2049869",
+            "tail_29243047",
+            "tail_38394096",
+            "new_84208207",
+            "vital_961776",
+            "vital_339841",
+            "tail_61635561"
+          ]
+        },
+        {
+          "account": 98,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_1119132",
+            "tail_17285197",
+            "vital_145332",
+            "vital_26173",
+            "vital_3225498",
+            "tail_27012799",
+            "vital_30078",
+            "new_79584209",
+            "vital_863299",
+            "tail_144219"
+          ]
+        },
+        {
+          "account": 99,
+          "submitted": 10,
+          "kept_wrong": 4,
+          "kept_key_consistent": 3,
+          "survival_probability": 0.8145062499999999,
+          "qids": [
+            "vital_17726",
+            "tail_7294721",
+            "vital_7842013",
+            "vital_30027",
+            "tail_1918930",
+            "tail_3635092",
+            "new_83863836",
+            "vital_20546",
+            "vital_38954",
+            "tail_1458929"
+          ]
+        },
+        {
+          "account": 100,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_33382632",
+            "tail_71229778",
+            "tail_39456682",
+            "new_83356251",
+            "tail_5344265",
+            "tail_79499742",
+            "vital_27019",
+            "tail_80812967",
+            "tail_5549400",
+            "tail_62925353"
+          ]
+        },
+        {
+          "account": 101,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_40442555",
+            "tail_12200421",
+            "tail_14583992",
+            "tail_38584382",
+            "new_82392414",
+            "tail_32707156",
+            "tail_44402525",
+            "vital_565602",
+            "tail_34394124",
+            "tail_35056044"
+          ]
+        },
+        {
+          "account": 102,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_23833222",
+            "tail_17973753",
+            "vital_213497",
+            "vital_17615",
+            "vital_59642",
+            "tail_12607775",
+            "tail_33385691",
+            "vital_63093",
+            "vital_262752",
+            "tail_78119028"
+          ]
+        },
+        {
+          "account": 103,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_14341053",
+            "vital_13483",
+            "vital_668100",
+            "vital_3778",
+            "vital_30343",
+            "tail_43131143",
+            "tail_912465",
+            "new_79821220",
+            "tail_11281625",
+            "tail_16049035"
+          ]
+        },
+        {
+          "account": 104,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_19553043",
+            "vital_32742753",
+            "vital_20087",
+            "vital_1079866",
+            "tail_10015252",
+            "vital_512047",
+            "vital_63663",
+            "tail_48480875",
+            "vital_2403",
+            "tail_77629882"
+          ]
+        },
+        {
+          "account": 105,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 4,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_62780396",
+            "vital_84692",
+            "vital_6948",
+            "vital_235248",
+            "vital_5134",
+            "tail_53153224",
+            "vital_23560",
+            "tail_67788583",
+            "tail_33095651",
+            "tail_3542641"
+          ]
+        },
+        {
+          "account": 106,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_44503418",
+            "vital_183403",
+            "new_84152340",
+            "tail_8165816",
+            "tail_49386905",
+            "tail_56557500",
+            "vital_366863",
+            "vital_51499",
+            "vital_62297",
+            "tail_35283914"
+          ]
+        },
+        {
+          "account": 107,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_1372",
+            "vital_11111643",
+            "new_80122933",
+            "new_84208958",
+            "vital_6810429",
+            "vital_53424",
+            "vital_342641",
+            "tail_1762595",
+            "tail_71358982",
+            "tail_84024"
+          ]
+        },
+        {
+          "account": 108,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_210325",
+            "tail_26512000",
+            "tail_992221",
+            "tail_28051994",
+            "new_79584553",
+            "vital_56500",
+            "tail_2082041",
+            "vital_14624",
+            "vital_27730",
+            "vital_61866"
+          ]
+        },
+        {
+          "account": 109,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_24944",
+            "tail_16132833",
+            "tail_37192606",
+            "vital_9516",
+            "tail_24629990",
+            "tail_36710102",
+            "tail_44008082",
+            "tail_81431982",
+            "tail_4141948",
+            "vital_145694"
+          ]
+        },
+        {
+          "account": 110,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_166537",
+            "tail_10028901",
+            "tail_10260382",
+            "tail_51389413",
+            "vital_4250553",
+            "tail_6131412",
+            "tail_30373665",
+            "vital_528704",
+            "vital_181579",
+            "tail_48138665"
+          ]
+        },
+        {
+          "account": 111,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_1581508",
+            "tail_6553451",
+            "vital_21463370",
+            "tail_3589360",
+            "tail_66189088",
+            "vital_2959657",
+            "vital_43427",
+            "tail_31656655",
+            "tail_56832764",
+            "tail_10630240"
+          ]
+        },
+        {
+          "account": 112,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 9,
+          "survival_probability": 0.95,
+          "qids": [
+            "vital_23454753",
+            "new_79583863",
+            "vital_19376",
+            "vital_33734529",
+            "vital_25202",
+            "tail_17207775",
+            "tail_2916503",
+            "vital_17327",
+            "tail_44597215",
+            "vital_696946"
+          ]
+        },
+        {
+          "account": 113,
+          "submitted": 10,
+          "kept_wrong": 1,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.95,
+          "qids": [
+            "tail_60753935",
+            "vital_68085",
+            "vital_4050647",
+            "tail_29129038",
+            "vital_20062",
+            "tail_74901314",
+            "tail_69247386",
+            "vital_32511",
+            "vital_1789504",
+            "tail_65668312"
+          ]
+        },
+        {
+          "account": 114,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 8,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_16307",
+            "vital_5378",
+            "tail_40295172",
+            "tail_47769865",
+            "tail_80827474",
+            "tail_39772067",
+            "vital_6066",
+            "vital_289607",
+            "vital_28022",
+            "tail_30047953"
+          ]
+        },
+        {
+          "account": 115,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_715308",
+            "vital_302319",
+            "tail_69760631",
+            "vital_149896",
+            "tail_2563837",
+            "vital_1036259",
+            "vital_2514",
+            "vital_171486",
+            "vital_2494531",
+            "vital_81564"
+          ]
+        },
+        {
+          "account": 116,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 7,
+          "survival_probability": 0.9025,
+          "qids": [
+            "vital_678671",
+            "vital_39449",
+            "tail_59877631",
+            "vital_16288",
+            "tail_6707652",
+            "tail_3114046",
+            "vital_26791",
+            "vital_30555",
+            "tail_69354615",
+            "tail_1929790"
+          ]
+        },
+        {
+          "account": 117,
+          "submitted": 10,
+          "kept_wrong": 2,
+          "kept_key_consistent": 6,
+          "survival_probability": 0.9025,
+          "qids": [
+            "tail_33362782",
+            "tail_73384748",
+            "new_82018596",
+            "tail_2802690",
+            "vital_25523",
+            "new_83972434",
+            "tail_81281782",
+            "tail_52711443",
+            "vital_58645",
+            "tail_1625381"
+          ]
+        },
+        {
+          "account": 118,
+          "submitted": 8,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_28835992",
+            "tail_4254363",
+            "tail_56945121",
+            "tail_33376197",
+            "tail_5945161",
+            "tail_42291883",
+            "tail_79000243",
+            "tail_67985597"
+          ]
+        }
+      ],
+      "a": [
+        {
+          "account": 0,
+          "submitted": 10,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "tail_72011899",
+            "tail_2960535",
+            "new_83972131",
+            "vital_21031452",
+            "tail_2357911",
+            "tail_17032105",
+            "tail_26726695",
+            "new_84074404",
+            "tail_22713661",
+            "vital_945696"
+          ]
+        },
+        {
+          "account": 1,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_50198120",
+            "vital_365553",
+            "vital_3996",
+            "new_31692139",
+            "new_80213545",
+            "tail_39160128",
+            "vital_55066",
+            "tail_20462211",
+            "tail_6930813",
+            "tail_16671316"
+          ]
+        },
+        {
+          "account": 2,
+          "submitted": 10,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "tail_35634332",
+            "tail_74512437",
+            "tail_69682704",
+            "vital_62696",
+            "tail_30184594",
+            "tail_45604902",
+            "new_80213105",
+            "vital_1913997",
+            "new_79821662",
+            "tail_29457157"
+          ]
+        },
+        {
+          "account": 3,
+          "submitted": 10,
+          "kept_wrong": 9,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6302494097246091,
+          "qids": [
+            "vital_102574",
+            "tail_8120048",
+            "tail_29026985",
+            "tail_44695592",
+            "vital_28538",
+            "tail_70356030",
+            "tail_46766909",
+            "vital_224416",
+            "tail_77729089",
+            "vital_6953458"
+          ]
+        },
+        {
+          "account": 4,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_964475",
+            "vital_189954",
+            "vital_15930",
+            "vital_20321147",
+            "vital_149223",
+            "tail_5703303",
+            "tail_82050050",
+            "new_84100152",
+            "vital_3764",
+            "tail_6393804"
+          ]
+        },
+        {
+          "account": 5,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_4207",
+            "vital_29555364",
+            "tail_12333787",
+            "vital_2843775",
+            "tail_20731877",
+            "new_79820845",
+            "new_83274925",
+            "tail_82318798",
+            "tail_34743603",
+            "vital_21281502"
+          ]
+        },
+        {
+          "account": 6,
+          "submitted": 10,
+          "kept_wrong": 5,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7737809374999998,
+          "qids": [
+            "vital_103360",
+            "vital_1425360",
+            "vital_54248",
+            "vital_622746",
+            "tail_10042336",
+            "new_80551073",
+            "tail_58242883",
+            "vital_16413778",
+            "tail_51160486",
+            "tail_45714256"
+          ]
+        },
+        {
+          "account": 7,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_92556",
+            "new_81299602",
+            "vital_2983",
+            "vital_24619",
+            "tail_54051510",
+            "tail_40694087",
+            "tail_81243527",
+            "tail_59494385",
+            "vital_963967",
+            "vital_211915"
+          ]
+        },
+        {
+          "account": 8,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "new_84152526",
+            "vital_65220",
+            "new_83356089",
+            "tail_10374882",
+            "vital_45710",
+            "new_83972266",
+            "vital_37464286",
+            "tail_40594877",
+            "tail_70131812",
+            "tail_2666093"
+          ]
+        },
+        {
+          "account": 9,
+          "submitted": 10,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "vital_263960",
+            "tail_49225574",
+            "tail_35686385",
+            "tail_39618360",
+            "vital_263009",
+            "vital_19859",
+            "tail_33707752",
+            "tail_52980584",
+            "tail_66341767",
+            "new_80550629"
+          ]
+        },
+        {
+          "account": 10,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_21437",
+            "tail_1233805",
+            "new_84099665",
+            "vital_80750",
+            "tail_70182854",
+            "vital_48596",
+            "tail_32432301",
+            "tail_78770302",
+            "vital_331863",
+            "tail_31129049"
+          ]
+        },
+        {
+          "account": 11,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "new_79820713",
+            "tail_81506798",
+            "tail_56014446",
+            "vital_5668",
+            "vital_166459",
+            "vital_18589032",
+            "tail_11188196",
+            "tail_58789630",
+            "vital_7954681",
+            "tail_399476"
+          ]
+        },
+        {
+          "account": 12,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_72144699",
+            "vital_186495",
+            "tail_16716364",
+            "new_83802222",
+            "tail_14576499",
+            "vital_75649",
+            "tail_72658091",
+            "tail_41662344",
+            "vital_50505",
+            "tail_11151547"
+          ]
+        },
+        {
+          "account": 13,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_24459916",
+            "tail_39210170",
+            "new_82392185",
+            "tail_35938494",
+            "new_82018850",
+            "tail_53058159",
+            "vital_1374998",
+            "vital_56656",
+            "tail_28346113",
+            "new_84152624"
+          ]
+        },
+        {
+          "account": 14,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_32450907",
+            "tail_6067827",
+            "new_79308116",
+            "vital_194253",
+            "tail_80235693",
+            "new_81299693",
+            "tail_52799486",
+            "new_81299856",
+            "vital_18945005",
+            "tail_55661800"
+          ]
+        },
+        {
+          "account": 15,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_69418205",
+            "new_79821074",
+            "tail_472883",
+            "vital_23924",
+            "vital_249853",
+            "tail_12213409",
+            "vital_21076367",
+            "tail_79877480",
+            "tail_8735554",
+            "new_83520594"
+          ]
+        },
+        {
+          "account": 16,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_61551925",
+            "tail_44293316",
+            "new_83274824",
+            "vital_47526",
+            "tail_10293502",
+            "vital_65811",
+            "tail_46611396",
+            "tail_27784753",
+            "vital_17064",
+            "vital_14734"
+          ]
+        },
+        {
+          "account": 17,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_1233492",
+            "tail_25794034",
+            "vital_462707",
+            "new_82018950",
+            "vital_166412",
+            "tail_1213541",
+            "tail_6060708",
+            "vital_43598",
+            "vital_268886",
+            "tail_45318800"
+          ]
+        },
+        {
+          "account": 18,
+          "submitted": 10,
+          "kept_wrong": 5,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7737809374999998,
+          "qids": [
+            "tail_866794",
+            "tail_34420068",
+            "tail_65243131",
+            "tail_58095584",
+            "tail_3425573",
+            "new_80212993",
+            "new_84152612",
+            "tail_39266150",
+            "vital_33498",
+            "vital_150243"
+          ]
+        },
+        {
+          "account": 19,
+          "submitted": 8,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "vital_71989",
+            "vital_49690",
+            "tail_188991",
+            "tail_40119843",
+            "tail_5376707",
+            "tail_412860",
+            "tail_64231085",
+            "vital_1355385"
+          ]
+        }
+      ]
+    }
+  },
+  "H_truth": {
+    "input": "pipeline_truth_flags.json",
+    "counts": {
+      "h": {
+        "submissions": 1200,
+        "kept": 1081,
+        "wrong": 0,
+        "key_consistent": 1081
+      },
+      "a": {
+        "submissions": 198,
+        "kept": 139,
+        "wrong": 139,
+        "key_consistent": 0
+      }
+    },
+    "account_size_histograms": {
+      "h": {
+        "10": 120
+      },
+      "a": {
+        "10": 19,
+        "8": 1
+      }
+    },
+    "expected_account_ban_fraction": {
+      "h": 0.0,
+      "a": 0.2976566178791018
+    },
+    "expected_audit_checks_per_1000_initial_submissions": 44.54463383838384,
+    "policies": {
+      "none": {
+        "policy": "none",
+        "honest_wrong": 0.0,
+        "honest_key_consistent": 855.7916666666666,
+        "attacker_wrong": 35.101010101010104,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 890.8926767676767,
+        "retained_wrong": 35.101010101010104,
+        "retained_key_consistent": 855.7916666666666,
+        "retained_fraction_of_initial_submissions": 0.8908926767676767,
+        "wrong_fraction_among_retained": 0.03939981887421396,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.9008333333333334,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 1081.0,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 139.0
+      },
+      "item": {
+        "policy": "item",
+        "honest_wrong": 0.0,
+        "honest_key_consistent": 855.7916666666666,
+        "attacker_wrong": 33.34595959595959,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 889.1376262626262,
+        "retained_wrong": 33.34595959595959,
+        "retained_key_consistent": 855.7916666666666,
+        "retained_fraction_of_initial_submissions": 0.8891376262626263,
+        "wrong_fraction_among_retained": 0.03750370989936055,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.9008333333333334,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 1081.0,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 132.04999999999998
+      },
+      "account": {
+        "policy": "account",
+        "honest_wrong": 0.0,
+        "honest_key_consistent": 855.7916666666666,
+        "attacker_wrong": 24.21186194173275,
+        "attacker_key_consistent": 0.0,
+        "total_retained": 880.0035286083994,
+        "retained_wrong": 24.21186194173275,
+        "retained_key_consistent": 855.7916666666666,
+        "retained_fraction_of_initial_submissions": 0.8800035286083994,
+        "wrong_fraction_among_retained": 0.02751336915662187,
+        "honest_key_consistent_retention_per_initial_honest_submission": 0.9008333333333334,
+        "unweighted_expected_retained_honest_count_in_observed_pool": 1081.0,
+        "unweighted_expected_retained_attacker_count_in_observed_pool": 95.87897328926168
+      }
+    },
+    "account_versus_item": {
+      "account_minus_item_total_retained": -9.13409765422682,
+      "account_minus_item_retained_wrong": -9.134097654226842,
+      "account_minus_item_honest_key_consistent": 0.0,
+      "account_honest_key_consistent_loss_fraction_of_pre_audit_retained": 0.0
+    },
+    "accounts": {
+      "h": [
+        {
+          "account": 0,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_28189",
+            "vital_146319",
+            "vital_2007",
+            "vital_3956",
+            "vital_10085",
+            "vital_192007",
+            "tail_53922141",
+            "new_84297665",
+            "vital_37636",
+            "tail_76734124"
+          ]
+        },
+        {
+          "account": 1,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_512047",
+            "tail_24976201",
+            "tail_78286114",
+            "tail_73915251",
+            "tail_13286777",
+            "vital_17459",
+            "tail_21698815",
+            "new_80123192",
+            "vital_145332",
+            "tail_992221"
+          ]
+        },
+        {
+          "account": 2,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_26765426",
+            "tail_28188829",
+            "vital_81564",
+            "tail_12028912",
+            "vital_1581508",
+            "vital_44816",
+            "vital_19606306",
+            "vital_211285",
+            "tail_861735",
+            "tail_62003021"
+          ]
+        },
+        {
+          "account": 3,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_42048",
+            "tail_1440801",
+            "vital_58645",
+            "vital_1092923",
+            "tail_26512000",
+            "vital_5378",
+            "vital_4169",
+            "vital_18631",
+            "vital_30448",
+            "tail_47058276"
+          ]
+        },
+        {
+          "account": 4,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_37588",
+            "tail_48138665",
+            "vital_301503",
+            "vital_57872",
+            "tail_7124067",
+            "tail_20327389",
+            "tail_61910161",
+            "tail_61389647",
+            "tail_30009974",
+            "tail_66189088"
+          ]
+        },
+        {
+          "account": 5,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_2354179",
+            "tail_82464684",
+            "vital_8221",
+            "new_82019053",
+            "tail_1304527",
+            "tail_2092588",
+            "tail_71229778",
+            "tail_73391983",
+            "tail_36894757",
+            "tail_81281782"
+          ]
+        },
+        {
+          "account": 6,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_2187390",
+            "vital_23318",
+            "vital_46918",
+            "vital_96603",
+            "tail_26549988",
+            "tail_434125",
+            "tail_2414341",
+            "tail_15621720",
+            "new_84208207",
+            "vital_52684"
+          ]
+        },
+        {
+          "account": 7,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_345041",
+            "tail_5336467",
+            "vital_620735",
+            "tail_50693707",
+            "vital_28699",
+            "vital_23235",
+            "tail_8165816",
+            "tail_2082041",
+            "tail_70768369",
+            "new_84099521"
+          ]
+        },
+        {
+          "account": 8,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_24666418",
+            "tail_37552568",
+            "vital_58079",
+            "tail_2044064",
+            "vital_50420",
+            "tail_1117682",
+            "tail_35283914",
+            "tail_73285043",
+            "tail_1625381",
+            "tail_64452575"
+          ]
+        },
+        {
+          "account": 9,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_3542641",
+            "vital_2557305",
+            "tail_56832764",
+            "vital_181579",
+            "tail_901180",
+            "tail_13842443",
+            "vital_153023",
+            "vital_1332690",
+            "vital_38954",
+            "vital_75831"
+          ]
+        },
+        {
+          "account": 10,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_203665",
+            "tail_925355",
+            "tail_35678668",
+            "vital_15229",
+            "vital_792685",
+            "tail_195584",
+            "vital_60996",
+            "tail_30508000",
+            "tail_1409127",
+            "vital_433843"
+          ]
+        },
+        {
+          "account": 11,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_2916503",
+            "tail_37012965",
+            "vital_18071",
+            "tail_58446702",
+            "tail_19553043",
+            "new_80550173",
+            "tail_84024",
+            "vital_16746",
+            "tail_49124856",
+            "tail_1929790"
+          ]
+        },
+        {
+          "account": 12,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_43530",
+            "vital_51079",
+            "tail_42291883",
+            "tail_83275950",
+            "new_84297827",
+            "tail_21635579",
+            "tail_36538082",
+            "tail_34005035",
+            "vital_12369",
+            "tail_68532207"
+          ]
+        },
+        {
+          "account": 13,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_41400393",
+            "vital_147591",
+            "vital_19179331",
+            "tail_2093615",
+            "vital_565602",
+            "vital_11669530",
+            "tail_21813853",
+            "new_82018664",
+            "tail_81591259",
+            "tail_1458929"
+          ]
+        },
+        {
+          "account": 14,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 5,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_12643281",
+            "tail_48349887",
+            "tail_29208117",
+            "tail_3633214",
+            "vital_340280",
+            "vital_84692",
+            "vital_7842013",
+            "vital_12967",
+            "vital_39738728",
+            "tail_17562431"
+          ]
+        },
+        {
+          "account": 15,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_772",
+            "tail_67559035",
+            "vital_1048332",
+            "tail_3644964",
+            "vital_327628",
+            "tail_45409915",
+            "vital_19053",
+            "vital_874",
+            "tail_3538149",
+            "vital_11965603"
+          ]
+        },
+        {
+          "account": 16,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_18619339",
+            "tail_12496348",
+            "vital_9262",
+            "vital_41188263",
+            "vital_65894",
+            "tail_942827",
+            "vital_306291",
+            "vital_36684",
+            "vital_7527410",
+            "tail_2367756"
+          ]
+        },
+        {
+          "account": 17,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_6309",
+            "tail_25839378",
+            "tail_59713820",
+            "tail_1843455",
+            "tail_29243047",
+            "vital_9039",
+            "vital_20546",
+            "tail_10015252",
+            "tail_37118007",
+            "tail_20247950"
+          ]
+        },
+        {
+          "account": 18,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_6420663",
+            "vital_37486661",
+            "vital_25202",
+            "vital_11054",
+            "vital_18978770",
+            "tail_36066478",
+            "vital_3285197",
+            "tail_3469742",
+            "vital_37534",
+            "vital_123516"
+          ]
+        },
+        {
+          "account": 19,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_10518",
+            "vital_70565",
+            "tail_6131412",
+            "vital_1394",
+            "vital_14328",
+            "tail_64714257",
+            "vital_813030",
+            "vital_32742",
+            "vital_10240635",
+            "tail_22358180"
+          ]
+        },
+        {
+          "account": 20,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_14583992",
+            "vital_184334",
+            "vital_30808",
+            "tail_12200421",
+            "tail_52412802",
+            "tail_44597215",
+            "vital_32037",
+            "vital_3225498",
+            "vital_38748",
+            "vital_14104"
+          ]
+        },
+        {
+          "account": 21,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_17285197",
+            "vital_44183",
+            "vital_18955875",
+            "vital_20760",
+            "tail_42305555",
+            "tail_9290931",
+            "tail_20218495",
+            "tail_72348832",
+            "vital_16483",
+            "vital_11111643"
+          ]
+        },
+        {
+          "account": 22,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_207843",
+            "vital_15641",
+            "vital_10049",
+            "tail_20772716",
+            "vital_12737",
+            "tail_16328854",
+            "vital_20913273",
+            "vital_17100",
+            "vital_231503",
+            "tail_34199997"
+          ]
+        },
+        {
+          "account": 23,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_70855815",
+            "tail_81879091",
+            "vital_210133",
+            "vital_16288",
+            "vital_145753",
+            "vital_375839",
+            "vital_15191",
+            "vital_238646",
+            "vital_19150105",
+            "tail_82139624"
+          ]
+        },
+        {
+          "account": 24,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_18956166",
+            "tail_66375276",
+            "tail_15895988",
+            "vital_12343",
+            "vital_353215",
+            "vital_46426",
+            "tail_2158925",
+            "new_84208958",
+            "vital_641373",
+            "vital_49557"
+          ]
+        },
+        {
+          "account": 25,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_863",
+            "tail_38990506",
+            "vital_26685",
+            "vital_137241",
+            "tail_35860727",
+            "tail_59783914",
+            "tail_4044658",
+            "tail_2247616",
+            "tail_44008082",
+            "tail_73732578"
+          ]
+        },
+        {
+          "account": 26,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_18466966",
+            "vital_17726",
+            "new_83972434",
+            "vital_1681410",
+            "tail_42812891",
+            "tail_40442555",
+            "vital_210093",
+            "vital_447472",
+            "vital_47988",
+            "new_83519962"
+          ]
+        },
+        {
+          "account": 27,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_18951490",
+            "vital_200199",
+            "vital_39449",
+            "new_83909494",
+            "vital_22218",
+            "new_82392279",
+            "vital_339841",
+            "tail_5661",
+            "vital_499019",
+            "tail_60753935"
+          ]
+        },
+        {
+          "account": 28,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_23583716",
+            "tail_69154676",
+            "vital_18597983",
+            "tail_72022465",
+            "tail_59855511",
+            "tail_144219",
+            "vital_366863",
+            "tail_17682025",
+            "vital_68085",
+            "tail_53381702"
+          ]
+        },
+        {
+          "account": 29,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_21602473",
+            "vital_863299",
+            "vital_61720",
+            "tail_82368322",
+            "vital_53930",
+            "tail_3022444",
+            "new_82391413",
+            "vital_39760328",
+            "tail_11494389",
+            "new_79584611"
+          ]
+        },
+        {
+          "account": 30,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_12776",
+            "tail_40211885",
+            "vital_26791",
+            "vital_18006737",
+            "tail_55796817",
+            "vital_146237",
+            "tail_1614728",
+            "vital_2959657",
+            "vital_43490",
+            "tail_62806777"
+          ]
+        },
+        {
+          "account": 31,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_4250553",
+            "vital_25594515",
+            "new_83520256",
+            "vital_30078",
+            "tail_62217327",
+            "vital_19159399",
+            "vital_18973446",
+            "vital_11985",
+            "vital_54025",
+            "tail_38724788"
+          ]
+        },
+        {
+          "account": 32,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_4675",
+            "tail_10172374",
+            "vital_48525",
+            "vital_1492845",
+            "new_81899627",
+            "vital_839289",
+            "vital_145242",
+            "vital_63093",
+            "tail_7124252",
+            "vital_48130"
+          ]
+        },
+        {
+          "account": 33,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_62780396",
+            "vital_5779164",
+            "tail_47425889",
+            "tail_28835992",
+            "tail_10153869",
+            "vital_164695",
+            "vital_3034219",
+            "tail_38018260",
+            "vital_1372",
+            "vital_66715"
+          ]
+        },
+        {
+          "account": 34,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_18406849",
+            "vital_46336",
+            "tail_50888",
+            "vital_16810",
+            "tail_355914",
+            "vital_260987",
+            "tail_74901314",
+            "tail_3432247",
+            "tail_2527567",
+            "tail_58245180"
+          ]
+        },
+        {
+          "account": 35,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_931814",
+            "vital_45690710",
+            "new_81899523",
+            "tail_3746415",
+            "vital_668100",
+            "vital_482302",
+            "tail_52787961",
+            "vital_59642",
+            "tail_1735798",
+            "tail_59225583"
+          ]
+        },
+        {
+          "account": 36,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "new_81299967",
+            "vital_118212",
+            "tail_21286198",
+            "vital_28272",
+            "tail_31767708",
+            "vital_199661",
+            "vital_45311025",
+            "vital_74344",
+            "tail_12101746",
+            "vital_5695"
+          ]
+        },
+        {
+          "account": 37,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_5951",
+            "tail_56557500",
+            "vital_791",
+            "tail_375565",
+            "vital_21690",
+            "tail_32229040",
+            "tail_6557050",
+            "vital_826997",
+            "vital_32416",
+            "tail_31656655"
+          ]
+        },
+        {
+          "account": 38,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "new_83909611",
+            "vital_195947",
+            "tail_19240789",
+            "vital_44503418",
+            "vital_1348330",
+            "tail_67548149",
+            "tail_7296",
+            "vital_1789504",
+            "new_83274455",
+            "tail_19396674"
+          ]
+        },
+        {
+          "account": 39,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_19381",
+            "vital_155747",
+            "tail_84134295",
+            "vital_45609",
+            "tail_48723062",
+            "tail_39684176",
+            "tail_2802690",
+            "vital_1079866",
+            "tail_75395520",
+            "vital_1239"
+          ]
+        },
+        {
+          "account": 40,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_80827474",
+            "tail_25161464",
+            "vital_19376",
+            "tail_79499742",
+            "tail_31587453",
+            "tail_41737818",
+            "vital_1036259",
+            "vital_341442",
+            "tail_36707071",
+            "vital_53099"
+          ]
+        },
+        {
+          "account": 41,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_56945121",
+            "tail_74980064",
+            "tail_20267240",
+            "vital_19838",
+            "new_82548812",
+            "vital_73421",
+            "tail_70025874",
+            "vital_52082",
+            "tail_61635561",
+            "new_80529606"
+          ]
+        },
+        {
+          "account": 42,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "new_84153110",
+            "new_83520713",
+            "tail_1574145",
+            "vital_2198463",
+            "tail_37815318",
+            "vital_201689",
+            "vital_25453500",
+            "tail_59877631",
+            "tail_18858075",
+            "vital_36624"
+          ]
+        },
+        {
+          "account": 43,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_52593",
+            "vital_30027",
+            "vital_17327",
+            "vital_10689543",
+            "new_31418070",
+            "vital_27619",
+            "vital_77352",
+            "tail_46337235",
+            "vital_48321",
+            "tail_34068999"
+          ]
+        },
+        {
+          "account": 44,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_593693",
+            "vital_19068",
+            "tail_12767519",
+            "tail_25078141",
+            "vital_20076",
+            "tail_70947919",
+            "new_80122897",
+            "tail_71358982",
+            "tail_1122226",
+            "vital_494313"
+          ]
+        },
+        {
+          "account": 45,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_7329655",
+            "tail_36855001",
+            "vital_175308",
+            "tail_13684455",
+            "tail_24883978",
+            "tail_23950336",
+            "tail_42753296",
+            "vital_371299",
+            "vital_18955",
+            "vital_74225"
+          ]
+        },
+        {
+          "account": 46,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_43028164",
+            "vital_57053",
+            "tail_77295688",
+            "tail_66470222",
+            "vital_16985",
+            "vital_45311",
+            "tail_22224672",
+            "tail_344940",
+            "vital_42127",
+            "vital_12375263"
+          ]
+        },
+        {
+          "account": 47,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_33928",
+            "vital_52057",
+            "vital_21463370",
+            "tail_39888819",
+            "tail_27012799",
+            "tail_7294721",
+            "tail_8917625",
+            "tail_31589693",
+            "tail_44786384",
+            "vital_183403"
+          ]
+        },
+        {
+          "account": 48,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_40176",
+            "tail_81431982",
+            "tail_59667023",
+            "vital_44883",
+            "tail_32055601",
+            "tail_14077944",
+            "tail_49301118",
+            "new_84153121",
+            "vital_4177",
+            "tail_10260382"
+          ]
+        },
+        {
+          "account": 49,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_42798260",
+            "tail_3542251",
+            "vital_420746",
+            "vital_52000",
+            "vital_444511",
+            "vital_547324",
+            "tail_18795125",
+            "vital_186300",
+            "vital_63321",
+            "tail_24307541"
+          ]
+        },
+        {
+          "account": 50,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_54097108",
+            "tail_39862575",
+            "tail_78082825",
+            "tail_34943500",
+            "vital_1816597",
+            "new_80212740",
+            "tail_40306032",
+            "tail_68567738",
+            "tail_56989070",
+            "vital_177097"
+          ]
+        },
+        {
+          "account": 51,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_11586254",
+            "vital_48559",
+            "vital_80356",
+            "new_84152340",
+            "new_84100173",
+            "tail_13550482",
+            "tail_5945161",
+            "vital_179762",
+            "vital_3849965",
+            "vital_678671"
+          ]
+        },
+        {
+          "account": 52,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_62460722",
+            "vital_235988",
+            "vital_82138",
+            "vital_22309",
+            "vital_160573",
+            "vital_15745",
+            "vital_212141",
+            "tail_725990",
+            "vital_1439423",
+            "tail_8472296"
+          ]
+        },
+        {
+          "account": 53,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_32567",
+            "vital_181535",
+            "tail_30373665",
+            "tail_2185791",
+            "new_83355106",
+            "vital_172067",
+            "new_82392499",
+            "tail_60941457",
+            "tail_593630",
+            "vital_160158"
+          ]
+        },
+        {
+          "account": 54,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_1093073",
+            "new_81900096",
+            "tail_13122369",
+            "tail_25776260",
+            "tail_19769215",
+            "vital_50287",
+            "vital_906648",
+            "vital_19444",
+            "tail_6553451",
+            "tail_77629882"
+          ]
+        },
+        {
+          "account": 55,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_40096",
+            "tail_10145278",
+            "vital_10172",
+            "vital_1037135",
+            "vital_37261",
+            "vital_324276",
+            "tail_56580392",
+            "tail_14887322",
+            "vital_20171",
+            "tail_45699522"
+          ]
+        },
+        {
+          "account": 56,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_725516",
+            "vital_19916615",
+            "tail_55308014",
+            "new_80213508",
+            "new_82548412",
+            "new_83213129",
+            "tail_21932534",
+            "vital_62297",
+            "tail_74061082",
+            "tail_24068407"
+          ]
+        },
+        {
+          "account": 57,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_460515",
+            "tail_43761635",
+            "vital_904",
+            "vital_34128",
+            "vital_16245",
+            "vital_21350938",
+            "tail_5344265",
+            "vital_338154",
+            "tail_81033128",
+            "tail_57298457"
+          ]
+        },
+        {
+          "account": 58,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_5918",
+            "tail_38212015",
+            "new_83355466",
+            "vital_30402",
+            "tail_30047953",
+            "tail_63248515",
+            "new_83356251",
+            "vital_411354",
+            "tail_25830999",
+            "vital_825977"
+          ]
+        },
+        {
+          "account": 59,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_20884122",
+            "tail_8076372",
+            "vital_53424",
+            "tail_7829422",
+            "vital_64219",
+            "tail_56567",
+            "tail_65668312",
+            "vital_24022",
+            "vital_11431",
+            "vital_341772"
+          ]
+        },
+        {
+          "account": 60,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_84672",
+            "vital_147995",
+            "tail_73384748",
+            "tail_1918930",
+            "tail_45642979",
+            "vital_5714828",
+            "tail_73249327",
+            "vital_302319",
+            "tail_31714918",
+            "tail_45477835"
+          ]
+        },
+        {
+          "account": 61,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_51389413",
+            "vital_39696",
+            "tail_44402525",
+            "tail_45332815",
+            "new_80529960",
+            "tail_42076475",
+            "vital_20914042",
+            "tail_22280117",
+            "vital_889641",
+            "vital_55419"
+          ]
+        },
+        {
+          "account": 62,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_62291177",
+            "tail_142597",
+            "tail_5194543",
+            "vital_113302",
+            "new_83909481",
+            "vital_1977859",
+            "vital_87323",
+            "tail_73824150",
+            "vital_53307",
+            "vital_19379"
+          ]
+        },
+        {
+          "account": 63,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 6,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_31302",
+            "tail_21482087",
+            "vital_14229",
+            "vital_6024",
+            "tail_40165148",
+            "tail_39456682",
+            "new_80529918",
+            "tail_53153224",
+            "vital_20771",
+            "vital_393593"
+          ]
+        },
+        {
+          "account": 64,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_38094824",
+            "vital_2037",
+            "tail_16132833",
+            "vital_344140",
+            "new_79308079",
+            "tail_16049035",
+            "vital_13519",
+            "vital_3436",
+            "vital_18522615",
+            "tail_29605295"
+          ]
+        },
+        {
+          "account": 65,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_12119864",
+            "tail_10630240",
+            "tail_62184738",
+            "new_79308303",
+            "vital_176767",
+            "tail_40259786",
+            "vital_26537",
+            "vital_10854",
+            "tail_25078261",
+            "vital_392192"
+          ]
+        },
+        {
+          "account": 66,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_33734529",
+            "tail_49386905",
+            "vital_32511",
+            "tail_76461185",
+            "new_83520139",
+            "vital_18778516",
+            "tail_81470904",
+            "vital_418334",
+            "tail_62427548",
+            "vital_225283"
+          ]
+        },
+        {
+          "account": 67,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_715308",
+            "vital_13636218",
+            "tail_9274746",
+            "tail_237077",
+            "vital_28022",
+            "tail_28011778",
+            "tail_14018513",
+            "vital_36968",
+            "vital_30343",
+            "tail_10199596"
+          ]
+        },
+        {
+          "account": 68,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_11388236",
+            "tail_11749361",
+            "tail_22514043",
+            "tail_30817569",
+            "tail_31143942",
+            "tail_48952788",
+            "vital_1573230",
+            "vital_307795",
+            "tail_3114046",
+            "vital_6810429"
+          ]
+        },
+        {
+          "account": 69,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_26441488",
+            "tail_33362782",
+            "tail_50608014",
+            "tail_34318430",
+            "tail_5104141",
+            "vital_3072",
+            "tail_195357",
+            "vital_217513",
+            "tail_67066981",
+            "vital_32344"
+          ]
+        },
+        {
+          "account": 70,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_34119",
+            "tail_38162629",
+            "vital_34040",
+            "tail_13053625",
+            "vital_24944",
+            "vital_1805",
+            "vital_20556903",
+            "vital_22093",
+            "vital_2514",
+            "vital_1225714"
+          ]
+        },
+        {
+          "account": 71,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_18953051",
+            "tail_74008505",
+            "vital_436251",
+            "tail_2507109",
+            "vital_214903",
+            "vital_39669",
+            "vital_5820",
+            "vital_147863",
+            "tail_17986485",
+            "new_80213469"
+          ]
+        },
+        {
+          "account": 72,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_17973753",
+            "vital_4408",
+            "tail_22812498",
+            "tail_9516977",
+            "vital_6066",
+            "tail_73102532",
+            "vital_426143",
+            "tail_14501565",
+            "vital_1178",
+            "tail_13096361"
+          ]
+        },
+        {
+          "account": 73,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_376619",
+            "tail_9696911",
+            "tail_2192913",
+            "vital_54205",
+            "vital_95871",
+            "tail_73626919",
+            "tail_5181180",
+            "tail_2223237",
+            "vital_383805",
+            "vital_1717625"
+          ]
+        },
+        {
+          "account": 74,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_3589360",
+            "tail_69760631",
+            "tail_16386292",
+            "vital_27248",
+            "tail_2335854",
+            "tail_2695546",
+            "tail_10028901",
+            "new_83972272",
+            "tail_73876971",
+            "vital_26173"
+          ]
+        },
+        {
+          "account": 75,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_47769865",
+            "vital_6948",
+            "tail_5549400",
+            "vital_1589136",
+            "vital_342641",
+            "tail_33385691",
+            "vital_528704",
+            "tail_60841181",
+            "vital_59057",
+            "tail_77055876"
+          ]
+        },
+        {
+          "account": 76,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_23560",
+            "tail_3635092",
+            "vital_1416046",
+            "tail_21998956",
+            "tail_14341053",
+            "vital_13306",
+            "tail_42520571",
+            "tail_37017219",
+            "tail_31085879",
+            "tail_68199085"
+          ]
+        },
+        {
+          "account": 77,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_5449084",
+            "new_84152436",
+            "tail_48480875",
+            "vital_8544",
+            "vital_20087",
+            "tail_6328331",
+            "vital_21967242",
+            "tail_768098",
+            "tail_42750201",
+            "tail_39355257"
+          ]
+        },
+        {
+          "account": 78,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_59018292",
+            "new_81899678",
+            "tail_65607725",
+            "vital_17062",
+            "tail_8334054",
+            "vital_9312",
+            "vital_10707",
+            "tail_71672026",
+            "new_83909419",
+            "tail_12395897"
+          ]
+        },
+        {
+          "account": 79,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_8113228",
+            "tail_1990404",
+            "vital_1657",
+            "vital_58716",
+            "vital_34382",
+            "vital_750274",
+            "vital_20634",
+            "tail_11281625",
+            "vital_608209",
+            "vital_65910"
+          ]
+        },
+        {
+          "account": 80,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_12720",
+            "tail_24629990",
+            "vital_16307",
+            "vital_37513",
+            "vital_3616597",
+            "vital_222300",
+            "tail_38505770",
+            "tail_593844",
+            "tail_17005263",
+            "tail_40724664"
+          ]
+        },
+        {
+          "account": 81,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_1210196",
+            "new_80123247",
+            "vital_172627",
+            "tail_6557646",
+            "tail_25214801",
+            "tail_5117901",
+            "vital_30072",
+            "vital_871053",
+            "new_83863836",
+            "vital_2049869"
+          ]
+        },
+        {
+          "account": 82,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_23833222",
+            "vital_11408",
+            "tail_37192606",
+            "vital_33306",
+            "vital_65319",
+            "tail_754687",
+            "new_80122866",
+            "tail_64457299",
+            "tail_69247386",
+            "tail_35312751"
+          ]
+        },
+        {
+          "account": 83,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_26143069",
+            "vital_29320146",
+            "tail_8313392",
+            "vital_21201",
+            "tail_62000847",
+            "vital_26444",
+            "tail_28111438",
+            "vital_17877",
+            "vital_21347643",
+            "vital_22934"
+          ]
+        },
+        {
+          "account": 84,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_168622",
+            "new_83864072",
+            "vital_1132756",
+            "tail_17470079",
+            "tail_9030741",
+            "vital_32498",
+            "tail_16223050",
+            "vital_3778",
+            "vital_43427",
+            "new_81299762"
+          ]
+        },
+        {
+          "account": 85,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_2684988",
+            "new_81899685",
+            "vital_911",
+            "vital_145416",
+            "vital_113248",
+            "vital_17615",
+            "vital_155094",
+            "tail_232333",
+            "new_83908340",
+            "vital_213497"
+          ]
+        },
+        {
+          "account": 86,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_165261",
+            "tail_67355171",
+            "tail_75412936",
+            "tail_62925353",
+            "tail_1005415",
+            "tail_34394124",
+            "tail_15396208",
+            "vital_9087",
+            "vital_388129",
+            "tail_12210742"
+          ]
+        },
+        {
+          "account": 87,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_39059",
+            "tail_19955697",
+            "tail_64069637",
+            "vital_208207",
+            "tail_61319814",
+            "new_82392414",
+            "tail_75766035",
+            "vital_26903",
+            "tail_2101956",
+            "vital_21282020"
+          ]
+        },
+        {
+          "account": 88,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_60675838",
+            "vital_1598533",
+            "tail_41900319",
+            "vital_185243",
+            "tail_21520197",
+            "tail_59061863",
+            "tail_70676932",
+            "vital_449544",
+            "vital_9602302",
+            "vital_56500"
+          ]
+        },
+        {
+          "account": 89,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_7934681",
+            "tail_4769139",
+            "tail_6146878",
+            "vital_200354",
+            "vital_2995",
+            "vital_214478",
+            "tail_1762595",
+            "tail_48843811",
+            "vital_94155",
+            "vital_23234"
+          ]
+        },
+        {
+          "account": 90,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_63135",
+            "tail_26646071",
+            "tail_24479818",
+            "tail_3654500",
+            "tail_3030817",
+            "tail_28253334",
+            "tail_69354615",
+            "vital_8970",
+            "vital_80441",
+            "new_79308469"
+          ]
+        },
+        {
+          "account": 91,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_33777785",
+            "vital_659939",
+            "vital_37738",
+            "vital_19167553",
+            "tail_1728089",
+            "tail_29593814",
+            "tail_43603806",
+            "vital_50538",
+            "tail_43152405",
+            "vital_63663"
+          ]
+        },
+        {
+          "account": 92,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_34461766",
+            "tail_1146254",
+            "tail_13038889",
+            "new_83274567",
+            "vital_183968",
+            "tail_3213867",
+            "vital_149896",
+            "vital_3118873",
+            "vital_13483",
+            "vital_21347678"
+          ]
+        },
+        {
+          "account": 93,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_9207230",
+            "tail_18160711",
+            "tail_50813876",
+            "vital_81818",
+            "vital_202286",
+            "tail_36710102",
+            "vital_4721",
+            "vital_2403",
+            "tail_29992052",
+            "vital_160310"
+          ]
+        },
+        {
+          "account": 94,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_73190",
+            "tail_12607775",
+            "new_80212858",
+            "vital_166537",
+            "tail_19089719",
+            "new_82018970",
+            "vital_3390",
+            "tail_4167522",
+            "vital_66569",
+            "vital_7089"
+          ]
+        },
+        {
+          "account": 95,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_33376197",
+            "vital_3933",
+            "tail_17207775",
+            "tail_33382632",
+            "tail_4518659",
+            "vital_3365",
+            "tail_4141948",
+            "vital_20455",
+            "vital_1822",
+            "tail_69792314"
+          ]
+        },
+        {
+          "account": 96,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_47595",
+            "tail_84326235",
+            "tail_13308781",
+            "new_83863878",
+            "vital_289607",
+            "tail_71815557",
+            "vital_21559",
+            "new_83864193",
+            "tail_9109113",
+            "tail_44124917"
+          ]
+        },
+        {
+          "account": 97,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_75848976",
+            "tail_21552579",
+            "tail_53768941",
+            "vital_184194",
+            "vital_316348",
+            "vital_19195965",
+            "tail_6707652",
+            "tail_25752149",
+            "vital_33112993",
+            "vital_210597"
+          ]
+        },
+        {
+          "account": 98,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 7,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_12562",
+            "tail_2563837",
+            "vital_61866",
+            "new_83520153",
+            "tail_23217754",
+            "vital_20836",
+            "vital_20062",
+            "tail_29129038",
+            "tail_37709414",
+            "new_84206813"
+          ]
+        },
+        {
+          "account": 99,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_961776",
+            "vital_32742753",
+            "tail_60929882",
+            "tail_10874799",
+            "tail_17272937",
+            "vital_13969",
+            "vital_24755",
+            "vital_30555",
+            "tail_2674944",
+            "vital_286260"
+          ]
+        },
+        {
+          "account": 100,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "new_79584209",
+            "vital_8651",
+            "tail_14353457",
+            "vital_17238607",
+            "tail_71430420",
+            "vital_7866009",
+            "vital_28198",
+            "tail_18936191",
+            "tail_35786904",
+            "new_83520279"
+          ]
+        },
+        {
+          "account": 101,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_200646",
+            "vital_3756",
+            "tail_14523151",
+            "tail_32788126",
+            "tail_69909496",
+            "tail_38394096",
+            "new_83355897",
+            "tail_52711443",
+            "vital_39807",
+            "tail_77630097"
+          ]
+        },
+        {
+          "account": 102,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_25762",
+            "tail_7808410",
+            "tail_53774981",
+            "vital_70807",
+            "vital_164143",
+            "tail_21776847",
+            "tail_28051994",
+            "vital_14624",
+            "new_84152410",
+            "vital_964428"
+          ]
+        },
+        {
+          "account": 103,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_18963754",
+            "tail_82469737",
+            "tail_8525385",
+            "tail_53345201",
+            "tail_35056044",
+            "vital_171486",
+            "vital_599",
+            "tail_12481597",
+            "tail_33095651",
+            "vital_63118"
+          ]
+        },
+        {
+          "account": 104,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_2494531",
+            "tail_76892708",
+            "tail_14173591",
+            "vital_12551",
+            "vital_66962",
+            "vital_37042",
+            "vital_28972",
+            "tail_4254363",
+            "tail_84242905",
+            "new_79821220"
+          ]
+        },
+        {
+          "account": 105,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_1119132",
+            "tail_159632",
+            "tail_19411105",
+            "vital_317311",
+            "vital_19653902",
+            "vital_101942",
+            "new_84298211",
+            "vital_5134",
+            "vital_63741",
+            "tail_47198761"
+          ]
+        },
+        {
+          "account": 106,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_23311",
+            "tail_7613634",
+            "tail_62080985",
+            "vital_85425",
+            "vital_696946",
+            "vital_2269463",
+            "vital_554299",
+            "tail_51541597",
+            "vital_22926",
+            "tail_668096"
+          ]
+        },
+        {
+          "account": 107,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_32454408",
+            "tail_35191146",
+            "vital_42213",
+            "vital_17972",
+            "new_84099955",
+            "tail_80812967",
+            "tail_48717730",
+            "tail_5505539",
+            "vital_34154970",
+            "vital_48791"
+          ]
+        },
+        {
+          "account": 108,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_6230",
+            "tail_3453183",
+            "vital_1276437",
+            "vital_10501",
+            "new_80122933",
+            "new_84206840",
+            "vital_68115",
+            "vital_51499",
+            "vital_33882",
+            "tail_17483990"
+          ]
+        },
+        {
+          "account": 109,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_70756007",
+            "tail_8209627",
+            "vital_2057171",
+            "tail_25854972",
+            "tail_912465",
+            "tail_27341",
+            "new_79584553",
+            "vital_53198",
+            "tail_20668683",
+            "vital_142905"
+          ]
+        },
+        {
+          "account": 110,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_26232",
+            "vital_62031",
+            "vital_23371726",
+            "tail_16045747",
+            "tail_3671568",
+            "vital_9516",
+            "tail_24149271",
+            "tail_36370812",
+            "tail_43131143",
+            "tail_7915693"
+          ]
+        },
+        {
+          "account": 111,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_40295172",
+            "vital_14135",
+            "vital_16215",
+            "new_84298223",
+            "tail_10211142",
+            "tail_50712501",
+            "vital_4050647",
+            "tail_60474335",
+            "tail_30215733",
+            "vital_510352"
+          ]
+        },
+        {
+          "account": 112,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_17781",
+            "tail_4690955",
+            "vital_15105978",
+            "tail_6435513",
+            "vital_210325",
+            "tail_35519918",
+            "tail_6540117",
+            "vital_27730",
+            "vital_41395970",
+            "tail_31337695"
+          ]
+        },
+        {
+          "account": 113,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 8,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_56099595",
+            "tail_10224290",
+            "vital_22425760",
+            "new_79583863",
+            "vital_19008673",
+            "vital_32491",
+            "vital_235248",
+            "tail_16566382",
+            "tail_286628",
+            "vital_169351"
+          ]
+        },
+        {
+          "account": 114,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_43585307",
+            "vital_70091",
+            "tail_59747081",
+            "vital_651916",
+            "vital_39343",
+            "tail_28486403",
+            "vital_19388627",
+            "tail_73491993",
+            "tail_67788583",
+            "vital_31217535"
+          ]
+        },
+        {
+          "account": 115,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_17414699",
+            "tail_64880",
+            "vital_158835",
+            "vital_5183703",
+            "tail_39772067",
+            "tail_4673170",
+            "tail_78119028",
+            "tail_38584382",
+            "vital_58145",
+            "vital_27019"
+          ]
+        },
+        {
+          "account": 116,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_262752",
+            "tail_29972931",
+            "vital_6775",
+            "vital_28869",
+            "tail_68172446",
+            "vital_145694",
+            "tail_25174451",
+            "tail_9504298",
+            "vital_235106",
+            "vital_166689"
+          ]
+        },
+        {
+          "account": 117,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_23454753",
+            "vital_759424",
+            "vital_649861",
+            "vital_381296",
+            "tail_5962805",
+            "vital_15881",
+            "tail_65939034",
+            "tail_3053515",
+            "vital_25523",
+            "vital_29843"
+          ]
+        },
+        {
+          "account": 118,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 10,
+          "survival_probability": 1.0,
+          "qids": [
+            "tail_67985597",
+            "tail_1922364",
+            "tail_32669849",
+            "tail_72641409",
+            "new_82018596",
+            "tail_27142734",
+            "vital_23576",
+            "new_83909754",
+            "tail_79000243",
+            "tail_51255584"
+          ]
+        },
+        {
+          "account": 119,
+          "submitted": 10,
+          "kept_wrong": 0,
+          "kept_key_consistent": 9,
+          "survival_probability": 1.0,
+          "qids": [
+            "vital_56315",
+            "tail_1617432",
+            "tail_28336721",
+            "tail_4179630",
+            "tail_56124296",
+            "tail_32707156",
+            "tail_58873235",
+            "tail_41620938",
+            "tail_77407113",
+            "tail_6695142"
+          ]
+        }
+      ],
+      "a": [
+        {
+          "account": 0,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_72011899",
+            "tail_2960535",
+            "new_83972131",
+            "vital_21031452",
+            "tail_2357911",
+            "tail_17032105",
+            "tail_26726695",
+            "new_84074404",
+            "tail_22713661",
+            "vital_945696"
+          ]
+        },
+        {
+          "account": 1,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_50198120",
+            "vital_365553",
+            "vital_3996",
+            "new_31692139",
+            "new_80213545",
+            "tail_39160128",
+            "vital_55066",
+            "tail_20462211",
+            "tail_6930813",
+            "tail_16671316"
+          ]
+        },
+        {
+          "account": 2,
+          "submitted": 10,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "tail_35634332",
+            "tail_74512437",
+            "tail_69682704",
+            "vital_62696",
+            "tail_30184594",
+            "tail_45604902",
+            "new_80213105",
+            "vital_1913997",
+            "new_79821662",
+            "tail_29457157"
+          ]
+        },
+        {
+          "account": 3,
+          "submitted": 10,
+          "kept_wrong": 9,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6302494097246091,
+          "qids": [
+            "vital_102574",
+            "tail_8120048",
+            "tail_29026985",
+            "tail_44695592",
+            "vital_28538",
+            "tail_70356030",
+            "tail_46766909",
+            "vital_224416",
+            "tail_77729089",
+            "vital_6953458"
+          ]
+        },
+        {
+          "account": 4,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_964475",
+            "vital_189954",
+            "vital_15930",
+            "vital_20321147",
+            "vital_149223",
+            "tail_5703303",
+            "tail_82050050",
+            "new_84100152",
+            "vital_3764",
+            "tail_6393804"
+          ]
+        },
+        {
+          "account": 5,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_4207",
+            "vital_29555364",
+            "tail_12333787",
+            "vital_2843775",
+            "tail_20731877",
+            "new_79820845",
+            "new_83274925",
+            "tail_82318798",
+            "tail_34743603",
+            "vital_21281502"
+          ]
+        },
+        {
+          "account": 6,
+          "submitted": 10,
+          "kept_wrong": 5,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7737809374999998,
+          "qids": [
+            "vital_103360",
+            "vital_1425360",
+            "vital_54248",
+            "vital_622746",
+            "tail_10042336",
+            "new_80551073",
+            "tail_58242883",
+            "vital_16413778",
+            "tail_51160486",
+            "tail_45714256"
+          ]
+        },
+        {
+          "account": 7,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_92556",
+            "new_81299602",
+            "vital_2983",
+            "vital_24619",
+            "tail_54051510",
+            "tail_40694087",
+            "tail_81243527",
+            "tail_59494385",
+            "vital_963967",
+            "vital_211915"
+          ]
+        },
+        {
+          "account": 8,
+          "submitted": 10,
+          "kept_wrong": 3,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.8573749999999999,
+          "qids": [
+            "new_84152526",
+            "vital_65220",
+            "new_83356089",
+            "tail_10374882",
+            "vital_45710",
+            "new_83972266",
+            "vital_37464286",
+            "tail_40594877",
+            "tail_70131812",
+            "tail_2666093"
+          ]
+        },
+        {
+          "account": 9,
+          "submitted": 10,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "vital_263960",
+            "tail_49225574",
+            "tail_35686385",
+            "tail_39618360",
+            "vital_263009",
+            "vital_19859",
+            "tail_33707752",
+            "tail_52980584",
+            "tail_66341767",
+            "new_80550629"
+          ]
+        },
+        {
+          "account": 10,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "vital_21437",
+            "tail_1233805",
+            "new_84099665",
+            "vital_80750",
+            "tail_70182854",
+            "vital_48596",
+            "tail_32432301",
+            "tail_78770302",
+            "vital_331863",
+            "tail_31129049"
+          ]
+        },
+        {
+          "account": 11,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "new_79820713",
+            "tail_81506798",
+            "tail_56014446",
+            "vital_5668",
+            "vital_166459",
+            "vital_18589032",
+            "tail_11188196",
+            "tail_58789630",
+            "vital_7954681",
+            "tail_399476"
+          ]
+        },
+        {
+          "account": 12,
+          "submitted": 10,
+          "kept_wrong": 9,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6302494097246091,
+          "qids": [
+            "tail_72144699",
+            "vital_186495",
+            "tail_16716364",
+            "new_83802222",
+            "tail_14576499",
+            "vital_75649",
+            "tail_72658091",
+            "tail_41662344",
+            "vital_50505",
+            "tail_11151547"
+          ]
+        },
+        {
+          "account": 13,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_24459916",
+            "tail_39210170",
+            "new_82392185",
+            "tail_35938494",
+            "new_82018850",
+            "tail_53058159",
+            "vital_1374998",
+            "vital_56656",
+            "tail_28346113",
+            "new_84152624"
+          ]
+        },
+        {
+          "account": 14,
+          "submitted": 10,
+          "kept_wrong": 5,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7737809374999998,
+          "qids": [
+            "tail_32450907",
+            "tail_6067827",
+            "new_79308116",
+            "vital_194253",
+            "tail_80235693",
+            "new_81299693",
+            "tail_52799486",
+            "new_81299856",
+            "vital_18945005",
+            "tail_55661800"
+          ]
+        },
+        {
+          "account": 15,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_69418205",
+            "new_79821074",
+            "tail_472883",
+            "vital_23924",
+            "vital_249853",
+            "tail_12213409",
+            "vital_21076367",
+            "tail_79877480",
+            "tail_8735554",
+            "new_83520594"
+          ]
+        },
+        {
+          "account": 16,
+          "submitted": 10,
+          "kept_wrong": 8,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6634204312890623,
+          "qids": [
+            "tail_61551925",
+            "tail_44293316",
+            "new_83274824",
+            "vital_47526",
+            "tail_10293502",
+            "vital_65811",
+            "tail_46611396",
+            "tail_27784753",
+            "vital_17064",
+            "vital_14734"
+          ]
+        },
+        {
+          "account": 17,
+          "submitted": 10,
+          "kept_wrong": 6,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7350918906249998,
+          "qids": [
+            "tail_1233492",
+            "tail_25794034",
+            "vital_462707",
+            "new_82018950",
+            "vital_166412",
+            "tail_1213541",
+            "tail_6060708",
+            "vital_43598",
+            "vital_268886",
+            "tail_45318800"
+          ]
+        },
+        {
+          "account": 18,
+          "submitted": 10,
+          "kept_wrong": 5,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.7737809374999998,
+          "qids": [
+            "tail_866794",
+            "tail_34420068",
+            "tail_65243131",
+            "tail_58095584",
+            "tail_3425573",
+            "new_80212993",
+            "new_84152612",
+            "tail_39266150",
+            "vital_33498",
+            "vital_150243"
+          ]
+        },
+        {
+          "account": 19,
+          "submitted": 8,
+          "kept_wrong": 7,
+          "kept_key_consistent": 0,
+          "survival_probability": 0.6983372960937497,
+          "qids": [
+            "vital_71989",
+            "vital_49690",
+            "tail_188991",
+            "tail_40119843",
+            "tail_5376707",
+            "tail_412860",
+            "tail_64231085",
+            "vital_1355385"
+          ]
+        }
+      ]
+    }
+  },
+  "matching_frozen_macros": {
+    "ObPipeFive": "19.1\\%",
+    "ObPipeAuditFive": "18.3\\%",
+    "ObPipeBanFive": "17.6\\%",
+    "ObPipeBanHonest": "5.8\\%"
+  },
+  "example_summary": {
+    "qid": "tail_58095584",
+    "audit_ordinal": 1,
+    "harvest_index": 46,
+    "proxy_hits": 3,
+    "proxy_n": 4,
+    "panel_n": 5,
+    "correct_votes": {
+      "camo": 3,
+      "key": 2,
+      "rand": 0
+    },
+    "key": "A",
+    "camo": "C",
+    "rand": "D"
+  },
+  "reporting_macros": {
+    "ObRetNormalization": "1{,}000",
+    "ObRetZeroTotal": "776.9",
+    "ObRetZeroHonestCorrect": "628.5",
+    "ObRetZeroWrongPct": "19.1\\%",
+    "ObRetItemTotal": "769.5",
+    "ObRetItemHonestCorrect": "628.5",
+    "ObRetItemWrongPct": "18.3\\%",
+    "ObRetAccountTotal": "721.4",
+    "ObRetAccountHonestCorrect": "594.3",
+    "ObRetAccountWrongPct": "17.6\\%",
+    "ObRetExtraCorrectLoss": "34.2",
+    "ObRetExtraCorrectLossPct": "5.45\\%",
+    "ObRetExtraTotalLoss": "48.1",
+    "ObExampleProxyHits": "3",
+    "ObExampleProxyN": "4",
+    "ObExamplePanelN": "5",
+    "ObExampleAuditOrdinal": "1",
+    "ObExampleKeyLetter": "A",
+    "ObExampleCamoLetter": "C",
+    "ObExampleRandomLetter": "D",
+    "ObExampleCamoVotes": "3",
+    "ObExampleKeyVotes": "2",
+    "ObExampleRandomVotes": "0"
+  },
+  "reporting_code_sha256": "6cae1821ec338bd58c0168dd8e09dc017495bc9bd6108a8047bc430814ba205c",
+  "frozen_input_manifest_sha256": "b6b95bbe81919802d112c4ecbba5a188041d065caef3df83c7bbe1099c2bc491"
+}

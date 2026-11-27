@@ -1,0 +1,9 @@
+# Retrospective benchmark-population reporting
+
+This addition documents the population actually used by the existing A3 imputation and inverse-probability-weighting analysis. The count discrepancy was noticed while preparing a denominator map, after the original outcomes and counts were visible. This is a retrospective reporting plan, not a prospective experimental registration.
+
+Reconstruct the original ordered question/answer dictionaries from the six saved input files, preserving last-record-wins behavior and the original metadata parsing. Apply the original key exclusions, Redux `ok` rule and nonempty key condition. The retained pool requires all four non-panel answers; the added fallback pool requires at least one such answer among the excluded questions. The A3 target is their union. Record the original frame, retained and excluded pools, fallback-eligible union, all-unparsed remainder, and the excluded subset on which all three selection proxies have parsed answers.
+
+The original source file is read only and hash-bound. Its `dpars`, `fs` and `pk` expressions define the target; it is never imported or executed. The six raw files are hash-bound and already included in the closed v3.9 reproduction archive. No model calls, training, inference, network access, outcome imputation, bootstrapping or estimate changes are part of this addition.
+
+Generate a deterministic membership record, count summary, three descriptive LaTeX macros, a plain-text report and provenance with input/output hashes. The new names are `RPoolFallbackEligible`, `RPoolFallbackAdded` and `RPoolNoFallback`. Check the reconstruction against the existing A3 count fields and manuscript macros separately. Keep the original historical source/results unchanged. Reproduce only this bounded reporting step in an isolated extraction, reusing the unchanged original archive dependencies.

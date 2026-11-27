@@ -1,0 +1,262 @@
+{
+  "checked_at_utc": "2026-10-19T04:41:41.131211+00:00",
+  "status_only_no_scientific_outcomes": true,
+  "stages_checked": [
+    "pilot",
+    "main"
+  ],
+  "records": 6060,
+  "groups": {
+    "pilot|deepseek-v3-2": {
+      "admitted": 24,
+      "finished": 24,
+      "http_200": 24,
+      "pending": 0,
+      "complete_usage": 0,
+      "charged": 0.37823999999999997,
+      "errors": {}
+    },
+    "pilot|gpt-5-4-mini": {
+      "admitted": 24,
+      "finished": 24,
+      "http_200": 24,
+      "pending": 0,
+      "complete_usage": 24,
+      "charged": 0.0096075,
+      "errors": {}
+    },
+    "pilot|gpt-5-4": {
+      "admitted": 24,
+      "finished": 24,
+      "http_200": 24,
+      "pending": 0,
+      "complete_usage": 24,
+      "charged": 0.036255,
+      "errors": {}
+    },
+    "pilot|kimi-k2-6": {
+      "admitted": 24,
+      "finished": 24,
+      "http_200": 24,
+      "pending": 0,
+      "complete_usage": 24,
+      "charged": 0.17102320000000004,
+      "errors": {
+        "empty_content": 5
+      }
+    },
+    "pilot|mai-thinking-1": {
+      "admitted": 24,
+      "finished": 24,
+      "http_200": 24,
+      "pending": 0,
+      "complete_usage": 24,
+      "charged": 0.1220725,
+      "errors": {}
+    },
+    "main|gpt-5-4": {
+      "admitted": 1188,
+      "finished": 1188,
+      "http_200": 1187,
+      "pending": 0,
+      "complete_usage": 1187,
+      "charged": 2.0033974999999993,
+      "errors": {
+        "ClientOSError": 1
+      }
+    },
+    "main|deepseek-v3-2": {
+      "admitted": 1188,
+      "finished": 1188,
+      "http_200": 1188,
+      "pending": 0,
+      "complete_usage": 0,
+      "charged": 18.72288000000023,
+      "errors": {}
+    },
+    "main|gpt-5-4-mini": {
+      "admitted": 1188,
+      "finished": 1188,
+      "http_200": 1188,
+      "pending": 0,
+      "complete_usage": 1188,
+      "charged": 0.4989247499999994,
+      "errors": {}
+    },
+    "main|kimi-k2-6": {
+      "admitted": 1188,
+      "finished": 1188,
+      "http_200": 1185,
+      "pending": 0,
+      "complete_usage": 1187,
+      "charged": 12.978658200000003,
+      "errors": {
+        "empty_content": 4,
+        "HTTP 400": 2,
+        "HTTP 500": 1
+      }
+    },
+    "main|mai-thinking-1": {
+      "admitted": 1188,
+      "finished": 1188,
+      "http_200": 1188,
+      "pending": 0,
+      "complete_usage": 1188,
+      "charged": 6.2429262500000045,
+      "errors": {}
+    }
+  },
+  "pilot_cap_decisions_reconstructed_without_comparing_verdicts": {
+    "gpt-5-4": {
+      "cap": 8000,
+      "trigger_count": 0,
+      "format_parsed": 24,
+      "attempted": 24
+    },
+    "gpt-5-4-mini": {
+      "cap": 8000,
+      "trigger_count": 0,
+      "format_parsed": 24,
+      "attempted": 24
+    },
+    "deepseek-v3-2": {
+      "cap": 8000,
+      "trigger_count": 0,
+      "format_parsed": 24,
+      "attempted": 24
+    },
+    "kimi-k2-6": {
+      "cap": 32000,
+      "trigger_count": 5,
+      "format_parsed": 19,
+      "attempted": 24
+    },
+    "mai-thinking-1": {
+      "cap": 8000,
+      "trigger_count": 0,
+      "format_parsed": 24,
+      "attempted": 24
+    }
+  },
+  "caps_frozen_before_first_main_admission": true,
+  "reconstructed_peak_assumed_committed_usd": 42.925934500001254,
+  "max_consecutive_completed_transport_failures": {
+    "gpt-5-4": 1,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 1,
+    "mai-thinking-1": 0
+  },
+  "eight_failure_episodes": [],
+  "accounting_issues": [],
+  "usage_fields": {
+    "gpt-5-4-mini|completion_tokens": 1212,
+    "gpt-5-4-mini|completion_tokens_details": 1212,
+    "gpt-5-4-mini|latency_checkpoint": 1212,
+    "gpt-5-4-mini|prompt_tokens": 1212,
+    "gpt-5-4-mini|prompt_tokens_details": 1212,
+    "gpt-5-4-mini|total_tokens": 1212,
+    "gpt-5-4|completion_tokens": 1211,
+    "gpt-5-4|completion_tokens_details": 1211,
+    "gpt-5-4|latency_checkpoint": 1211,
+    "gpt-5-4|prompt_tokens": 1211,
+    "gpt-5-4|prompt_tokens_details": 1211,
+    "gpt-5-4|total_tokens": 1211,
+    "kimi-k2-6|audio_prompt_tokens": 1209,
+    "kimi-k2-6|completion_tokens": 1211,
+    "kimi-k2-6|prompt_tokens": 1211,
+    "kimi-k2-6|total_tokens": 1211,
+    "mai-thinking-1|completion_tokens": 1212,
+    "mai-thinking-1|completion_tokens_details": 1212,
+    "mai-thinking-1|prompt_tokens": 1212,
+    "mai-thinking-1|prompt_tokens_details": 1212,
+    "mai-thinking-1|total_tokens": 1212,
+    "kimi-k2-6|prompt_tokens_details": 174
+  },
+  "returned_models": {
+    "deepseek-v3-2|deepseek-v3-2": 1212,
+    "gpt-5-4-mini|gpt-5.4-mini-2026-03-17": 1212,
+    "gpt-5-4|gpt-5.4-2026-03-05": 1211,
+    "kimi-k2-6|Kimi-K2.6": 1211,
+    "mai-thinking-1|mai-thinking-1": 1212
+  },
+  "metadata": {
+    "execution_config": {
+      "budget_assumed_usd": 100.0,
+      "collector_sha256": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+      "per_model_concurrency": {
+        "audit": 16,
+        "main": 32,
+        "pilot": 8
+      },
+      "physical_attempts_per_request": 1,
+      "prepared_manifest_sha256": "f05982a757c816c68d4b9d0b2da08f09207291dda7f81bd250fa4bb887bce2d3",
+      "prices": {
+        "deepseek-v3-2": [
+          0.58,
+          1.68
+        ],
+        "gpt-5-4": [
+          2.5,
+          15.0
+        ],
+        "gpt-5-4-mini": [
+          0.75,
+          4.5
+        ],
+        "kimi-k2-6": [
+          0.6,
+          2.5
+        ],
+        "mai-thinking-1": [
+          1.25,
+          10.0
+        ]
+      },
+      "seconds": {
+        "audit": 1800,
+        "main": 3600,
+        "pilot": 1200
+      }
+    },
+    "start:pilot": 1792383175.8727763,
+    "caps_sha256": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+    "start:main": 1792383284.372855,
+    "failures:gpt-5-4-mini": 0,
+    "failures:gpt-5-4": 0,
+    "failures:deepseek-v3-2": 0,
+    "failures:mai-thinking-1": 0,
+    "failures:kimi-k2-6": 0,
+    "any_http_response": true,
+    "stage_collector_sha256": {
+      "audit": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+      "main": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+      "pilot": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906"
+    },
+    "preaudit_operational_amendment": {
+      "binding_file": "execution_history/preaudit_binding.json",
+      "binding_sha256": "c6bf5b17998f591600682da82dbfb0a6cfb0841b87ffb339f15f0bd557e4571b"
+    }
+  },
+  "main_completion": {
+    "stage": "main",
+    "started_at": 1792383284.372855,
+    "deadline": 1792386884.372855,
+    "finished_at": 1792384837.5946662,
+    "inventory": 5940,
+    "attempted": 5940,
+    "not_admitted": 0,
+    "http_200": 5936,
+    "assumed_committed_usd_all_stages": 41.1639849,
+    "stop_all": null,
+    "model_failure_counts": {
+      "gpt-5-4": 0,
+      "gpt-5-4-mini": 0,
+      "deepseek-v3-2": 0,
+      "kimi-k2-6": 0,
+      "mai-thinking-1": 0
+    },
+    "automatic_restart": false
+  },
+  "main_closed_no_affected_edge_case": true
+}

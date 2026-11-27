@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "eval/v2/e13_care.py": "6ed5a8c4483ac305bdb0e0407318bab0de7468d2aa5f50a518b7ba25be3f4e7f",
+    "eval/v2/r6a_care.py": "e666b3407826cf88f1b3936c496bf106368957ae0afdabfcb5863e8383ff445a"
+  },
+  "settings": {
+    "judges": 5,
+    "gamma": 1.0,
+    "penalty_scale": 0.004
+  },
+  "code_sha256": "6bb4369dba0ef92055132c8afa5e41b082edce2a4237d4f0ac4f2282d4e96e2f",
+  "numbers_sha256": "2d6a891c29d98c0e424b6163c9dcc082491d7ea48e6781799a4391c88af07d34"
+}

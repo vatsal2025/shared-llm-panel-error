@@ -1,0 +1,61 @@
+{
+  "outputs": {
+    "audits.jsonl": {
+      "bytes": 255394,
+      "sha256": "a91dddbb394599b0d13987b0fcd9ff05b2e4f143bbe2e1fa59a7cd7994ee0f29"
+    },
+    "bootstrap_components.jsonl": {
+      "bytes": 6606057,
+      "sha256": "06fc74c4164d69b683d54ca74cd15579277ef5573f6a2719a001b24429140ffd"
+    },
+    "cluster_components.jsonl": {
+      "bytes": 810300,
+      "sha256": "014cba2b7aa54707bd159f30520451bcec11030a783775c3220505d6b4eedcff"
+    },
+    "cluster_membership.jsonl": {
+      "bytes": 292094,
+      "sha256": "84bb829914af84607409105107ac1df2510ecfa0e24ce01c49e23685a38f3394"
+    },
+    "cluster_weights.npy": {
+      "bytes": 32780128,
+      "sha256": "4ec8afc26a32282f03f17ccf848bb9a54286960c7611f361352a4062b45cd83e"
+    },
+    "display_manifest.json": {
+      "bytes": 29955,
+      "sha256": "4670f2c23886d1648f17f52ebd5d98021c5c4947aa12cadd47f8c2aedb842749"
+    },
+    "inventory.json": {
+      "bytes": 2551,
+      "sha256": "574460267601def728b1e433f5d0f817cc8c0f75a3c41e41bac6de4bf87f079c"
+    },
+    "macro_bindings.json": {
+      "bytes": 23728042,
+      "sha256": "71afb5e4e45aef011fb3cdb8e222470841e3d6235866e07cbe4297dc0063c74b"
+    },
+    "macro_verification.json": {
+      "bytes": 343,
+      "sha256": "27267b556de346a0635f3fbcfe48bea9a5e88a4185e400b1d9cb5630549ddc2e"
+    },
+    "numbers_assigned.tex": {
+      "bytes": 2578417,
+      "sha256": "0ceb2286551b3c7474314f73e97894192e09bf6a0d618d39ac2cd04a428f1334"
+    },
+    "provenance.json": {
+      "bytes": 2755,
+      "sha256": "64a1d11632da647f4d8be6d278757299ea2ad558dcbf5ec6dc1b94656adbbe85"
+    },
+    "report.md": {
+      "bytes": 1222,
+      "sha256": "f301f206f041852e8142663688ee116acda569eaf4614b955b1d8765c593acbc"
+    },
+    "results.json": {
+      "bytes": 15250,
+      "sha256": "4d4ce25757c6157c17bb61b15941c079fac7587981b9c4e16eaa966586a6e208"
+    },
+    "scenarios.jsonl": {
+      "bytes": 2738436,
+      "sha256": "be48a8b4683e4594d3e95d232334a4084e794ceb021594fe9a73a0d0c24acd64"
+    }
+  },
+  "status": "complete"
+}

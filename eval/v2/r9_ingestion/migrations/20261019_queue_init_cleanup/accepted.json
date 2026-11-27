@@ -1,0 +1,7 @@
+{
+  "accepted_at_utc": "2026-10-19T04:12:28.283097+00:00",
+  "transition_sha256": "565bbf26c98a837060878c1f9496fa874a4bae549fbbc6245f87ab8a8342bef9",
+  "execution_binding_sha256": "298304b606bfa865fce898ed2f88e351e71373d4e98793d2c4819065e50075a1",
+  "final_manifest_sha256": "fbd22f22203dae44a891a20abdeeb7d4533ca9392bc88c67a54d4ec21690d3d9",
+  "all_post_acceptance_hash_checks_passed": true
+}

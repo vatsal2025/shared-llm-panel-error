@@ -1,0 +1,6 @@
+{
+ "frozen_at_unix": 1792940504.187582,
+ "analysis_sha256": "aa494384331ef1833d4486f71252fd87aa142ad957a5041c2e722aeb8b1d95f2",
+ "protocol_sha256": "1f47fde6c14210bedf5851c68dc6ba1cfed6000bbda68e5f217d3e3d7257a574",
+ "note": "Analysis code frozen while collection was running and before any outcome was read."
+}

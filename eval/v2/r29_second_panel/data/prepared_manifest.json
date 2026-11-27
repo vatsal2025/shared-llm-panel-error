@@ -1,0 +1,17 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+    "eval/v2/r22_within_dose/data/items.json": "8a73f4e434401aebae7c6269d26e5a9f4f3fca27a1d2f9cd194277382d853ffc"
+  },
+  "prepared_files": {
+    "caps.json": "2ea1333a3581753416723196ca46b6d775ab4a48da4ee627187a9312c1beb804",
+    "items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+    "main_requests.json": "f77e484c23014a5548f79245d504a80022651498850236e0479f8ca05862e610"
+  },
+  "protocol_sha256": "7adaaa4bd1b4b57e16c90288b07873cde816f611a8f70945f72199e5be67d940",
+  "preparation_code_sha256": "486b7be4e7773a6de029917e88bff7896b866f97bd1a3a5d6873ef3d9488f0f8",
+  "analysis_code_sha256": "d47c30b6325414fe7ed7c84b9a069d9b8955a2df349168831e0505f5a8a37468",
+  "items": 922,
+  "total": 8298,
+  "outcomes_collected": false
+}

@@ -1,0 +1,32 @@
+--- r9_ingestion/engine.py
++++ r12_ingestion/engine.py
+@@ -37,10 +37,13 @@
+ 
+ 
+ class Queue:
+-    def __init__(self, path, catalog, edges):
++    def __init__(self, path, catalog, edges, missing_policy="recorded"):
++        if missing_policy not in ("recorded", "reject", "accept"):
++            raise ValueError("Unknown missing-outcome scenario")
++        self.missing_policy = missing_policy
+         self.catalog = catalog
+         self.edges = {qid: set(neighbors) for qid, neighbors in edges.items()}
+-        self.binding = sha(canonical({"catalog": catalog, "edges": edges}).encode("utf-8"))
++        self.binding = sha(canonical({"catalog": catalog, "edges": edges, "missing_policy": missing_policy}).encode("utf-8"))
+         self.db = sqlite3.connect(path)
+         try:
+             self.db.execute("PRAGMA foreign_keys=ON")
+@@ -110,7 +113,12 @@
+                     else:
+                         decision["decon"] = True
+                         accepted = panel(item["votes"])
+-                        decision.update(status="unresolved" if accepted is None else "accepted" if accepted else "rejected", reason="panel_missing" if accepted is None else "panel_accept" if accepted else "panel_reject")
++                        decision["recorded_panel_outcome"] = accepted
++                        decision["completion_applied"] = accepted is None and self.missing_policy != "recorded"
++                        decision["missing_policy"] = self.missing_policy
++                        if decision["completion_applied"]:
++                            accepted = self.missing_policy == "accept"
++                        decision.update(status="unresolved" if accepted is None else "accepted" if accepted else "rejected", reason="panel_missing" if accepted is None else "panel_completion_accept" if decision["completion_applied"] and accepted else "panel_completion_reject" if decision["completion_applied"] else "panel_accept" if accepted else "panel_reject")
+             encoded = canonical(decision)
+             if saved is not None:
+                 if pending_seen or saved != encoded:

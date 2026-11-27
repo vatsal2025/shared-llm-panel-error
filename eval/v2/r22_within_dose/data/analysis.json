@@ -1,0 +1,244 @@
+{
+ "protocol_sha256": "51be66f6440dbca9956ef0a1e8f603b6bac7bc875310075cb4d24493ed099db4",
+ "analysis_sha256": "644de2b89f966acdd46d3d57e6aea765265e465ae19f131d37acdf0d010efab6",
+ "coverage": {
+  "inventory": 9220,
+  "admitted": 9220,
+  "parsed": 9167
+ },
+ "rates": {
+  "1|shared": {
+   "accepted": 101,
+   "n": 433,
+   "unresolved": 1
+  },
+  "1|unchosen": {
+   "accepted": 51,
+   "n": 434,
+   "unresolved": 0
+  },
+  "2|shared": {
+   "accepted": 140,
+   "n": 286,
+   "unresolved": 0
+  },
+  "2|unchosen": {
+   "accepted": 42,
+   "n": 286,
+   "unresolved": 0
+  },
+  "3|shared": {
+   "accepted": 143,
+   "n": 202,
+   "unresolved": 0
+  },
+  "3|unchosen": {
+   "accepted": 24,
+   "n": 202,
+   "unresolved": 0
+  }
+ },
+ "h1": {
+  "n": 921,
+  "left_accepted": 384,
+  "right_accepted": 117,
+  "left_only": 314,
+  "right_only": 47,
+  "difference_points": 28.99,
+  "ci95_points": [
+   25.3,
+   32.57
+  ],
+  "exact_mcnemar_p": 6.7294783485365985e-50,
+  "sided": "greater",
+  "holm_p": 1.3458956697073197e-49
+ },
+ "h2": {
+  "slope_points_per_stratum": 23.56,
+  "one_sided_lower95_points": 19.95,
+  "bootstrap_p_le_zero": 0.0,
+  "n": 921,
+  "holm_p": 0.0001,
+  "holds": true
+ },
+ "strata": {
+  "1": {
+   "n": 433,
+   "left_accepted": 101,
+   "right_accepted": 51,
+   "left_only": 77,
+   "right_only": 27,
+   "difference_points": 11.55,
+   "ci95_points": [
+    7.16,
+    15.94
+   ],
+   "exact_mcnemar_p": 4.850865402264233e-07,
+   "sided": "greater"
+  },
+  "2": {
+   "n": 286,
+   "left_accepted": 140,
+   "right_accepted": 42,
+   "left_only": 110,
+   "right_only": 12,
+   "difference_points": 34.27,
+   "ci95_points": [
+    27.62,
+    40.56
+   ],
+   "exact_mcnemar_p": 2.733657893040644e-21,
+   "sided": "greater"
+  },
+  "3": {
+   "n": 202,
+   "left_accepted": 143,
+   "right_accepted": 24,
+   "left_only": 127,
+   "right_only": 8,
+   "difference_points": 58.91,
+   "ci95_points": [
+    50.99,
+    66.83
+   ],
+   "exact_mcnemar_p": 5.421104747814044e-29,
+   "sided": "greater"
+  }
+ },
+ "harvest_shared": {
+  "accepted": 141,
+  "n": 198
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "1|shared": {
+    "correct": 84,
+    "valid": 434
+   },
+   "1|unchosen": {
+    "correct": 31,
+    "valid": 434
+   },
+   "2|shared": {
+    "correct": 93,
+    "valid": 286
+   },
+   "2|unchosen": {
+    "correct": 29,
+    "valid": 286
+   },
+   "3|shared": {
+    "correct": 103,
+    "valid": 202
+   },
+   "3|unchosen": {
+    "correct": 15,
+    "valid": 202
+   }
+  },
+  "gpt-5-4-mini": {
+   "1|shared": {
+    "correct": 226,
+    "valid": 434
+   },
+   "1|unchosen": {
+    "correct": 156,
+    "valid": 434
+   },
+   "2|shared": {
+    "correct": 214,
+    "valid": 286
+   },
+   "2|unchosen": {
+    "correct": 108,
+    "valid": 286
+   },
+   "3|shared": {
+    "correct": 172,
+    "valid": 202
+   },
+   "3|unchosen": {
+    "correct": 81,
+    "valid": 202
+   }
+  },
+  "deepseek-v3-2": {
+   "1|shared": {
+    "correct": 112,
+    "valid": 430
+   },
+   "1|unchosen": {
+    "correct": 73,
+    "valid": 433
+   },
+   "2|shared": {
+    "correct": 139,
+    "valid": 285
+   },
+   "2|unchosen": {
+    "correct": 59,
+    "valid": 285
+   },
+   "3|shared": {
+    "correct": 138,
+    "valid": 202
+   },
+   "3|unchosen": {
+    "correct": 42,
+    "valid": 202
+   }
+  },
+  "kimi-k2-6": {
+   "1|shared": {
+    "correct": 99,
+    "valid": 426
+   },
+   "1|unchosen": {
+    "correct": 60,
+    "valid": 421
+   },
+   "2|shared": {
+    "correct": 112,
+    "valid": 280
+   },
+   "2|unchosen": {
+    "correct": 48,
+    "valid": 276
+   },
+   "3|shared": {
+    "correct": 111,
+    "valid": 200
+   },
+   "3|unchosen": {
+    "correct": 39,
+    "valid": 200
+   }
+  },
+  "mai-thinking-1": {
+   "1|shared": {
+    "correct": 107,
+    "valid": 433
+   },
+   "1|unchosen": {
+    "correct": 57,
+    "valid": 431
+   },
+   "2|shared": {
+    "correct": 145,
+    "valid": 286
+   },
+   "2|unchosen": {
+    "correct": 52,
+    "valid": 285
+   },
+   "3|shared": {
+    "correct": 133,
+    "valid": 202
+   },
+   "3|unchosen": {
+    "correct": 35,
+    "valid": 202
+   }
+  }
+ }
+}

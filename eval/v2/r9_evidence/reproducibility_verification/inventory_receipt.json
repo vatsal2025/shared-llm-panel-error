@@ -1,0 +1,61 @@
+{
+  "input_hashes_match": {
+    "original_inputs/eval/v2/r6_offbench/data/H.json": true,
+    "original_inputs/eval/v2/r6_offbench/data/honest.json": true,
+    "original_inputs/eval/v2/r6_offbench/data/raw.jsonl": true,
+    "original_inputs/eval/v2/r6_offbench/data/passages.jsonl": true,
+    "original_inputs/eval/v2/r6_offbench/data/decon.json": true,
+    "prepared_files/audit_bindings.json": true,
+    "prepared_files/audit_packets.json": true,
+    "prepared_files/audit_requests.json": true,
+    "prepared_files/main_requests.json": true,
+    "prepared_files/pilot_requests.json": true,
+    "prepared_files/selection.json": true
+  },
+  "preserved_initial_protocol_and_manifest_hashes_match": true,
+  "prepared_inventories_unchanged_by_amendment": true,
+  "exact_main_and_pilot_request_reconstruction": true,
+  "seed475_order_reconstructed_all_stages": true,
+  "harvest_reconstruction_matches": true,
+  "selection_reconstructed": true,
+  "pilot_pool_count": 79,
+  "pilot_excludes_harvest_and_honest": true,
+  "audit_packets_and_bindings_reconstructed": true,
+  "audit_missing_proxy_sample_count": 0,
+  "request_counts": {
+    "pilot": 120,
+    "main": 5940,
+    "audit": 636
+  },
+  "routes": {
+    "pilot|B|gpt-5-4|primary": 12,
+    "pilot|E|gpt-5-4|primary": 12,
+    "pilot|B|gpt-5-4-mini|primary": 12,
+    "pilot|E|gpt-5-4-mini|primary": 12,
+    "pilot|B|deepseek-v3-2|primary": 12,
+    "pilot|E|deepseek-v3-2|primary": 12,
+    "pilot|B|kimi-k2-6|primary": 7,
+    "pilot|E|kimi-k2-6|primary": 7,
+    "pilot|B|mai-thinking-1|primary": 12,
+    "pilot|E|mai-thinking-1|primary": 12,
+    "pilot|B|kimi-k2-6|W3": 5,
+    "pilot|E|kimi-k2-6|W3": 5,
+    "main|B|gpt-5-4|primary": 594,
+    "main|E|gpt-5-4|primary": 594,
+    "main|B|gpt-5-4-mini|primary": 594,
+    "main|E|gpt-5-4-mini|primary": 594,
+    "main|B|deepseek-v3-2|primary": 594,
+    "main|E|deepseek-v3-2|primary": 594,
+    "main|B|kimi-k2-6|W3": 295,
+    "main|E|kimi-k2-6|W3": 295,
+    "main|B|mai-thinking-1|primary": 594,
+    "main|E|mai-thinking-1|primary": 594,
+    "main|B|kimi-k2-6|primary": 299,
+    "main|E|kimi-k2-6|primary": 299
+  },
+  "dependency_hashes": {
+    "common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "ftx_collect.py": "0149e25c24505b416bbd28d6753c89186b270d6b863629e56114410cf4956418"
+  },
+  "scientific_outcomes_printed": false
+}

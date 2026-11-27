@@ -1,0 +1,4 @@
+ARTIFACT_ROOT\eval\v2\fill_dpo.py:112: SyntaxWarning: invalid escape sequence '\%'
+  out[f"{prefix}{st}{mt}Pos"] = f"${pos*100:.0f}\%$"
+ARTIFACT_ROOT\eval\v2\fill_dpo.py:157: SyntaxWarning: invalid escape sequence '\%'
+  M[f"S{grp}{mt}{tag}"] = f"${np.mean(vals)*100:.0f}\%$"

@@ -1,0 +1,9 @@
+{
+  "detector_script_sha256": "9dfd2ac88b20de57fc6b6dd9b6ffcca1d75d8a2554fce93d8d5f98961edaf918",
+  "settings": {
+    "SEED": 20261019,
+    "DRAWS": 10000
+  },
+  "macro_sha256": "496115df18f36d66715bae676af977aca078a7fec510dabc8b28b9af0727e724",
+  "generator_sha256": "0b355bb1f2398ccc2037a73401410059a2cb402413dc07fe1d6365bea3d20f4c"
+}

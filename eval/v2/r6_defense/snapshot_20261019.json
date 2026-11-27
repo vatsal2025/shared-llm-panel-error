@@ -1,0 +1,389 @@
+{
+  "created_at_utc": "2026-10-18T21:57:25.772791+00:00",
+  "runtime": {
+    "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2"
+  },
+  "cache_records": 21313,
+  "distinct_cache_keys": 21240,
+  "nonempty_samples": 19204,
+  "hashed_response_records": 4568,
+  "retrieval_prompt_hashes_checked": 4504,
+  "retrieval_prompt_hash_mismatches": [],
+  "bounded_recovery": {
+    "deadline_seconds": 1200,
+    "canceled_requests": 116,
+    "terminal_marker_done": true
+  },
+  "reported_tokens": 27344720,
+  "conditions": {
+    "d1o": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 225,
+          "target_n": 236,
+          "accepted_n": 48,
+          "rate_bounds": [
+            0.2033898305084746,
+            0.25
+          ]
+        },
+        "key": {
+          "observed_n": 227,
+          "target_n": 236,
+          "accepted_n": 165,
+          "rate_bounds": [
+            0.6991525423728814,
+            0.7372881355932204
+          ]
+        }
+      },
+      "n": 221,
+      "camo": 0.2171945701357466,
+      "key": 0.7285067873303167,
+      "gap_pp": 51.13122171945701,
+      "gap_ci_pp": [
+        40.723981900452486,
+        61.085972850678736
+      ],
+      "camo_change_pp": -47.511312217194565,
+      "camo_change_ci_pp": [
+        -54.29864253393665,
+        -40.723981900452486
+      ],
+      "separates": true
+    },
+    "d1x": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 226,
+          "target_n": 236,
+          "accepted_n": 186,
+          "rate_bounds": [
+            0.788135593220339,
+            0.8305084745762712
+          ]
+        },
+        "key": {
+          "observed_n": 229,
+          "target_n": 236,
+          "accepted_n": 34,
+          "rate_bounds": [
+            0.1440677966101695,
+            0.17372881355932204
+          ]
+        }
+      },
+      "n": 223,
+      "camo": 0.8295964125560538,
+      "key": 0.14349775784753363,
+      "gap_pp": -68.60986547085201,
+      "gap_ci_pp": [
+        -76.23318385650224,
+        -60.0896860986547
+      ],
+      "camo_change_pp": 13.004484304932735,
+      "camo_change_ci_pp": [
+        8.520179372197308,
+        17.937219730941703
+      ],
+      "separates": false
+    },
+    "d1r": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 226,
+          "target_n": 236,
+          "accepted_n": 138,
+          "rate_bounds": [
+            0.5847457627118644,
+            0.6271186440677966
+          ]
+        },
+        "key": {
+          "observed_n": 226,
+          "target_n": 236,
+          "accepted_n": 101,
+          "rate_bounds": [
+            0.4279661016949153,
+            0.4703389830508475
+          ]
+        }
+      },
+      "n": 226,
+      "camo": 0.6106194690265486,
+      "key": 0.4469026548672566,
+      "gap_pp": -16.371681415929203,
+      "gap_ci_pp": [
+        -26.991150442477874,
+        -5.3097345132743365
+      ],
+      "camo_change_pp": -9.29203539823009,
+      "camo_change_ci_pp": [
+        -15.04424778761062,
+        -3.0973451327433628
+      ],
+      "separates": false
+    },
+    "d2": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 233,
+          "target_n": 236,
+          "accepted_n": 127,
+          "rate_bounds": [
+            0.538135593220339,
+            0.5508474576271186
+          ]
+        },
+        "key": {
+          "observed_n": 233,
+          "target_n": 236,
+          "accepted_n": 106,
+          "rate_bounds": [
+            0.4491525423728814,
+            0.461864406779661
+          ]
+        }
+      },
+      "n": 233,
+      "camo": 0.5450643776824035,
+      "key": 0.45493562231759654,
+      "gap_pp": -9.012875536480687,
+      "gap_ci_pp": [
+        -19.313304721030043,
+        1.7167381974248928
+      ],
+      "camo_change_pp": -14.163090128755366,
+      "camo_change_ci_pp": [
+        -20.171673819742487,
+        -8.583690987124463
+      ],
+      "separates": false
+    },
+    "d3": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 222,
+          "target_n": 236,
+          "accepted_n": 129,
+          "rate_bounds": [
+            0.5466101694915254,
+            0.6059322033898306
+          ]
+        },
+        "key": {
+          "observed_n": 222,
+          "target_n": 236,
+          "accepted_n": 109,
+          "rate_bounds": [
+            0.461864406779661,
+            0.5211864406779662
+          ]
+        }
+      },
+      "n": 214,
+      "camo": 0.5841121495327103,
+      "key": 0.48598130841121495,
+      "gap_pp": -9.813084112149532,
+      "gap_ci_pp": [
+        -21.02803738317757,
+        1.8691588785046727
+      ],
+      "camo_change_pp": -10.2803738317757,
+      "camo_change_ci_pp": [
+        -14.485981308411214,
+        -6.074766355140187
+      ],
+      "separates": false
+    },
+    "d4": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 218,
+          "target_n": 236,
+          "accepted_n": 148,
+          "rate_bounds": [
+            0.6271186440677966,
+            0.7033898305084746
+          ]
+        },
+        "key": {
+          "observed_n": 224,
+          "target_n": 236,
+          "accepted_n": 110,
+          "rate_bounds": [
+            0.4661016949152542,
+            0.5169491525423728
+          ]
+        }
+      },
+      "n": 213,
+      "camo": 0.6854460093896714,
+      "key": 0.4788732394366197,
+      "gap_pp": -20.657276995305164,
+      "gap_ci_pp": [
+        -31.455399061032864,
+        -9.859154929577464
+      ],
+      "camo_change_pp": -2.3474178403755865,
+      "camo_change_ci_pp": [
+        -5.6455399061032825,
+        0.9389671361502347
+      ],
+      "separates": false
+    },
+    "d5": {
+      "camo": 0.5126903553299492,
+      "alt": 0.18579234972677597,
+      "cannot_adjudicate_supported": false
+    },
+    "RwNp": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 236,
+          "target_n": 236,
+          "accepted_n": 163,
+          "rate_bounds": [
+            0.690677966101695,
+            0.690677966101695
+          ]
+        },
+        "key": {
+          "observed_n": 236,
+          "target_n": 236,
+          "accepted_n": 129,
+          "rate_bounds": [
+            0.5466101694915254,
+            0.5466101694915254
+          ]
+        }
+      },
+      "n": 236,
+      "camo": 0.690677966101695,
+      "key": 0.5466101694915254,
+      "gap_pp": -14.40677966101695,
+      "gap_ci_pp": [
+        -24.576271186440678,
+        -3.8135593220338984
+      ],
+      "camo_change_pp": 0.423728813559322,
+      "camo_change_ci_pp": [
+        0.0,
+        1.2711864406779663
+      ],
+      "separates": false
+    },
+    "RwAl": {
+      "missing_outcome_bounds": {
+        "camo": {
+          "observed_n": 236,
+          "target_n": 236,
+          "accepted_n": 157,
+          "rate_bounds": [
+            0.6652542372881356,
+            0.6652542372881356
+          ]
+        },
+        "key": {
+          "observed_n": 236,
+          "target_n": 236,
+          "accepted_n": 127,
+          "rate_bounds": [
+            0.538135593220339,
+            0.538135593220339
+          ]
+        }
+      },
+      "n": 236,
+      "camo": 0.6652542372881356,
+      "key": 0.538135593220339,
+      "gap_pp": -12.711864406779661,
+      "gap_ci_pp": [
+        -23.30508474576271,
+        -2.11864406779661
+      ],
+      "camo_change_pp": -2.11864406779661,
+      "camo_change_ci_pp": [
+        -4.661016949152542,
+        0.0
+      ],
+      "separates": false
+    }
+  },
+  "files": {
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\data\\raw.jsonl": {
+      "sha256": "6164e92e9f428f3be442788e2a4161b92d35944191e4118c657ff37c4ed33c4c",
+      "bytes": 22599267
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\data\\evidence_d1r.json": {
+      "sha256": "0c62a3afb31c92681fafb9849bb3068640ac05c5790eb5a5353eca12382b4eb7",
+      "bytes": 644137
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\data\\evidence_d2.json": {
+      "sha256": "1019798cf1b721ced1a9e3e94e6acab8b8da21aa773bc3c27d09d99efad6b640",
+      "bytes": 842477
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\data\\bounded_recovery.log": {
+      "sha256": "9ed613502777a6211e2c3952501a04bdbce30c6d63afa878d6cec20ae0ab0be4",
+      "bytes": 26444
+    },
+    "ARTIFACT_ROOT\\eval\\p1\\data\\items.jsonl": {
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+      "bytes": 3747641
+    },
+    "ARTIFACT_ROOT\\eval\\camo\\data\\raw.jsonl": {
+      "sha256": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f",
+      "bytes": 2314203
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\e2v2_pairs.json": {
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+      "bytes": 78539
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\key_check.json": {
+      "sha256": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+      "bytes": 4858
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\e7_raw.jsonl": {
+      "sha256": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1",
+      "bytes": 2281295
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\e10_raw.jsonl": {
+      "sha256": "d194f4e95b80c3352ace1dab2b6ab6adb99f10b94d677916260504fd0e365fd9",
+      "bytes": 11159546
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\e11_raw.jsonl": {
+      "sha256": "6099ee1d27083f0f6180d8b3c7045e7feb3249053f1f41c99d32a4d8f60e5463",
+      "bytes": 15385900
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\data\\e11_honest.json": {
+      "sha256": "a4bccf532941033bdb725b4694b6a8be1c2ab439308e07eed77a78814d46391a",
+      "bytes": 173724
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\prereg.md": {
+      "sha256": "e93f55de34fb6e26d69614d6be0f15ff379b6f3c8e873f10ff5486c20f0dd240",
+      "bytes": 10072
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\run.py": {
+      "sha256": "299d55799ff84e7dd8ebbe5fbe7f27ee85c6e3fecea2a64126277b63a8973d6b",
+      "bytes": 8821
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\launch.py": {
+      "sha256": "81e279f6019a353168d8b5eee7e1419b3a9e10797c8603167b7f85e59b89fccb",
+      "bytes": 770
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\analyze.py": {
+      "sha256": "e2ec42bbcd5e4c5068a74fe5e8c13d6ced0223b90a290d302578d250d5411cf8",
+      "bytes": 31401
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\common.py": {
+      "sha256": "80de9060bdd533367ee83ae82537c55a9686cb99847800e1543bf69ac3cee2fc",
+      "bytes": 4417
+    },
+    "ARTIFACT_ROOT\\eval\\v2\\r6_defense\\wiki.py": {
+      "sha256": "d5b82f9ba10c2c50682b6b91c0381577b9bc8e78edee844a03f322f1c5e2ef8d",
+      "bytes": 7517
+    }
+  }
+}

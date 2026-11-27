@@ -1,0 +1,50 @@
+{
+  "script": "eval/v2/r11_reporting/resource_usage.py",
+  "code_sha256": "cf782a71807ab3a80408146758bf0c2aadecc0394ce03ad91dc0aa1b5174bba8",
+  "retrospective_plan_sha256": "805f97fcd2d1dfbbe0510af5ec2312d3d09dfdbd9c2594bee5e2f82ad4131e72",
+  "inputs_sha256": {
+    "eval/v2/r11_reporting/resource_usage_plan.md": "805f97fcd2d1dfbbe0510af5ec2312d3d09dfdbd9c2594bee5e2f82ad4131e72",
+    "eval/v2/r9_evidence/collect.py": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+    "eval/v2/r9_evidence/data/analysis_provenance.json": "51e9b105678a3ef2320c4f527b98b0bf4089e047a48074b5f00afc9e971019fe",
+    "eval/v2/r9_evidence/data/audit_bindings.json": "5747395aac2d583a5247a9ea9f641074acacd84d013bd069cb9eec4defd902ad",
+    "eval/v2/r9_evidence/data/audit_packets.json": "e6df0f614f8e9a1cc66a0d8b2b04297202f1c328b9e3bd0af1b05f335db2a2a1",
+    "eval/v2/r9_evidence/data/audit_requests.json": "d73236763bd4625879994dcadf564190dc122ff9e6ecff17735ef93a6496b34c",
+    "eval/v2/r9_evidence/data/caps.json": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+    "eval/v2/r9_evidence/data/collection.sqlite3": "225d79be3077e46093cc52fb605eab03efe48e46384c10fd702d22a0c7f386be",
+    "eval/v2/r9_evidence/data/execution_history/collect_pilot_main.py": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "eval/v2/r9_evidence/data/execution_history/preaudit_binding.json": "c6bf5b17998f591600682da82dbfb0a6cfb0841b87ffb339f15f0bd557e4571b",
+    "eval/v2/r9_evidence/data/main_requests.json": "9d289d40ee88bc7ccc74304482ab3727a2b4fa66977dc656f8818085b4fbc53e",
+    "eval/v2/r9_evidence/data/pilot_requests.json": "6f38521e26533abc9b75361e5ce8870476cf0ce0718231fd0fe2e5f6cbcb040c",
+    "eval/v2/r9_evidence/data/prepared_manifest.json": "f05982a757c816c68d4b9d0b2da08f09207291dda7f81bd250fa4bb887bce2d3",
+    "eval/v2/r9_evidence/data/selection.json": "b11b62f1f23d8904e9d4cf292f694395304fd10b72f76c59943be3d2d99117d6",
+    "eval/v2/r9_evidence/prepare.py": "634eaa60f06419a27d61136c79df8e750347310d466bbd0b27b414dcbfccb95d",
+    "eval/v2/r9_evidence/protocol.md": "18bec7adf42904f759d23b027a09104ba2a622e7ada5c119319cd6630dad875c"
+  },
+  "original_inputs_unchanged": true,
+  "stage_collector_sha256": {
+    "audit": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+    "main": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "pilot": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906"
+  },
+  "all_ledger_debits_and_reservations_reconciled": true,
+  "attempts_retained": 6696,
+  "main_matched_inventory_pairs": 2970,
+  "macro_definitions": 111,
+  "outputs_sha256": {
+    "resource_usage_results.json": "fced1e6c8283c470a4b9f967d10b8e73ef228a2041308696327b0febd63dac43",
+    "resource_usage_attempts.jsonl": "091b5f39f495cafc5bb325487e650d4d151d225c2df204918c592af036385cb6",
+    "resource_usage_pairs.jsonl": "fa31e051e6ae24eb957d835f1926f9c44ce005989b7602c6e583212b6e353867",
+    "resource_usage_passages.jsonl": "5ade10cb81b28d6dc93449dfcd73c1e0d080008c4ec8e2add6fb184b467fc68f",
+    "numbers_resource_usage.tex": "d7d89d43157a37d7fe2f2145b0c776373520a7920e920203960d1c945209b437",
+    "resource_usage_table.tex": "fe22effc4b67924a7c2a5d2db95e263b3c109734c2dbaea98e23b41b3b56f021",
+    "resource_usage_paragraph.tex": "fbb53d0ae7893901824a6434adb3d9eee11da724743605eaa0188b82f6e0c07e",
+    "resource_usage_report.md": "bf93c5a17e7819aed9b095ed5943e8c879510e4bebd0a7f14afa6350b3ac04b7"
+  },
+  "new_model_network_inference_training_or_collection_calls": 0,
+  "limits": [
+    "Assumed-price accounting is not verified invoicing",
+    "Missing usage and missing cache details are preserved",
+    "No common tokenizer or production workload is assumed",
+    "No source authentication or full-pipeline cost is measured"
+  ]
+}

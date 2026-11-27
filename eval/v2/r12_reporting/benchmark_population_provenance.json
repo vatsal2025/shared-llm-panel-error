@@ -1,0 +1,23 @@
+{
+  "generator_sha256": "e9b7ff898ed24d012b15e3ce388fb12b62b38284e6cd940f55bf4b76a96113a0",
+  "inputs_sha256": {
+    "eval/p1/data/items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+    "eval/p1/data/raw/cot__fast.jsonl": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d",
+    "eval/p1/data/raw/cot__kimi.jsonl": "f4b26feeab2c440950d956adeb0ce4280e7b6437323e9e682d04bd5961ffd06c",
+    "eval/p1/data/raw/cot__mai.jsonl": "b2d8da23ab1de6f4bb06cf79189415f9a6cbd50694b8cf374d8513b04c050718",
+    "eval/p1/data/raw/cot__phi.jsonl": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32",
+    "eval/v2/data/key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+    "eval/v2/r6a_stream.py": "c81f18a7b213a4381bc0446541a14f1fddd464d6050501f1fd3ff941c86dd4da"
+  },
+  "network_requests": 0,
+  "new_model_calls": 0,
+  "original_analysis_executed": false,
+  "outputs_sha256": {
+    "benchmark_population_membership.json": "41367aaa61e987a70d7a5baa54d9f4e0849b49f501b5ad47b8378fbac57def3e",
+    "benchmark_population_report.md": "9300095503db78d12c3f29bb68f0ec369ab984dab8fca59a6a1f42544768135c",
+    "benchmark_population_results.json": "f99fbf901bff3aac20e5a729aa18b0c4af05cfc6133c132745a708c9bd3d59d1",
+    "numbers_benchmark_population.tex": "f46ea4294891b018ce14d944ff2c539145aed7774e37e5546a5d364715a786aa"
+  },
+  "plan_sha256": "1d3b4926d278c3c9559e3a97a0f74072646dc90345040fe3b5507279b97b3fee",
+  "scope": "Retrospective raw-record population reconstruction; original analyses remain unchanged."
+}

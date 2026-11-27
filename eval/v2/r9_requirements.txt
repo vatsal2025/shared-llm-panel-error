@@ -1,0 +1,5 @@
+numpy==2.2.6
+scipy==1.15.2
+rapidfuzz==3.12.2
+aiohttp==3.10.11
+python-dotenv==1.1.0

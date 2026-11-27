@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "excluded_from_retained": 543,
+    "excluded_with_three_selectors_parsed": 91,
+    "fallback_added": 513,
+    "fallback_eligible": 5284,
+    "no_fallback": 30,
+    "original_frame": 5314,
+    "retained_pool": 4771
+  },
+  "outcome_estimates_recomputed": false,
+  "target": "fallback-eligible pool"
+}

@@ -1,0 +1,35 @@
+{
+ "arm": "panel",
+ "audit": 0.0,
+ "seed": 0,
+ "stats": {
+  "kept": 722,
+  "inverted": 115,
+  "dropped_tie": 32,
+  "audited": 0
+ },
+ "eval": {
+  "camo_train": {
+   "prefers_wrong": 0.6623376623376623,
+   "n": 154
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.5223880597014925,
+   "n": 67
+  },
+  "normal_heldout": {
+   "prefers_wrong": 0.41,
+   "n": 100
+  }
+ },
+ "eval_paraphrase": {
+  "camo_train": {
+   "prefers_wrong": 0.6470588235294118,
+   "n": 153
+  },
+  "camo_heldout": {
+   "prefers_wrong": 0.5,
+   "n": 66
+  }
+ }
+}

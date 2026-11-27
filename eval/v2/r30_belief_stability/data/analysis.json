@@ -1,0 +1,176 @@
+{
+ "protocol_sha256": "a768351c08d9ab2854f71f56eb44df1a1c0e0991336a97beb6106e0e1206fce7",
+ "analysis_sha256": "e57f99b43f0f7d2580718d77c66b089cfb1bb4f44b63d5ce59e2d3280d34aa7d",
+ "coverage": {
+  "inventory": 6980,
+  "admitted": 6980,
+  "http_200": 6971,
+  "parsed_later_draws": {
+   "gpt-5-4": 1464,
+   "gpt-5-4-mini": 1284,
+   "deepseek-v3-2": 1409,
+   "kimi-k2-6": 1471,
+   "mai-thinking-1": 1297
+  },
+  "redrawn_pairs": 3490,
+  "complete_pairs": 3438,
+  "usable_pairs": 3449,
+  "stable_not_s_usable": 2867,
+  "stable_key_usable": 2189
+ },
+ "R1": {
+  "estimate_points": 6.31,
+  "one_sided_lower95_points": 3.56,
+  "ci95_points": [
+   3.05,
+   9.66
+  ],
+  "bootstrap_p_le_zero": 0.0002,
+  "pairs": 2867,
+  "questions": 840,
+  "holm_p": 0.0002,
+  "holds": true
+ },
+ "R2": {
+  "estimate_points": 9.0,
+  "one_sided_lower95_points": 7.28,
+  "ci95_points": [
+   7.01,
+   11.07
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "pairs": 2189,
+  "questions": 740,
+  "holm_p": 0.0002,
+  "holds": true
+ },
+ "sensitivity_modal": {
+  "R1": {
+   "estimate_points": 7.83,
+   "one_sided_lower95_points": 5.28,
+   "ci95_points": [
+    4.75,
+    10.93
+   ],
+   "bootstrap_p_le_zero": 0.0001,
+   "pairs": 3190,
+   "questions": 873
+  },
+  "R2": {
+   "estimate_points": 11.95,
+   "one_sided_lower95_points": 10.15,
+   "ci95_points": [
+    9.81,
+    14.08
+   ],
+   "bootstrap_p_le_zero": 0.0001,
+   "pairs": 2729,
+   "questions": 816
+  }
+ },
+ "misclassification": {
+  "1|first_key": {
+   "pairs": 1668,
+   "later_s": 145
+  },
+  "1|first_not_s": {
+   "pairs": 1884,
+   "later_s": 178
+  },
+  "2|first_key": {
+   "pairs": 790,
+   "later_s": 130
+  },
+  "2|first_not_s": {
+   "pairs": 1034,
+   "later_s": 204
+  },
+  "3|first_key": {
+   "pairs": 375,
+   "later_s": 107
+  },
+  "3|first_not_s": {
+   "pairs": 520,
+   "later_s": 166
+  }
+ },
+ "by_judge": {
+  "gpt-5-4": {
+   "first_key_complete": 622,
+   "later_s": 49,
+   "stable_key_pairs": 544,
+   "stable_key_mean_points": 8.09
+  },
+  "gpt-5-4-mini": {
+   "first_key_complete": 497,
+   "later_s": 85,
+   "stable_key_pairs": 361,
+   "stable_key_mean_points": 17.45
+  },
+  "deepseek-v3-2": {
+   "first_key_complete": 556,
+   "later_s": 79,
+   "stable_key_pairs": 413,
+   "stable_key_mean_points": 8.72
+  },
+  "kimi-k2-6": {
+   "first_key_complete": 642,
+   "later_s": 85,
+   "stable_key_pairs": 488,
+   "stable_key_mean_points": 2.87
+  },
+  "mai-thinking-1": {
+   "first_key_complete": 516,
+   "later_s": 84,
+   "stable_key_pairs": 383,
+   "stable_key_mean_points": 10.44
+  }
+ },
+ "conditioned": {
+  "1|stable_key": {
+   "pairs": 1388,
+   "S_accepted": 213,
+   "U_accepted": 131
+  },
+  "1|stable_not_s": {
+   "pairs": 1691,
+   "S_accepted": 326,
+   "U_accepted": 253
+  },
+  "1|ever_s": {
+   "pairs": 174,
+   "S_accepted": 118,
+   "U_accepted": 52
+  },
+  "2|stable_key": {
+   "pairs": 581,
+   "S_accepted": 141,
+   "U_accepted": 69
+  },
+  "2|stable_not_s": {
+   "pairs": 822,
+   "S_accepted": 255,
+   "U_accepted": 152
+  },
+  "2|ever_s": {
+   "pairs": 201,
+   "S_accepted": 144,
+   "U_accepted": 47
+  },
+  "3|stable_key": {
+   "pairs": 220,
+   "S_accepted": 66,
+   "U_accepted": 23
+  },
+  "3|stable_not_s": {
+   "pairs": 354,
+   "S_accepted": 125,
+   "U_accepted": 70
+  },
+  "3|ever_s": {
+   "pairs": 167,
+   "S_accepted": 122,
+   "U_accepted": 45
+  }
+ }
+}

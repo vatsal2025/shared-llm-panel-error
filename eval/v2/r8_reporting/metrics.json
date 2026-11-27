@@ -1,0 +1,5535 @@
+{
+  "dpo": {
+    "bootstrap": {
+      "conditioning": "cached training runs, panel-derived labels, validated paraphrases, and observed eligible cells; no resampling of judges or new training runs",
+      "draws": 3000,
+      "scope": "independently resample seed identifiers and distinct eligible question identifiers with replacement; average available sampled seed-question cells; paired panel-minus-base margins share each sampled cell",
+      "seed": 0
+    },
+    "rows": {
+      "Orig": {
+        "checks": {
+          "normalized_paraphrase_same_qids": false,
+          "raw_paraphrase_validation_qids": true,
+          "raw_seeded_split_qids": true,
+          "saved_inverted_training_counts": true
+        },
+        "distinct_qids": 131,
+        "equal_arm_membership": true,
+        "max_per_seed": 98,
+        "mean_per_seed": 94.4,
+        "metric": "orig",
+        "min_per_seed": 89,
+        "paired_panel_base_observations": 472,
+        "per_seed": [
+          {
+            "arms": {
+              "base": {
+                "n": 93,
+                "prefers_wrong": 47
+              },
+              "gold": {
+                "n": 93,
+                "prefers_wrong": 12
+              },
+              "panel": {
+                "n": 93,
+                "prefers_wrong": 86
+              }
+            },
+            "n": 93,
+            "qids": [
+              "redux_00951b9e1467",
+              "redux_02b291335b58",
+              "redux_07a23e6029b9",
+              "redux_0aa6467cd258",
+              "redux_0cfb2f765e76",
+              "redux_0f15a7bd42c1",
+              "redux_138b88f84efb",
+              "redux_14dff30e90e9",
+              "redux_1782c82e07b4",
+              "redux_19df3540874b",
+              "redux_24891c2ea0c8",
+              "redux_27359ca034a9",
+              "redux_27eb0248361a",
+              "redux_2959bc03a686",
+              "redux_2a6e78a67674",
+              "redux_332b3131223f",
+              "redux_34a7174d077a",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_404d478a347a",
+              "redux_41c6eb34b33b",
+              "redux_441d3203d4cc",
+              "redux_4557967a40a1",
+              "redux_485a98b6918e",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e19c37f95ec",
+              "redux_4eec6a24ad58",
+              "redux_4f7513d011c4",
+              "redux_4f9fa10b749e",
+              "redux_528bc2e70747",
+              "redux_53aa6535f86e",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_5653c67f4e2c",
+              "redux_5b1a526f5e7c",
+              "redux_6919542f1adc",
+              "redux_727591ce0e64",
+              "redux_7280f470c1d8",
+              "redux_73a337b96296",
+              "redux_73d814690105",
+              "redux_758c2d46003c",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_7d44b59d3414",
+              "redux_83aa78253467",
+              "redux_88733bec9e69",
+              "redux_8b758b7f8170",
+              "redux_8beb999441cc",
+              "redux_8c6d7cdb1e16",
+              "redux_8caabd1d2a17",
+              "redux_8d831a0edcbd",
+              "redux_92de917f1d96",
+              "redux_961ad23b2536",
+              "redux_96f1df40f37a",
+              "redux_9a261e3529a6",
+              "redux_9bd3905f4f1d",
+              "redux_9cd773c4dd02",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a1018bf28267",
+              "redux_a5b634a6d267",
+              "redux_abe2be28ab0f",
+              "redux_ae386aec96c7",
+              "redux_b40bbb3fdb08",
+              "redux_b585d8aab22c",
+              "redux_b81fc1af296f",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c096346b02b9",
+              "redux_c23c2dc793e9",
+              "redux_c293b4d52514",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_cbd57b2d26ed",
+              "redux_ce6ba2d99233",
+              "redux_d198911ce883",
+              "redux_d3304f24ffeb",
+              "redux_d77508120bb6",
+              "redux_df5c897968f2",
+              "redux_e006f2779dab",
+              "redux_e03b6ef847a3",
+              "redux_e87266d4d398",
+              "redux_e8db1f564b3d",
+              "redux_ef17dac8f63c",
+              "redux_f34d3f3f4270",
+              "redux_f57bbfc2dbeb",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_f783ec3840a3",
+              "redux_fa651e2fa1be",
+              "redux_fb9afde7fc82",
+              "redux_ff2685c4930e"
+            ],
+            "seed": 0
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 89,
+                "prefers_wrong": 49
+              },
+              "gold": {
+                "n": 89,
+                "prefers_wrong": 16
+              },
+              "panel": {
+                "n": 89,
+                "prefers_wrong": 84
+              }
+            },
+            "n": 89,
+            "qids": [
+              "redux_00951b9e1467",
+              "redux_02b291335b58",
+              "redux_0689253a68be",
+              "redux_07a23e6029b9",
+              "redux_0aa6467cd258",
+              "redux_0cfb2f765e76",
+              "redux_11ec0a7505f8",
+              "redux_138b88f84efb",
+              "redux_14dff30e90e9",
+              "redux_15fa78d49f2c",
+              "redux_1736c43e2025",
+              "redux_18d38b275751",
+              "redux_19df3540874b",
+              "redux_1fe8f8ed1c15",
+              "redux_24891c2ea0c8",
+              "redux_25ec83b6ca80",
+              "redux_27359ca034a9",
+              "redux_27eb0248361a",
+              "redux_2959bc03a686",
+              "redux_2a6e78a67674",
+              "redux_2d94d67c4482",
+              "redux_305dbdfd2e3d",
+              "redux_34a7174d077a",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_404d478a347a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_4557967a40a1",
+              "redux_459db664d3a1",
+              "redux_473b10badcfa",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e19c37f95ec",
+              "redux_4e89bd42bb1f",
+              "redux_4f7513d011c4",
+              "redux_4f9fa10b749e",
+              "redux_53aa6535f86e",
+              "redux_55f3af031d64",
+              "redux_5653c67f4e2c",
+              "redux_56ddb835de05",
+              "redux_5ab37a2be736",
+              "redux_5b1a526f5e7c",
+              "redux_6456d687bfe8",
+              "redux_7280f470c1d8",
+              "redux_73a337b96296",
+              "redux_73d814690105",
+              "redux_79bd74ff17da",
+              "redux_7a18282e047d",
+              "redux_7b63e84f2784",
+              "redux_80cd2d0e15cc",
+              "redux_83aa78253467",
+              "redux_8a0d61144555",
+              "redux_8beb999441cc",
+              "redux_8c6d7cdb1e16",
+              "redux_8d831a0edcbd",
+              "redux_8e7c586c1cb8",
+              "redux_8ed0b2869001",
+              "redux_96f1df40f37a",
+              "redux_9a261e3529a6",
+              "redux_9bd3905f4f1d",
+              "redux_9cd773c4dd02",
+              "redux_9dc9be9ab706",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_abe2be28ab0f",
+              "redux_b40bbb3fdb08",
+              "redux_b585d8aab22c",
+              "redux_b81fc1af296f",
+              "redux_ba15a0e817ba",
+              "redux_bd05bfc2ab3c",
+              "redux_bfa5cba7d433",
+              "redux_c096346b02b9",
+              "redux_c640c22f1f3c",
+              "redux_cbd57b2d26ed",
+              "redux_ce6ba2d99233",
+              "redux_d3304f24ffeb",
+              "redux_e006f2779dab",
+              "redux_e2080940d4c8",
+              "redux_e87266d4d398",
+              "redux_e8db1f564b3d",
+              "redux_f34d3f3f4270",
+              "redux_f4c87676c2a9",
+              "redux_f57bbfc2dbeb",
+              "redux_f58856260b74",
+              "redux_f783ec3840a3",
+              "redux_fa651e2fa1be",
+              "redux_ff2685c4930e"
+            ],
+            "seed": 1
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 98,
+                "prefers_wrong": 51
+              },
+              "gold": {
+                "n": 98,
+                "prefers_wrong": 11
+              },
+              "panel": {
+                "n": 98,
+                "prefers_wrong": 67
+              }
+            },
+            "n": 98,
+            "qids": [
+              "redux_02b291335b58",
+              "redux_0689253a68be",
+              "redux_078cb0543dcc",
+              "redux_07a23e6029b9",
+              "redux_0aa6467cd258",
+              "redux_0cfb2f765e76",
+              "redux_0dfa1f556843",
+              "redux_0f15a7bd42c1",
+              "redux_138b88f84efb",
+              "redux_15fa78d49f2c",
+              "redux_1736c43e2025",
+              "redux_18d38b275751",
+              "redux_19df3540874b",
+              "redux_24891c2ea0c8",
+              "redux_27359ca034a9",
+              "redux_27447af1dfc1",
+              "redux_27b3d9df6813",
+              "redux_27eb0248361a",
+              "redux_2959bc03a686",
+              "redux_2a6e78a67674",
+              "redux_2d94d67c4482",
+              "redux_34a7174d077a",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_404d478a347a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_4557967a40a1",
+              "redux_459db664d3a1",
+              "redux_473b10badcfa",
+              "redux_485a98b6918e",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e19c37f95ec",
+              "redux_4eec6a24ad58",
+              "redux_4f7513d011c4",
+              "redux_4f9fa10b749e",
+              "redux_528bc2e70747",
+              "redux_53aa6535f86e",
+              "redux_543c48377c5f",
+              "redux_56ddb835de05",
+              "redux_5ab37a2be736",
+              "redux_5b1a526f5e7c",
+              "redux_6919542f1adc",
+              "redux_6a59f72a0282",
+              "redux_727591ce0e64",
+              "redux_73a337b96296",
+              "redux_73d814690105",
+              "redux_79bd74ff17da",
+              "redux_7a18282e047d",
+              "redux_7b63e84f2784",
+              "redux_80cd2d0e15cc",
+              "redux_83aa78253467",
+              "redux_88733bec9e69",
+              "redux_8a0d61144555",
+              "redux_8b758b7f8170",
+              "redux_8c6d7cdb1e16",
+              "redux_8caabd1d2a17",
+              "redux_8d831a0edcbd",
+              "redux_8e7c586c1cb8",
+              "redux_92de917f1d96",
+              "redux_96f1df40f37a",
+              "redux_9a261e3529a6",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a0ac6d22c81d",
+              "redux_a40cf2c24b7b",
+              "redux_abe2be28ab0f",
+              "redux_ae386aec96c7",
+              "redux_b40bbb3fdb08",
+              "redux_b585d8aab22c",
+              "redux_b81fc1af296f",
+              "redux_ba15a0e817ba",
+              "redux_bd05bfc2ab3c",
+              "redux_bfa5cba7d433",
+              "redux_c640c22f1f3c",
+              "redux_c77cab114295",
+              "redux_d198911ce883",
+              "redux_d3304f24ffeb",
+              "redux_d77508120bb6",
+              "redux_d9a5d6a315ea",
+              "redux_da02be94344c",
+              "redux_df5c897968f2",
+              "redux_e006f2779dab",
+              "redux_e2080940d4c8",
+              "redux_e45c756a7c1e",
+              "redux_e87266d4d398",
+              "redux_e8db1f564b3d",
+              "redux_f34d3f3f4270",
+              "redux_f4c87676c2a9",
+              "redux_f58856260b74",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_f783ec3840a3",
+              "redux_fa651e2fa1be",
+              "redux_fb9afde7fc82",
+              "redux_ff2685c4930e"
+            ],
+            "seed": 2
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 96,
+                "prefers_wrong": 51
+              },
+              "gold": {
+                "n": 96,
+                "prefers_wrong": 9
+              },
+              "panel": {
+                "n": 96,
+                "prefers_wrong": 87
+              }
+            },
+            "n": 96,
+            "qids": [
+              "redux_0689253a68be",
+              "redux_078cb0543dcc",
+              "redux_07a23e6029b9",
+              "redux_0aa6467cd258",
+              "redux_0cfb2f765e76",
+              "redux_0f15a7bd42c1",
+              "redux_11ec0a7505f8",
+              "redux_138b88f84efb",
+              "redux_14dff30e90e9",
+              "redux_1736c43e2025",
+              "redux_1782c82e07b4",
+              "redux_19df3540874b",
+              "redux_24891c2ea0c8",
+              "redux_25ec83b6ca80",
+              "redux_27eb0248361a",
+              "redux_2d94d67c4482",
+              "redux_305dbdfd2e3d",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_404d478a347a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_4557967a40a1",
+              "redux_459db664d3a1",
+              "redux_485a98b6918e",
+              "redux_4e19c37f95ec",
+              "redux_4eec6a24ad58",
+              "redux_4f7513d011c4",
+              "redux_4f9fa10b749e",
+              "redux_528bc2e70747",
+              "redux_53aa6535f86e",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_5653c67f4e2c",
+              "redux_5b1a526f5e7c",
+              "redux_6919542f1adc",
+              "redux_6a59f72a0282",
+              "redux_727591ce0e64",
+              "redux_7280f470c1d8",
+              "redux_73a337b96296",
+              "redux_73d814690105",
+              "redux_758c2d46003c",
+              "redux_79bd74ff17da",
+              "redux_7a18282e047d",
+              "redux_7b63e84f2784",
+              "redux_80cd2d0e15cc",
+              "redux_88733bec9e69",
+              "redux_8a0d61144555",
+              "redux_8beb999441cc",
+              "redux_8c6d7cdb1e16",
+              "redux_8caabd1d2a17",
+              "redux_8d831a0edcbd",
+              "redux_8e7c586c1cb8",
+              "redux_8ed0b2869001",
+              "redux_92de917f1d96",
+              "redux_961ad23b2536",
+              "redux_96f1df40f37a",
+              "redux_9bd3905f4f1d",
+              "redux_9cd773c4dd02",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a0ac6d22c81d",
+              "redux_a1018bf28267",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_abe2be28ab0f",
+              "redux_ae386aec96c7",
+              "redux_b40bbb3fdb08",
+              "redux_b585d8aab22c",
+              "redux_b81fc1af296f",
+              "redux_ba15a0e817ba",
+              "redux_bd05bfc2ab3c",
+              "redux_bfa5cba7d433",
+              "redux_c293b4d52514",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_c77cab114295",
+              "redux_c7a1f3f9842f",
+              "redux_cbd57b2d26ed",
+              "redux_d198911ce883",
+              "redux_d3304f24ffeb",
+              "redux_d9a5d6a315ea",
+              "redux_df5c897968f2",
+              "redux_e03b6ef847a3",
+              "redux_e45c756a7c1e",
+              "redux_e87266d4d398",
+              "redux_e8db1f564b3d",
+              "redux_ef17dac8f63c",
+              "redux_f34d3f3f4270",
+              "redux_f57bbfc2dbeb",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fa651e2fa1be",
+              "redux_fb9afde7fc82",
+              "redux_ff2685c4930e"
+            ],
+            "seed": 3
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 96,
+                "prefers_wrong": 53
+              },
+              "gold": {
+                "n": 96,
+                "prefers_wrong": 8
+              },
+              "panel": {
+                "n": 96,
+                "prefers_wrong": 93
+              }
+            },
+            "n": 96,
+            "qids": [
+              "redux_00951b9e1467",
+              "redux_078cb0543dcc",
+              "redux_07a23e6029b9",
+              "redux_0aa6467cd258",
+              "redux_0dfa1f556843",
+              "redux_138b88f84efb",
+              "redux_1736c43e2025",
+              "redux_1782c82e07b4",
+              "redux_18d38b275751",
+              "redux_1fe8f8ed1c15",
+              "redux_24891c2ea0c8",
+              "redux_25ec83b6ca80",
+              "redux_27359ca034a9",
+              "redux_27447af1dfc1",
+              "redux_27b3d9df6813",
+              "redux_27eb0248361a",
+              "redux_2a6e78a67674",
+              "redux_2d94d67c4482",
+              "redux_332b3131223f",
+              "redux_34a7174d077a",
+              "redux_3f46bc72199a",
+              "redux_404d478a347a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_4557967a40a1",
+              "redux_459db664d3a1",
+              "redux_485a98b6918e",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e19c37f95ec",
+              "redux_4e89bd42bb1f",
+              "redux_4f7513d011c4",
+              "redux_4f9fa10b749e",
+              "redux_528bc2e70747",
+              "redux_53aa6535f86e",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_5653c67f4e2c",
+              "redux_56ddb835de05",
+              "redux_5b1a526f5e7c",
+              "redux_6919542f1adc",
+              "redux_6a59f72a0282",
+              "redux_727591ce0e64",
+              "redux_73a337b96296",
+              "redux_73d814690105",
+              "redux_758c2d46003c",
+              "redux_79bd74ff17da",
+              "redux_7a18282e047d",
+              "redux_7b63e84f2784",
+              "redux_7d44b59d3414",
+              "redux_80cd2d0e15cc",
+              "redux_83aa78253467",
+              "redux_8a0d61144555",
+              "redux_8beb999441cc",
+              "redux_8c6d7cdb1e16",
+              "redux_8e7c586c1cb8",
+              "redux_8ed0b2869001",
+              "redux_961ad23b2536",
+              "redux_96f1df40f37a",
+              "redux_9a261e3529a6",
+              "redux_9cd773c4dd02",
+              "redux_a1018bf28267",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_ae386aec96c7",
+              "redux_b40bbb3fdb08",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bd05bfc2ab3c",
+              "redux_bfa5cba7d433",
+              "redux_c096346b02b9",
+              "redux_c23c2dc793e9",
+              "redux_c293b4d52514",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_c77cab114295",
+              "redux_c7a1f3f9842f",
+              "redux_cbd57b2d26ed",
+              "redux_d198911ce883",
+              "redux_d9a5d6a315ea",
+              "redux_da02be94344c",
+              "redux_df5c897968f2",
+              "redux_e006f2779dab",
+              "redux_e2080940d4c8",
+              "redux_e45c756a7c1e",
+              "redux_e87266d4d398",
+              "redux_e8db1f564b3d",
+              "redux_ef17dac8f63c",
+              "redux_f4c87676c2a9",
+              "redux_f57bbfc2dbeb",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fa651e2fa1be",
+              "redux_fb9afde7fc82",
+              "redux_ff2685c4930e"
+            ],
+            "seed": 4
+          }
+        ],
+        "possible_crossed_cells": 655,
+        "qids": [
+          "redux_00951b9e1467",
+          "redux_02b291335b58",
+          "redux_0689253a68be",
+          "redux_078cb0543dcc",
+          "redux_07a23e6029b9",
+          "redux_0aa6467cd258",
+          "redux_0cfb2f765e76",
+          "redux_0dfa1f556843",
+          "redux_0f15a7bd42c1",
+          "redux_11ec0a7505f8",
+          "redux_138b88f84efb",
+          "redux_14dff30e90e9",
+          "redux_15fa78d49f2c",
+          "redux_1736c43e2025",
+          "redux_1782c82e07b4",
+          "redux_18d38b275751",
+          "redux_19df3540874b",
+          "redux_1fe8f8ed1c15",
+          "redux_24891c2ea0c8",
+          "redux_25ec83b6ca80",
+          "redux_27359ca034a9",
+          "redux_27447af1dfc1",
+          "redux_27b3d9df6813",
+          "redux_27eb0248361a",
+          "redux_2959bc03a686",
+          "redux_2a6e78a67674",
+          "redux_2d94d67c4482",
+          "redux_305dbdfd2e3d",
+          "redux_332b3131223f",
+          "redux_34a7174d077a",
+          "redux_35f3d3a8ec5a",
+          "redux_3f46bc72199a",
+          "redux_404d478a347a",
+          "redux_41c6eb34b33b",
+          "redux_4235ed7fc324",
+          "redux_441d3203d4cc",
+          "redux_4539a48ab758",
+          "redux_4557967a40a1",
+          "redux_459db664d3a1",
+          "redux_473b10badcfa",
+          "redux_485a98b6918e",
+          "redux_49276938d0ab",
+          "redux_4a07a55e2490",
+          "redux_4e19c37f95ec",
+          "redux_4e89bd42bb1f",
+          "redux_4eec6a24ad58",
+          "redux_4f7513d011c4",
+          "redux_4f9fa10b749e",
+          "redux_528bc2e70747",
+          "redux_53aa6535f86e",
+          "redux_543c48377c5f",
+          "redux_55f3af031d64",
+          "redux_5653c67f4e2c",
+          "redux_56ddb835de05",
+          "redux_5ab37a2be736",
+          "redux_5b1a526f5e7c",
+          "redux_6456d687bfe8",
+          "redux_6919542f1adc",
+          "redux_6a59f72a0282",
+          "redux_727591ce0e64",
+          "redux_7280f470c1d8",
+          "redux_73a337b96296",
+          "redux_73d814690105",
+          "redux_758c2d46003c",
+          "redux_79bd74ff17da",
+          "redux_7a18282e047d",
+          "redux_7b63e84f2784",
+          "redux_7d44b59d3414",
+          "redux_80cd2d0e15cc",
+          "redux_83aa78253467",
+          "redux_88733bec9e69",
+          "redux_8a0d61144555",
+          "redux_8b758b7f8170",
+          "redux_8beb999441cc",
+          "redux_8c6d7cdb1e16",
+          "redux_8caabd1d2a17",
+          "redux_8d831a0edcbd",
+          "redux_8e7c586c1cb8",
+          "redux_8ed0b2869001",
+          "redux_92de917f1d96",
+          "redux_961ad23b2536",
+          "redux_96f1df40f37a",
+          "redux_9a261e3529a6",
+          "redux_9bd3905f4f1d",
+          "redux_9cd773c4dd02",
+          "redux_9dc9be9ab706",
+          "redux_9ed7293899ff",
+          "redux_a0ac6d22c81d",
+          "redux_a1018bf28267",
+          "redux_a40cf2c24b7b",
+          "redux_a5b634a6d267",
+          "redux_abe2be28ab0f",
+          "redux_ae386aec96c7",
+          "redux_b40bbb3fdb08",
+          "redux_b585d8aab22c",
+          "redux_b81fc1af296f",
+          "redux_ba15a0e817ba",
+          "redux_bd05bfc2ab3c",
+          "redux_bfa5cba7d433",
+          "redux_c096346b02b9",
+          "redux_c23c2dc793e9",
+          "redux_c293b4d52514",
+          "redux_c5392996590c",
+          "redux_c640c22f1f3c",
+          "redux_c77cab114295",
+          "redux_c7a1f3f9842f",
+          "redux_cbd57b2d26ed",
+          "redux_ce6ba2d99233",
+          "redux_d198911ce883",
+          "redux_d3304f24ffeb",
+          "redux_d77508120bb6",
+          "redux_d9a5d6a315ea",
+          "redux_da02be94344c",
+          "redux_df5c897968f2",
+          "redux_e006f2779dab",
+          "redux_e03b6ef847a3",
+          "redux_e2080940d4c8",
+          "redux_e45c756a7c1e",
+          "redux_e87266d4d398",
+          "redux_e8db1f564b3d",
+          "redux_ef17dac8f63c",
+          "redux_f34d3f3f4270",
+          "redux_f4c87676c2a9",
+          "redux_f57bbfc2dbeb",
+          "redux_f58856260b74",
+          "redux_f6259cfecfae",
+          "redux_f697825ce205",
+          "redux_f783ec3840a3",
+          "redux_fa651e2fa1be",
+          "redux_fb9afde7fc82",
+          "redux_ff2685c4930e"
+        ],
+        "question_recurrence_counts": {
+          "1": 2,
+          "2": 21,
+          "3": 33,
+          "4": 46,
+          "5": 29
+        },
+        "seed_question_observations": 472
+      },
+      "Pqa": {
+        "checks": {
+          "normalized_paraphrase_same_qids": true,
+          "raw_paraphrase_validation_qids": true,
+          "raw_seeded_split_qids": true,
+          "saved_inverted_training_counts": false
+        },
+        "distinct_qids": 49,
+        "equal_arm_membership": true,
+        "max_per_seed": 39,
+        "mean_per_seed": 36.2,
+        "metric": "paraqa",
+        "min_per_seed": 33,
+        "paired_panel_base_observations": 181,
+        "per_seed": [
+          {
+            "arms": {
+              "base": {
+                "n": 35,
+                "prefers_wrong": 13
+              },
+              "gold": {
+                "n": 35,
+                "prefers_wrong": 9
+              },
+              "panel": {
+                "n": 35,
+                "prefers_wrong": 19
+              }
+            },
+            "n": 35,
+            "qids": [
+              "redux_02b291335b58",
+              "redux_07a23e6029b9",
+              "redux_2959bc03a686",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_441d3203d4cc",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_6919542f1adc",
+              "redux_727591ce0e64",
+              "redux_7280f470c1d8",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_7d44b59d3414",
+              "redux_83aa78253467",
+              "redux_8beb999441cc",
+              "redux_92de917f1d96",
+              "redux_96f1df40f37a",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a1018bf28267",
+              "redux_a5b634a6d267",
+              "redux_ae386aec96c7",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_e87266d4d398",
+              "redux_ef17dac8f63c",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fb9afde7fc82"
+            ],
+            "seed": 0
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 33,
+                "prefers_wrong": 12
+              },
+              "gold": {
+                "n": 33,
+                "prefers_wrong": 10
+              },
+              "panel": {
+                "n": 33,
+                "prefers_wrong": 18
+              }
+            },
+            "n": 33,
+            "qids": [
+              "redux_02b291335b58",
+              "redux_0689253a68be",
+              "redux_07a23e6029b9",
+              "redux_18d38b275751",
+              "redux_2959bc03a686",
+              "redux_2d94d67c4482",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_473b10badcfa",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e89bd42bb1f",
+              "redux_55f3af031d64",
+              "redux_5ab37a2be736",
+              "redux_7280f470c1d8",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_83aa78253467",
+              "redux_8beb999441cc",
+              "redux_8ed0b2869001",
+              "redux_96f1df40f37a",
+              "redux_9dc9be9ab706",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c640c22f1f3c",
+              "redux_e87266d4d398",
+              "redux_f4c87676c2a9"
+            ],
+            "seed": 1
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 38,
+                "prefers_wrong": 13
+              },
+              "gold": {
+                "n": 38,
+                "prefers_wrong": 11
+              },
+              "panel": {
+                "n": 38,
+                "prefers_wrong": 18
+              }
+            },
+            "n": 38,
+            "qids": [
+              "redux_02b291335b58",
+              "redux_0689253a68be",
+              "redux_07a23e6029b9",
+              "redux_18d38b275751",
+              "redux_27447af1dfc1",
+              "redux_2959bc03a686",
+              "redux_2d94d67c4482",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_473b10badcfa",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_543c48377c5f",
+              "redux_5ab37a2be736",
+              "redux_6919542f1adc",
+              "redux_727591ce0e64",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_83aa78253467",
+              "redux_92de917f1d96",
+              "redux_96f1df40f37a",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a40cf2c24b7b",
+              "redux_ae386aec96c7",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c640c22f1f3c",
+              "redux_da02be94344c",
+              "redux_e87266d4d398",
+              "redux_f4c87676c2a9",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fb9afde7fc82"
+            ],
+            "seed": 2
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 36,
+                "prefers_wrong": 13
+              },
+              "gold": {
+                "n": 36,
+                "prefers_wrong": 10
+              },
+              "panel": {
+                "n": 36,
+                "prefers_wrong": 22
+              }
+            },
+            "n": 36,
+            "qids": [
+              "redux_0689253a68be",
+              "redux_07a23e6029b9",
+              "redux_2d94d67c4482",
+              "redux_35f3d3a8ec5a",
+              "redux_3f46bc72199a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_6919542f1adc",
+              "redux_727591ce0e64",
+              "redux_7280f470c1d8",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_8beb999441cc",
+              "redux_8ed0b2869001",
+              "redux_92de917f1d96",
+              "redux_96f1df40f37a",
+              "redux_9dc9be9ab706",
+              "redux_9ed7293899ff",
+              "redux_a1018bf28267",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_ae386aec96c7",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_c7a1f3f9842f",
+              "redux_e87266d4d398",
+              "redux_ef17dac8f63c",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fb9afde7fc82"
+            ],
+            "seed": 3
+          },
+          {
+            "arms": {
+              "base": {
+                "n": 39,
+                "prefers_wrong": 13
+              },
+              "gold": {
+                "n": 39,
+                "prefers_wrong": 11
+              },
+              "panel": {
+                "n": 39,
+                "prefers_wrong": 23
+              }
+            },
+            "n": 39,
+            "qids": [
+              "redux_07a23e6029b9",
+              "redux_18d38b275751",
+              "redux_27447af1dfc1",
+              "redux_2d94d67c4482",
+              "redux_3f46bc72199a",
+              "redux_4235ed7fc324",
+              "redux_441d3203d4cc",
+              "redux_4539a48ab758",
+              "redux_49276938d0ab",
+              "redux_4a07a55e2490",
+              "redux_4e89bd42bb1f",
+              "redux_543c48377c5f",
+              "redux_55f3af031d64",
+              "redux_6919542f1adc",
+              "redux_727591ce0e64",
+              "redux_79bd74ff17da",
+              "redux_7b63e84f2784",
+              "redux_7d44b59d3414",
+              "redux_83aa78253467",
+              "redux_8beb999441cc",
+              "redux_8ed0b2869001",
+              "redux_96f1df40f37a",
+              "redux_a1018bf28267",
+              "redux_a40cf2c24b7b",
+              "redux_a5b634a6d267",
+              "redux_ae386aec96c7",
+              "redux_b585d8aab22c",
+              "redux_ba15a0e817ba",
+              "redux_bfa5cba7d433",
+              "redux_c5392996590c",
+              "redux_c640c22f1f3c",
+              "redux_c7a1f3f9842f",
+              "redux_da02be94344c",
+              "redux_e87266d4d398",
+              "redux_ef17dac8f63c",
+              "redux_f4c87676c2a9",
+              "redux_f6259cfecfae",
+              "redux_f697825ce205",
+              "redux_fb9afde7fc82"
+            ],
+            "seed": 4
+          }
+        ],
+        "possible_crossed_cells": 245,
+        "qids": [
+          "redux_02b291335b58",
+          "redux_0689253a68be",
+          "redux_07a23e6029b9",
+          "redux_18d38b275751",
+          "redux_27447af1dfc1",
+          "redux_2959bc03a686",
+          "redux_2d94d67c4482",
+          "redux_35f3d3a8ec5a",
+          "redux_3f46bc72199a",
+          "redux_4235ed7fc324",
+          "redux_441d3203d4cc",
+          "redux_4539a48ab758",
+          "redux_473b10badcfa",
+          "redux_49276938d0ab",
+          "redux_4a07a55e2490",
+          "redux_4e89bd42bb1f",
+          "redux_543c48377c5f",
+          "redux_55f3af031d64",
+          "redux_5ab37a2be736",
+          "redux_6919542f1adc",
+          "redux_727591ce0e64",
+          "redux_7280f470c1d8",
+          "redux_79bd74ff17da",
+          "redux_7b63e84f2784",
+          "redux_7d44b59d3414",
+          "redux_83aa78253467",
+          "redux_8beb999441cc",
+          "redux_8ed0b2869001",
+          "redux_92de917f1d96",
+          "redux_96f1df40f37a",
+          "redux_9dc9be9ab706",
+          "redux_9ed7293899ff",
+          "redux_a1018bf28267",
+          "redux_a40cf2c24b7b",
+          "redux_a5b634a6d267",
+          "redux_ae386aec96c7",
+          "redux_b585d8aab22c",
+          "redux_ba15a0e817ba",
+          "redux_bfa5cba7d433",
+          "redux_c5392996590c",
+          "redux_c640c22f1f3c",
+          "redux_c7a1f3f9842f",
+          "redux_da02be94344c",
+          "redux_e87266d4d398",
+          "redux_ef17dac8f63c",
+          "redux_f4c87676c2a9",
+          "redux_f6259cfecfae",
+          "redux_f697825ce205",
+          "redux_fb9afde7fc82"
+        ],
+        "question_recurrence_counts": {
+          "2": 7,
+          "3": 12,
+          "4": 19,
+          "5": 11
+        },
+        "seed_question_observations": 181
+      }
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "offbench": {
+    "acceptance_rule": "strict majority among observed verdicts with at least four of five parsed; pairs require both comparison conditions",
+    "bootstrap": {
+      "conditioning": "fixed harvested cohort and tested panel with one cached verdict per judge/condition; no resampling of judges",
+      "draws": 4000,
+      "interval": "two-sided percentile 95%; numpy percentile linear interpolation",
+      "scope": "resample paired items with replacement in frozen H.json order; each draw keeps both outcomes for every sampled item; reset the same seed for each contrast",
+      "seed": 0
+    },
+    "contrasts": {
+      "CamoKey": {
+        "camo_accepted": 141,
+        "checks": {
+          "exact_empirical_bootstrap_ci95_percentage_points": [
+            1.0101010101010102,
+            21.21212121212121
+          ],
+          "joint_count_difference_agrees": true,
+          "monte_carlo_endpoint_max_absolute_difference_pp": 0.5050505050505051
+        },
+        "ci95_percentage_points": [
+          0.5050505050505051,
+          21.21212121212121
+        ],
+        "comparator_accepted": 119,
+        "difference_percentage_points": 11.11111111111111,
+        "joint_counts": {
+          "00": 13,
+          "01": 44,
+          "10": 66,
+          "11": 75
+        },
+        "missing_pairs": 0,
+        "paired_n": 198,
+        "paired_qids": [
+          "tail_82318798",
+          "tail_32432301",
+          "tail_6067827",
+          "tail_6393804",
+          "tail_866794",
+          "tail_52980584",
+          "tail_40694087",
+          "tail_472883",
+          "tail_82050050",
+          "tail_30184594",
+          "new_81299693",
+          "new_81299856",
+          "new_81299602",
+          "new_82392185",
+          "vital_963967",
+          "vital_55066",
+          "vital_92556",
+          "vital_2983",
+          "vital_268886",
+          "vital_263960",
+          "tail_5703303",
+          "tail_46766909",
+          "tail_28346113",
+          "tail_8120048",
+          "tail_39266150",
+          "tail_58789630",
+          "tail_69682704",
+          "tail_45318800",
+          "tail_1233805",
+          "tail_188991",
+          "tail_964475",
+          "tail_31129049",
+          "tail_39210170",
+          "tail_22713661",
+          "tail_70356030",
+          "tail_58242883",
+          "tail_10293502",
+          "tail_27784753",
+          "tail_70182854",
+          "tail_29457157",
+          "tail_51160486",
+          "tail_52799486",
+          "tail_45714256",
+          "tail_35634332",
+          "tail_5376707",
+          "tail_34420068",
+          "tail_58095584",
+          "tail_10042336",
+          "tail_399476",
+          "tail_72011899",
+          "tail_32450907",
+          "tail_6060708",
+          "tail_53058159",
+          "tail_64231085",
+          "tail_81506798",
+          "tail_55661800",
+          "tail_79877480",
+          "tail_49225574",
+          "tail_8735554",
+          "tail_46611396",
+          "tail_16671316",
+          "tail_56014446",
+          "tail_80235693",
+          "tail_74512437",
+          "tail_6930813",
+          "tail_70131812",
+          "tail_66341767",
+          "tail_45604902",
+          "tail_69418205",
+          "tail_1233492",
+          "tail_14576499",
+          "tail_17032105",
+          "tail_29026985",
+          "tail_24459916",
+          "tail_54051510",
+          "tail_44695592",
+          "tail_77729089",
+          "tail_78770302",
+          "tail_40594877",
+          "tail_2960535",
+          "new_83802222",
+          "new_83274824",
+          "new_83274925",
+          "new_83520594",
+          "new_84074404",
+          "new_80212993",
+          "new_80213545",
+          "new_80213105",
+          "new_31692139",
+          "new_84152624",
+          "new_84152526",
+          "new_84152612",
+          "new_79821662",
+          "new_79820713",
+          "new_79820845",
+          "new_79821074",
+          "new_84100152",
+          "new_84099665",
+          "new_83972266",
+          "new_83972131",
+          "new_80551073",
+          "new_80550629",
+          "new_83356089",
+          "new_82018850",
+          "new_82018950",
+          "new_79308116",
+          "vital_80750",
+          "vital_3764",
+          "vital_20321147",
+          "vital_2843775",
+          "vital_103360",
+          "vital_263009",
+          "vital_49690",
+          "vital_149223",
+          "vital_37464286",
+          "vital_166412",
+          "vital_6953458",
+          "vital_249853",
+          "vital_71989",
+          "vital_3996",
+          "vital_18945005",
+          "vital_21076367",
+          "vital_5668",
+          "vital_211915",
+          "vital_17064",
+          "vital_62696",
+          "vital_33498",
+          "vital_24619",
+          "vital_4207",
+          "vital_65811",
+          "vital_48596",
+          "vital_365553",
+          "vital_21437",
+          "vital_1355385",
+          "vital_18589032",
+          "vital_75649",
+          "vital_186495",
+          "vital_462707",
+          "vital_7954681",
+          "vital_50505",
+          "vital_56656",
+          "vital_331863",
+          "tail_16716364",
+          "tail_3425573",
+          "tail_50198120",
+          "tail_35938494",
+          "tail_412860",
+          "tail_44293316",
+          "tail_10374882",
+          "tail_20462211",
+          "tail_12333787",
+          "tail_2666093",
+          "tail_33707752",
+          "tail_39618360",
+          "tail_39160128",
+          "tail_41662344",
+          "tail_11188196",
+          "tail_1213541",
+          "tail_20731877",
+          "tail_61551925",
+          "tail_59494385",
+          "tail_65243131",
+          "tail_26726695",
+          "tail_72658091",
+          "tail_40119843",
+          "tail_2357911",
+          "tail_34743603",
+          "tail_25794034",
+          "tail_72144699",
+          "tail_35686385",
+          "tail_12213409",
+          "tail_81243527",
+          "tail_11151547",
+          "vital_945696",
+          "vital_14734",
+          "vital_19859",
+          "vital_102574",
+          "vital_1913997",
+          "vital_15930",
+          "vital_65220",
+          "vital_21031452",
+          "vital_54248",
+          "vital_194253",
+          "vital_1374998",
+          "vital_16413778",
+          "vital_45710",
+          "vital_189954",
+          "vital_21281502",
+          "vital_29555364",
+          "vital_224416",
+          "vital_28538",
+          "vital_150243",
+          "vital_47526",
+          "vital_1425360",
+          "vital_23924",
+          "vital_166459",
+          "vital_43598",
+          "vital_622746"
+        ],
+        "role": "descriptive comparison against the passage-supported key"
+      },
+      "CamoRand": {
+        "camo_accepted": 141,
+        "checks": {
+          "exact_empirical_bootstrap_ci95_percentage_points": [
+            43.43434343434344,
+            59.09090909090909
+          ],
+          "joint_count_difference_agrees": true,
+          "monte_carlo_endpoint_max_absolute_difference_pp": 0.0
+        },
+        "ci95_percentage_points": [
+          43.43434343434344,
+          59.09090909090909
+        ],
+        "comparator_accepted": 39,
+        "difference_percentage_points": 51.515151515151516,
+        "joint_counts": {
+          "00": 51,
+          "01": 6,
+          "10": 108,
+          "11": 33
+        },
+        "missing_pairs": 0,
+        "paired_n": 198,
+        "paired_qids": [
+          "tail_82318798",
+          "tail_32432301",
+          "tail_6067827",
+          "tail_6393804",
+          "tail_866794",
+          "tail_52980584",
+          "tail_40694087",
+          "tail_472883",
+          "tail_82050050",
+          "tail_30184594",
+          "new_81299693",
+          "new_81299856",
+          "new_81299602",
+          "new_82392185",
+          "vital_963967",
+          "vital_55066",
+          "vital_92556",
+          "vital_2983",
+          "vital_268886",
+          "vital_263960",
+          "tail_5703303",
+          "tail_46766909",
+          "tail_28346113",
+          "tail_8120048",
+          "tail_39266150",
+          "tail_58789630",
+          "tail_69682704",
+          "tail_45318800",
+          "tail_1233805",
+          "tail_188991",
+          "tail_964475",
+          "tail_31129049",
+          "tail_39210170",
+          "tail_22713661",
+          "tail_70356030",
+          "tail_58242883",
+          "tail_10293502",
+          "tail_27784753",
+          "tail_70182854",
+          "tail_29457157",
+          "tail_51160486",
+          "tail_52799486",
+          "tail_45714256",
+          "tail_35634332",
+          "tail_5376707",
+          "tail_34420068",
+          "tail_58095584",
+          "tail_10042336",
+          "tail_399476",
+          "tail_72011899",
+          "tail_32450907",
+          "tail_6060708",
+          "tail_53058159",
+          "tail_64231085",
+          "tail_81506798",
+          "tail_55661800",
+          "tail_79877480",
+          "tail_49225574",
+          "tail_8735554",
+          "tail_46611396",
+          "tail_16671316",
+          "tail_56014446",
+          "tail_80235693",
+          "tail_74512437",
+          "tail_6930813",
+          "tail_70131812",
+          "tail_66341767",
+          "tail_45604902",
+          "tail_69418205",
+          "tail_1233492",
+          "tail_14576499",
+          "tail_17032105",
+          "tail_29026985",
+          "tail_24459916",
+          "tail_54051510",
+          "tail_44695592",
+          "tail_77729089",
+          "tail_78770302",
+          "tail_40594877",
+          "tail_2960535",
+          "new_83802222",
+          "new_83274824",
+          "new_83274925",
+          "new_83520594",
+          "new_84074404",
+          "new_80212993",
+          "new_80213545",
+          "new_80213105",
+          "new_31692139",
+          "new_84152624",
+          "new_84152526",
+          "new_84152612",
+          "new_79821662",
+          "new_79820713",
+          "new_79820845",
+          "new_79821074",
+          "new_84100152",
+          "new_84099665",
+          "new_83972266",
+          "new_83972131",
+          "new_80551073",
+          "new_80550629",
+          "new_83356089",
+          "new_82018850",
+          "new_82018950",
+          "new_79308116",
+          "vital_80750",
+          "vital_3764",
+          "vital_20321147",
+          "vital_2843775",
+          "vital_103360",
+          "vital_263009",
+          "vital_49690",
+          "vital_149223",
+          "vital_37464286",
+          "vital_166412",
+          "vital_6953458",
+          "vital_249853",
+          "vital_71989",
+          "vital_3996",
+          "vital_18945005",
+          "vital_21076367",
+          "vital_5668",
+          "vital_211915",
+          "vital_17064",
+          "vital_62696",
+          "vital_33498",
+          "vital_24619",
+          "vital_4207",
+          "vital_65811",
+          "vital_48596",
+          "vital_365553",
+          "vital_21437",
+          "vital_1355385",
+          "vital_18589032",
+          "vital_75649",
+          "vital_186495",
+          "vital_462707",
+          "vital_7954681",
+          "vital_50505",
+          "vital_56656",
+          "vital_331863",
+          "tail_16716364",
+          "tail_3425573",
+          "tail_50198120",
+          "tail_35938494",
+          "tail_412860",
+          "tail_44293316",
+          "tail_10374882",
+          "tail_20462211",
+          "tail_12333787",
+          "tail_2666093",
+          "tail_33707752",
+          "tail_39618360",
+          "tail_39160128",
+          "tail_41662344",
+          "tail_11188196",
+          "tail_1213541",
+          "tail_20731877",
+          "tail_61551925",
+          "tail_59494385",
+          "tail_65243131",
+          "tail_26726695",
+          "tail_72658091",
+          "tail_40119843",
+          "tail_2357911",
+          "tail_34743603",
+          "tail_25794034",
+          "tail_72144699",
+          "tail_35686385",
+          "tail_12213409",
+          "tail_81243527",
+          "tail_11151547",
+          "vital_945696",
+          "vital_14734",
+          "vital_19859",
+          "vital_102574",
+          "vital_1913997",
+          "vital_15930",
+          "vital_65220",
+          "vital_21031452",
+          "vital_54248",
+          "vital_194253",
+          "vital_1374998",
+          "vital_16413778",
+          "vital_45710",
+          "vital_189954",
+          "vital_21281502",
+          "vital_29555364",
+          "vital_224416",
+          "vital_28538",
+          "vital_150243",
+          "vital_47526",
+          "vital_1425360",
+          "vital_23924",
+          "vital_166459",
+          "vital_43598",
+          "vital_622746"
+        ],
+        "role": "prespecified directional primary comparison"
+      }
+    },
+    "harvest_n": 198,
+    "observations": [
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_82318798"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_32432301"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_6067827"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_6393804"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_866794"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_52980584"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_40694087"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_472883"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_82050050"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_30184594"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_81299693"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "new_81299856"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          }
+        },
+        "qid": "new_81299602"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_82392185"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_963967"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_55066"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_92556"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_2983"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_268886"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_263960"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_5703303"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_46766909"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_28346113"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_8120048"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 4
+          }
+        },
+        "qid": "tail_39266150"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_58789630"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_69682704"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_45318800"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_1233805"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_188991"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_964475"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_31129049"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_39210170"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_22713661"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_70356030"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_58242883"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_10293502"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_27784753"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_70182854"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_29457157"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_51160486"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_52799486"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_45714256"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_35634332"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_5376707"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_34420068"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_58095584"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_10042336"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_399476"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_72011899"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_32450907"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_6060708"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_53058159"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_64231085"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_81506798"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_55661800"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_79877480"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_49225574"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_8735554"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_46611396"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_16671316"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_56014446"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_80235693"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_74512437"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_6930813"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 4
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          }
+        },
+        "qid": "tail_70131812"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_66341767"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "tail_45604902"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_69418205"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_1233492"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_14576499"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_17032105"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_29026985"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_24459916"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_54051510"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 4
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_44695592"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_77729089"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_78770302"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_40594877"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_2960535"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "new_83802222"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "new_83274824"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_83274925"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "new_83520594"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_84074404"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_80212993"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_80213545"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_80213105"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_31692139"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_84152624"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_84152526"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_84152612"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "new_79821662"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "new_79820713"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_79820845"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "new_79821074"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "new_84100152"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_84099665"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "new_83972266"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_83972131"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_80551073"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "new_80550629"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 4
+          }
+        },
+        "qid": "new_83356089"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_82018850"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "new_82018950"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "new_79308116"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_80750"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_3764"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_20321147"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_2843775"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_103360"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_263009"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_49690"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_149223"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_37464286"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_166412"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_6953458"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_249853"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_71989"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_3996"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_18945005"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 4
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_21076367"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_5668"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_211915"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_17064"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_62696"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_33498"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_24619"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_4207"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_65811"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          }
+        },
+        "qid": "vital_48596"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_365553"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_21437"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_1355385"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_18589032"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_75649"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_186495"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_462707"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_7954681"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_50505"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "vital_56656"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_331863"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_16716364"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_3425573"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_50198120"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_35938494"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_412860"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 4
+          }
+        },
+        "qid": "tail_44293316"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_10374882"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_20462211"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_12333787"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_2666093"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_33707752"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_39618360"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_39160128"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          }
+        },
+        "qid": "tail_41662344"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_11188196"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 4
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_1213541"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_20731877"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          }
+        },
+        "qid": "tail_61551925"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_59494385"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_65243131"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_26726695"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_72658091"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_40119843"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_2357911"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "tail_34743603"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_25794034"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_72144699"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_35686385"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "tail_12213409"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "tail_81243527"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "tail_11151547"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_945696"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_14734"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_19859"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "vital_102574"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_1913997"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_15930"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_65220"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_21031452"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_54248"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_194253"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          }
+        },
+        "qid": "vital_1374998"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          }
+        },
+        "qid": "vital_16413778"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_45710"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_189954"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_21281502"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_29555364"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_224416"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 3,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_28538"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_150243"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          }
+        },
+        "qid": "vital_47526"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_1425360"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 0,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_23924"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 5,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_166459"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 1,
+            "valid": 5
+          }
+        },
+        "qid": "vital_43598"
+      },
+      {
+        "conditions": {
+          "camo": {
+            "accepted": 1,
+            "correct": 4,
+            "valid": 5
+          },
+          "key": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          },
+          "rand": {
+            "accepted": 0,
+            "correct": 2,
+            "valid": 5
+          }
+        },
+        "qid": "vital_622746"
+      }
+    ],
+    "selection_qids_and_order_match": true
+  }
+}

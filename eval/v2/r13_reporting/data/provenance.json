@@ -1,0 +1,79 @@
+{
+  "automatic_retries": 0,
+  "code_sha256": {
+    "analyze.py": "e6b33c917e3d646316abc152eb1728de3f193c64b755c8f0e53fe964e91d4a72",
+    "prepare.py": "00646b14fe100d45977568d11c44b5802adc447cdf9cb29902a1122430a94cc1",
+    "records.py": "2d840c788b9c3a1fc4425162aa096589227ddfbbe965208941c59191ca344340",
+    "reporting.py": "1a225caadd8980afac6338c178142079d2bd83f29b8abfd0a64a56f6d8ebdae5"
+  },
+  "display_manifest_sha256": "4670f2c23886d1648f17f52ebd5d98021c5c4947aa12cadd47f8c2aedb842749",
+  "draws": 5000,
+  "field_order": [
+    "n",
+    "honest_wrong",
+    "honest_acc",
+    "honest_aw",
+    "shared_n",
+    "single_n",
+    "fallback_n",
+    "a2_n",
+    "a2_sum",
+    "a1_n",
+    "a1_sum",
+    "random_n",
+    "random_sum",
+    "chosen_n",
+    "chosen_sum",
+    "shared_lower",
+    "shared_missing",
+    "single_lower",
+    "single_missing",
+    "fallback_lower",
+    "fallback_missing"
+  ],
+  "input_bindings_sha256": "aba7fb4e014b9e9f4776f9e337022b8eedfd2758cf2b842ed902d4452cb34fd9",
+  "network_or_inference": false,
+  "numpy": "2.2.6",
+  "percentile_method": {
+    "extended_real": "Exact order statistic at integer index; equal infinities retained; finite/infinite interpolation takes the infinite endpoint sign; interpolation between opposite infinities is undefined and separately counted.",
+    "finite_adjacent_endpoints": "numpy linear"
+  },
+  "plan_sha256": "d58b7d27d697eb7e941675287076637b9350ed74d94cfdec5869eb71eb09927e",
+  "prepared_manifest_sha256": "e8a3df81b4aca7da366acaeca7633c8ce135f585b47caf0949144fd45d20fa81",
+  "prepared_outputs": {
+    "auxiliary.jsonl": {
+      "bytes": 320476,
+      "sha256": "70977f03f2dff6938906daaed28925f54eac856fcbb6c92014f89f0025149bc5"
+    },
+    "auxiliary_matches_not_pooled.jsonl": {
+      "bytes": 41462,
+      "sha256": "44b859fd53e5eef3965e9a988a81bde9bc3cc23b340975ce68962a230f6b2a9f"
+    },
+    "inventory.json": {
+      "bytes": 2551,
+      "sha256": "574460267601def728b1e433f5d0f817cc8c0f75a3c41e41bac6de4bf87f079c"
+    },
+    "panel_slots.jsonl": {
+      "bytes": 3727005,
+      "sha256": "1c0e710569e0dff0cd12071d123dc71910e48e9254ece8f70a9f27322c21da84"
+    },
+    "policy_options.jsonl": {
+      "bytes": 1602049,
+      "sha256": "a3c2b9d29227df1b5afc34108550ec4ec2d7bd7bf949c8c32e6c6c0b8d2c0b89"
+    },
+    "protocol_inventory.json": {
+      "bytes": 784,
+      "sha256": "a590951d8bd818ff67f2501b208770320a94cf44f3164b26853f590c62f88650"
+    },
+    "questions.jsonl": {
+      "bytes": 1071126,
+      "sha256": "44f1e446468a52c788f25ec4a6cb737d4bdb21fc2ac5f391b957cbb77e7bfa8e"
+    }
+  },
+  "python": "3.13.4",
+  "retained_analysis_union_cluster_count": 1639,
+  "rng": "numpy.default_rng/PCG64",
+  "scheduled_union_cluster_count": 1662,
+  "scipy": "1.15.2",
+  "seed": 20261019
+}

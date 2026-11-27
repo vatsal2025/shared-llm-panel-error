@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-10-19T07:14:16.373814+00:00",
+  "output_directory": "ARTIFACT_ROOT\\eval\\v2\\r11_reporting\\verification_replay",
+  "code_sha256": "cf782a71807ab3a80408146758bf0c2aadecc0394ce03ad91dc0aa1b5174bba8",
+  "provenance_sha256": "509484ffe2fd220ca6281e9d8a03e5664d6016b39c3e7c15630c41ce3568a21a",
+  "deterministic_payloads": [
+    "resource_usage_results.json",
+    "resource_usage_attempts.jsonl",
+    "resource_usage_pairs.jsonl",
+    "resource_usage_passages.jsonl",
+    "numbers_resource_usage.tex",
+    "resource_usage_table.tex",
+    "resource_usage_paragraph.tex",
+    "resource_usage_report.md",
+    "resource_usage_provenance.json"
+  ],
+  "original_inputs_unchanged": true
+}

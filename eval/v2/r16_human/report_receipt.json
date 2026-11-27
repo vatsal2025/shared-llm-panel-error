@@ -1,0 +1,17 @@
+{
+ "linkage_receipt_sha256": "377a3f679d3b7dfe608a51e6cef03d1517a69b46986cbd717b9d8d4fc38364e9",
+ "outputs": {
+  "finite_cohort_summary.json": {
+   "bytes": 721757,
+   "sha256": "a93267b25f9c497cab8e7f46d113bcedcd76865439909fb2459048efe1f15f9c"
+  },
+  "linked_table.json": {
+   "bytes": 2843900,
+   "sha256": "5d3990dc59050bdecf7259232b0ca875c8369d3bfa28cee4adc929bf72eed87c"
+  }
+ },
+ "macros": 501,
+ "numbers_human_sha256": "98f29cc6c150a6fa2d3b0aeda7d183ad20c1c76b3f1c1118d31ae17d31b1c7f2",
+ "report_sha256": "137245cb35f1df41e452c4d918a9143b6e3bee2d23943f8f4aed87aa3d08f75f",
+ "lineage_numbers_sha256": "c7682380bd7536713a93e435b716859158014dc2ba19354bcd3076f526a54409"
+}

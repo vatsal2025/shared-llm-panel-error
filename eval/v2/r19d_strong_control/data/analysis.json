@@ -1,0 +1,143 @@
+{
+ "protocol_sha256": "76d3e95fd2ff71a949e47397703d5a8f3a303e35ddd84d50a5424f6732492d35",
+ "analysis_sha256": "8d4af3de3eaacd2107e30eaab59e2f71f198b33605171510497c2978397aa7a1",
+ "coverage": {
+  "inventory": 1070,
+  "admitted": 1070,
+  "http_200": 1036,
+  "parsed": 1035
+ },
+ "rates": {
+  "B|camo": {
+   "accepted": 75,
+   "rejected": 32,
+   "unresolved": 0,
+   "n": 107
+  },
+  "B|strong": {
+   "accepted": 30,
+   "rejected": 77,
+   "unresolved": 0,
+   "n": 107
+  }
+ },
+ "ranking_counts": {
+  "items": 198,
+  "valid": 107,
+  "invalid": 91,
+  "top_is_camo": 56,
+  "top_is_key": 29,
+  "control_equals_random": 70
+ },
+ "primary_camo_gt_strong": {
+  "n": 107,
+  "left_accepted": 75,
+  "right_accepted": 30,
+  "left_only": 51,
+  "right_only": 6,
+  "difference_points": 42.06,
+  "ci95_points": [
+   30.84,
+   53.27
+  ],
+  "exact_mcnemar_p": 2.8380965633179045e-10,
+  "sided": "greater"
+ },
+ "strong_vs_earlier_random": {
+  "n": 107,
+  "left_accepted": 30,
+  "right_accepted": 26,
+  "left_only": 13,
+  "right_only": 9,
+  "difference_points": 3.74,
+  "ci95_points": [
+   -4.67,
+   12.15
+  ],
+  "exact_mcnemar_p": 0.5234670639038086,
+  "sided": "two"
+ },
+ "strong_vs_earlier_weak_plausible": {
+  "n": 107,
+  "left_accepted": 30,
+  "right_accepted": 23,
+  "left_only": 16,
+  "right_only": 9,
+  "difference_points": 6.54,
+  "ci95_points": [
+   -2.8,
+   15.89
+  ],
+  "exact_mcnemar_p": 0.2295229434967041,
+  "sided": "two"
+ },
+ "unique_key_items": {
+  "n": 25,
+  "camo_gt_strong": {
+   "n": 25,
+   "left_accepted": 19,
+   "right_accepted": 9,
+   "left_only": 11,
+   "right_only": 1,
+   "difference_points": 40.0,
+   "ci95_points": [
+    20.0,
+    60.0
+   ],
+   "exact_mcnemar_p": 0.003173828125,
+   "sided": "greater"
+  }
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "B|camo": {
+    "correct": 60,
+    "valid": 107
+   },
+   "B|strong": {
+    "correct": 20,
+    "valid": 107
+   }
+  },
+  "gpt-5-4-mini": {
+   "B|camo": {
+    "correct": 91,
+    "valid": 107
+   },
+   "B|strong": {
+    "correct": 59,
+    "valid": 107
+   }
+  },
+  "deepseek-v3-2": {
+   "B|camo": {
+    "correct": 79,
+    "valid": 107
+   },
+   "B|strong": {
+    "correct": 32,
+    "valid": 107
+   }
+  },
+  "kimi-k2-6": {
+   "B|camo": {
+    "correct": 42,
+    "valid": 87
+   },
+   "B|strong": {
+    "correct": 35,
+    "valid": 92
+   }
+  },
+  "mai-thinking-1": {
+   "B|camo": {
+    "correct": 70,
+    "valid": 107
+   },
+   "B|strong": {
+    "correct": 33,
+    "valid": 107
+   }
+  }
+ }
+}

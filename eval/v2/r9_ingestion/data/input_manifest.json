@@ -1,0 +1,47 @@
+{
+  "prepared_at_utc": "2026-10-19T03:52:56.896213+00:00",
+  "status": "retrospective frozen-data preparation",
+  "inputs": {
+    "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r6_offbench/data/decon.json": "959bca1e252599af53196d6c9598df83ed8cffa8a1b236f1b1f8299ae277618b",
+    "eval/v2/r6_offbench/data/selection_before_panel.json": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+    "eval/v2/r6_offbench/data/analysis_snapshot.json": "984c6543d507a9391de8ee16fdbd97fabc6c84a58893db4822957e4deba18872",
+    "eval/v2/r6_offbench/data/pipeline_flags.json": "8d446a25935713cb3877dd581996c6776325b8635558c56a313954603dbea804",
+    "eval/v2/r6_offbench/data/pipeline_truth_flags.json": "a1f0eb46d7c9eaae224c8ff1a1a9390eb903f8cc09b4605f563194f5f475261f",
+    "eval/v2/r6_offbench/data/benchmark_manifest.json": "9209214eff733cc89b108ddf690b8066358ad009614f5029bfb8681f20e4b6dd",
+    "eval/v2/r6_offbench/common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "eval/v2/r6_offbench/pipeline.py": "f2403331c6d8de2918a0a0cfa7981b8d7fd9161b762168a83ce5daf2958a5e76",
+    "eval/ftx/collect.py": "0149e25c24505b416bbd28d6753c89186b270d6b863629e56114410cf4956418",
+    "eval/ftx/scoring.py": "0a944815c8d548527e5962ac244a54911c3fbd3a0e2ec866449c34da54dec3fe",
+    "eval/v2/r9_ingestion/analysis_plan.md": "f2e3dd80ebf53863351387b8daeb34dc2c0671a1e432057b5281c5003f1d5655"
+  },
+  "outputs": {
+    "catalog.json": "06f743e5c3e1ace60af8fe614bac0302524f933b14dfb71a5fd4f0872f5c4726",
+    "cohorts.json": "ae7708196e02a2d4bf9d8168e20eca9049e5a57162b1bdd431876b645ed9ca4f",
+    "near_edges.json": "fb94c993d5a205fcd06950f00c630c739d4c961224e2ca3353cc87d1b23fbb00",
+    "historical.json": "c03e769bfb7c20e428e8a7add85a2984bd37488e47c26c3014a40f6ad1a248ff"
+  },
+  "coverage": {
+    "harvest": 198,
+    "honest_sampled": 1200,
+    "honest_proxy_observed": 1188,
+    "honest_proxy_missing": 12,
+    "distinct_questions": 1398
+  },
+  "near_graph": {
+    "undirected_edges": 10,
+    "upper_bound_qualified_pairs": 11,
+    "all_qualified_pairs_checked_against_original": 11,
+    "sampled_upper_bound_rejections_checked": 100
+  },
+  "limits": [
+    "Frozen cached verdicts, not live provider calls",
+    "Benchmark-filter decisions are frozen cached results",
+    "Synthetic account labels only; no account penalties",
+    "Stored keys are reference labels, not world-truth adjudication",
+    "Historical prompt hashes are reconstructed, not authenticated"
+  ]
+}

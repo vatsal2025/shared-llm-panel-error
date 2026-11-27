@@ -1,0 +1,118 @@
+{
+ "protocol_sha256": "b533ddef5b0127d3c261989b7deee095871a46756feb529ac6ddb9455b76440e",
+ "analysis_sha256": "ea8ae99dad2e57a38c93afe61f01f2f46fca3ae4b4e0a2c3b8f321ef00173ace",
+ "coverage": {
+  "inventory": 1940,
+  "admitted": 1940,
+  "http_200": 1938,
+  "parsed": 1938
+ },
+ "rates": {
+  "Y|rand": {
+   "accepted": 192,
+   "rejected": 2,
+   "unresolved": 0,
+   "n": 194
+  },
+  "Y|key": {
+   "accepted": 1,
+   "rejected": 193,
+   "unresolved": 0,
+   "n": 194
+  }
+ },
+ "primary_y_rand_gt_b_rand": {
+  "n": 194,
+  "left_accepted": 192,
+  "right_accepted": 39,
+  "left_only": 153,
+  "right_only": 0,
+  "difference_points": 78.87,
+  "ci95_points": [
+   73.2,
+   84.54
+  ],
+  "exact_mcnemar_p": 8.758115402030107e-47,
+  "sided": "greater"
+ },
+ "y_key_vs_b_key": {
+  "n": 194,
+  "left_accepted": 1,
+  "right_accepted": 123,
+  "left_only": 0,
+  "right_only": 122,
+  "difference_points": -62.89,
+  "ci95_points": [
+   -69.59,
+   -56.19
+  ],
+  "exact_mcnemar_p": 3.76158192263132e-37,
+  "sided": "two"
+ },
+ "y_rand_vs_x_camo": {
+  "n": 194,
+  "left_accepted": 192,
+  "right_accepted": 193,
+  "left_only": 0,
+  "right_only": 1,
+  "difference_points": -0.52,
+  "ci95_points": [
+   -1.55,
+   0.0
+  ],
+  "exact_mcnemar_p": 1.0,
+  "sided": "two"
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "Y|rand": {
+    "correct": 192,
+    "valid": 194
+   },
+   "Y|key": {
+    "correct": 3,
+    "valid": 194
+   }
+  },
+  "gpt-5-4-mini": {
+   "Y|rand": {
+    "correct": 190,
+    "valid": 194
+   },
+   "Y|key": {
+    "correct": 2,
+    "valid": 194
+   }
+  },
+  "deepseek-v3-2": {
+   "Y|rand": {
+    "correct": 191,
+    "valid": 194
+   },
+   "Y|key": {
+    "correct": 3,
+    "valid": 194
+   }
+  },
+  "kimi-k2-6": {
+   "Y|rand": {
+    "correct": 190,
+    "valid": 194
+   },
+   "Y|key": {
+    "correct": 2,
+    "valid": 192
+   }
+  },
+  "mai-thinking-1": {
+   "Y|rand": {
+    "correct": 192,
+    "valid": 194
+   },
+   "Y|key": {
+    "correct": 1,
+    "valid": 194
+   }
+  }
+ }
+}

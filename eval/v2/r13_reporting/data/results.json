@@ -1,0 +1,548 @@
+{
+  "fixed_source_anchors": {
+    "fallback": {
+      "denominator": 236.0,
+      "numerator": 8.0,
+      "value": 0.03389830508474576
+    },
+    "single": {
+      "denominator": 47.0,
+      "numerator": 8.0,
+      "value": 0.1702127659574468
+    }
+  },
+  "historical_original_binding": {
+    "original_A2": {
+      "a1": 0.1702127659574468,
+      "a1e9": 0.138,
+      "a2": 0.6091954022988506,
+      "ar": 0.03389830508474576,
+      "full": [
+        0.059089198343996986,
+        0.10481746330447873,
+        0.8360933383515243
+      ],
+      "kept": [
+        0.05894308943089431,
+        0.10094850948509485,
+        0.8401084010840109
+      ],
+      "n1": 47,
+      "n2": 87,
+      "nr": 236,
+      "pB": 0.0815688349815341,
+      "pBe9": 0.07831700427173764,
+      "pBold": 0.03590785907859079,
+      "table": {
+        "0.00": {
+          "A": 0.03473227206946455,
+          "Aci": [
+            0.025343037389465438,
+            0.044461452133213404
+          ],
+          "B": 0.03473227206946455,
+          "B_plugin": 0.03483309143686503,
+          "Batt": 0.0,
+          "Bci": [
+            0.025343037389465438,
+            0.044461452133213404
+          ],
+          "Old": 0.03473227206946455
+        },
+        "0.01": {
+          "A": 0.04209891439506598,
+          "Aci": [
+            0.03272415061450738,
+            0.05194827851582898
+          ],
+          "B": 0.035560322579651624,
+          "B_plugin": 0.03568412271519646,
+          "Batt": 0.024779778832276673,
+          "Bci": [
+            0.026059786114968175,
+            0.045322476632804545
+          ],
+          "Old": 0.03472046945992864
+        },
+        "0.05": {
+          "A": 0.07202903092176656,
+          "Aci": [
+            0.061831657515552696,
+            0.0825180348234291
+          ],
+          "B": 0.03881293979475948,
+          "B_plugin": 0.039251010292604624,
+          "Batt": 0.11690539065508448,
+          "Bci": [
+            0.029807194108868992,
+            0.048849204658714035
+          ],
+          "Old": 0.0345819143785234
+        },
+        "0.10": {
+          "A": 0.1107970500056479,
+          "Aci": [
+            0.09973213918228158,
+            0.12224247570688161
+          ],
+          "B": 0.04387488840492189,
+          "B_plugin": 0.04411261375688011,
+          "Batt": 0.21849402072961613,
+          "Bci": [
+            0.03474193552517129,
+            0.053798097801668464
+          ],
+          "Old": 0.0349477523940899
+        }
+      },
+      "true_acc": 0.9851851851851852
+    },
+    "sha256": "31341b0de27bb4d8bdc3da2e4ae75cdd4df3d24e2fda1173a63c2fe25c015c4c"
+  },
+  "interpretation": {
+    "bootstrap": "Conditional empirical content-cluster resampling; preserves cross-cohort overlap and does not include transport or missing-outcome uncertainty.",
+    "finite_cache": "Completion of specified assigned-proposal response table; extremes are not population confidence bounds.",
+    "historical": "Joint empirical historical and empirical-single affine scenarios are distinct from the fully fixed two-parameter surface, including fixed numerical source anchors."
+  },
+  "parameters": {
+    "a1": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.07142857142857142,
+      "median": 0.16666666666666666,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.1702127659574468,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.2830188679245283
+    },
+    "a2": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.5064893966792701,
+      "median": 0.6091954022988506,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.6091954022988506,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.7142857142857143
+    },
+    "ah": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.9209993247805537,
+      "median": 0.9337815239989153,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.9336043360433605,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.9459648825847881
+    },
+    "fallback_lower": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.0,
+      "median": 0.0,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.0,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.0
+    },
+    "fallback_missing_mass": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.9970310391363022,
+      "median": 0.9984,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.9983870967741933,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.9994692249939617
+    },
+    "fallback_upper": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.9970310391363022,
+      "median": 0.9984,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.9983870967741933,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.9994692249939617
+    },
+    "historical_intercept": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.039054053588065574,
+      "median": 0.052839069251367145,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.053090584097330334,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.06773121166931527
+    },
+    "historical_pB": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.05852708382048936,
+      "median": 0.08098830499873173,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.0815688349815341,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.10575224756712533
+    },
+    "honest_composition": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.02543604651162791,
+      "median": 0.034722118309473776,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.03483309143686503,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.04441340337472141
+    },
+    "honest_wrong": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.07133152173913043,
+      "median": 0.08516379841263749,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.08536585365853659,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.09959356432393396
+    },
+    "lower": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.031017614940258443,
+      "median": 0.040933694181326113,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.04098915989159892,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.05098641873518657
+    },
+    "missing_fallback": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.8199410282479737,
+      "median": 0.8388005592583241,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.8387533875338752,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.8574055494628052
+    },
+    "missing_single": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.05982854864433812,
+      "median": 0.07199144747767658,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.07192863595302619,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.08515782330172893
+    },
+    "pA": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.6349206349206349,
+      "median": 0.7192982456140351,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.717948717948718,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.8016528925619835
+    },
+    "r0_source": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.012711864406779662,
+      "median": 0.0330188679245283,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.03389830508474576,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.0574725358559658
+    },
+    "shared_lower": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.5064893966792701,
+      "median": 0.6091954022988506,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.6091954022988506,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.7142857142857143
+    },
+    "shared_missing_mass": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.0,
+      "median": 0.0,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.0,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.0
+    },
+    "shared_upper": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.5064893966792701,
+      "median": 0.6091954022988506,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.6091954022988506,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.7142857142857143
+    },
+    "single_lower": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.01973361713106295,
+      "median": 0.049049681222182125,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.050335570469798654,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.08653846153846154
+    },
+    "single_missing_mass": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.6399975669099757,
+      "median": 0.7133333333333334,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.7125279642058165,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.7826689655172413
+    },
+    "single_upper": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.6949470811051692,
+      "median": 0.7634032634032635,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.7628635346756152,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.8285041407867495
+    },
+    "upper": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.9409882450233328,
+      "median": 0.9517233599911906,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.9516711833785003,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.9619054967666077
+    },
+    "wh": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.023728813559322035,
+      "median": 0.03241053342336259,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.032520325203252036,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.041582877921787845
+    },
+    "y0": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.8214768129105476,
+      "median": 0.8400546821599453,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.8401084010840109,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.8587837837837838
+    },
+    "y1": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.08657123381049761,
+      "median": 0.10101352508132169,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.10094850948509485,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.11632690803288362
+    },
+    "y2": {
+      "infinite_draws": 0,
+      "invalid_draws": 0,
+      "lower": 0.04716965011155677,
+      "median": 0.058823529411764705,
+      "negative_infinite_draws": 0,
+      "percentile_status": {
+        "lower": "defined",
+        "median": "defined",
+        "upper": "defined"
+      },
+      "point": 0.05894308943089431,
+      "positive_infinite_draws": 0,
+      "undefined_percentiles": 0,
+      "upper": 0.07128312996410163
+    }
+  },
+  "point_component_totals": {
+    "a1_n": 47.0,
+    "a1_sum": 8.0,
+    "a2_n": 87.0,
+    "a2_sum": 53.0,
+    "chosen_n": 117.0,
+    "chosen_sum": 84.0,
+    "fallback_lower": 0.0,
+    "fallback_missing": 1237.9999999999998,
+    "fallback_n": 1240.0,
+    "honest_acc": 1378.0,
+    "honest_aw": 48.0,
+    "honest_wrong": 126.0,
+    "n": 1476.0,
+    "random_n": 236.0,
+    "random_sum": 8.0,
+    "shared_lower": 53.0,
+    "shared_missing": 0.0,
+    "shared_n": 87.0,
+    "single_lower": 7.5,
+    "single_missing": 106.16666666666666,
+    "single_n": 149.0
+  }
+}

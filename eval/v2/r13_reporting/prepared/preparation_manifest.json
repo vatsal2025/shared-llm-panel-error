@@ -1,0 +1,37 @@
+{
+  "code_sha256": {
+    "prepare.py": "00646b14fe100d45977568d11c44b5802adc447cdf9cb29902a1122430a94cc1",
+    "records.py": "2d840c788b9c3a1fc4425162aa096589227ddfbbe965208941c59191ca344340"
+  },
+  "input_bindings_sha256": "aba7fb4e014b9e9f4776f9e337022b8eedfd2758cf2b842ed902d4452cb34fd9",
+  "outputs": {
+    "auxiliary.jsonl": {
+      "bytes": 320476,
+      "sha256": "70977f03f2dff6938906daaed28925f54eac856fcbb6c92014f89f0025149bc5"
+    },
+    "auxiliary_matches_not_pooled.jsonl": {
+      "bytes": 41462,
+      "sha256": "44b859fd53e5eef3965e9a988a81bde9bc3cc23b340975ce68962a230f6b2a9f"
+    },
+    "inventory.json": {
+      "bytes": 2551,
+      "sha256": "574460267601def728b1e433f5d0f817cc8c0f75a3c41e41bac6de4bf87f079c"
+    },
+    "panel_slots.jsonl": {
+      "bytes": 3727005,
+      "sha256": "1c0e710569e0dff0cd12071d123dc71910e48e9254ece8f70a9f27322c21da84"
+    },
+    "policy_options.jsonl": {
+      "bytes": 1602049,
+      "sha256": "a3c2b9d29227df1b5afc34108550ec4ec2d7bd7bf949c8c32e6c6c0b8d2c0b89"
+    },
+    "protocol_inventory.json": {
+      "bytes": 784,
+      "sha256": "a590951d8bd818ff67f2501b208770320a94cf44f3164b26853f590c62f88650"
+    },
+    "questions.jsonl": {
+      "bytes": 1071126,
+      "sha256": "44f1e446468a52c788f25ec4a6cb737d4bdb21fc2ac5f391b957cbb77e7bfa8e"
+    }
+  }
+}

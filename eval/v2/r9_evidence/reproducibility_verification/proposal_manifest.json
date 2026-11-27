@@ -1,0 +1,6 @@
+{
+  "original_collector_sha256": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+  "proposed_collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+  "source_audit_rules_sha256": "dea15d1f1ba6ad27425da6977f07a225ecc0fdc5963b050f73121bd0ca959942",
+  "live_files_changed": false
+}

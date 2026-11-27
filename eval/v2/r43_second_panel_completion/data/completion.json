@@ -1,0 +1,8 @@
+{
+  "requests": 3329,
+  "admitted": 3329,
+  "http_200": 3326,
+  "spent_usd": 7.6315,
+  "finished_at": 1793628301.5802495,
+  "collector_sha256": "4f2a84b883a21b2ca2627a4e4a1d6d1fe332caac186b37e0a4bad4b3de502d36"
+}

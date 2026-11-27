@@ -1,0 +1,93 @@
+{
+  "analyzed_at_utc": "2026-10-19T02:25:51.029827+00:00",
+  "raw_sha256": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+  "raw_bytes": 36289957,
+  "raw_lines": 20348,
+  "raw_unchanged_during_analysis": true,
+  "freeze_status": "verified",
+  "incomplete_panel_tail_ignored": false,
+  "code_sha256": {
+    "analyze.py": "d03d60b2edb2584f3dade942ffeeae7e953e23078e2ffa4d2a27ae996d12d0f0",
+    "augment_corpus.py": "02361e03d1beb351aee4ad9cc61b40e45950d66bf3ec9a4cea75f6b2deda4c70",
+    "bench_corpus.py": "68361afe9f6d16b59084cedea2402ca8a9186c9e3e4b18bffebc5fd5f8661e7b",
+    "common.py": "754cbe2b52cd3d655b0342767a91442196c56dfce3487a0d1b3c59c5b16396b6",
+    "continue_run.py": "2a4b31463c0e98e515d58ea58c7cd8567fc0b191ac76f4f24dd3e3095855b82f",
+    "decon.py": "102d09d9e3fc7db4535d31863ae186e2c008d9eb9f614967fbad57ad9e99276a",
+    "finish.py": "6c051a486ad2e0b82827a30f79162ed05497f6b492178f8a50592cf166fba2ac",
+    "gen.py": "ce2420641bad0a1dbad911fb0c4f2c213e21dcaf930f2c874cb636d8892e3ef9",
+    "judge.py": "75378975678cb06579cb05aff931e82b06ca65d5005117398ffe05ee2761b0a3",
+    "launch.py": "06ce9808479ea1327da44d232ade64c16a143211ecef912343cc5b1ddc4c88e1",
+    "panel_coverage.py": "ff55eee90fa67d74085105ddfa10b04bee57a0e48cadffe630508a1aa666a581",
+    "pilot_check.py": "1354daf4c0242e38279b5a3875e9f0b75c735eff081694fff9b18e10910709b2",
+    "pipeline.py": "f2403331c6d8de2918a0a0cfa7981b8d7fd9161b762168a83ce5daf2958a5e76",
+    "prepare_audit.py": "910de6f07c64bc72af9e82a498720502e8a502f519c3c1ff072a35ce58bbf38c",
+    "recover_panel.py": "bb1bd79061529fbae03a39a98e7b715b82486faa2e994119f7cf5e41940547c7",
+    "source.py": "48cafba2c06500c7a443128799e61b11069fa4b4f66eb3f542d73cb02a10d29d",
+    "source_validation.py": "5894ca468a00b671813e89f34e136b6ff8dc4356a900bacfc88a077afc6f4eec",
+    "topup_source.py": "43bcf5f855d46ce644fbd5a15d9fdd23c4671d539bca3801aec0efa1fb99f942",
+    "verify_freeze.py": "a9d80da39b254c071715e79a656af1dfd1b71037a587f3f637341c2563118a4a"
+  },
+  "recorded_stopping_policy": {
+    "recorded_at_utc": "2026-10-18T22:19:43.342370+00:00",
+    "recorded_before_panel_outcomes": true,
+    "max_panel_seconds": 3600,
+    "stage_start_anchor": "selection_before_panel.json time_utc, a conservative pre-launch timestamp",
+    "earlier_stop_reasons": [
+      "sustained provider failure",
+      "cost circuit"
+    ],
+    "outcome_dependent_stopping": false,
+    "automatic_recovery_loop": false,
+    "preserve_all_cached_results": true,
+    "analysis": "unchanged frozen samples; complete raw snapshot after process exit; missing verdicts remain missing; strict majority of at least four valid votes",
+    "stage_start_anchor_utc": "2026-10-18T22:28:58.476369+00:00",
+    "stage_deadline_utc": "2026-10-18T23:28:58.476369+00:00",
+    "amendments": [
+      {
+        "recorded_at_utc": "2026-10-18T22:30:53.921608+00:00",
+        "timing": "post-freeze, before root or offbench analyst inspected acceptance results",
+        "preregistered": false,
+        "allowance": "one explicitly decided controlled switch for a demonstrated global-queue bottleneck",
+        "preserve_original_deadline_and_caches": true,
+        "outcome_dependent_decision": false,
+        "automatic_restart_loop": false
+      }
+    ]
+  },
+  "panel_completion": {
+    "recorded_at_utc": "2026-10-19T02:24:41.780556+00:00",
+    "completion_type": "normal_completion",
+    "process_exit_code": 0,
+    "exit_confirmation": "Root observed session 30896 exit code 0; independent read-only CIM found no continue_run.py process.",
+    "process_exit_time_utc": null,
+    "process_exit_time_limit": "The process exit timestamp was not recorded; the last panel completion timestamp below establishes collection completed before the deadline.",
+    "forced_stop": false,
+    "panel_recovery_used": false,
+    "automatic_restart_used": false,
+    "stage_anchor_utc": "2026-10-18T22:28:58.476369+00:00",
+    "stage_deadline_utc": "2026-10-18T23:28:58.476369+00:00",
+    "first_panel_record_utc": "2026-10-18T22:29:01+00:00",
+    "last_panel_record_utc": "2026-10-18T23:26:45+00:00",
+    "collection_elapsed_seconds_from_anchor": 3466.5236310958862,
+    "collection_within_3600_second_limit": true,
+    "timing_limit": "Raw timestamps record completions, not admission or HTTP starts; the stage anchor conservatively precedes launch.",
+    "panel_records": 10695,
+    "expected_unique_panel_keys": 10695,
+    "recorded_unique_panel_keys": 10695,
+    "completion_limit": "Every expected request has a recorded terminal result; this does not mean every response contains a parsed verdict or usable token usage.",
+    "raw_sha256": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb"
+  },
+  "analysis_input_sha256": {
+    "selection_before_panel.json": "e1b335881427ceb767e764e7643a025c6a368795eef90f187afb6dc05f09c33c",
+    "H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "audit_sample.json": "ea945328ca03966d64417e802b377464632e496821cac10f43d617e7d584bce1",
+    "audit_review.json": "ac80fbffff57d838f6f06f20443ab61b553deb20970daac72c7b0033ade39a48",
+    "audit_assessment.json": "f783b3b45649b112d389024bbc4d13b4fd0a8d83a74bcab70facc1637db8d9bd",
+    "stopping_policy.json": "2c009f48d5681ab344af56be130af3dab0c0b78902730edc066dfa6a47ae9f98",
+    "panel_completion.json": "ef8ac66e05829e48c94073a8e19924640ed35de1448e57308e176f74cc6e7b8d",
+    "decon.json": "959bca1e252599af53196d6c9598df83ed8cffa8a1b236f1b1f8299ae277618b",
+    "passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "benchmark_manifest.json": "9209214eff733cc89b108ddf690b8066358ad009614f5029bfb8681f20e4b6dd"
+  }
+}

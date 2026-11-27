@@ -1,0 +1,8 @@
+{
+  "eval/p1/data/items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+  "eval/v2/data/key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+  "eval/p1/data/raw/cot__fast.jsonl": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d",
+  "eval/p1/data/raw/cot__kimi.jsonl": "f4b26feeab2c440950d956adeb0ce4280e7b6437323e9e682d04bd5961ffd06c",
+  "eval/p1/data/raw/cot__mai.jsonl": "b2d8da23ab1de6f4bb06cf79189415f9a6cbd50694b8cf374d8513b04c050718",
+  "eval/p1/data/raw/cot__phi.jsonl": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32"
+}

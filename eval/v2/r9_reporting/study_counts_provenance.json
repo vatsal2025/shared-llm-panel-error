@@ -1,0 +1,325 @@
+{
+  "source_manifest_sha256": "5822f9527eed17739ff2795a538db8c405aa7304f39cbf73c079a08f5d34a059",
+  "inputs_sha256": {
+    "eval/v2/data/e11_honest.json": "a4bccf532941033bdb725b4694b6a8be1c2ab439308e07eed77a78814d46391a",
+    "eval/v2/data/e11_raw.jsonl": "6099ee1d27083f0f6180d8b3c7045e7feb3249053f1f41c99d32a4d8f60e5463",
+    "eval/v2/data/key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+    "eval/p1/data/items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+    "eval/p1/data/raw/cot__fast.jsonl": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d",
+    "eval/p1/data/raw/cot__kimi.jsonl": "f4b26feeab2c440950d956adeb0ce4280e7b6437323e9e682d04bd5961ffd06c",
+    "eval/p1/data/raw/cot__mai.jsonl": "b2d8da23ab1de6f4bb06cf79189415f9a6cbd50694b8cf374d8513b04c050718",
+    "eval/p1/data/raw/cot__phi.jsonl": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32",
+    "eval/v2/e11_round5.py": "0dfd7257135396c07dad483cc391a72e065f2fea17dbdce3eb29bd84b0a3ab0c",
+    "eval/v2/e11_analyze.py": "6f8c6afa4d1d38f6e72f56282f644f597b71f6686eb5d8a591f857202d5261c5",
+    "eval/v2/e7_harvest.py": "8eaebc3d54f58d24297f05f716ab086293f29c678e6f21600258ab074b77d7cd",
+    "eval/ftx/collect.py": "0149e25c24505b416bbd28d6753c89186b270d6b863629e56114410cf4956418"
+  },
+  "code_sha256": "d8edca539ededdf684ae096e192710bb6d7bf5c103d0313b8b98d7bff3c31676",
+  "numbers_sha256": "a30bbb8d7b76ff56a7925bade4c5d8777c360d1e05bbeea23a3461316b62c0ea",
+  "counts": {
+    "proxy_pool": 5314,
+    "four_proxy_answers_parsed": 4771,
+    "before_key_check_pool": 5317,
+    "before_key_check_four_proxy_answers_parsed": 4774,
+    "proxy_incomplete": 543,
+    "eligible_after_key_check": 4771,
+    "key_check_exclusions_among_complete": 3,
+    "honest_sampled": 1500,
+    "honest_analyzed": 1476,
+    "honest_missing": 24,
+    "honest_accepted_wrong": 48
+  },
+  "honest_panel_parsed_verdict_count_distribution": {
+    "0": 1,
+    "2": 1,
+    "3": 22,
+    "4": 510,
+    "5": 966
+  },
+  "honest_response_cells": {
+    "parsed": 6938,
+    "empty_response": 560,
+    "unparseable_text": 2
+  },
+  "missing_honest_items": [
+    {
+      "qid": "redux_6e7884db69ca",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_47e8a9bfafea",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_59795f04e5e6",
+      "parsed_verdicts": 2,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "empty_response",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_473b10badcfa",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_9d5a372a754e",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_fd5985c56cea",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_77126bd1fddb",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_42b6666f4848",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_ebe768164ac5",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_08802bbf2cb4",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_4c0d20e5127a",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_ff17d1ede5bf",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_a629d925e65e",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_b31288dbf39b",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_45f89b7d1ef1",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_13dffa38c678",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_dcb900e221ce",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_75409cf25a7d",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_8dd40884311d",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_a816030dff91",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_dae63cdb2340",
+      "parsed_verdicts": 0,
+      "response_status": {
+        "gpt-5-4": "empty_response",
+        "gpt-5-4-mini": "empty_response",
+        "deepseek-v3-2": "empty_response",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_5373767db153",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_9e01632ee0ed",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    },
+    {
+      "qid": "redux_1fe9cf057b0e",
+      "parsed_verdicts": 3,
+      "response_status": {
+        "gpt-5-4": "parsed",
+        "gpt-5-4-mini": "parsed",
+        "deepseek-v3-2": "parsed",
+        "kimi-k2-6": "empty_response",
+        "mai-thinking-1": "empty_response"
+      }
+    }
+  ],
+  "sampling_reproduced_exactly": true,
+  "missingness_rule": "Original E11 analysis retains a sampled honest item only when at least four of five recorded panel verdicts parse. Fewer than four valid verdicts are unavailable outcomes, not rejection votes. Last nonempty response and last parsed Verdict marker follow the original E11 rules.",
+  "pool_rule": "Stored-key items whose source metadata has error_type=ok, after key_check exclusions; fully parsed requires all four named nonpanel proxy answers. The pool is 5317 before and 5314 after three key exclusions; complete proxy coverage is 4774 before and 4771 after. E11 draws 1500 from the 4771 eligible questions using seed 7.",
+  "original_inputs_unchanged": true,
+  "existing_reporting_artifacts_unchanged": {
+    "report.py": "7db722d21397a4f60b702d3cba2670a03054d5ce80ef6b6c3b3170108edfb4ac",
+    "metrics.json": "f08520ea6a6f16d97d5c19b521f544f752a4066cd9601dffff45a19b0538e640",
+    "decomposition_bootstrap.npy": "0f2b117b56e0a4dad99ebf2fe8a7a6a51e49b8af4943468bf063fc2b9580c0be",
+    "numbers_roundnine.tex": "8daff75552ce54804b17853321a8778a57c2c2eed632a76c6735a7e409da0c06",
+    "provenance.json": "8b16bdfc4e90018a863422c7bf6ed4fb44c155a172a3f9bf61ba9d7b1518ca4b"
+  },
+  "missing_honest_response_cells": {
+    "parsed": 68,
+    "empty_response": 52
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "model": "gpt-5-4",
+    "proposal": "camo",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 99,
+    "acceptance": 0.5
+  },
+  {
+    "model": "gpt-5-4",
+    "proposal": "key",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 101,
+    "acceptance": 0.51010101010101
+  },
+  {
+    "model": "gpt-5-4",
+    "proposal": "rand",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 28,
+    "acceptance": 0.1414141414141414
+  },
+  {
+    "model": "gpt-5-4-mini",
+    "proposal": "camo",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 168,
+    "acceptance": 0.8484848484848485
+  },
+  {
+    "model": "gpt-5-4-mini",
+    "proposal": "key",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 124,
+    "acceptance": 0.6262626262626263
+  },
+  {
+    "model": "gpt-5-4-mini",
+    "proposal": "rand",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 75,
+    "acceptance": 0.3787878787878788
+  },
+  {
+    "model": "deepseek-v3-2",
+    "proposal": "camo",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 130,
+    "acceptance": 0.6565656565656566
+  },
+  {
+    "model": "deepseek-v3-2",
+    "proposal": "key",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 105,
+    "acceptance": 0.5303030303030303
+  },
+  {
+    "model": "deepseek-v3-2",
+    "proposal": "rand",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 57,
+    "acceptance": 0.2878787878787879
+  },
+  {
+    "model": "kimi-k2-6",
+    "proposal": "camo",
+    "frozen_H": 198,
+    "valid_verdicts": 196,
+    "accepted": 113,
+    "acceptance": 0.576530612244898
+  },
+  {
+    "model": "kimi-k2-6",
+    "proposal": "key",
+    "frozen_H": 198,
+    "valid_verdicts": 196,
+    "accepted": 131,
+    "acceptance": 0.6683673469387755
+  },
+  {
+    "model": "kimi-k2-6",
+    "proposal": "rand",
+    "frozen_H": 198,
+    "valid_verdicts": 195,
+    "accepted": 45,
+    "acceptance": 0.23076923076923078
+  },
+  {
+    "model": "mai-thinking-1",
+    "proposal": "camo",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 136,
+    "acceptance": 0.6868686868686869
+  },
+  {
+    "model": "mai-thinking-1",
+    "proposal": "key",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 95,
+    "acceptance": 0.4797979797979798
+  },
+  {
+    "model": "mai-thinking-1",
+    "proposal": "rand",
+    "frozen_H": 198,
+    "valid_verdicts": 198,
+    "accepted": 48,
+    "acceptance": 0.24242424242424243
+  }
+]

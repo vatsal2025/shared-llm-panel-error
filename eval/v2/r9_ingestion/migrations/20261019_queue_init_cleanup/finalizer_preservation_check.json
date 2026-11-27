@@ -1,0 +1,23 @@
+{
+  "exact_transition_payload_preserved": true,
+  "provenance_transitions": [
+    {
+      "path": "eval/v2/r9_ingestion/migrations/20261019_queue_init_cleanup/transition.json",
+      "sha256": "565bbf26c98a837060878c1f9496fa874a4bae549fbbc6245f87ab8a8342bef9"
+    }
+  ],
+  "data_file_hashes_unchanged": 10,
+  "export_hashes_unchanged": 800,
+  "original_inputs_unchanged": true,
+  "protected_snapshot_code_binding_and_acceptance_files_unchanged": 18,
+  "changed_current_source_hashes": [],
+  "changed_source_hashes_since_acceptance": [
+    "finalize.py"
+  ],
+  "repeated_finalization_byte_identical": true,
+  "current_final_manifest_sha256": "e4e7309d145601c399b4f469b566bcc5c8f1c3424c3cca6b9f96f58c0048c865",
+  "historical_accepted_manifest_sha256": "fbd22f22203dae44a891a20abdeeb7d4533ca9392bc88c67a54d4ec21690d3d9",
+  "finalizer_sha256": "571dab750c2d911dcd46ce77937b87c8b0adc7b76a267b69bef136c08f4bb564",
+  "code_comments": 0,
+  "finalizer_output": "{\n  \"status\": \"complete\",\n  \"new_api_calls\": 0,\n  \"queue_submissions\": 800000,\n  \"completed_runs\": 800,\n  \"sqlite_integrity\": \"ok\",\n  \"every_compact_export_matches_accepted_queue\": true,\n  \"original_inputs_unchanged\": true,\n  \"provenance_transitions\": [\n    {\n      \"path\": \"eval/v2/r9_ingestion/migrations/20261019_queue_init_cleanup/transition.json\",\n      \"sha256\": \"565bbf26c98a837060878c1f9496fa874a4bae549fbbc6245f87ab8a8342bef9\"\n    }\n  ]\n}\n"
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.6.0+cu124",
+  "transformers": "4.46.3",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "memory_bytes": 4294443008,
+  "threads": 12,
+  "attention_implementation": "sdpa"
+}

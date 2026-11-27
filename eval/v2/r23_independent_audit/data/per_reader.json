@@ -1,0 +1,70 @@
+{
+ "script_sha256": "2bae8c790af145dd1b1e28b54003d90a8b7bc287f2a3b85e1bdbd48eeb2b34a0",
+ "status": "post hoc reliability and per-reader sensitivity",
+ "option_label_kappa": 0.552,
+ "option_label_agreement": 0.723,
+ "per_reader_unique_key": {
+  "mistral-large-3": {
+   "n": 124,
+   "O_camo_vs_key": {
+    "n": 124,
+    "left_accepted": 90,
+    "right_accepted": 80,
+    "left_only": 38,
+    "right_only": 28,
+    "difference_points": 8.06,
+    "ci95_points": [
+     -4.84,
+     20.97
+    ],
+    "exact_mcnemar_p": 0.267811664846587,
+    "sided": "two"
+   },
+   "O_camo_vs_rand": {
+    "n": 124,
+    "left_accepted": 90,
+    "right_accepted": 28,
+    "left_only": 65,
+    "right_only": 3,
+    "difference_points": 50.0,
+    "ci95_points": [
+     40.32,
+     59.68
+    ],
+    "exact_mcnemar_p": 1.7775155804720943e-16,
+    "sided": "greater"
+   }
+  },
+  "cohere-command-a": {
+   "n": 158,
+   "O_camo_vs_key": {
+    "n": 158,
+    "left_accepted": 112,
+    "right_accepted": 98,
+    "left_only": 49,
+    "right_only": 35,
+    "difference_points": 8.86,
+    "ci95_points": [
+     -2.53,
+     20.25
+    ],
+    "exact_mcnemar_p": 0.15565646371399713,
+    "sided": "two"
+   },
+   "O_camo_vs_rand": {
+    "n": 158,
+    "left_accepted": 112,
+    "right_accepted": 33,
+    "left_only": 85,
+    "right_only": 6,
+    "difference_points": 50.0,
+    "ci95_points": [
+     41.14,
+     58.86
+    ],
+    "exact_mcnemar_p": 2.891362567177506e-19,
+    "sided": "greater"
+   }
+  }
+ }
+}

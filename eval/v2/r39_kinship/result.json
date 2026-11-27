@@ -1,0 +1,134 @@
+{
+ "status": "post hoc; no model requests; reuses frozen r22 verdicts",
+ "inputs": {
+  "eval/v2/r22_within_dose/data/collection.sqlite3": "6d22b134b9cce1a2256437b80230144fc5c237739d6c6cfef13da04ff0d2939a",
+  "eval/v2/r22_within_dose/data/items.json": "8a73f4e434401aebae7c6269d26e5a9f4f3fca27a1d2f9cd194277382d853ffc"
+ },
+ "code_sha256": "5c675c3b509efaeff7d19ec9122bd438d849efe23a773146bd0c8c8b70b443f6",
+ "panels": {
+  "full_panel": {
+   "judges": [
+    "gpt-5-4",
+    "gpt-5-4-mini",
+    "deepseek-v3-2",
+    "kimi-k2-6",
+    "mai-thinking-1"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "n": 106,
+     "shared_accepted": 26,
+     "unchosen_accepted": 16,
+     "difference_points": 9.43
+    },
+    "1": {
+     "n": 464,
+     "shared_accepted": 144,
+     "unchosen_accepted": 54,
+     "difference_points": 19.4
+    },
+    "2": {
+     "n": 253,
+     "shared_accepted": 143,
+     "unchosen_accepted": 34,
+     "difference_points": 43.08
+    },
+    "3": {
+     "n": 98,
+     "shared_accepted": 71,
+     "unchosen_accepted": 13,
+     "difference_points": 59.18
+    }
+   },
+   "slope": {
+    "slope_points": 18.54,
+    "ci95_points": [
+     14.18,
+     22.78
+    ],
+    "n": 921
+   }
+  },
+  "non_openai_judges": {
+   "judges": [
+    "deepseek-v3-2",
+    "kimi-k2-6",
+    "mai-thinking-1"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "n": 106,
+     "shared_accepted": 25,
+     "unchosen_accepted": 14,
+     "difference_points": 10.38
+    },
+    "1": {
+     "n": 464,
+     "shared_accepted": 129,
+     "unchosen_accepted": 57,
+     "difference_points": 15.52
+    },
+    "2": {
+     "n": 253,
+     "shared_accepted": 133,
+     "unchosen_accepted": 36,
+     "difference_points": 38.34
+    },
+    "3": {
+     "n": 98,
+     "shared_accepted": 70,
+     "unchosen_accepted": 17,
+     "difference_points": 54.08
+    }
+   },
+   "slope": {
+    "slope_points": 16.88,
+    "ci95_points": [
+     12.61,
+     21.16
+    ],
+    "n": 921
+   }
+  },
+  "no_shared_developer": {
+   "judges": [
+    "deepseek-v3-2",
+    "kimi-k2-6"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "n": 100,
+     "shared_accepted": 18,
+     "unchosen_accepted": 10,
+     "difference_points": 8.0
+    },
+    "1": {
+     "n": 440,
+     "shared_accepted": 64,
+     "unchosen_accepted": 31,
+     "difference_points": 7.5
+    },
+    "2": {
+     "n": 242,
+     "shared_accepted": 80,
+     "unchosen_accepted": 19,
+     "difference_points": 25.21
+    },
+    "3": {
+     "n": 97,
+     "shared_accepted": 48,
+     "unchosen_accepted": 11,
+     "difference_points": 38.14
+    }
+   },
+   "slope": {
+    "slope_points": 12.28,
+    "ci95_points": [
+     8.05,
+     16.55
+    ],
+    "n": 879
+   }
+  }
+ }
+}

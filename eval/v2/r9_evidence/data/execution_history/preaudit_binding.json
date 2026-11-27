@@ -1,0 +1,73 @@
+{
+  "recorded_at_utc": "2026-10-19T04:41:35.763056+00:00",
+  "purpose": "Pre-audit operational corrections; no model outcomes inspected",
+  "original_execution_config": {
+    "budget_assumed_usd": 100.0,
+    "collector_sha256": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "per_model_concurrency": {
+      "audit": 16,
+      "main": 32,
+      "pilot": 8
+    },
+    "physical_attempts_per_request": 1,
+    "prepared_manifest_sha256": "f05982a757c816c68d4b9d0b2da08f09207291dda7f81bd250fa4bb887bce2d3",
+    "prices": {
+      "deepseek-v3-2": [
+        0.58,
+        1.68
+      ],
+      "gpt-5-4": [
+        2.5,
+        15.0
+      ],
+      "gpt-5-4-mini": [
+        0.75,
+        4.5
+      ],
+      "kimi-k2-6": [
+        0.6,
+        2.5
+      ],
+      "mai-thinking-1": [
+        1.25,
+        10.0
+      ]
+    },
+    "seconds": {
+      "audit": 1800,
+      "main": 3600,
+      "pilot": 1200
+    }
+  },
+  "stage_collector_sha256": {
+    "pilot": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "main": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "audit": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5"
+  },
+  "preserved_files": {
+    "collect_pilot_main.py": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+    "collection_after_main.sqlite3": "413268dc284c889f84d5d797e5d72bbfcc1bb0bf9093d57915ce28617add2edd",
+    "main_completion.json": "1f95ee35a4f0fb7b9ce847baabea8df659fd48618a892af3dc21f7797299868a",
+    "source_audit_rules.md": "dea15d1f1ba6ad27425da6977f07a225ecc0fdc5963b050f73121bd0ca959942"
+  },
+  "prepared_manifest_sha256": "f05982a757c816c68d4b9d0b2da08f09207291dda7f81bd250fa4bb887bce2d3",
+  "caps_sha256": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+  "source_audit_rules_sha256": "dea15d1f1ba6ad27425da6977f07a225ecc0fdc5963b050f73121bd0ca959942",
+  "closed_request_rows_sha256": "281a85cce535ebbc72183151cc61223f7186123ebf9b49f958ae19b8516a657f",
+  "closed_request_count": 6060,
+  "migration_code_sha256": "7443dc3b078a553fbae7ad58b312fa32cfc391c1afac4743eb1713ccbbeb16d1",
+  "changes": [
+    "Conservative debit for inconsistent/excess reported usage, including reasoning inconsistency",
+    "Persistent per-model transport failure stop",
+    "HTTP-200 body transport failure counts as transport failure",
+    "Audit source clarification hash bound before any audit admission"
+  ],
+  "unchanged": [
+    "All prepared requests and selections",
+    "Original execution_config",
+    "Existing request rows",
+    "Aggregate USD 100 assumed-price allowance",
+    "Stored stage starts and deadlines",
+    "Caps, model routes, concurrency and one physical attempt per request"
+  ]
+}

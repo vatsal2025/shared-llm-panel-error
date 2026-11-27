@@ -1,0 +1,28 @@
+{
+  "stage": "main",
+  "started_at": 1792958044.235444,
+  "deadline": 1792960744.235444,
+  "finished_at": 1792958379.254337,
+  "inventory": 1940,
+  "attempted": 1940,
+  "not_admitted": 0,
+  "http_200": 1938,
+  "assumed_committed_usd_all_stages": 3.96562496,
+  "stop_all": null,
+  "model_failure_counts": {
+    "gpt-5-4": 0,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 1,
+    "mai-thinking-1": 0
+  },
+  "automatic_restart": false,
+  "collector_sha256": "50bc6dde637ea6b5c05b1fc5d447fcf3d162bc0f171bf7a602f1bdbafa003ee0",
+  "model_stops": {
+    "gpt-5-4": null,
+    "gpt-5-4-mini": null,
+    "deepseek-v3-2": null,
+    "kimi-k2-6": null,
+    "mai-thinking-1": null
+  }
+}

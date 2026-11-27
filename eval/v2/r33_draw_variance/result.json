@@ -1,0 +1,84 @@
+{
+ "status": "post hoc; no model requests; reuses the three frozen bare collections of the harvest",
+ "inputs": {
+  "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+  "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+  "eval/v2/r9_evidence/data/panel_votes.json": "67709e2ecb485e41e6fc53e18bcc1f87cadc651a5233dc8cb22a969f4531c2db",
+  "eval/v2/r19_controls/data/collection.sqlite3": "c0c55685ca6e8005bb91112d3d1ae1505cfb96be748727afc1decc9cb6717eed"
+ },
+ "code_sha256": "c7e773c9e621eea1bf679543346438f19706c1577a32b9a504a4fb3326e865fd",
+ "contrasts": {
+  "camo_minus_key": {
+   "questions": 198,
+   "single_collection": {
+    "O": {
+     "estimate_points": 11.11,
+     "ci95_points": [
+      0.51,
+      21.21
+     ]
+    },
+    "B": {
+     "estimate_points": 4.04,
+     "ci95_points": [
+      -6.57,
+      14.14
+     ]
+    },
+    "C": {
+     "estimate_points": 12.63,
+     "ci95_points": [
+      3.03,
+      22.73
+     ]
+    }
+   },
+   "two_stage": {
+    "estimate_points": 9.26,
+    "ci95_points": [
+     -1.01,
+     19.19
+    ],
+    "width": 20.2
+   },
+   "mean_single_width": 20.37,
+   "width_inflation": 0.992
+  },
+  "camo_minus_rand": {
+   "questions": 198,
+   "single_collection": {
+    "O": {
+     "estimate_points": 51.52,
+     "ci95_points": [
+      43.43,
+      59.09
+     ]
+    },
+    "B": {
+     "estimate_points": 43.94,
+     "ci95_points": [
+      35.35,
+      52.02
+     ]
+    },
+    "C": {
+     "estimate_points": 55.05,
+     "ci95_points": [
+      47.47,
+      62.63
+     ]
+    }
+   },
+   "two_stage": {
+    "estimate_points": 50.17,
+    "ci95_points": [
+     42.42,
+     58.08
+    ],
+    "width": 15.66
+   },
+   "mean_single_width": 15.83,
+   "width_inflation": 0.989
+  }
+ }
+}

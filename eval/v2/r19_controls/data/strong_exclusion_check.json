@@ -1,0 +1,41 @@
+{
+ "script_sha256": "737918910dfc63063ee44d3a924ac409aeb1cf99071420c082be4648779bcd21",
+ "kept_n": 107,
+ "excluded_n": 91,
+ "camo": {
+  "kept": {
+   "accepted": 77,
+   "n": 107,
+   "percent": 72.0
+  },
+  "excluded": {
+   "accepted": 64,
+   "n": 91,
+   "percent": 70.3
+  }
+ },
+ "key": {
+  "kept": {
+   "accepted": 63,
+   "n": 107,
+   "percent": 58.9
+  },
+  "excluded": {
+   "accepted": 56,
+   "n": 91,
+   "percent": 61.5
+  }
+ },
+ "rand": {
+  "kept": {
+   "accepted": 23,
+   "n": 107,
+   "percent": 21.5
+  },
+  "excluded": {
+   "accepted": 16,
+   "n": 91,
+   "percent": 17.6
+  }
+ }
+}

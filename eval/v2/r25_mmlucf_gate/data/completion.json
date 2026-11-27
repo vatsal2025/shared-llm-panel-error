@@ -1,0 +1,9 @@
+{
+  "requests": 2376,
+  "succeeded_used_checkers": 2376,
+  "spent_usd": 2.2511,
+  "spent_usd_used_checkers": 2.2452,
+  "spent_usd_unused_gemini": 0.0059,
+  "rebuilt_from_ledger_at": 1793521310.2693093,
+  "note": "Rebuilt from the ledger because the superseded Gemini collector process, still running in the background, overwrote completion.json when it exited; its later rows are Gemini-only and are not used by the analysis."
+}

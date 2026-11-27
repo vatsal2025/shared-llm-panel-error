@@ -1,0 +1,67 @@
+{
+  "files": {
+    ".tools/review_round14/code_snapshot/manifest.json": {
+      "bytes": 1268000,
+      "sha256": "0fa06ceabcb026c8124cc347947941d96c070c020c286ae9b3f285aaf5e054a5"
+    },
+    "eval/camo/data/items.json": {
+      "bytes": 10920,
+      "sha256": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf"
+    },
+    "eval/p1/data/items.jsonl": {
+      "bytes": 3747641,
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379"
+    },
+    "eval/p1/data/raw/cot__fast.jsonl": {
+      "bytes": 41624107,
+      "sha256": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d"
+    },
+    "eval/p1/data/raw/cot__kimi.jsonl": {
+      "bytes": 5580828,
+      "sha256": "f4b26feeab2c440950d956adeb0ce4280e7b6437323e9e682d04bd5961ffd06c"
+    },
+    "eval/p1/data/raw/cot__mai.jsonl": {
+      "bytes": 3395435,
+      "sha256": "b2d8da23ab1de6f4bb06cf79189415f9a6cbd50694b8cf374d8513b04c050718"
+    },
+    "eval/p1/data/raw/cot__phi.jsonl": {
+      "bytes": 51997777,
+      "sha256": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32"
+    },
+    "eval/v2/clean.py": {
+      "bytes": 12284,
+      "sha256": "ed81bd5777531a5a62da1db230dc6f32c96cabb4e7e69c1ca5ef1aaad6a157b8"
+    },
+    "eval/v2/data/e2v2_pairs.json": {
+      "bytes": 78539,
+      "sha256": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f"
+    },
+    "eval/v2/data/e5v2_raw.jsonl": {
+      "bytes": 3370585,
+      "sha256": "2b40d64cf3be7ee921d753def72390ba57700b4a1016ec836e3dd24938c162d9"
+    },
+    "eval/v2/data/key_check.json": {
+      "bytes": 4858,
+      "sha256": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12"
+    },
+    "eval/v2/e5v2_analyze.py": {
+      "bytes": 3229,
+      "sha256": "d5b4e5bdec89250fdb5acea7f9c02e1bf4d78f350e0c4f0b92c202d48bc80f46"
+    },
+    "eval/v2/e5v2_judges.py": {
+      "bytes": 4856,
+      "sha256": "966897c1f73ba6e462707da6d8845574945e144cf30a9c335da42cec3b7c0f00"
+    },
+    "eval/v2/reproduce_all.py": {
+      "bytes": 41224,
+      "sha256": "b6239e12e3255b235dcbbb933fa61703a596037a0180029bb4ce10ab8e52d8dc"
+    }
+  },
+  "manifest": ".tools/review_round14/code_snapshot/manifest.json",
+  "schema": "r14-descriptive-input-bindings-v1",
+  "source_semantics": {
+    "core": "eval/v2/reproduce_all.py:31-39,70-84,154-160,495-500",
+    "preferences": "eval/v2/e5v2_analyze.py:25-100",
+    "protocol_context": "eval/v2/e5v2_judges.py"
+  }
+}

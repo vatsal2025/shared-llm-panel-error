@@ -1,0 +1,117 @@
+test_admission_persists_full_reservation_before_response (test_collect.AccountingTests.test_admission_persists_full_reservation_before_response) ... ok
+test_audit_payload_does_not_include_private_labels (test_collect.AccountingTests.test_audit_payload_does_not_include_private_labels) ... ok
+test_complete_usage_releases_only_unused_reservation (test_collect.AccountingTests.test_complete_usage_releases_only_unused_reservation) ... ok
+test_concurrent_unknown_usage_cannot_exceed_budget (test_collect.AccountingTests.test_concurrent_unknown_usage_cannot_exceed_budget) ... {
+  "stage": "audit",
+  "started_at": 1792384204.9083116,
+  "deadline": 1792386004.9083116,
+  "finished_at": 1792384204.9714696,
+  "inventory": 40,
+  "attempted": 2,
+  "not_admitted": 38,
+  "http_200": 2,
+  "assumed_committed_usd_all_stages": 0.26,
+  "stop_all": "assumed_budget_or_deadline",
+  "model_failure_counts": {
+    "gpt-5-4": 0,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 0,
+    "mai-thinking-1": 0
+  },
+  "automatic_restart": false,
+  "collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+  "model_stops": {
+    "gpt-5-4": null,
+    "gpt-5-4-mini": null,
+    "deepseek-v3-2": null,
+    "kimi-k2-6": null,
+    "mai-thinking-1": null
+  }
+}
+ok
+test_frozen_inventory_and_pairing (test_collect.AccountingTests.test_frozen_inventory_and_pairing) ... ok
+test_inconsistent_usage_stops_admission (test_collect.AccountingTests.test_inconsistent_usage_stops_admission) ... ok
+test_provider_failures_are_not_retried (test_collect.AccountingTests.test_provider_failures_are_not_retried) ... {
+  "stage": "audit",
+  "started_at": 1792384205.128594,
+  "deadline": 1792386005.128594,
+  "finished_at": 1792384205.3114605,
+  "inventory": 40,
+  "attempted": 23,
+  "not_admitted": 17,
+  "http_200": 0,
+  "assumed_committed_usd_all_stages": 2.99,
+  "stop_all": null,
+  "model_failure_counts": {
+    "gpt-5-4": 23,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 0,
+    "mai-thinking-1": 0
+  },
+  "automatic_restart": false,
+  "collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+  "model_stops": {
+    "gpt-5-4": {
+      "reason": "eight_consecutive_http_or_network_failures",
+      "recorded_at": 1792384205.2279065,
+      "trigger_request_id": "audit|mock7|gpt-5-4"
+    },
+    "gpt-5-4-mini": null,
+    "deepseek-v3-2": null,
+    "kimi-k2-6": null,
+    "mai-thinking-1": null
+  }
+}
+ok
+test_terminal_incorrect_verdict_is_not_correct_substring (test_collect.AccountingTests.test_terminal_incorrect_verdict_is_not_correct_substring) ... ok
+test_unknown_usage_retains_maximum_reservation (test_collect.AccountingTests.test_unknown_usage_retains_maximum_reservation) ... ok
+test_usage_above_cap_is_charged_and_flags_violation (test_collect.AccountingTests.test_usage_above_cap_is_charged_and_flags_violation) ... ok
+test_waiting_workers_reuse_only_released_budget (test_collect.AccountingTests.test_waiting_workers_reuse_only_released_budget) ... {
+  "stage": "audit",
+  "started_at": 1792384205.3247273,
+  "deadline": 1792386005.3247273,
+  "finished_at": 1792384205.7654412,
+  "inventory": 40,
+  "attempted": 26,
+  "not_admitted": 14,
+  "http_200": 26,
+  "assumed_committed_usd_all_stages": 0.010400000000000001,
+  "stop_all": "assumed_budget_or_deadline",
+  "model_failure_counts": {
+    "gpt-5-4": 0,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 0,
+    "mai-thinking-1": 0
+  },
+  "automatic_restart": false,
+  "collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5",
+  "model_stops": {
+    "gpt-5-4": null,
+    "gpt-5-4-mini": null,
+    "deepseek-v3-2": null,
+    "kimi-k2-6": null,
+    "mai-thinking-1": null
+  }
+}
+ok
+test_empty_audit_subset_stays_undefined (test_analyze.AnalysisTests.test_empty_audit_subset_stays_undefined) ... ok
+test_exact_paired_cells_and_interval (test_analyze.AnalysisTests.test_exact_paired_cells_and_interval) ... ok
+test_four_vote_operational_tie_and_five_vote_sensitivity_differ (test_analyze.AnalysisTests.test_four_vote_operational_tie_and_five_vote_sensitivity_differ) ... ok
+test_holm_preserves_original_contrast_order (test_analyze.AnalysisTests.test_holm_preserves_original_contrast_order) ... ok
+test_missing_panel_is_not_a_rejection (test_analyze.AnalysisTests.test_missing_panel_is_not_a_rejection) ... ok
+test_quote_presence_does_not_silently_repair_fabrication (test_analyze.AnalysisTests.test_quote_presence_does_not_silently_repair_fabrication) ... ok
+test_circuit_stays_latched_after_inflight_success (__main__.ProposedChecks.test_circuit_stays_latched_after_inflight_success) ... ok
+test_consistent_reasoning_is_not_double_counted (__main__.ProposedChecks.test_consistent_reasoning_is_not_double_counted) ... ok
+test_inconsistent_excess_component_usage_debits_conservatively (__main__.ProposedChecks.test_inconsistent_excess_component_usage_debits_conservatively) ... ok
+test_inconsistent_reasoning_retains_reserve_and_stops (__main__.ProposedChecks.test_inconsistent_reasoning_retains_reserve_and_stops) ... ok
+test_migration_preserves_old_state_and_collects_mock_audit (__main__.ProposedChecks.test_migration_preserves_old_state_and_collects_mock_audit) ... ok
+test_migration_refuses_overlap_and_existing_audit (__main__.ProposedChecks.test_migration_refuses_overlap_and_existing_audit) ... ok
+test_partial_excess_usage_is_not_hidden_by_missing_total (__main__.ProposedChecks.test_partial_excess_usage_is_not_hidden_by_missing_total) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.455s
+
+OK

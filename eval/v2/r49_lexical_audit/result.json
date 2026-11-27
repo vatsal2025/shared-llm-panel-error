@@ -1,0 +1,59 @@
+{
+ "status": "post hoc; no model requests; model-free key check: the key's option text appears as a contiguous token sequence in the source passage and the shared answer's does not; the frozen within-question verdicts are reanalysed on that subset",
+ "inputs": {
+  "r22/items.json": "8a73f4e434401aebae7c6269d26e5a9f4f3fca27a1d2f9cd194277382d853ffc",
+  "r22/collection.sqlite3": "6d22b134b9cce1a2256437b80230144fc5c237739d6c6cfef13da04ff0d2939a",
+  "r26/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "r6/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8"
+ },
+ "code_sha256": "67f5c6521ac99077d59c6e4d9e33d6e0f43a56aa4335779b00f56e6f337f7cd1",
+ "counts": {
+  "questions": 922,
+  "key_in_passage": 916,
+  "shared_in_passage": 243,
+  "unchosen_in_passage": 229,
+  "lexical_subset_usable": 672
+ },
+ "by_stratum": {
+  "1": {
+   "questions": 434,
+   "lexical_subset": 327,
+   "shared_accepted_percent": 23.2,
+   "unchosen_accepted_percent": 11.6
+  },
+  "2": {
+   "questions": 286,
+   "lexical_subset": 202,
+   "shared_accepted_percent": 46.5,
+   "unchosen_accepted_percent": 14.4
+  },
+  "3": {
+   "questions": 202,
+   "lexical_subset": 143,
+   "shared_accepted_percent": 70.6,
+   "unchosen_accepted_percent": 10.5
+  }
+ },
+ "difference": {
+  "n": 672,
+  "left_accepted": 271,
+  "right_accepted": 82,
+  "left_only": 226,
+  "right_only": 37,
+  "difference_points": 28.12,
+  "ci95_points": [
+   23.96,
+   32.29
+  ],
+  "exact_mcnemar_p": 1.4157919596363615e-34,
+  "sided": "greater"
+ },
+ "slope": {
+  "slope_points": 23.77,
+  "ci95_points": [
+   18.55,
+   29.01
+  ],
+  "one_sided_lower95_points": 19.38
+ }
+}

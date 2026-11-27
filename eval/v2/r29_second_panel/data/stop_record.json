@@ -1,0 +1,28 @@
+{
+ "stage": "main",
+ "started_at": 1793524860.5411227,
+ "deadline": 1793530260.5411227,
+ "recorded_at": 1793541395.3876226,
+ "last_admission_at": 1793525251.7316437,
+ "reason": "collector process terminated by the host for low memory before the deadline; not restarted before the frozen deadline elapsed; protocol stopping rule applies and missing outcomes stay missing",
+ "inventory": 8298,
+ "per_model": {
+  "cohere-command-a": {
+   "admitted": 908,
+   "http_200": 891,
+   "last_admitted_at": 1793525251.6063411
+  },
+  "gpt-4o": {
+   "admitted": 2640,
+   "http_200": 2625,
+   "last_admitted_at": 1793525251.7316437
+  },
+  "mistral-large-3": {
+   "admitted": 1421,
+   "http_200": 1405,
+   "last_admitted_at": 1793525251.6931992
+  }
+ },
+ "assumed_committed_usd": 13.207674,
+ "collection_sha256": "8751adbbf73a8caa7deaefd26780f1bc7b5869803d522f32af2388751341acf0"
+}

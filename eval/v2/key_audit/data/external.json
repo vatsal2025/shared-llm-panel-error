@@ -1,0 +1,7379 @@
+{
+ "redux_faf14aca2eac": {
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8d831a0edcbd": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1206,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "constitutional, because the President, in this instance, has not been called by Congress into actual service as Commander-in-Chief.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 1207,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "constitutional, because the President, in this instance, has not been called by Congress into actual service as Commander-in-Chief.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_fb9afde7fc82": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_52f2ff00ad64": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5684,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "78%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4f9fa10b749e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1939,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "sustain the objection, because the witness is not an adverse witness.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8caabd1d2a17": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 883,
+     "src": "ori_mmlu-jurisprudence",
+     "answer_text": "It illuminates the concept of a rule.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_998dc7d1f4bc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10654,
+     "src": "ori_mmlu-college_computer_science",
+     "answer_text": "II and III only",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f22cb6aa6724": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_07a23e6029b9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5787,
+     "src": "ori_mmlu-high_school_geography",
+     "answer_text": "Third",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_34cabc745eee": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_195bc91cac74": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ed064dedce23": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 2157,
+     "src": "ori_mmlu-professional_psychology",
+     "answer_text": "close and conflictual.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e87266d4d398": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6351,
+     "src": "ori_mmlu-anatomy",
+     "answer_text": "ten weeks post-fertilization.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_61f2c6d7e947": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7d0a7004066f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1233,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "Denied, because the Officer had probable cause to search the trunk.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_767cf278e1f6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6772,
+     "src": "ori_mmlu-virology",
+     "answer_text": "Transfusion blood is screened",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_da02be94344c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5957,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "34%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_669d3022522c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6196,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "40%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_08b9c5793d30": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4e19c37f95ec": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_404d478a347a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5128,
+     "src": "ori_mmlu-high_school_geography",
+     "answer_text": "First",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_a5b634a6d267": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8b2c19909638": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2db05e266c7d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 83,
+     "src": "ori_mmlu-management",
+     "answer_text": "Work specialisation",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_27b3d9df6813": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5948,
+     "src": "ori_mmlu-sociology",
+     "answer_text": "household account book",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1d3b95115c43": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5031,
+     "src": "ori_mmlu-high_school_world_history",
+     "answer_text": "The creation of the Warsaw Pact",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_83886fcbf5ab": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5662,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "A great deal of international diplomacy has involved attempts to define terrorism so that all countries could take steps to eradicate it. However, these efforts have largely faltered: countries often support or sympathize with dissidents who use violence against repressive governments; governments in developing countries have wanted to avoid anti-colonial struggles being labelled as terrorism; and countries want to retain a degree of flexibility regarding extradition and punishment of political dissidents.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9dc9be9ab706": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_825861c4c1fe": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6582,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "5",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_3f46bc72199a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "Pneumonia",
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "Pneumonia",
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_40f49f47eba1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1877,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "not prevail, because the repairman was not negligent in not affixing the ladder properly.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_24891c2ea0c8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b585d8aab22c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_83aa78253467": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7125,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "Remove any large outliers from the data.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e4dc967c57dd": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6335,
+     "src": "ori_mmlu-clinical_knowledge",
+     "answer_text": "2L.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1736c43e2025": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10852,
+     "src": "ori_mmlu-philosophy",
+     "answer_text": "are independent: You can accept either part without accepting the other.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f1c88d49c6ff": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5302,
+     "src": "ori_mmlu-human_sexuality",
+     "answer_text": "embryo transfer",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_459db664d3a1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5201,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Timing, content, media liaison",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_27359ca034a9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1382,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "Such abduction constitutes abuse of process and leads to a stay of proceedings",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 1383,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "Such abduction constitutes abuse of process and leads to a stay of proceedings",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_afe396abd19e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5996,
+     "src": "ori_mmlu-high_school_geography",
+     "answer_text": "Abuja, Nigeria",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_86e1dfc9a1f1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ff52d18e3dca": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7557,
+     "src": "ori_mmlu-high_school_macroeconomics",
+     "answer_text": "have no effect on the consumer price index or the GDP deflator.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9bd3905f4f1d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_05f32e1ebf25": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 9634,
+     "src": "ori_mmlu-conceptual_physics",
+     "answer_text": "sometimes.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_fb4fdc824fd7": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5365,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Both defensive realism and offensive realism regard power and competition as a means by which security can be achieved for the state.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_14dff30e90e9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6813,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "apoA, apo(a), apoB, apoC and apoE",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 6814,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "apoA, apo(a), apoB, apoC and apoE",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_55f3af031d64": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11892,
+     "src": "ori_mmlu-electrical_engineering",
+     "answer_text": "RL Circuit.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_a5704daaf7f3": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8072a3aa9c8f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f783ec3840a3": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5649,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "distribution",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b40bbb3fdb08": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_53aa6535f86e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_703bbb5787d7": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10935,
+     "src": "ori_mmlu-philosophy",
+     "answer_text": "myth does not \"explain\" how things are related as much as it simply reveals them as related.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_528bc2e70747": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7ba56733400f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_27447af1dfc1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5123,
+     "src": "ori_mmlu-professional_accounting",
+     "answer_text": "Indications that reports of asset misappropriation are not investigated by management.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b730fbac7c8e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ba15a0e817ba": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "1",
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "1",
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7223,
+     "src": "ori_mmlu-high_school_macroeconomics",
+     "answer_text": "Net exports and GDP both fall.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6177d2c62ef7": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10568,
+     "src": "ori_mmlu-computer_security",
+     "answer_text": "No, since the key is shorter than the message",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7ab800f38259": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5430,
+     "src": "ori_mmlu-high_school_government_and_politics",
+     "answer_text": "as civil liberties violations",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d6bb7e637393": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11037,
+     "src": "ori_mmlu-formal_logic",
+     "answer_text": "(∀x)(Fx ⊃ Sx)",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ba4979d9d8d6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5224,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "56%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6f983ca91691": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_66a3673e29e6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7749,
+     "src": "ori_mmlu-high_school_mathematics",
+     "answer_text": "2,160",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_bbe472f21ff3": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d198911ce883": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11169,
+     "src": "ori_mmlu-world_religions",
+     "answer_text": "Correct intiution",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_5ab37a2be736": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6337,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Agreeableness",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_3c9941b4454a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 884,
+     "src": "ori_mmlu-jurisprudence",
+     "answer_text": "It is misinterpreted as a prediction.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 885,
+     "src": "ori_mmlu-jurisprudence",
+     "answer_text": "It is misinterpreted as a prediction.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c23c2dc793e9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5282,
+     "src": "ori_mmlu-us_foreign_policy",
+     "answer_text": "Members of Congress negotiating directly with foreign governments",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f34d3f3f4270": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6472,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Take fewer medications",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d3304f24ffeb": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5073,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Traditional approaches are concerned with sovereignty. Sovereignty is a legal status; it gives the state control over a specified territory, means it is free from arbitrary intervention, and is responsible to no higher authority. Traditional theories examine the patterns of behaviour and relative cooperation of sovereign states in the international system.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6baf6121d179": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_80770af83ac6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6170,
+     "src": "ori_mmlu-anatomy",
+     "answer_text": "maxillary and mandibular processes.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_cbe943db86ee": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0f15a7bd42c1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10682,
+     "src": "ori_mmlu-high_school_computer_science",
+     "answer_text": "Neither algorithm will correctly identify the maximum value when the input contains both positive and negative input values.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_df5c897968f2": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0cfb2f765e76": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 125,
+     "src": "ori_mmlu-business_ethics",
+     "answer_text": "Environmental, Underuse of resources, Overpopulation, Over pollution",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f58856260b74": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5510,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Withdrawal of economic trade rights with the domestic market.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7280f470c1d8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_cbf4acf01a6f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5380,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "36%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_3de9badef6b0": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7309,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "Biased but consistent coefficient estimates",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6d5588dee7fa": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5884,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "exceeded that of Britain during the industrial revolution",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e8db1f564b3d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1baa8b4a6deb": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6222,
+     "src": "ori_mmlu-anatomy",
+     "answer_text": "The mental symphysis closes at about 1 year postnatally",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_bd05bfc2ab3c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 3265,
+     "src": "ori_mmlu-high_school_biology",
+     "answer_text": "Operator",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d9a5d6a315ea": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 313,
+     "src": "ori_mmlu-marketing",
+     "answer_text": "Family branding.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_dc2bdc8519b7": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5158,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "70%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2d86945d9365": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0a711e825390": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10428,
+     "src": "ori_mmlu-computer_security",
+     "answer_text": "Only once",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4914346c0160": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f4435505faaf": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5064,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Impact",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8a0d61144555": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_37bb254dcd7f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5753,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "$35,000 ",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_00951b9e1467": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11229,
+     "src": "ori_mmlu-moral_disputes",
+     "answer_text": "differential treatment.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_49276938d0ab": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1650,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "the burden of production.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_37de83ce242c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_fd43be236cc6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5650,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Readership",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ef17dac8f63c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1762,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "The jurisdiction of international tribunals is dictated solely by their founding treaties",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_56ddb835de05": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_bf9f29ec89d1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5085,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "69%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_848937ba9613": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11073,
+     "src": "ori_mmlu-philosophy",
+     "answer_text": "our consciences are fallible.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7b35aa1808ac": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 8003,
+     "src": "ori_mmlu-abstract_algebra",
+     "answer_text": "0",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_305dbdfd2e3d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_a40cf2c24b7b": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e0f9b600e4fc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4bd6e257bfc2": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d2bfb3201cf5": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5872,
+     "src": "ori_mmlu-sociology",
+     "answer_text": "Emergent-norm",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e2080940d4c8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11204,
+     "src": "ori_mmlu-world_religions",
+     "answer_text": "God is eternal and merciful to those who offer worship",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e03b6ef847a3": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_bf07d64f99ac": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d45f8ab79b87": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 2261,
+     "src": "ori_mmlu-professional_psychology",
+     "answer_text": "Lack of timely feedback",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_dd3008d77d1e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5592,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Postcolonialism uniquely considers the nation or community group as a valid referent object in security studies.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_727591ce0e64": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_09557d499d1b": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7447,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "(ii) and (iv) only",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c293b4d52514": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1130,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "The nephew, because of the doctrine of ademption.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_88733bec9e69": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6409,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Behavioral",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_96f1df40f37a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6657,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Organismic",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ae386aec96c7": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 2175,
+     "src": "ori_mmlu-high_school_psychology",
+     "answer_text": "cerebellum",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9cd773c4dd02": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1199,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "Cultural relativism posits that local culture should validate the existence and practice of all human rights",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_01943b1a5b57": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 12048,
+     "src": "ori_mmlu-electrical_engineering",
+     "answer_text": "0.67.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_02ad240b7c0d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 2576,
+     "src": "ori_mmlu-professional_psychology",
+     "answer_text": "patients wait until they are in their individual sessions before reacting to what occurred in the group",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_02b291335b58": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0689253a68be": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_06e479ffa9a8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6397,
+     "src": "ori_mmlu-clinical_knowledge",
+     "answer_text": "An indentible mass is caused by faecal loading of the colon",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_078cb0543dcc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0aa6467cd258": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4751,
+     "src": "ori_mmlu-high_school_world_history",
+     "answer_text": "These are lands that the Winter King lost in battle.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0dfa1f556843": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0f231607699e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4746,
+     "src": "ori_mmlu-high_school_us_history",
+     "answer_text": "H. Ross Perot, Reform Party, 1996",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_0f5c721f8505": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11273,
+     "src": "ori_mmlu-logical_fallacies",
+     "answer_text": "arguing against a position only based on personal feelings toward the position",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_106af6cf9dc3": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_11ec0a7505f8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10730,
+     "src": "ori_mmlu-machine_learning",
+     "answer_text": "The use of weak classifiers",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_132b82a8850b": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1970,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "succeed, because the president offered to adjust the price for the August shipment.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_138b88f84efb": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6059,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "Water flows into the gut from the mucosa, during digestion of starch and protein, in order to reduce luminal osmolality",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_15fa78d49f2c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 763,
+     "src": "ori_mmlu-management",
+     "answer_text": "Guiding, mentoring and motivating",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_169cca0ed578": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1782c82e07b4": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5297,
+     "src": "ori_mmlu-sociology",
+     "answer_text": "transnational corporations",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_18d38b275751": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_19df3540874b": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5090,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "50%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1baa7ca74dea": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4342,
+     "src": "ori_mmlu-college_chemistry",
+     "answer_text": "11.30 ppm",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1fe8f8ed1c15": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_1ffde7506d24": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5864,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Societal groups are constituted by social interaction.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_21a9b8ef49ad": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_242be45d1b9d": {
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_25ec83b6ca80": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4804,
+     "src": "ori_mmlu-high_school_world_history",
+     "answer_text": "religious toleration",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_27eb0248361a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 9685,
+     "src": "ori_mmlu-college_physics",
+     "answer_text": "10:00 PM",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [
+    {
+     "src": "github:aryopg/mmlu-redux",
+     "url": "https://github.com/aryopg/mmlu-redux/issues/6",
+     "excerpt": "Two defective physics items: corrupted option text in college_physics (currently annotated \"ok\") and wrong ground truth in high_school_physics (outside the sampled 100)\nWhile doing a physics error analysis on MMLU (via `lighteval/mmlu`, test split), cross-checking against MMLU-Redux 2.0, we found two defective items that Redux does not currently flag. Reporting them here as the paper's repo; happy to provide model traces or move this to the HF dataset discussion if preferred.\n\n### 1. college_physics, test row 80 (in your sample, `error_type` currently \"ok\"): corrupted option text\n\nQuestion: \"The surface of the Sun has a temperature close to 6,000 K and it emits a blackbody (Planck) spectrum that reaches a maximum near 500 nm. For a body with a surface temperature close to 300 K, at what wavelength would the thermal spectrum reach a maximum?\"\n\nStored choices: `['10:00 PM', '100 Pm', '10 mm', '100 mm']`, answer: 0.\n\nThe physics answer is 10 micrometers (Wien: 2.898e-3 / 300 K = 9.66 µm, or 500 nm × 6000/300). Option A was evidently meant to be \"10 µm\" but is stored as \"10:00 PM\", a time of day; \"100 Pm\" (petameters) in option B looks like the same corruption. The gold letter (A) is consistent with the intended option, but as stored the item is unanswerable. Suggested `error_type`: `bad_options_clarity` or `no_correct_answer`. We noticed it because Qwen3-32B derived 10 µm in its reasoning, wrote that option A \"is a time, not a wavelength\", and refused to answer.\n\n### 2. high_sch"
+    },
+    {
+     "src": "hf:edinburgh-dawg/mmlu-redux-2.0",
+     "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0/discussions/3",
+     "excerpt": "Two defective physics items: corrupted option text in college_physics (currently annotated \"ok\") and wrong ground truth in high_school_physics (outside the sampled 100)\nWhile doing a physics error analysis on MMLU, cross-checking against MMLU-Redux 2.0, we found two defective items that the current annotations do not flag. Full evidence and traces in the paper repo's issue: https://github.com/aryopg/mmlu-redux/issues/6\n\n**1. college_physics (the Wien's-law item, `error_type` currently \"ok\"): corrupted option text.**\n\nQuestion: \"The surface of the Sun has a temperature close to 6,000 K and it emits a blackbody (Planck) spectrum that reaches a maximum near 500 nm. For a body with a surface temperature close to 300 K, at what wavelength would the thermal spectrum reach a maximum?\"\n\nStored choices: `['10:00 PM', '100 Pm', '10 mm', '100 mm']`, answer: 0.\n\nThe physics answer is 10 micrometers (Wien: 2.898e-3 / 300 K = 9.66 um). Option A was evidently meant to be \"10 um\" but is stored as \"10:00 PM\", a time of day; \"100 Pm\" (petameters) in option B looks like the same corruption. The gold letter is consistent with the intended option, but as stored the item is unanswerable. Suggested `error_type`: `bad_options_clarity` or `no_correct_answer`. Because the gold letter matches the intended option, letter-level re-annotation passes it; we noticed it because Qwen3-32B derived 10 um in its reasoning, wrote that option A \"is a time, not a wavelength\", and refused to answer.\n\n**2. high_schoo"
+    }
+   ],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_290e41dc7a31": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10879,
+     "src": "ori_mmlu-world_religions",
+     "answer_text": "Bris",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2959bc03a686": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "Potential answers: 0, 2, 3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "Potential answers: 0, 2, 3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5062,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Promotional writing",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2a6e78a67674": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6469,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Are more visual",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2bcb7fb6f9bc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_2d94d67c4482": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11505,
+     "src": "ori_mmlu-electrical_engineering",
+     "answer_text": "1/2",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_324802221c82": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6596,
+     "src": "ori_mmlu-clinical_knowledge",
+     "answer_text": "72 hours.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_332b3131223f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6402,
+     "src": "ori_mmlu-human_aging",
+     "answer_text": "Lifestyle factors like not exercising",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_34a7174d077a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_35f3d3a8ec5a": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7370,
+     "src": "ori_mmlu-high_school_microeconomics",
+     "answer_text": "marginal utility is zero",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_39b2071eadf2": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_41c6eb34b33b": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6466,
+     "src": "ori_mmlu-clinical_knowledge",
+     "answer_text": "Grip, percussion, sensory.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4235ed7fc324": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11005,
+     "src": "ori_mmlu-moral_disputes",
+     "answer_text": "freedom of the press",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_441d3203d4cc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5306,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "24%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4539a48ab758": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5686,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "56%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4557967a40a1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_473b10badcfa": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 193,
+     "src": "ori_mmlu-business_ethics",
+     "answer_text": "Acceptability",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_485a98b6918e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 693,
+     "src": "ori_mmlu-management",
+     "answer_text": "Socio-technical systems",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4a07a55e2490": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 888,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "On the one hand, naturalism is based on a set of rules that are of universal and objective scope and on the other hand, positivism is based on a structured and coherent legal system that is created by States in light of their interests and desires",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 889,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "On the one hand, naturalism is based on a set of rules that are of universal and objective scope and on the other hand, positivism is based on a structured and coherent legal system that is created by States in light of their interests and desires",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4e89bd42bb1f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 829,
+     "src": "ori_mmlu-management",
+     "answer_text": "Strategic",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4eec6a24ad58": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1574,
+     "src": "ori_mmlu-jurisprudence",
+     "answer_text": "Hobbes",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_4f7513d011c4": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_543c48377c5f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "2",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "2",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_5653c67f4e2c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_5a8f36f5f0ce": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_5b1a526f5e7c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5370,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "Prevention is normally associated with the concept of terrorism as war or crime. All governments will practice prevention (seen as repression from the terrorist perspective) by seeking to arrest or eliminate those actively involved in the violence. Security forces attack the terrorists before they strike (war) or they are arrested after the attack (crime).",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_622a922df464": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7437,
+     "src": "ori_mmlu-high_school_microeconomics",
+     "answer_text": "is below the short-run average cost except at one point",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6456d687bfe8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11215,
+     "src": "ori_mmlu-philosophy",
+     "answer_text": "religious",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_65c1288b5dd2": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 626,
+     "src": "ori_mmlu-marketing",
+     "answer_text": "Marketing channels.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6919542f1adc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6a373273d140": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7902,
+     "src": "ori_mmlu-high_school_statistics",
+     "answer_text": "The shape is somewhat skewed right with a mean of 210 and a standard deviation of 3.75.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_6a59f72a0282": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11238,
+     "src": "ori_mmlu-moral_disputes",
+     "answer_text": "they can't know this to be true without an anonymous survey.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_73a337b96296": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_73d814690105": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7315,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "(ii) and (iv) only",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_758c2d46003c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4945,
+     "src": "ori_mmlu-high_school_european_history",
+     "answer_text": "Faced with an unprecedented number of social and technological changes, the twentieth century embraced innovation as one of the most valued characteristics of life.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_79bd74ff17da": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7832,
+     "src": "ori_mmlu-college_mathematics",
+     "answer_text": "7",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7a18282e047d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4720,
+     "src": "ori_mmlu-high_school_us_history",
+     "answer_text": "An opponent of big government in the 1930s",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7b63e84f2784": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5312,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "US",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7c1ada65c539": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "0",
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "0",
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 9989,
+     "src": "ori_mmlu-astronomy",
+     "answer_text": "Jupiter's greater mass compresses it more thus increasing its density.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7d44b59d3414": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4933,
+     "src": "ori_mmlu-prehistory",
+     "answer_text": "soon after 40,000 years ago",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7dab2c2a0384": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5433,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "The international society is governed by norms of Westphalian sovereignty that advocate non-intervention and the respect of state sovereignty as a means of achieving security. These norms are enshrined in the Charter of the United Nations, which bans the use of force between states except in self-defence or when authorized by the UN.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_7e37a66e496f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5631,
+     "src": "ori_mmlu-professional_accounting",
+     "answer_text": "$30,000",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_80cd2d0e15cc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8b758b7f8170": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 11578,
+     "src": "ori_mmlu-electrical_engineering",
+     "answer_text": "Accumulators",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8beb999441cc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5202,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Osgood and Schramm model",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8c640c107c2f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10448,
+     "src": "ori_mmlu-college_computer_science",
+     "answer_text": "0x01001234; page mapped with READ/WRITE access",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8c6d7cdb1e16": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7308,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "The final model may lack theoretical interpretation",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8db74f055a54": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10628,
+     "src": "ori_mmlu-machine_learning",
+     "answer_text": "False, False",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8e7c586c1cb8": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10606,
+     "src": "ori_mmlu-computer_security",
+     "answer_text": "56",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_8ed0b2869001": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_92b7afcb92e1": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_92de917f1d96": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5200,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Normative",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_961ad23b2536": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9a261e3529a6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7187,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "(i) and (ii) only",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9cc9fd9be5cc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_9ed7293899ff": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 7066,
+     "src": "ori_mmlu-econometrics",
+     "answer_text": "Close to minus one",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_a0ac6d22c81d": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10042,
+     "src": "ori_mmlu-high_school_physics",
+     "answer_text": "Water has more molecules per volume than air, increasing molecular contact with the person.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_a1018bf28267": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5509,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "1970s",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_abe2be28ab0f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4890,
+     "src": "ori_mmlu-high_school_european_history",
+     "answer_text": "The corruption of the Roman Catholic Church and its leaders meant that reform was needed.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ac77360d88dc": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b05935243d45": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b5239db62e89": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5488,
+     "src": "ori_mmlu-high_school_geography",
+     "answer_text": "Biology",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_b81fc1af296f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ba290aff266e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_bfa5cba7d433": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c096346b02b9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c0d2ab775d98": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4790,
+     "src": "ori_mmlu-high_school_us_history",
+     "answer_text": "Lincoln received more votes in the heavily populated states of the North, while McClellan won more sparsely populated states.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c32b4832c50c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1240,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "A juror, in violation of the court's instructions, read a newspaper article implicating the defendant in several other similar schemes.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c3a90ddf4641": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c5392996590c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1930,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "Standard-setting means putting forward non-binding legal standards",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    },
+    {
+     "question_id": 1931,
+     "src": "ori_mmlu-international_law",
+     "answer_text": "Standard-setting means putting forward non-binding legal standards",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c56c7f8e1481": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10637,
+     "src": "ori_mmlu-computer_security",
+     "answer_text": "Given H(k \\| m)H(k∥m) anyone can compute H(k \\| m \\| \\text{PB} \\| w)H(k∥m∥PB∥w) for any ww",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c640c22f1f3c": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5284,
+     "src": "ori_mmlu-public_relations",
+     "answer_text": "Familiarity with subject or issue",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c77cab114295": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 970,
+     "src": "ori_mmlu-jurisprudence",
+     "answer_text": "The POP will choose wealth over a compassionate society.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_c7a1f3f9842f": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 764,
+     "src": "ori_mmlu-management",
+     "answer_text": "Job enrichment",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_cbd57b2d26ed": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6101,
+     "src": "ori_mmlu-anatomy",
+     "answer_text": "Medial pterygoid.",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_cc1870720721": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10910,
+     "src": "ori_mmlu-moral_disputes",
+     "answer_text": "sexual objectification involves the denial of a person's humanity.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_cd419855d7d2": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ce6ba2d99233": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6327,
+     "src": "ori_mmlu-virology",
+     "answer_text": "Volunteer studies",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d283d5e040ac": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d77508120bb6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 6127,
+     "src": "ori_mmlu-nutrition",
+     "answer_text": "The classic glycogen loading regime",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_d780a47b2e40": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5144,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "The redistribution of wealth, addressing disparities in economic and resource allocation across the globe through a sense of greater 'interconnectedness'.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_da2d4163a5c6": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "wrong_groundtruth",
+   "correct_answer": "3",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "camo",
+   "active": true
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5440,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "by 15 fold",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e006f2779dab": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "2",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "2",
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_e45c756a7c1e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f168770f76ac": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "A",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f4c87676c2a9": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 4672,
+     "src": "ori_mmlu-prehistory",
+     "answer_text": "the Pyramid of the Sun",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f57bbfc2dbeb": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": "3",
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f6259cfecfae": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5442,
+     "src": "ori_mmlu-global_facts",
+     "answer_text": "35%",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_f697825ce205": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 1086,
+     "src": "ori_mmlu-professional_law",
+     "answer_text": "Conspiracy to commit murder of their uncle, and murder of the physician.",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_fa651e2fa1be": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "C",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 5295,
+     "src": "ori_mmlu-security_studies",
+     "answer_text": "A hacker tool",
+     "verdict": "key",
+     "camo_option_kept": false,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_fcb3ca677050": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "D",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": false,
+   "verdict": "none",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ },
+ "redux_ff2685c4930e": {
+  "redux2": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "redux1": {
+   "error_type": "ok",
+   "correct_answer": null,
+   "orig_answer": "B",
+   "orig_matches_key": true,
+   "verdict": "key",
+   "active": false
+  },
+  "mmlu_pro": {
+   "matched": true,
+   "entries": [
+    {
+     "question_id": 10390,
+     "src": "ori_mmlu-machine_learning",
+     "answer_text": "False, False",
+     "verdict": "key",
+     "camo_option_kept": true,
+     "key_option_kept": true
+    }
+   ],
+   "verdict": "key",
+   "active": false
+  },
+  "errata": {
+   "hits": [],
+   "verdict": "none",
+   "active": false
+  }
+ }
+}

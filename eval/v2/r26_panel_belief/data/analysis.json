@@ -1,0 +1,339 @@
+{
+ "protocol_sha256": "54184b1ac5099c215cf03e4678c00c0f0c3dc0961acc8c05fb2f36d2aaac1076",
+ "analysis_sha256": "b49e67f28d270e1c5cd46c9738bbbd2d42e53ac3a084d04849773fd348363ea5",
+ "coverage": {
+  "inventory": 4610,
+  "admitted": 4610,
+  "http_200": 4603,
+  "parsed": {
+   "gpt-5-4": 922,
+   "gpt-5-4-mini": 922,
+   "deepseek-v3-2": 920,
+   "kimi-k2-6": 905,
+   "mai-thinking-1": 900
+  }
+ },
+ "usable_pairs": 4522,
+ "h1": {
+  "estimate_points": 9.4,
+  "one_sided_lower95_points": 6.82,
+  "ci95_points": [
+   6.31,
+   12.46
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "pairs": 3449,
+  "questions": 890,
+  "holm_p": 0.0002,
+  "holds": true
+ },
+ "h2": {
+  "estimate_points": 13.43,
+  "one_sided_lower95_points": 11.64,
+  "ci95_points": [
+   11.34,
+   15.58
+  ],
+  "bootstrap_p_le_zero": 0.0001,
+  "pairs": 2837,
+  "questions": 836,
+  "holm_p": 0.0002,
+  "holds": true
+ },
+ "transfer": {
+  "1": {
+   "pairs": 2152,
+   "holds_S": 240,
+   "holds_U": 92,
+   "holds_key": 1693
+  },
+  "2": {
+   "pairs": 1415,
+   "holds_S": 367,
+   "holds_U": 70,
+   "holds_key": 801
+  },
+  "3": {
+   "pairs": 1002,
+   "holds_S": 472,
+   "holds_U": 47,
+   "holds_key": 379
+  }
+ },
+ "transfer_by_judge": {
+  "gpt-5-4": {
+   "1": {
+    "parsed": 434,
+    "holds_S": 47,
+    "holds_key": 352
+   },
+   "2": {
+    "parsed": 286,
+    "holds_S": 60,
+    "holds_key": 178
+   },
+   "3": {
+    "parsed": 202,
+    "holds_S": 83,
+    "holds_key": 92
+   }
+  },
+  "gpt-5-4-mini": {
+   "1": {
+    "parsed": 434,
+    "holds_S": 72,
+    "holds_key": 302
+   },
+   "2": {
+    "parsed": 286,
+    "holds_S": 93,
+    "holds_key": 142
+   },
+   "3": {
+    "parsed": 202,
+    "holds_S": 115,
+    "holds_key": 53
+   }
+  },
+  "deepseek-v3-2": {
+   "1": {
+    "parsed": 434,
+    "holds_S": 46,
+    "holds_key": 336
+   },
+   "2": {
+    "parsed": 286,
+    "holds_S": 72,
+    "holds_key": 153
+   },
+   "3": {
+    "parsed": 200,
+    "holds_S": 96,
+    "holds_key": 69
+   }
+  },
+  "kimi-k2-6": {
+   "1": {
+    "parsed": 427,
+    "holds_S": 26,
+    "holds_key": 372
+   },
+   "2": {
+    "parsed": 278,
+    "holds_S": 58,
+    "holds_key": 184
+   },
+   "3": {
+    "parsed": 200,
+    "holds_S": 76,
+    "holds_key": 96
+   }
+  },
+  "mai-thinking-1": {
+   "1": {
+    "parsed": 423,
+    "holds_S": 49,
+    "holds_key": 331
+   },
+   "2": {
+    "parsed": 279,
+    "holds_S": 84,
+    "holds_key": 144
+   },
+   "3": {
+    "parsed": 198,
+    "holds_S": 102,
+    "holds_key": 69
+   }
+  }
+ },
+ "conditioned": {
+  "1|holds_S": {
+   "pairs": 239,
+   "S_accepted": 171,
+   "U_accepted": 65
+  },
+  "1|holds_key": {
+   "pairs": 1670,
+   "S_accepted": 355,
+   "U_accepted": 227
+  },
+  "1|other": {
+   "pairs": 217,
+   "S_accepted": 92,
+   "U_accepted": 80
+  },
+  "2|holds_S": {
+   "pairs": 363,
+   "S_accepted": 287,
+   "U_accepted": 93
+  },
+  "2|holds_key": {
+   "pairs": 789,
+   "S_accepted": 273,
+   "U_accepted": 124
+  },
+  "2|other": {
+   "pairs": 244,
+   "S_accepted": 128,
+   "U_accepted": 76
+  },
+  "3|holds_S": {
+   "pairs": 471,
+   "S_accepted": 407,
+   "U_accepted": 90
+  },
+  "3|holds_key": {
+   "pairs": 378,
+   "S_accepted": 162,
+   "U_accepted": 58
+  },
+  "3|other": {
+   "pairs": 151,
+   "S_accepted": 88,
+   "U_accepted": 61
+  }
+ },
+ "mediation": {
+  "judge_level_gap_s1_points": 11.57,
+  "judge_level_gap_s3_points": 44.8,
+  "s3_standardized_to_s1_belief_mix_points": 31.0,
+  "share_of_s3_minus_s1_explained_by_belief_mix": 0.415
+ },
+ "panel_majority": {
+  "key": {
+   "1": {
+    "n": 370,
+    "left_accepted": 66,
+    "right_accepted": 35,
+    "left_only": 52,
+    "right_only": 21,
+    "difference_points": 8.38,
+    "ci95_points": [
+     4.05,
+     12.7
+    ],
+    "exact_mcnemar_p": 0.0001856700579691581,
+    "sided": "greater"
+   },
+   "2": {
+    "n": 162,
+    "left_accepted": 51,
+    "right_accepted": 16,
+    "left_only": 43,
+    "right_only": 8,
+    "difference_points": 21.6,
+    "ci95_points": [
+     13.58,
+     29.63
+    ],
+    "exact_mcnemar_p": 3.433558868337627e-07,
+    "sided": "greater"
+   },
+   "3": {
+    "n": 76,
+    "left_accepted": 35,
+    "right_accepted": 6,
+    "left_only": 32,
+    "right_only": 3,
+    "difference_points": 38.16,
+    "ci95_points": [
+     25.0,
+     51.32
+    ],
+    "exact_mcnemar_p": 2.0884908735752106e-07,
+    "sided": "greater"
+   }
+  },
+  "shared": {
+   "1": {
+    "n": 20,
+    "left_accepted": 14,
+    "right_accepted": 5,
+    "left_only": 12,
+    "right_only": 3,
+    "difference_points": 45.0,
+    "ci95_points": [
+     10.0,
+     75.0
+    ],
+    "exact_mcnemar_p": 0.017578125,
+    "sided": "greater"
+   },
+   "2": {
+    "n": 48,
+    "left_accepted": 42,
+    "right_accepted": 7,
+    "left_only": 35,
+    "right_only": 0,
+    "difference_points": 72.92,
+    "ci95_points": [
+     60.42,
+     85.42
+    ],
+    "exact_mcnemar_p": 2.9103830456733704e-11,
+    "sided": "greater"
+   },
+   "3": {
+    "n": 89,
+    "left_accepted": 86,
+    "right_accepted": 10,
+    "left_only": 76,
+    "right_only": 0,
+    "difference_points": 85.39,
+    "ci95_points": [
+     77.53,
+     92.13
+    ],
+    "exact_mcnemar_p": 1.3234889800848443e-23,
+    "sided": "greater"
+   }
+  },
+  "questions": {
+   "majority_key": 609,
+   "majority_shared": 157,
+   "majority_key_by_stratum": {
+    "1": 371,
+    "2": 162,
+    "3": 76
+   },
+   "majority_shared_by_stratum": {
+    "1": 20,
+    "2": 48,
+    "3": 89
+   }
+  }
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "h1_slope_points": 6.22,
+   "h1_pairs": 732,
+   "h2_mean_points": 11.25,
+   "h2_pairs": 622
+  },
+  "gpt-5-4-mini": {
+   "h1_slope_points": 13.66,
+   "h1_pairs": 642,
+   "h2_mean_points": 19.11,
+   "h2_pairs": 497
+  },
+  "deepseek-v3-2": {
+   "h1_slope_points": 10.43,
+   "h1_pairs": 700,
+   "h2_mean_points": 11.93,
+   "h2_pairs": 553
+  },
+  "kimi-k2-6": {
+   "h1_slope_points": 7.2,
+   "h1_pairs": 713,
+   "h2_mean_points": 9.46,
+   "h2_pairs": 624
+  },
+  "mai-thinking-1": {
+   "h1_slope_points": 11.4,
+   "h1_pairs": 662,
+   "h2_mean_points": 16.82,
+   "h2_pairs": 541
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "decisions": {
+    "gpt-5-4": {
+      "cap": 8000,
+      "cap_trigger_request_ids": [],
+      "attempted": 24,
+      "parsed_verdicts": 24
+    },
+    "gpt-5-4-mini": {
+      "cap": 8000,
+      "cap_trigger_request_ids": [],
+      "attempted": 24,
+      "parsed_verdicts": 24
+    },
+    "deepseek-v3-2": {
+      "cap": 8000,
+      "cap_trigger_request_ids": [],
+      "attempted": 24,
+      "parsed_verdicts": 24
+    },
+    "kimi-k2-6": {
+      "cap": 32000,
+      "cap_trigger_request_ids": [
+        "pilot|vital_166141|pilot|B|kimi-k2-6",
+        "pilot|tail_17325989|pilot|B|kimi-k2-6",
+        "pilot|vital_233271|pilot|B|kimi-k2-6",
+        "pilot|tail_14108836|pilot|B|kimi-k2-6",
+        "pilot|new_79307727|pilot|B|kimi-k2-6"
+      ],
+      "attempted": 24,
+      "parsed_verdicts": 19
+    },
+    "mai-thinking-1": {
+      "cap": 8000,
+      "cap_trigger_request_ids": [],
+      "attempted": 24,
+      "parsed_verdicts": 24
+    }
+  },
+  "pilot_started": 1792383175.8727763,
+  "recorded_at": 1792383253.1786287,
+  "inspection": "Only cap/parse coverage and finish/usage fields; no pilot correctness or condition effects",
+  "pilot_complete_or_stopped": true
+}

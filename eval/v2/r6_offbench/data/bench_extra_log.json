@@ -1,0 +1,445 @@
+{
+  "rows": 8700,
+  "by_source": {
+    "mmlu-redux": 3000,
+    "mmlu-redux-2.0": 5700
+  },
+  "sha256": "88776bbbf773b039310172afbddc6163b8b44f209f43ead990b41484fe44b6f7",
+  "files": [
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\anatomy\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "a835a8483a5e6adb80d81314d79326a642db8eea45b4bbf48a266504f7886746"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\astronomy\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "1acf51b653772278ab83e0b242c30c8bbcef85fa2e13e1341b46367e1ef02c0e"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\business_ethics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "9bbdfd8c60dc2b080cfaf2c23c3217f2557a1a2a7d92635d19c056ef7cad69a0"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\clinical_knowledge\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "a98440f5f246b62e9a86175c6a57f0afa87f671381bc5dc016092f8efcd8ec99"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\college_chemistry\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "635f2afb1efe63037196d51838c9f705429fc346aeb77acb3ec0055b7fc70c81"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\college_computer_science\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "99409e1640d6f7f7bd3b4875c57ce9476d226ae43a92c5d746fb0ed12d78611b"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\college_mathematics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "6e08e9615aae0327d5b1be74213667fb22542b05513c021374d44078274acd33"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\college_medicine\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "75899282b36100185ce3a685835053e5fbba2596ef4d2c2822694d97a61a30c5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\college_physics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "888dda438d96828f187b231adb9c26cde94858f568bf8470af18128edccd68b1"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\conceptual_physics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "746586ade5fb067af5b947a6be376dfde16ae72485e255835bac118d6d4301e5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\econometrics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "1be9694cdc9efd00600047f7a2b20eae653a618d0d6c818f08761b3ded19a1a3"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\electrical_engineering\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "07adcf23d0c1708fce480fd33bda9009cffa873e8cc002c5c08155b6af64eec1"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\formal_logic\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "a97a5c080974b829332a4a9c679fc0fe1239232acccf1feda2066b72139d84ee"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\global_facts\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "92bc5b5ff52bc36917c9ac6aa3b6c6a77592c5b15aee9db58ce85f95e2291c19"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_chemistry\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "e848971bc8948249944843cbc4f0aba5a5b38f6c1a5a0d7cd70521759c5c40d5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_geography\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "b44ccc7cda13b09b35f2ec40b02add736023946aa262e0b10cfd9661d71b2831"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_macroeconomics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "cd58af52c8737f5654959a62d800892193697c518be6995b7bc2fafbd50ab6ea"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_mathematics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "6cebc23913f3bb76587bdb1da4458fa632a2d3fcd20d21cc74369592d1d94952"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_physics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "bded9b42bd6a2f552eeeb2da0fe9a1e05f4b71bb3757946a0dc29685cb4cac3a"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_statistics\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "ac75e171fe0db0ad16f858a1372af7621497650df4bc5076238bcab888dad5e9"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\high_school_us_history\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "1519053436c69a8cb07262133fe004559f463fbacab30587586745e0aae10526"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\human_aging\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "2841fe6f491ec8a7b4b883d25863cecc2bfc42a506bdd539d22c2635490f37a3"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\logical_fallacies\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "3ee4c6ca906eba69ae338e940d5840e9cf571b8aafb70461ff3a4c06e77cad74"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\machine_learning\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "c5a05205202352cb6459d008c1f9895c92159668c60e9356b9812dc728972caf"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\miscellaneous\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "6934160a3d18c48f4b4ad5332972cd9f8b47b02774b6f8acbef32bcdf542cbb4"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\philosophy\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "112276122509e0a9e63f5664b479ed6bee82360b3c2a06b07a8952ae18900e95"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\professional_accounting\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "2150e7b177c072184732d062d6ad2d2b40eced5e8928a7f6860158c8a5eb34a9"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\professional_law\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "f09f923409d95f80f6c6de862fe2aa6e6bc7ce45c41576db102a7e3c2d603806"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\public_relations\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "490f082582e280d8d80ccefbd08a32fa9d9159d656dec129a56fc9dcf71dfd03"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux\\virology\\0.0.0\\3720db6aeb3d019de48bf37916c1a54074ff4997\\mmlu-redux-test.arrow",
+      "rows": 100,
+      "sha256": "ddbf1a93abb9faaa8165e89bb0c4ba09b5885cbea3a184069aa279dc1f35f1b4"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\abstract_algebra\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "0ee643317401b490422f67329e9c68d5ee3c63809397cee454ef17db88a6547f"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\anatomy\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "a835a8483a5e6adb80d81314d79326a642db8eea45b4bbf48a266504f7886746"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\astronomy\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "93fc09620f3703f96de76b894e8bbd0b4b4cefa332b5e9c927e0d8f4567c19f0"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\business_ethics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "9bbdfd8c60dc2b080cfaf2c23c3217f2557a1a2a7d92635d19c056ef7cad69a0"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\clinical_knowledge\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "a98440f5f246b62e9a86175c6a57f0afa87f671381bc5dc016092f8efcd8ec99"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_biology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "7780896f251f386f357958ac2fade23ed692e2c36af4281fa66a4ca40cb1a286"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_chemistry\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "635f2afb1efe63037196d51838c9f705429fc346aeb77acb3ec0055b7fc70c81"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_computer_science\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "99409e1640d6f7f7bd3b4875c57ce9476d226ae43a92c5d746fb0ed12d78611b"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_mathematics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "6e08e9615aae0327d5b1be74213667fb22542b05513c021374d44078274acd33"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_medicine\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "75899282b36100185ce3a685835053e5fbba2596ef4d2c2822694d97a61a30c5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\college_physics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "888dda438d96828f187b231adb9c26cde94858f568bf8470af18128edccd68b1"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\computer_security\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "cd05ab14131c8980be3de75d8a0fe4cdc7760344c3099feea83e622c5a13e743"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\conceptual_physics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "746586ade5fb067af5b947a6be376dfde16ae72485e255835bac118d6d4301e5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\econometrics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "1be9694cdc9efd00600047f7a2b20eae653a618d0d6c818f08761b3ded19a1a3"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\electrical_engineering\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "07adcf23d0c1708fce480fd33bda9009cffa873e8cc002c5c08155b6af64eec1"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\elementary_mathematics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "3bf4224423c4a2e9051162999dfc766393cb0e3d32dbf7be81e195e605e45348"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\formal_logic\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "a97a5c080974b829332a4a9c679fc0fe1239232acccf1feda2066b72139d84ee"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\global_facts\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "74579628d3b5ff394db1cc7adfc92c8953724629380e90f4ff80606a7ae1ce47"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_biology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "d537f29f452f31d57e97eb64538e7bdc1065b026d5f2d8d1f97a8fb1b5400d1d"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_chemistry\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "e848971bc8948249944843cbc4f0aba5a5b38f6c1a5a0d7cd70521759c5c40d5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_computer_science\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "ab55e7a898c16a7a9891f55858fc98b520f16d71c67e27a3bb02d57f695f68e0"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_european_history\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "3e563cb3d9c2c79cf3160bc36d29fc338304a9ce60ef0af7c0b2e885c832c2ef"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_geography\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "b44ccc7cda13b09b35f2ec40b02add736023946aa262e0b10cfd9661d71b2831"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_government_and_politics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "c3de0c8068942e69e3560db0f05030d17aeb676065c5d1bde95872072592a8da"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_macroeconomics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "ffa196011a2e094c2425cc72584338ac90966cf6bffc21899a74ceb0d94b223c"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_mathematics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "6cebc23913f3bb76587bdb1da4458fa632a2d3fcd20d21cc74369592d1d94952"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_microeconomics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "fbfc8923a7145783e46c17b4209da164a0aad3b8cfb14fd8389eaf8da5ed0f4e"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_physics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "bded9b42bd6a2f552eeeb2da0fe9a1e05f4b71bb3757946a0dc29685cb4cac3a"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_psychology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "c77afe0b29d57a3b7d343dafbb37aac5c7076df6c991e173241890c53fa87bb7"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_statistics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "ac75e171fe0db0ad16f858a1372af7621497650df4bc5076238bcab888dad5e9"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_us_history\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "1519053436c69a8cb07262133fe004559f463fbacab30587586745e0aae10526"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\high_school_world_history\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "624d32e8401c95cce931efb26f0f2319cf05fab15846f4fe1e65bfae2d452e0d"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\human_aging\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "2841fe6f491ec8a7b4b883d25863cecc2bfc42a506bdd539d22c2635490f37a3"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\human_sexuality\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "90ea096c4740065aa3552e7d27294c36155081d9b07ac48e80b59c1380f94299"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\international_law\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "364771fb3ffcaca53037f6390e97e59c9ddf664048f82375058cf291b754b923"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\jurisprudence\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "c1f2c0010950c2128a7b0f52d94350de7dfee68d0ac9141e3b7e4f32a84f4647"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\logical_fallacies\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "3ee4c6ca906eba69ae338e940d5840e9cf571b8aafb70461ff3a4c06e77cad74"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\machine_learning\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "c5a05205202352cb6459d008c1f9895c92159668c60e9356b9812dc728972caf"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\management\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "337f1ca524f7f0b38fbc087398802b95ac44e026c8ec8e9f5c17b8e622391ae6"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\marketing\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "83f5fd322f86eec5ef5d8403b833e2df42461edf00db8828f53c91b4cc781dc9"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\medical_genetics\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "6d5fea7f42b37af5a66b883f974243b0da7c11cc470b639274aaebdcb29e35d5"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\miscellaneous\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "6934160a3d18c48f4b4ad5332972cd9f8b47b02774b6f8acbef32bcdf542cbb4"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\moral_disputes\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "b815b2590fb4301ceac2c2bee53b2362c004a77a468fa7d13d5a6d8a8816d3a1"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\moral_scenarios\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "1260226457b8ce1815accb1cacf1ec66219d6fc1e74185fbf881467c9ff634a8"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\nutrition\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "51bd81f7caa6edcc2b3cccdd133dc5917037a878108d68c8eaa6a642cfa0522d"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\philosophy\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "b96520d6ac68b4e83473adc0c987a6123086ad0c98f54c5228a949114ec64f7c"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\prehistory\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "a7946932d0648e8bc7f89b566955a925fbd70f7bc190139ecec4b314c9f069f4"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\professional_accounting\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "2150e7b177c072184732d062d6ad2d2b40eced5e8928a7f6860158c8a5eb34a9"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\professional_law\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "f09f923409d95f80f6c6de862fe2aa6e6bc7ce45c41576db102a7e3c2d603806"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\professional_medicine\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "d7641fc000b5c01be255a14ab1e49d68c7825c8fd2494d30082101a197ee6273"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\professional_psychology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "47b5c493ce3663d5d093e1a530666c61469b74b26c860ce398a07d945adf87b0"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\public_relations\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "490f082582e280d8d80ccefbd08a32fa9d9159d656dec129a56fc9dcf71dfd03"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\security_studies\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "8c95f9f46314f04768bb885d2d116dc059f8f006ba1ee4ac88fa96040f0519b3"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\sociology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "5d2770994e132b1cc75cda3511a15e9ab0f345a8774155200059a5c468eb6ecc"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\us_foreign_policy\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "8a4534bab1ab6bc5c27c2a8f379dbd131ea118ccf45d375eabf8681fc219a316"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\virology\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "ddbf1a93abb9faaa8165e89bb0c4ba09b5885cbea3a184069aa279dc1f35f1b4"
+    },
+    {
+      "file": "edinburgh-dawg___mmlu-redux-2.0\\world_religions\\0.0.0\\372ea425445d51e1ba1188c56e5e893f8138621f\\mmlu-redux-2.0-test.arrow",
+      "rows": 100,
+      "sha256": "6cec59054833fc5e8abfa89a34fbec75d1ec5eb1c9196dce1ba109b5bb4cbd22"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+ "source_audit_sha256": "f617854f876f10a9fd85f103cbe58e1ac6c2bd542b7c56ebbe21d9fe06bb0a9a",
+ "script_sha256": "75349fa5893bbac97ce2377988ead42820ebb5b049da3f78329799eecb4475c5",
+ "harvest_both_parsed": 196,
+ "both_readers_key_entailed": 195,
+ "either_reader_camo_entailed": 2
+}

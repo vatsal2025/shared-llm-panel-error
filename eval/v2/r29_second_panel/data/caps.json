@@ -1,0 +1,14 @@
+{
+  "decisions": {
+    "gpt-4o": {
+      "cap": 4000
+    },
+    "mistral-large-3": {
+      "cap": 4000
+    },
+    "cohere-command-a": {
+      "cap": 4000
+    }
+  },
+  "rule": "fixed before collection; no pilot"
+}

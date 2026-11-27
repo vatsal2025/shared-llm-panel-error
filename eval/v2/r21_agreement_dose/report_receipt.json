@@ -1,0 +1,10 @@
+{
+ "dose_sha256": "d35333ba0e7c649be19474032b4e6ff2b2624e666a36a6109f4ab7b61a30b9aa",
+ "report_sha256": "c8658cbe8e80daceb9f62176c9c1141b4fb6790cda9ce3b949cdbbab4f1407cb",
+ "trend_z": 7.756621944667564,
+ "trend_p_one_sided": 4.361072006883415e-15,
+ "harvest_counts": [
+  141,
+  198
+ ]
+}

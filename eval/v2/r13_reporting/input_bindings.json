@@ -1,0 +1,121 @@
+{
+  "files": {
+    "eval/camo/data/items.json": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 10920,
+      "kind": "raw",
+      "sha256": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf"
+    },
+    "eval/camo/data/raw.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 2314203,
+      "kind": "raw",
+      "sha256": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f"
+    },
+    "eval/camo/run.py": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 6495,
+      "kind": "source_text_only",
+      "sha256": "07482ae34e154aab07721ae47dccb492087c82ff25943b45797cf515de510ce1"
+    },
+    "eval/p1/data/items.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 3747641,
+      "kind": "raw",
+      "sha256": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379"
+    },
+    "eval/p1/data/raw/cot__fast.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 41624107,
+      "kind": "raw",
+      "sha256": "312d5c289acb80b22c5323e86a31b130ed68b5ce786b277bb5a6dada10e1cd5d"
+    },
+    "eval/p1/data/raw/cot__kimi.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 5580828,
+      "kind": "raw",
+      "sha256": "f4b26feeab2c440950d956adeb0ce4280e7b6437323e9e682d04bd5961ffd06c"
+    },
+    "eval/p1/data/raw/cot__mai.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 3395435,
+      "kind": "raw",
+      "sha256": "b2d8da23ab1de6f4bb06cf79189415f9a6cbd50694b8cf374d8513b04c050718"
+    },
+    "eval/p1/data/raw/cot__phi.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 51997777,
+      "kind": "raw",
+      "sha256": "bda045ab4ee5c0600000d1df5379bbfca58cd10c1ba656408c9277ebdbbfef32"
+    },
+    "eval/v2/data/e11_honest.json": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 173724,
+      "kind": "raw",
+      "sha256": "a4bccf532941033bdb725b4694b6a8be1c2ab439308e07eed77a78814d46391a"
+    },
+    "eval/v2/data/e11_raw.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 15385900,
+      "kind": "raw",
+      "sha256": "6099ee1d27083f0f6180d8b3c7045e7feb3249053f1f41c99d32a4d8f60e5463"
+    },
+    "eval/v2/data/e7_items.json": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 14019,
+      "kind": "raw",
+      "sha256": "8b5c9a864283efc4b1421a272ff9261bb3226540b52f80454add0e12be1b71f7"
+    },
+    "eval/v2/data/e7_raw.jsonl": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 2281295,
+      "kind": "raw",
+      "sha256": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1"
+    },
+    "eval/v2/data/key_check.json": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 4858,
+      "kind": "raw",
+      "sha256": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12"
+    },
+    "eval/v2/e10_round4.py": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 8072,
+      "kind": "source_text_only",
+      "sha256": "864a54bc1a672c70362b7dbbbe5fbc99625be39309442e480aef8ab45bfed41d"
+    },
+    "eval/v2/e11_round5.py": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 7863,
+      "kind": "source_text_only",
+      "sha256": "0dfd7257135396c07dad483cc391a72e065f2fea17dbdce3eb29bd84b0a3ab0c"
+    },
+    "eval/v2/e7_harvest.py": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 4161,
+      "kind": "source_text_only",
+      "sha256": "8eaebc3d54f58d24297f05f716ab086293f29c678e6f21600258ab074b77d7cd"
+    },
+    "eval/v2/r6a_stream.py": {
+      "binding": "frozen_snapshot_manifest",
+      "bytes": 18541,
+      "kind": "source_text_only",
+      "sha256": "c81f18a7b213a4381bc0446541a14f1fddd464d6050501f1fd3ff941c86dd4da"
+    },
+    "eval/v2/r6a_stream_results.json": {
+      "binding": "current_historical_output_not_snapshot_member",
+      "bytes": 14902,
+      "kind": "historical_output_only",
+      "sha256": "31341b0de27bb4d8bdc3da2e4ae75cdd4df3d24e2fda1173a63c2fe25c015c4c"
+    },
+    "eval/v2/r6a_stream_results.md": {
+      "binding": "current_historical_output_not_snapshot_member",
+      "bytes": 7853,
+      "kind": "historical_output_only",
+      "sha256": "cc38f2a62e3bab65d01f3e75cf260869386ad0f105bd6ffa3cde10b5ab001510"
+    }
+  },
+  "qualification": "Raw files and source texts match the frozen review snapshot. Historical outputs are separately bound local records and never treated as raw evidence or as frozen snapshot members.",
+  "schema": "regime_b_inputs_v1",
+  "snapshot_manifest_sha256": "758b7a4c6c93063d3bdd39fc0a43b12b1031316e455f374cceb6ebc9b7bbace3"
+}

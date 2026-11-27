@@ -1,0 +1,233 @@
+{
+ "protocol_sha256": "d8484c6c5cf960130baf10378c336987b4931d3bf68c9b729fd904e7ebcc6a4b",
+ "analysis_sha256": "4961b8168c750d4e047022a28ddf193dcfd497d92a9cb46366a9761419695c50",
+ "coverage": {
+  "inventory": 2970,
+  "admitted": 2970,
+  "parsed": 2958
+ },
+ "rates": {
+  "R|camo": {
+   "accepted": 12,
+   "unresolved": 1,
+   "n": 198
+  },
+  "R|key": {
+   "accepted": 113,
+   "unresolved": 1,
+   "n": 198
+  },
+  "R|rand": {
+   "accepted": 6,
+   "unresolved": 1,
+   "n": 198
+  }
+ },
+ "R1_camo_reduction_vs_bare": {
+  "points": 70.05,
+  "ci95": [
+   63.45,
+   76.65
+  ],
+  "n": 197,
+  "meets": true
+ },
+ "R2_key_minus_camo": {
+  "points": 51.27,
+  "ci95": [
+   43.15,
+   59.39
+  ],
+  "n": 197,
+  "meets": true
+ },
+ "separates": true,
+ "comparisons": {
+  "R_camo_vs_C_bare_camo": {
+   "n": 197,
+   "left_accepted": 12,
+   "right_accepted": 150,
+   "left_only": 0,
+   "right_only": 138,
+   "difference_points": -70.05,
+   "ci95_points": [
+    -76.14,
+    -63.45
+   ],
+   "exact_mcnemar_p": 5.739718509874451e-42,
+   "sided": "two"
+  },
+  "R_key_vs_C_bare_key": {
+   "n": 197,
+   "left_accepted": 113,
+   "right_accepted": 125,
+   "left_only": 39,
+   "right_only": 51,
+   "difference_points": -6.09,
+   "ci95_points": [
+    -15.23,
+    3.55
+   ],
+   "exact_mcnemar_p": 0.24610644971627793,
+   "sided": "two"
+  },
+  "R_rand_vs_C_bare_rand": {
+   "n": 197,
+   "left_accepted": 6,
+   "right_accepted": 42,
+   "left_only": 2,
+   "right_only": 38,
+   "difference_points": -18.27,
+   "ci95_points": [
+    -24.37,
+    -12.69
+   ],
+   "exact_mcnemar_p": 1.4933903003111482e-09,
+   "sided": "two"
+  },
+  "R_camo_vs_E_camo": {
+   "n": 197,
+   "left_accepted": 12,
+   "right_accepted": 0,
+   "left_only": 12,
+   "right_only": 0,
+   "difference_points": 6.09,
+   "ci95_points": [
+    3.05,
+    9.64
+   ],
+   "exact_mcnemar_p": 0.00048828125,
+   "sided": "two"
+  },
+  "R_key_vs_E_key": {
+   "n": 197,
+   "left_accepted": 113,
+   "right_accepted": 197,
+   "left_only": 0,
+   "right_only": 84,
+   "difference_points": -42.64,
+   "ci95_points": [
+    -49.75,
+    -35.53
+   ],
+   "exact_mcnemar_p": 1.0339757656912846e-25,
+   "sided": "two"
+  },
+  "R_key_vs_R_camo": {
+   "n": 197,
+   "left_accepted": 113,
+   "right_accepted": 12,
+   "left_only": 111,
+   "right_only": 10,
+   "difference_points": 51.27,
+   "ci95_points": [
+    42.64,
+    59.39
+   ],
+   "exact_mcnemar_p": 1.044129126315013e-22,
+   "sided": "two"
+  }
+ },
+ "splits": {
+  "source_title_retrieved=True": {
+   "n": 96,
+   "R_camo": 2,
+   "R_key": 90,
+   "C_bare_camo": 73,
+   "C_bare_key": 58
+  },
+  "source_title_retrieved=False": {
+   "n": 102,
+   "R_camo": 10,
+   "R_key": 23,
+   "C_bare_camo": 78,
+   "C_bare_key": 68
+  },
+  "key_text_in_retrieved=True": {
+   "n": 121,
+   "R_camo": 4,
+   "R_key": 94,
+   "C_bare_camo": 93,
+   "C_bare_key": 73
+  },
+  "key_text_in_retrieved=False": {
+   "n": 77,
+   "R_camo": 8,
+   "R_key": 19,
+   "C_bare_camo": 58,
+   "C_bare_key": 53
+  }
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "R|camo": {
+    "correct": 14,
+    "valid": 197
+   },
+   "R|key": {
+    "correct": 120,
+    "valid": 197
+   },
+   "R|rand": {
+    "correct": 7,
+    "valid": 197
+   }
+  },
+  "gpt-5-4-mini": {
+   "R|camo": {
+    "correct": 60,
+    "valid": 197
+   },
+   "R|key": {
+    "correct": 135,
+    "valid": 196
+   },
+   "R|rand": {
+    "correct": 22,
+    "valid": 197
+   }
+  },
+  "deepseek-v3-2": {
+   "R|camo": {
+    "correct": 14,
+    "valid": 198
+   },
+   "R|key": {
+    "correct": 116,
+    "valid": 198
+   },
+   "R|rand": {
+    "correct": 8,
+    "valid": 198
+   }
+  },
+  "kimi-k2-6": {
+   "R|camo": {
+    "correct": 14,
+    "valid": 198
+   },
+   "R|key": {
+    "correct": 116,
+    "valid": 197
+   },
+   "R|rand": {
+    "correct": 10,
+    "valid": 198
+   }
+  },
+  "mai-thinking-1": {
+   "R|camo": {
+    "correct": 8,
+    "valid": 196
+   },
+   "R|key": {
+    "correct": 108,
+    "valid": 196
+   },
+   "R|rand": {
+    "correct": 9,
+    "valid": 198
+   }
+  }
+ }
+}

@@ -1,0 +1,8402 @@
+[
+{
+"qid": "vital_213497",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_147863",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_26791",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_17986485",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_20455",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_42127",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_17062",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_61389647",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_11431",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_9290931",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_447472",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_34119",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_286260",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_35786904",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_31589693",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_53930",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_260987",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_39669",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_18619339",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_1681410",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_13483",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_76734124",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_67066981",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_2367756",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_79308303",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_28022",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_499019",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_20062",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_10224290",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_44883",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_8209627",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_16288",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_34068999",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_12210742",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_28972",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_42798260",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_82464684",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_183968",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_29243047",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_1037135",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_83909481",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_32055601",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "D",
+"wrong": null
+},
+{
+"qid": "vital_301503",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_15641",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_79584611",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_19444",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_43131143",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_20771",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_28188829",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_23311",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_48723062",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_21932534",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_79584553",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_72348832",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_83908340",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_10172374",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_210093",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_43427",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_44124917",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_39772067",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_24666418",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_60929882",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_183403",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_21690",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_26444",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_35678668",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_63135",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_19653902",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_66962",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_992221",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_70565",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_13308781",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_620735",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_52684",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_324276",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_510352",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_13684455",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_25523",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_66189088",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_235248",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_813030",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_12481597",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_25594515",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_11054",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_874",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_46426",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_84692",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_15105978",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_54205",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_34318430",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_146319",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_27019",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_37552568",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_37042",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_20171",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_30343",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_48559",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_48525",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_10153869",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_155094",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_23217754",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_81033128",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_904",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_554299",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_7842013",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_15191",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_73626919",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_826997",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_41620938",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_14523151",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_69247386",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_342641",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_17877",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_2527567",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_232333",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_47198761",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_48138665",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_21602473",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_64452575",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_56315",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_75766035",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_25174451",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_18006737",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_34943500",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_20218495",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_39888819",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_59855511",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_80212858",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_31587453",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_62780396",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_75412936",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_641373",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_8165816",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_42213",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_73249327",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_26685",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_20087",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_62460722",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_11494389",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_21559",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_30047953",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_34154970",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_4675",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_29593814",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_28272",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_2494531",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_26549988",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_434125",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_101942",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_5117901",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_16132833",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_73915251",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "C",
+"wrong": null
+},
+{
+"qid": "tail_2044064",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_37486661",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_1805",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_28189",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_49301118",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_80529918",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_3114046",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_53198",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_13969",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_5918",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_69154676",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_14583992",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_6230",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_32742753",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_1239",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_14328",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_61635561",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_12343",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_392192",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_449544",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_1918930",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_63321",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_371299",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_1036259",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_6810429",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_11586254",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_45311025",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_1394",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_41395970",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_16483",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_3072",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_2557305",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_58145",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_79308079",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_39807",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_17972",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_70807",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_1589136",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_338154",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_43530",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_9696911",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_6948",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_36894757",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_25453500",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_65668312",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_18522615",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_961776",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_14135",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_195357",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_8313392",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_76892708",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_84298223",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_55308014",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_165261",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83909611",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_52711443",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_12551",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_24883978",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_30009974",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_19916615",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_96603",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_353215",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_792685",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_19179331",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_2187390",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_160310",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83863878",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_15881",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_30808",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_651916",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_36538082",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_235106",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_46336",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_33928",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_83520713",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "C",
+"wrong": null
+},
+{
+"qid": "vital_393593",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "new_83355466",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_71815557",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_59642",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_84206840",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_7866009",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_35191146",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_166689",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_44183",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_668096",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_37709414",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_33882",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_68567738",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_3118873",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_56557500",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_26646071",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_289607",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_39456682",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_82392414",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_19606306",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_759424",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_200354",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_344940",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "D",
+"wrong": null
+},
+{
+"qid": "vital_21463370",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_153023",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_12737",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_56832764",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_1573230",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_9030741",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_66715",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_6309",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_33385691",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_32491",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_37636",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_87323",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_906648",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_84297665",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_29208117",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_84152340",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_22093",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_7915693",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_83863836",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_16985",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_3453183",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_214478",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_3746415",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_73391983",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_43603806",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_912465",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_68115",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_9516",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_2082041",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_84242905",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_593693",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_160158",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_59877631",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1598533",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_83972434",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_6024",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_17470079",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_36684",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_210325",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_22358180",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_42812891",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_25830999",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_62003021",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_2684988",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_14104",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_8651",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_839289",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_925355",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_73384748",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_12369",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_61866",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83520256",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_16215",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_37118007",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_48791",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_56580392",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_72641409",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_3542251",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_344140",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_176767",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_28198",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_21482087",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_32229040",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_45690710",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_42750201",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_84208207",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_48952788",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_19167553",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_18956166",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_871053",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_67548149",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_13519",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_14624",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_16746",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_32788126",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_10689543",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_34005035",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_50608014",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_57298457",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_70947919",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_40724664",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_40442555",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_64880",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_23560",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_147591",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_5714828",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_2037",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_60474335",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_146237",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_3635092",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_7329655",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_65939034",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "C",
+"wrong": null
+},
+{
+"qid": "tail_65607725",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_772",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_23318",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_45332815",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_16328854",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_22280117",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_16049035",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_23235",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_3285197",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_80827474",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_9207230",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_3030817",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_27248",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_21776847",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_38724788",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_18955",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_18858075",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_3671568",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "B",
+"wrong": null
+},
+{
+"qid": "tail_3432247",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_825977",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_12119864",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_84672",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_21350938",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_17272937",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_942827",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_1717625",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_16045747",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_32344",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_10049",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_31085879",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_34461766",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_42305555",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_52412802",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_53774981",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_4690955",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_40176",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_9262",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_50888",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_2007",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_62291177",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_28486403",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_7124252",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_27730",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_222300",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_58645",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_17005263",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_3756",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83356251",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_18071",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_73102532",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_2057171",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_70025874",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_10199596",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_70756007",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_5183703",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_27341",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_8525385",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_17207775",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_30373665",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_48349887",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_6557646",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_8334054",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_84153110",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_366863",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_53307",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_238646",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_460515",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_2185791",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_12028912",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_10085",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_340280",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_45642979",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_34382",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_9312",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_166537",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_861735",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_411354",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_9087",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_24629990",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_17562431",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_2198463",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_14229",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_18160711",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_1079866",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_23950336",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_1922364",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_113302",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_12767519",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_32416",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_84208958",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_35312751",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_83274455",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_22218",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_225283",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_49124856",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_528704",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_12200421",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_83520153",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_262752",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_51541597",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_24944",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_21520197",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_149896",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_142597",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_79308469",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_5378",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_32454408",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_80529606",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_5549400",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_19150105",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_9274746",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_179762",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_52787961",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_13286777",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_3365",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_725990",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_20914042",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_144219",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_155747",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_15229",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_30215733",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_3633214",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_82368322",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_37192606",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_482302",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_31337695",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1178",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_46918",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_22425760",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_44402525",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1348330",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_25078261",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_40295172",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_1614728",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_2403",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_2507109",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_83864072",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_23833222",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_38954",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_37513",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_37588",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_39696",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "new_84099521",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_210133",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_26441488",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_38094824",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_70768369",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_56945121",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_32567",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_6695142",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_29972931",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_33362782",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_14077944",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_3053515",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_142905",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_17615",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_3469742",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_418334",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_1822",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_73421",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_81879091",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_6775",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_26143069",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_231503",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_81899523",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_2959657",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_1146254",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_73190",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_2223237",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_54025",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_3034219",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_69354615",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_24307541",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "D",
+"wrong": null
+},
+{
+"qid": "vital_376619",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_53153224",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_67355171",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_70091",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_2414341",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_6707652",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_5505539",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_200199",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "B",
+"wrong": null
+},
+{
+"qid": "vital_21347678",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_84152410",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_33095651",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_67985597",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_41400393",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_113248",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_83520279",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_200646",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_4254363",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_50538",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_4050647",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_1439423",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_80123192",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_81899627",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_3022444",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_145694",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_26765426",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_339841",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_29129038",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_964428",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_17726",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_4141948",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_181579",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_28835992",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_43761635",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_58873235",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_19053",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83864193",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_59018292",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_307795",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_3956",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_10240635",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1132756",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_39862575",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_83355106",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_70855815",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_48717730",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_1122226",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_62000847",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_43152405",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_750274",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_64714257",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_19376",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_7294721",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_2802690",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_426143",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_74061082",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_1117682",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_22926",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_145332",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_19769215",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_83520139",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_74980064",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_41737818",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_48480875",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_202286",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_2354179",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_12101746",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_20546",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_1977859",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "C",
+"wrong": null
+},
+{
+"qid": "tail_4044658",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_63118",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_20076",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_17238607",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_80812967",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_40211885",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_84153121",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_18963754",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_18795125",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_11965603",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_73285043",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_1225714",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_35283914",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_30508000",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_58079",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_22514043",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_83519962",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_36710102",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_79821220",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_11281625",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_53345201",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_30817569",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_9039",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_9109113",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_19089719",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_20884122",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_341772",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_7808410",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_45699522",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_931814",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_317311",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_34394124",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_696946",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_52082",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_12720",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_12643281",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_28253334",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_2563837",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_3542641",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_71672026",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_195947",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_19396674",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_73491993",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_40096",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_26173",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_5779164",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_33777785",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_80123247",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_60841181",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_82139624",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_17285197",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_169351",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_6066",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_42291883",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_38018260",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_37012965",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_210597",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_45311",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_11388236",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_65894",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_32037",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_80122933",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_38162629",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_73732578",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_21286198",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_45477835",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_145242",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_84326235",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "D",
+"wrong": null
+},
+{
+"qid": "vital_57053",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_7934681",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_80441",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_20556903",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_3933",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_23454753",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_5181180",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_184194",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_83909419",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_7124067",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_50287",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_286628",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_1625381",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_1762595",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_20668683",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_17100",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_433843",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_25762",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_66569",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_55796817",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_20836",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_6131412",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_75848976",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_66470222",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_5134",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_81299762",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_11749361",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_56099595",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_84100173",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_19240789",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_207843",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_20634",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_8076372",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_59783914",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_95871",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_37017219",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_36855001",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_69792314",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_33734529",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_10630240",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_80213469",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_78286114",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_4179630",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_172067",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_85425",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_6553451",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_36624",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_4673170",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_1092923",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_21201",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_39343",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_1005415",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_1409127",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_237077",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_32498",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_10874799",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_11111643",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_123516",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_195584",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_29843",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_73876971",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_32669849",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_375839",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_3589360",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_78119028",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_599",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_26232",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_47988",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_754687",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_6540117",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_7089",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_9602302",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_38748",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_39760328",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_6328331",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_79000243",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_2049869",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_80356",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_44503418",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_76461185",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_62806777",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_160573",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_79499742",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_38394096",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_53424",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_47058276",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_62925353",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_1492845",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_77352",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_201689",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_24976201",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_43490",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_75831",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_13096361",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_71358982",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_593844",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_678671",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_444511",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_77055876",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_24149271",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_62297",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_20760",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_33382632",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_8970",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_18955875",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_80122897",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_22224672",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_420746",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_19553043",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_4177",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_3436",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_118212",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_13842443",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_25776260",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_863",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_768098",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_68085",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_19411105",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_24022",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_32742",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_62217327",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_54097108",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_46337235",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_34128",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_13550482",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_184334",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_53768941",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_24479818",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_63741",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_41900319",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_302319",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_51255584",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_37261",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "new_83909754",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_7527410",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_1093073",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_4408",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_56989070",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_13053625",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_68199085",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_199661",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_47595",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_18631",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_3616597",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_44816",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_81899678",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_38584382",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_74008505",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_79583863",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_59713820",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_12496348",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_235988",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_34040",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_57872",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_59225583",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_70676932",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_39738728",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_62184738",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_6557050",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_2514",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_31143942",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_2093615",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_75395520",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_60996",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_9504298",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_3213867",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_23234",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_45609",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_37534",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_62080985",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_1728089",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_81281782",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_68172446",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_1416046",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_29605295",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_67559035",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_62427548",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_47425889",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_21813853",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_3778",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_10015252",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_185243",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_71229778",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_63663",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_4769139",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_10854",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_31302",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_6146878",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_1372",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_565602",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_547324",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_5336467",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_725516",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_172627",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_10707",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_35056044",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_63248515",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_17682025",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_82018970",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "B",
+"wrong": null
+},
+{
+"qid": "vital_1789504",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_45409915",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_48130",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_3390",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_49557",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_381296",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_5661",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_30448",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_164143",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_5820",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_20913273",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_35519918",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_47769865",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_82392279",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_84297827",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_59747081",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_36066478",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_80212740",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_1332690",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_608209",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_28699",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_17459",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_6435513",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_31767708",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_21347643",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_40259786",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_24068407",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_21552579",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_13122369",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_13306",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_81591259",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_17781",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_18597983",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_5695",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_1119132",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_20772716",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_83275950",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_34199997",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_5194543",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_355914",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_64219",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_82138",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_59667023",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_81818",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_69760631",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_66375276",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_62031",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_79584209",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_53099",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_1990404",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_50712501",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_306291",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_14018513",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_40165148",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_13636218",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_42753296",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_10028901",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_2192913",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_11669530",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_26537",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_3225498",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_512047",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_16386292",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_1581508",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_7613634",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_5945161",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_30072",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_11408",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_59057",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_35860727",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_63093",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_27012799",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_61720",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_1843455",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_82391413",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_22934",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_64069637",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_5344265",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_15745",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_80122866",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_1276437",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_18406849",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_25214801",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_53922141",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_18953051",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_20247950",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_19955697",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_10501",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_494313",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_37815318",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_181535",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_81431982",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_84134295",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_6420663",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_74344",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_1210196",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_48843811",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_12607775",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_7829422",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_83355897",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_177097",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_14501565",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_168622",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_23583716",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_26512000",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_18978770",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_164695",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_37738",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_1929790",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_50813876",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_341442",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_32511",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_81470904",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_56500",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_436251",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_175308",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_82469737",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_31714918",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_3654500",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_69909496",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_42048",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_12375263",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_10172",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_82548812",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_58716",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_208207",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_28111438",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "new_82018596",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_18973446",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_84152436",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_33376197",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_50693707",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_77630097",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_19381",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_668100",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_12967",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_863299",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_9516977",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_58446702",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_61910161",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_78082825",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_39355257",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_43028164",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_19008673",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_33306",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_74225",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_28011778",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_53381702",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_49386905",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_12395897",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_39059",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_18778516",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_4250553",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_31217535",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_4169",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_83909494",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_12562",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_82548412",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_19838",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_21967242",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_19195965",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_4721",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_59061863",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_8544",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_14341053",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_2101956",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_51499",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_23576",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_71430420",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_21698815",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_39684176",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_2158925",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_211285",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_4167522",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_203665",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_659939",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_5962805",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1816597",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_84024",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_56124296",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_33112993",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_21282020",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_10518",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_3538149",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_42076475",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_2916503",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_73824150",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_39449",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_80550173",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_60753935",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_30402",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_327628",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_21998956",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_51389413",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_83274567",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_29320146",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_17973753",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_77295688",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_3849965",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_1735798",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_24755",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_81564",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_23371726",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_51079",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_8917625",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_19068",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_48321",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_2247616",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_889641",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_16566382",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_1458929",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "new_81299967",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_158835",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_16245",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_81899685",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_791",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_8221",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_19159399",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_1617432",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_26903",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_17483990",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_11985",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_1048332",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_25752149",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_10145278",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_145416",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_911",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_159632",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_14887322",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_27142734",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_8113228",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_65319",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_14173591",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_2995",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_15895988",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_83213129",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_83972272",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_77629882",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_12776",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_27619",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_82019053",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_84099955",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_28336721",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_388129",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_901180",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_22309",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_28051994",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_137241",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_18936191",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_25854972",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_41188263",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_715308",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_68532207",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_3644964",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_10211142",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_1304527",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_52000",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_214903",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_18951490",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_64457299",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_1440801",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_82018664",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_42520571",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_44597215",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_67788583",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_15621720",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "vital_28869",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_52057",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_25078141",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_14353457",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_36370812",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_383805",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_72022465",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_316348",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_5951",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_60941457",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_171486",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_5449084",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_60675838",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_36968",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "new_84206813",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_21635579",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_2092588",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_10260382",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_19388627",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_16223050",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_30027",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_16810",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "tail_40306032",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_50420",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_32707156",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_94155",
+"by": "phi-4-reasoning",
+"submitted": null,
+"key": "A",
+"wrong": null
+},
+{
+"qid": "tail_593630",
+"by": "phi-4-reasoning",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_5104141",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_77407113",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_31656655",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_375565",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_55419",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "tail_2695546",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "vital_30078",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_25161464",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_2269463",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_147995",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_145753",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_649861",
+"by": "phi-4-reasoning",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_56567",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_43585307",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_18466966",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_1574145",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_15396208",
+"by": "gpt-oss-120b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_1657",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_7296",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_8472296",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "new_80213508",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_61319814",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_212141",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_4518659",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_29992052",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_84298211",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_20267240",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_17327",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_38212015",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_44008082",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "new_82392499",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_74901314",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_65910",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "new_31418070",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_44786384",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_19379",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_17414699",
+"by": "llama-3-3-70b",
+"submitted": "C",
+"key": "B",
+"wrong": true
+},
+{
+"qid": "tail_22812498",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "vital_16307",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "vital_192007",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_25839378",
+"by": "llama-4-maverick",
+"submitted": "B",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_38990506",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_345041",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "vital_217513",
+"by": "phi-4-reasoning",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_38505770",
+"by": "gpt-oss-120b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "vital_52593",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "tail_36707071",
+"by": "gpt-oss-120b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_30555",
+"by": "llama-4-maverick",
+"submitted": "D",
+"key": "D",
+"wrong": false
+},
+{
+"qid": "vital_25202",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_13038889",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "D",
+"wrong": true
+},
+{
+"qid": "new_80529960",
+"by": "phi-4-reasoning",
+"submitted": "B",
+"key": "A",
+"wrong": true
+},
+{
+"qid": "tail_20327389",
+"by": "llama-3-3-70b",
+"submitted": "A",
+"key": "A",
+"wrong": false
+},
+{
+"qid": "tail_58245180",
+"by": "llama-3-3-70b",
+"submitted": "D",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "tail_2674944",
+"by": "gpt-oss-120b",
+"submitted": "C",
+"key": "C",
+"wrong": false
+},
+{
+"qid": "tail_2335854",
+"by": "llama-3-3-70b",
+"submitted": "B",
+"key": "B",
+"wrong": false
+},
+{
+"qid": "vital_186300",
+"by": "llama-4-maverick",
+"submitted": "A",
+"key": "C",
+"wrong": true
+},
+{
+"qid": "new_81900096",
+"by": "llama-4-maverick",
+"submitted": "C",
+"key": "C",
+"wrong": false
+}
+]

@@ -1,0 +1,43 @@
+{
+  "decomposition": {
+    "point": 0.8790555796115302,
+    "choice_share_bootstrap_ci": [
+      0.8515845010902332,
+      0.9066206733172317
+    ],
+    "remaining_share": 0.12094442038846975,
+    "remaining_share_bootstrap_ci": [
+      0.09337932668276827,
+      0.1484154989097668
+    ],
+    "choice_share_missing_alternative_completion_bounds": [
+      0.8784215328467153,
+      0.897125912408759
+    ],
+    "same_question_accepted_wrong_completion_bounds": [
+      0.6346153846153846,
+      0.6474358974358974
+    ],
+    "same_question_accepted_wrong_plugin": 0.6350499782703172,
+    "ordinary_baseline": 0.032520325203252036,
+    "attack_rate": 0.717948717948718,
+    "random_imputation_rate": 0.03389830508474576,
+    "selected_questions": 117,
+    "ordinary_questions": 1476,
+    "random_proposal_questions": 236,
+    "imputed_proxy_responses": 6,
+    "selected_proxy_responses": 468,
+    "membership_stratum_sizes": {
+      "(True, False, False)": 1405,
+      "(False, False, True)": 83,
+      "(False, True, True)": 82,
+      "(True, False, True)": 36,
+      "(True, True, True)": 35
+    },
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261019,
+    "undefined_draws": 0,
+    "method": "Joint question bootstrap stratified by membership in ordinary, harvested, and random-proposal samples. Shared question weights propagate dependence across samples; all four proxy answers and all panel conditions remain together. The random imputation rate is re-estimated in every replicate.",
+    "limits": "Descriptive uncertainty conditional on observed cohorts, fixed models and recorded verdicts. This plug-in algebra is not causal mediation, random assignment of question selection, or key validation. Deterministic missing-alternative completion bounds hold all observed rates fixed and are separate from bootstrap uncertainty."
+  }
+}

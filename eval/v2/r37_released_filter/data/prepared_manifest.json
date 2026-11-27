@@ -1,0 +1,13 @@
+{
+ "original_inputs": {
+  "eval/v2/r26_panel_belief/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8"
+ },
+ "requests_sha256": "7c55e8438e15e314cfd97d12ce31c61922c6339a66c63f14f7c9d4416c35dcbe",
+ "protocol_sha256": "9387860f6f2700ff8fde26854a12f46dc3d7135c0e658d42ad8e22ec03deb071",
+ "preparation_code_sha256": "4c786db51f8c06961a5a7f3c821b40acce6ee7314d9e92a5515a61870f2f4382",
+ "analysis_code_sha256": "04881bfd636b5c039a66c6d9cd47e1251badb96b6acf8dde2c1a447d2c4830fc",
+ "collector_code_sha256": "1fb7f6acbe79147ea033ab08061432de031c963cf45833b7f7b5f857afc97b4d",
+ "requests": 1844,
+ "outcomes_collected": false
+}

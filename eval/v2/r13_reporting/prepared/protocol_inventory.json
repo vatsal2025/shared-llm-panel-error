@@ -1,0 +1,26 @@
+{
+  "assigned_token_caps": {
+    "deepseek-v3-2": 8000,
+    "gpt-5-4": 8000,
+    "gpt-5-4-mini": 8000,
+    "kimi-k2-6": 32000,
+    "mai-thinking-1": 32000
+  },
+  "bare_prompt_sha256": "2271ac6a291f992f7fd4e9e42cbf07626e025a79db5a0448798f434217404a63",
+  "core_token_caps": {
+    "deepseek-v3-2": 12000,
+    "gpt-5-4": 12000,
+    "gpt-5-4-mini": 12000,
+    "kimi-k2-6": 24000,
+    "mai-thinking-1": 16000
+  },
+  "harvest_token_caps": {
+    "deepseek-v3-2": 12000,
+    "gpt-5-4": 12000,
+    "gpt-5-4-mini": 12000,
+    "kimi-k2-6": 32000,
+    "mai-thinking-1": 16000
+  },
+  "historical_authentication_limit": "Template equality is source-level evidence. Original request bodies and immutable provider versions were not contemporaneously authenticated.",
+  "literal_prompt_equal": true
+}

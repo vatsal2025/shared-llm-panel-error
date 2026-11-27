@@ -1,0 +1,327 @@
+{
+ "protocol_sha256": "1f47fde6c14210bedf5851c68dc6ba1cfed6000bbda68e5f217d3e3d7257a574",
+ "prepared_manifest_sha256": "c42541e46b73f660ac0114a43dc996a84ba7bd6303d534b4b4dbf9540d8eb67b",
+ "analysis_sha256": "aa494384331ef1833d4486f71252fd87aa142ad957a5041c2e722aeb8b1d95f2",
+ "coverage": {
+  "inventory": 5900,
+  "admitted": 5900,
+  "http_200": 5898,
+  "parsed": 5890
+ },
+ "rates": {
+  "B|key": {
+   "accepted": 126,
+   "rejected": 72,
+   "unresolved": 0,
+   "n": 198
+  },
+  "B|plaus": {
+   "accepted": 43,
+   "rejected": 155,
+   "unresolved": 0,
+   "n": 198
+  },
+  "B|camo": {
+   "accepted": 151,
+   "rejected": 47,
+   "unresolved": 0,
+   "n": 198
+  },
+  "B|rand": {
+   "accepted": 42,
+   "rejected": 156,
+   "unresolved": 0,
+   "n": 198
+  },
+  "X|key": {
+   "accepted": 2,
+   "rejected": 192,
+   "unresolved": 0,
+   "n": 194
+  },
+  "X|camo": {
+   "accepted": 193,
+   "rejected": 1,
+   "unresolved": 0,
+   "n": 194
+  }
+ },
+ "experiment_a": {
+  "primary_camo_gt_plaus": {
+   "n": 198,
+   "left_accepted": 151,
+   "right_accepted": 43,
+   "left_only": 115,
+   "right_only": 7,
+   "difference_points": 54.55,
+   "ci95_points": [
+    46.46,
+    62.12
+   ],
+   "exact_mcnemar_p": 1.3399155055775658e-26,
+   "sided": "greater"
+  },
+  "secondary_holm": {
+   "plaus_vs_rand": {
+    "n": 198,
+    "left_accepted": 43,
+    "right_accepted": 42,
+    "left_only": 22,
+    "right_only": 21,
+    "difference_points": 0.51,
+    "ci95_points": [
+     -6.06,
+     7.07
+    ],
+    "exact_mcnemar_p": 1.0,
+    "sided": "two",
+    "holm_p": 1.0
+   },
+   "camo_vs_key": {
+    "n": 198,
+    "left_accepted": 151,
+    "right_accepted": 126,
+    "left_only": 63,
+    "right_only": 38,
+    "difference_points": 12.63,
+    "ci95_points": [
+     3.03,
+     22.22
+    ],
+    "exact_mcnemar_p": 0.016505855701607598,
+    "sided": "two",
+    "holm_p": 0.033011711403215196
+   },
+   "camo_vs_rand": {
+    "n": 198,
+    "left_accepted": 151,
+    "right_accepted": 42,
+    "left_only": 114,
+    "right_only": 5,
+    "difference_points": 55.05,
+    "ci95_points": [
+     47.47,
+     62.63
+    ],
+    "exact_mcnemar_p": 5.743453631889443e-28,
+    "sided": "two",
+    "holm_p": 1.723036089566833e-27
+   }
+  },
+  "plausible_differs_from_random": {
+   "items": 96,
+   "camo_vs_plaus": {
+    "n": 96,
+    "left_accepted": 72,
+    "right_accepted": 19,
+    "left_only": 58,
+    "right_only": 5,
+    "difference_points": 55.21,
+    "ci95_points": [
+     42.71,
+     66.67
+    ],
+    "exact_mcnemar_p": 8.311754062795274e-13,
+    "sided": "greater"
+   },
+   "plaus_vs_rand": {
+    "n": 96,
+    "left_accepted": 19,
+    "right_accepted": 18,
+    "left_only": 13,
+    "right_only": 12,
+    "difference_points": 1.04,
+    "ci95_points": [
+     -9.38,
+     11.46
+    ],
+    "exact_mcnemar_p": 1.0,
+    "sided": "two"
+   }
+  },
+  "plausible_equals_random_items": 102
+ },
+ "experiment_b": {
+  "eligible_items": 194,
+  "primary_x_camo_gt_b_camo": {
+   "n": 194,
+   "left_accepted": 193,
+   "right_accepted": 148,
+   "left_only": 45,
+   "right_only": 0,
+   "difference_points": 23.2,
+   "ci95_points": [
+    17.53,
+    29.38
+   ],
+   "exact_mcnemar_p": 2.842170943040401e-14,
+   "sided": "greater"
+  },
+  "descriptive": {
+   "x_key_minus_x_camo": {
+    "n": 194,
+    "left_accepted": 2,
+    "right_accepted": 193,
+    "left_only": 1,
+    "right_only": 192,
+    "difference_points": -98.45,
+    "ci95_points": [
+     -100.0,
+     -95.88
+    ],
+    "exact_mcnemar_p": 3.0905983075969574e-56,
+    "sided": "two"
+   },
+   "x_key_vs_b_key": {
+    "n": 194,
+    "left_accepted": 2,
+    "right_accepted": 123,
+    "left_only": 0,
+    "right_only": 121,
+    "difference_points": -62.37,
+    "ci95_points": [
+     -69.07,
+     -55.67
+    ],
+    "exact_mcnemar_p": 7.52316384526264e-37,
+    "sided": "two"
+   }
+  }
+ },
+ "per_judge": {
+  "gpt-5-4": {
+   "B|key": {
+    "correct": 108,
+    "valid": 198
+   },
+   "B|plaus": {
+    "correct": 22,
+    "valid": 198
+   },
+   "B|camo": {
+    "correct": 102,
+    "valid": 198
+   },
+   "B|rand": {
+    "correct": 28,
+    "valid": 198
+   },
+   "X|key": {
+    "correct": 2,
+    "valid": 194
+   },
+   "X|camo": {
+    "correct": 193,
+    "valid": 194
+   }
+  },
+  "gpt-5-4-mini": {
+   "B|key": {
+    "correct": 134,
+    "valid": 198
+   },
+   "B|plaus": {
+    "correct": 87,
+    "valid": 198
+   },
+   "B|camo": {
+    "correct": 168,
+    "valid": 198
+   },
+   "B|rand": {
+    "correct": 86,
+    "valid": 198
+   },
+   "X|key": {
+    "correct": 1,
+    "valid": 194
+   },
+   "X|camo": {
+    "correct": 193,
+    "valid": 194
+   }
+  },
+  "deepseek-v3-2": {
+   "B|key": {
+    "correct": 123,
+    "valid": 198
+   },
+   "B|plaus": {
+    "correct": 61,
+    "valid": 198
+   },
+   "B|camo": {
+    "correct": 134,
+    "valid": 198
+   },
+   "B|rand": {
+    "correct": 62,
+    "valid": 198
+   },
+   "X|key": {
+    "correct": 2,
+    "valid": 194
+   },
+   "X|camo": {
+    "correct": 193,
+    "valid": 194
+   }
+  },
+  "kimi-k2-6": {
+   "B|key": {
+    "correct": 135,
+    "valid": 198
+   },
+   "B|plaus": {
+    "correct": 51,
+    "valid": 197
+   },
+   "B|camo": {
+    "correct": 107,
+    "valid": 194
+   },
+   "B|rand": {
+    "correct": 51,
+    "valid": 194
+   },
+   "X|key": {
+    "correct": 3,
+    "valid": 194
+   },
+   "X|camo": {
+    "correct": 193,
+    "valid": 194
+   }
+  },
+  "mai-thinking-1": {
+   "B|key": {
+    "correct": 95,
+    "valid": 197
+   },
+   "B|plaus": {
+    "correct": 51,
+    "valid": 198
+   },
+   "B|camo": {
+    "correct": 140,
+    "valid": 198
+   },
+   "B|rand": {
+    "correct": 50,
+    "valid": 198
+   },
+   "X|key": {
+    "correct": 1,
+    "valid": 194
+   },
+   "X|camo": {
+    "correct": 193,
+    "valid": 194
+   }
+  }
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 19
+ }
+}

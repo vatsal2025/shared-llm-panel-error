@@ -1,0 +1,1988 @@
+{
+  "cohort": "at least four parsed verdicts for that answer arm",
+  "estimator": "equal-weight mean of fixed subpanel acceptance rates, each conditional on all required votes being observed",
+  "headline_k5": "at least four parsed verdicts and at least three CORRECT votes",
+  "models": [
+    "gpt-5-4",
+    "gpt-5-4-mini",
+    "deepseek-v3-2",
+    "kimi-k2-6",
+    "mai-thinking-1"
+  ],
+  "cells": {
+    "Core|camo|1": {
+      "rate": 0.6396117067516662,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 119,
+          "accepted": 70,
+          "rate": 0.5882352941176471
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 119,
+          "accepted": 90,
+          "rate": 0.7563025210084033
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 119,
+          "accepted": 79,
+          "rate": 0.6638655462184874
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 116,
+          "accepted": 64,
+          "rate": 0.5517241379310345
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 116,
+          "accepted": 74,
+          "rate": 0.6379310344827587
+        }
+      ],
+      "available_item_subpanels": 589,
+      "target_item_subpanels": 595,
+      "min_items": 116,
+      "max_items": 119,
+      "pooled_available_rate": 0.6400679117147708
+    },
+    "Core|camo|2": {
+      "rate": 0.4946508386693097,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 119,
+          "accepted": 63,
+          "rate": 0.5294117647058824
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 119,
+          "accepted": 57,
+          "rate": 0.4789915966386555
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 116,
+          "accepted": 51,
+          "rate": 0.4396551724137931
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 116,
+          "accepted": 58,
+          "rate": 0.5
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 64,
+          "rate": 0.5378151260504201
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 116,
+          "accepted": 53,
+          "rate": 0.45689655172413796
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 116,
+          "accepted": 62,
+          "rate": 0.5344827586206896
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 116,
+          "accepted": 53,
+          "rate": 0.45689655172413796
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 116,
+          "accepted": 62,
+          "rate": 0.5344827586206896
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 54,
+          "rate": 0.4778761061946903
+        }
+      ],
+      "available_item_subpanels": 1166,
+      "target_item_subpanels": 1190,
+      "min_items": 113,
+      "max_items": 119,
+      "pooled_available_rate": 0.49485420240137223
+    },
+    "Core|camo|3": {
+      "rate": 0.6541127619799828,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 80,
+          "rate": 0.6722689075630253
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 116,
+          "accepted": 77,
+          "rate": 0.6637931034482759
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 116,
+          "accepted": 76,
+          "rate": 0.6551724137931034
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 116,
+          "accepted": 71,
+          "rate": 0.6120689655172413
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 116,
+          "accepted": 74,
+          "rate": 0.6379310344827587
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 71,
+          "rate": 0.6283185840707964
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 116,
+          "accepted": 78,
+          "rate": 0.6724137931034483
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 116,
+          "accepted": 81,
+          "rate": 0.6982758620689655
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 75,
+          "rate": 0.6637168141592921
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 72,
+          "rate": 0.6371681415929203
+        }
+      ],
+      "available_item_subpanels": 1154,
+      "target_item_subpanels": 1190,
+      "min_items": 113,
+      "max_items": 119,
+      "pooled_available_rate": 0.6542461005199307
+    },
+    "Core|camo|4": {
+      "rate": 0.5726731766859933,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 116,
+          "accepted": 66,
+          "rate": 0.5689655172413793
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 116,
+          "accepted": 67,
+          "rate": 0.5775862068965517
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 66,
+          "rate": 0.584070796460177
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 62,
+          "rate": 0.5486725663716814
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 66,
+          "rate": 0.584070796460177
+        }
+      ],
+      "available_item_subpanels": 571,
+      "target_item_subpanels": 595,
+      "min_items": 113,
+      "max_items": 116,
+      "pooled_available_rate": 0.5726795096322241
+    },
+    "Core|key|1": {
+      "rate": 0.5585260367964431,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 119,
+          "accepted": 65,
+          "rate": 0.5462184873949579
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 119,
+          "accepted": 68,
+          "rate": 0.5714285714285714
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 119,
+          "accepted": 75,
+          "rate": 0.6302521008403361
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 118,
+          "accepted": 73,
+          "rate": 0.6186440677966102
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 115,
+          "accepted": 49,
+          "rate": 0.4260869565217391
+        }
+      ],
+      "available_item_subpanels": 590,
+      "target_item_subpanels": 595,
+      "min_items": 115,
+      "max_items": 119,
+      "pooled_available_rate": 0.559322033898305
+    },
+    "Core|key|2": {
+      "rate": 0.41458967002229663,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 119,
+          "accepted": 50,
+          "rate": 0.42016806722689076
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 119,
+          "accepted": 54,
+          "rate": 0.453781512605042
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 118,
+          "accepted": 52,
+          "rate": 0.4406779661016949
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 115,
+          "accepted": 39,
+          "rate": 0.3391304347826087
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 55,
+          "rate": 0.46218487394957986
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 118,
+          "accepted": 52,
+          "rate": 0.4406779661016949
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 115,
+          "accepted": 36,
+          "rate": 0.3130434782608696
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 118,
+          "accepted": 63,
+          "rate": 0.5338983050847458
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 115,
+          "accepted": 43,
+          "rate": 0.3739130434782609
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 42,
+          "rate": 0.3684210526315789
+        }
+      ],
+      "available_item_subpanels": 1170,
+      "target_item_subpanels": 1190,
+      "min_items": 114,
+      "max_items": 119,
+      "pooled_available_rate": 0.4153846153846154
+    },
+    "Core|key|3": {
+      "rate": 0.5910201638736401,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 73,
+          "rate": 0.6134453781512605
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 118,
+          "accepted": 72,
+          "rate": 0.6101694915254238
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 115,
+          "accepted": 61,
+          "rate": 0.5304347826086957
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 118,
+          "accepted": 73,
+          "rate": 0.6186440677966102
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 115,
+          "accepted": 66,
+          "rate": 0.5739130434782609
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 65,
+          "rate": 0.5701754385964912
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 118,
+          "accepted": 76,
+          "rate": 0.6440677966101694
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 115,
+          "accepted": 66,
+          "rate": 0.5739130434782609
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 66,
+          "rate": 0.5789473684210527
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 68,
+          "rate": 0.5964912280701754
+        }
+      ],
+      "available_item_subpanels": 1160,
+      "target_item_subpanels": 1190,
+      "min_items": 114,
+      "max_items": 119,
+      "pooled_available_rate": 0.5913793103448276
+    },
+    "Core|key|4": {
+      "rate": 0.5093304373682919,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 118,
+          "accepted": 65,
+          "rate": 0.5508474576271186
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 115,
+          "accepted": 55,
+          "rate": 0.4782608695652174
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 53,
+          "rate": 0.4649122807017544
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 59,
+          "rate": 0.5175438596491229
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 114,
+          "accepted": 61,
+          "rate": 0.5350877192982456
+        }
+      ],
+      "available_item_subpanels": 575,
+      "target_item_subpanels": 595,
+      "min_items": 114,
+      "max_items": 118,
+      "pooled_available_rate": 0.5095652173913043
+    },
+    "Core|rand|1": {
+      "rate": 0.08449928020260501,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 119,
+          "accepted": 9,
+          "rate": 0.07563025210084033
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 119,
+          "accepted": 21,
+          "rate": 0.17647058823529413
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 119,
+          "accepted": 10,
+          "rate": 0.08403361344537816
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 115,
+          "accepted": 6,
+          "rate": 0.05217391304347826
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 117,
+          "accepted": 4,
+          "rate": 0.03418803418803419
+        }
+      ],
+      "available_item_subpanels": 589,
+      "target_item_subpanels": 595,
+      "min_items": 115,
+      "max_items": 119,
+      "pooled_available_rate": 0.08488964346349745
+    },
+    "Core|rand|2": {
+      "rate": 0.021315611612784734,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 119,
+          "accepted": 6,
+          "rate": 0.05042016806722689
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 119,
+          "accepted": 2,
+          "rate": 0.01680672268907563
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 115,
+          "accepted": 1,
+          "rate": 0.008695652173913044
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 117,
+          "accepted": 0,
+          "rate": 0.0
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 5,
+          "rate": 0.04201680672268908
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 115,
+          "accepted": 2,
+          "rate": 0.017391304347826087
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 2,
+          "rate": 0.017094017094017096
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 2,
+          "rate": 0.017391304347826087
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 3,
+          "rate": 0.02564102564102564
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 2,
+          "rate": 0.017699115044247787
+        }
+      ],
+      "available_item_subpanels": 1166,
+      "target_item_subpanels": 1190,
+      "min_items": 113,
+      "max_items": 119,
+      "pooled_available_rate": 0.02144082332761578
+    },
+    "Core|rand|3": {
+      "rate": 0.05087022707781823,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 119,
+          "accepted": 11,
+          "rate": 0.09243697478991597
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 115,
+          "accepted": 6,
+          "rate": 0.05217391304347826
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 7,
+          "rate": 0.05982905982905983
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 3,
+          "rate": 0.02608695652173913
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 5,
+          "rate": 0.042735042735042736
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 3,
+          "rate": 0.02654867256637168
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 7,
+          "rate": 0.06086956521739131
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 8,
+          "rate": 0.06837606837606838
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 4,
+          "rate": 0.035398230088495575
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 5,
+          "rate": 0.04424778761061947
+        }
+      ],
+      "available_item_subpanels": 1154,
+      "target_item_subpanels": 1190,
+      "min_items": 113,
+      "max_items": 119,
+      "pooled_available_rate": 0.0511265164644714
+    },
+    "Core|rand|4": {
+      "rate": 0.019317225888984258,
+      "items": 119,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 1,
+          "rate": 0.008695652173913044
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 2,
+          "rate": 0.017094017094017096
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 2,
+          "rate": 0.017699115044247787
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 2,
+          "rate": 0.017699115044247787
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 113,
+          "accepted": 4,
+          "rate": 0.035398230088495575
+        }
+      ],
+      "available_item_subpanels": 571,
+      "target_item_subpanels": 595,
+      "min_items": 113,
+      "max_items": 117,
+      "pooled_available_rate": 0.01926444833625219
+    },
+    "Harv|camo|1": {
+      "rate": 0.6923076923076923,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 117,
+          "accepted": 73,
+          "rate": 0.6239316239316239
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 117,
+          "accepted": 95,
+          "rate": 0.811965811965812
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 117,
+          "accepted": 90,
+          "rate": 0.7692307692307693
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 117,
+          "accepted": 71,
+          "rate": 0.6068376068376068
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 117,
+          "accepted": 76,
+          "rate": 0.6495726495726496
+        }
+      ],
+      "available_item_subpanels": 585,
+      "target_item_subpanels": 585,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.6923076923076923
+    },
+    "Harv|camo|2": {
+      "rate": 0.552991452991453,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 117,
+          "accepted": 65,
+          "rate": 0.5555555555555556
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 117,
+          "accepted": 68,
+          "rate": 0.5811965811965812
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 117,
+          "accepted": 61,
+          "rate": 0.5213675213675214
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 117,
+          "accepted": 54,
+          "rate": 0.46153846153846156
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 78,
+          "rate": 0.6666666666666666
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 117,
+          "accepted": 63,
+          "rate": 0.5384615384615384
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 65,
+          "rate": 0.5555555555555556
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 69,
+          "rate": 0.5897435897435898
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 67,
+          "rate": 0.5726495726495726
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 57,
+          "rate": 0.48717948717948717
+        }
+      ],
+      "available_item_subpanels": 1170,
+      "target_item_subpanels": 1170,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.552991452991453
+    },
+    "Harv|camo|3": {
+      "rate": 0.7153846153846154,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 89,
+          "rate": 0.7606837606837606
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 117,
+          "accepted": 79,
+          "rate": 0.6752136752136753
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 84,
+          "rate": 0.717948717948718
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 80,
+          "rate": 0.6837606837606838
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 85,
+          "rate": 0.7264957264957265
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 74,
+          "rate": 0.6324786324786325
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 88,
+          "rate": 0.7521367521367521
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 94,
+          "rate": 0.8034188034188035
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 83,
+          "rate": 0.7094017094017094
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 81,
+          "rate": 0.6923076923076923
+        }
+      ],
+      "available_item_subpanels": 1170,
+      "target_item_subpanels": 1170,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.7153846153846154
+    },
+    "Harv|camo|4": {
+      "rate": 0.6358974358974359,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 77,
+          "rate": 0.6581196581196581
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 77,
+          "rate": 0.6581196581196581
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 70,
+          "rate": 0.5982905982905983
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 72,
+          "rate": 0.6153846153846154
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 76,
+          "rate": 0.6495726495726496
+        }
+      ],
+      "available_item_subpanels": 585,
+      "target_item_subpanels": 585,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.6358974358974359
+    },
+    "Harv|key|1": {
+      "rate": 0.505982905982906,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 117,
+          "accepted": 52,
+          "rate": 0.4444444444444444
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 117,
+          "accepted": 64,
+          "rate": 0.5470085470085471
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 117,
+          "accepted": 65,
+          "rate": 0.5555555555555556
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 117,
+          "accepted": 71,
+          "rate": 0.6068376068376068
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 117,
+          "accepted": 44,
+          "rate": 0.37606837606837606
+        }
+      ],
+      "available_item_subpanels": 585,
+      "target_item_subpanels": 585,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.505982905982906
+    },
+    "Harv|key|2": {
+      "rate": 0.36068376068376073,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 117,
+          "accepted": 42,
+          "rate": 0.358974358974359
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 117,
+          "accepted": 43,
+          "rate": 0.36752136752136755
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 117,
+          "accepted": 42,
+          "rate": 0.358974358974359
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 117,
+          "accepted": 30,
+          "rate": 0.2564102564102564
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 45,
+          "rate": 0.38461538461538464
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 117,
+          "accepted": 51,
+          "rate": 0.4358974358974359
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 35,
+          "rate": 0.29914529914529914
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 55,
+          "rate": 0.4700854700854701
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 39,
+          "rate": 0.3333333333333333
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 40,
+          "rate": 0.3418803418803419
+        }
+      ],
+      "available_item_subpanels": 1170,
+      "target_item_subpanels": 1170,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.3606837606837607
+    },
+    "Harv|key|3": {
+      "rate": 0.5008547008547009,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 60,
+          "rate": 0.5128205128205128
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 117,
+          "accepted": 63,
+          "rate": 0.5384615384615384
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 51,
+          "rate": 0.4358974358974359
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 62,
+          "rate": 0.5299145299145299
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 54,
+          "rate": 0.46153846153846156
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 52,
+          "rate": 0.4444444444444444
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 71,
+          "rate": 0.6068376068376068
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 53,
+          "rate": 0.452991452991453
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 60,
+          "rate": 0.5128205128205128
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 60,
+          "rate": 0.5128205128205128
+        }
+      ],
+      "available_item_subpanels": 1170,
+      "target_item_subpanels": 1170,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.5008547008547009
+    },
+    "Harv|key|4": {
+      "rate": 0.40341880341880343,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 117,
+          "accepted": 51,
+          "rate": 0.4358974358974359
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 44,
+          "rate": 0.37606837606837606
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 43,
+          "rate": 0.36752136752136755
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 48,
+          "rate": 0.41025641025641024
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 117,
+          "accepted": 50,
+          "rate": 0.42735042735042733
+        }
+      ],
+      "available_item_subpanels": 585,
+      "target_item_subpanels": 585,
+      "min_items": 117,
+      "max_items": 117,
+      "pooled_available_rate": 0.40341880341880343
+    },
+    "Harv|rand|1": {
+      "rate": 0.0738312894834634,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0
+          ],
+          "n": 117,
+          "accepted": 4,
+          "rate": 0.03418803418803419
+        },
+        {
+          "seats": [
+            1
+          ],
+          "n": 117,
+          "accepted": 10,
+          "rate": 0.08547008547008547
+        },
+        {
+          "seats": [
+            2
+          ],
+          "n": 117,
+          "accepted": 10,
+          "rate": 0.08547008547008547
+        },
+        {
+          "seats": [
+            3
+          ],
+          "n": 115,
+          "accepted": 11,
+          "rate": 0.09565217391304348
+        },
+        {
+          "seats": [
+            4
+          ],
+          "n": 117,
+          "accepted": 8,
+          "rate": 0.06837606837606838
+        }
+      ],
+      "available_item_subpanels": 583,
+      "target_item_subpanels": 585,
+      "min_items": 115,
+      "max_items": 117,
+      "pooled_available_rate": 0.07375643224699828
+    },
+    "Harv|rand|2": {
+      "rate": 0.018127090301003346,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1
+          ],
+          "n": 117,
+          "accepted": 3,
+          "rate": 0.02564102564102564
+        },
+        {
+          "seats": [
+            0,
+            2
+          ],
+          "n": 117,
+          "accepted": 1,
+          "rate": 0.008547008547008548
+        },
+        {
+          "seats": [
+            0,
+            3
+          ],
+          "n": 115,
+          "accepted": 4,
+          "rate": 0.034782608695652174
+        },
+        {
+          "seats": [
+            0,
+            4
+          ],
+          "n": 117,
+          "accepted": 0,
+          "rate": 0.0
+        },
+        {
+          "seats": [
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 2,
+          "rate": 0.017094017094017096
+        },
+        {
+          "seats": [
+            1,
+            3
+          ],
+          "n": 115,
+          "accepted": 4,
+          "rate": 0.034782608695652174
+        },
+        {
+          "seats": [
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 1,
+          "rate": 0.008547008547008548
+        },
+        {
+          "seats": [
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 3,
+          "rate": 0.02608695652173913
+        },
+        {
+          "seats": [
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 2,
+          "rate": 0.017094017094017096
+        },
+        {
+          "seats": [
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 1,
+          "rate": 0.008695652173913044
+        }
+      ],
+      "available_item_subpanels": 1162,
+      "target_item_subpanels": 1170,
+      "min_items": 115,
+      "max_items": 117,
+      "pooled_available_rate": 0.018072289156626505
+    },
+    "Harv|rand|3": {
+      "rate": 0.04150130063173542,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2
+          ],
+          "n": 117,
+          "accepted": 4,
+          "rate": 0.03418803418803419
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3
+          ],
+          "n": 115,
+          "accepted": 5,
+          "rate": 0.043478260869565216
+        },
+        {
+          "seats": [
+            0,
+            1,
+            4
+          ],
+          "n": 117,
+          "accepted": 4,
+          "rate": 0.03418803418803419
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 6,
+          "rate": 0.05217391304347826
+        },
+        {
+          "seats": [
+            0,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 3,
+          "rate": 0.02564102564102564
+        },
+        {
+          "seats": [
+            0,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 5,
+          "rate": 0.043478260869565216
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 7,
+          "rate": 0.06086956521739131
+        },
+        {
+          "seats": [
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 5,
+          "rate": 0.042735042735042736
+        },
+        {
+          "seats": [
+            1,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 4,
+          "rate": 0.034782608695652174
+        },
+        {
+          "seats": [
+            2,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 5,
+          "rate": 0.043478260869565216
+        }
+      ],
+      "available_item_subpanels": 1158,
+      "target_item_subpanels": 1170,
+      "min_items": 115,
+      "max_items": 117,
+      "pooled_available_rate": 0.04145077720207254
+    },
+    "Harv|rand|4": {
+      "rate": 0.019100706057227797,
+      "items": 117,
+      "subpanels": [
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "n": 115,
+          "accepted": 3,
+          "rate": 0.02608695652173913
+        },
+        {
+          "seats": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "n": 117,
+          "accepted": 1,
+          "rate": 0.008547008547008548
+        },
+        {
+          "seats": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 4,
+          "rate": 0.034782608695652174
+        },
+        {
+          "seats": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 1,
+          "rate": 0.008695652173913044
+        },
+        {
+          "seats": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "n": 115,
+          "accepted": 2,
+          "rate": 0.017391304347826087
+        }
+      ],
+      "available_item_subpanels": 577,
+      "target_item_subpanels": 585,
+      "min_items": 115,
+      "max_items": 117,
+      "pooled_available_rate": 0.019064124783362217
+    }
+  }
+}

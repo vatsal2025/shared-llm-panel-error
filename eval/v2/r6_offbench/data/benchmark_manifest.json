@@ -1,0 +1,40 @@
+{
+  "coverage": {
+    "mmlu": 15858,
+    "mmlu_pro": 12102,
+    "gpqa_diamond": 198,
+    "gpqa": "failed: DatasetNotFoundError: Dataset 'Idavidrein/gpqa' is a gated dataset on the Hub. You must be authenticated to access it.",
+    "truthfulqa": 817,
+    "arc_challenge": 2590,
+    "arc_easy": 5197,
+    "openbookqa": 5957,
+    "sciq": 13679,
+    "commonsenseqa": 12102,
+    "hle": "failed: DatasetNotFoundError: Dataset 'cais/hle' is a gated dataset on the Hub. You must be authenticated to access it.",
+    "squad_v2": 142192,
+    "nq_open": 91535,
+    "triviaqa": 173538,
+    "mmlu-redux": 3000,
+    "mmlu-redux-2.0": 5700
+  },
+  "total_rows": 484465,
+  "base_sha256": "bcac409391a3c2dc2cee965e7d707580a534e174e733394332622f23d33aceda",
+  "extra_sha256": "88776bbbf773b039310172afbddc6163b8b44f209f43ead990b41484fe44b6f7",
+  "ngram_rules": {
+    "13": "candidate question plus options against benchmark question plus options; any common contiguous 13-token span rejects",
+    "8": "maximum over individual benchmark question-plus-options items of matching distinct candidate-question 8-grams divided by all distinct candidate-question 8-grams; fraction at least 0.5 rejects; fraction is zero when the question has fewer than 8 tokens"
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "stored_dtype": "float16",
+    "normalized": true,
+    "threshold": 0.8,
+    "benchmark_question_char_limit": 1000
+  },
+  "limits": [
+    "GPQA main/extended and HLE unavailable (gated)",
+    "GPQA-Diamond contains question text only in the inherited corpus",
+    "MMLU uses test, validation and dev; Redux/Redux 2.0 use locally cached test sets",
+    "Passing this corpus does not demonstrate absence from all benchmarks or training data"
+  ]
+}

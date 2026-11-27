@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "linkage_sha256": "a047e6a182f3c6684146117d1c8d4e9ae90bc75f022a0e1a5a32ce86ada8c487",
+  "gate_sha256": "0fa6fab97bd7c48306341e8360236db0bede54e661b945ecff75ffd5110c9386",
+  "finite_cohort_sha256": "0bcc214ccccfa0ab965e10d9c7022e43cd52f4d91166f0687d71fd5e507b2861",
+  "saved_verdicts_sha256": "624eba25d034137d613bc6adbc4548243e1bf05d46592870119028295da76535",
+  "resolution_sha256": "18610e8e429006090d406b35de812ed265f2fbe26475f95698d187a3047ec3b2",
+  "test_sha256": "250c5097af01567d9f39816f7000906f4c3a1e2cea5a80fe088f5b2e130d6d43",
+  "synthetic_only": true,
+  "empirical_outcomes_private_map_or_final_labels_read": false,
+  "actual_final_human_freeze_exists": false,
+  "deviation_sha256": "654731745c3402aa10c2407f3f0b86462ead9dbe0f452b417a80fb6182d483cd"
+}

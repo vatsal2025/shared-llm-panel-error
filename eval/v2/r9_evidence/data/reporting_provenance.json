@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "metrics.json": "38293fce7e7489719cc481ae6f63b0be6fb1fc486bb906bdd0270ca00196dbc6",
+    "source_audit.json": "f617854f876f10a9fd85f103cbe58e1ac6c2bd542b7c56ebbe21d9fe06bb0a9a",
+    "analysis_provenance.json": "51e9b105678a3ef2320c4f527b98b0bf4089e047a48074b5f00afc9e971019fe"
+  },
+  "report_code_sha256": "8c3f5ef3868d6554cb48175e96b395cb04c344d425df71d3e4a6dde8b1706f9a",
+  "outputs": {
+    "numbers_source.tex": "8500947a248475811b24bb2c60c1325b8df1b2bc7cb2e0a6f5dfb2bece15b881",
+    "results.md": "c4aac87f76a4e8206d7b83eb32b514b3682ead7fe392a608186a171fddb63f42",
+    "data\\reporting_summary.json": "a974f2278e3dc10ab3c8af01751e492f8cb59b59b4c65f721dfb75ab832715f0"
+  }
+}

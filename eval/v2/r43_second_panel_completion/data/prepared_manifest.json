@@ -1,0 +1,24 @@
+{
+ "original_inputs": {
+  "eval/v2/r29_second_panel/data/main_requests.json": "f77e484c23014a5548f79245d504a80022651498850236e0479f8ca05862e610",
+  "eval/v2/r29_second_panel/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "eval/v2/r29_second_panel/data/caps.json": "2ea1333a3581753416723196ca46b6d775ab4a48da4ee627187a9312c1beb804",
+  "eval/v2/r29_second_panel/data/collection.sqlite3": "8751adbbf73a8caa7deaefd26780f1bc7b5869803d522f32af2388751341acf0",
+  "eval/v2/r29_second_panel/analyze.py": "d47c30b6325414fe7ed7c84b9a069d9b8955a2df349168831e0505f5a8a37468",
+  "eval/v2/r29_second_panel/collect.py": "a8e2c1915eaf7fa3989a230f1f33baaf5cd3b9ffc530dc1b1051c1acd3cbf9fe"
+ },
+ "requests_sha256": "b7dffde42aae79b1287f1d39c3a79aa8b96bf0ed675324e1d1c4cba6da3a4481",
+ "protocol_sha256": "9cb6905247be49eac6df4bca7077e4cef9f9642faa5e0fc927aee9f63bcef3b8",
+ "preparation_code_sha256": "04317d692b2f84a9ac778e67f18e80612954895a0f0069c27db1ae7a5913dddf",
+ "analysis_code_sha256": "e2a41511f27be20dc969d7a628700f1364d41db93cbc0d6cd08d00323ab5ab7b",
+ "collector_code_sha256": "4f2a84b883a21b2ca2627a4e4a1d6d1fe332caac186b37e0a4bad4b3de502d36",
+ "inventory": 8298,
+ "already_admitted": 4969,
+ "remaining": 3329,
+ "remaining_by_model": {
+  "cohere-command-a": 1858,
+  "mistral-large-3": 1345,
+  "gpt-4o": 126
+ },
+ "outcomes_collected": false
+}

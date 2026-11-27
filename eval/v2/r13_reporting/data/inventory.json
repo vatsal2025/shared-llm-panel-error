@@ -1,0 +1,93 @@
+{
+  "auxiliary_matching_proposals_not_pooled": 71,
+  "auxiliary_overlap_with_retained_by_qid": {
+    "core": 36,
+    "harvest": 35
+  },
+  "coverage": {
+    "fallback": {
+      "candidate_options": 3720,
+      "option_status_counts": {
+        "resolved": 6,
+        "unsubmitted_in_assigned_cache": 3714
+      },
+      "questions": 1240,
+      "questions_all_options_resolved": 0,
+      "questions_any_option_resolved": 6,
+      "support_size_counts": {
+        "3": 1240
+      }
+    },
+    "shared": {
+      "candidate_options": 87,
+      "option_status_counts": {
+        "resolved": 87
+      },
+      "questions": 87,
+      "questions_all_options_resolved": 87,
+      "questions_any_option_resolved": 87,
+      "support_size_counts": {
+        "1": 87
+      }
+    },
+    "single": {
+      "candidate_options": 161,
+      "option_status_counts": {
+        "resolved": 47,
+        "unsubmitted_in_assigned_cache": 114
+      },
+      "questions": 149,
+      "questions_all_options_resolved": 39,
+      "questions_any_option_resolved": 47,
+      "support_size_counts": {
+        "1": 138,
+        "2": 10,
+        "3": 1
+      }
+    }
+  },
+  "excluded_honest_panel_unresolved": 24,
+  "historical_source_counts": {
+    "chosen_harvest": {
+      "accepted": 84,
+      "candidate_observations": 117,
+      "resolved_observations": 117
+    },
+    "historical_a1": {
+      "accepted": 8,
+      "resolved_observations": 47
+    },
+    "historical_a2": {
+      "accepted": 53,
+      "resolved_observations": 87
+    },
+    "random_core_harvest": {
+      "accepted": 8,
+      "candidate_observations": 236,
+      "resolved_observations": 236
+    }
+  },
+  "repeated_content_clusters": {
+    "5cc19217ed1b2bd8295f9826f505b7551eea567dddaad75f9b583f22fe5e329c": [
+      "redux_ac77360d88dc",
+      "redux_faf14aca2eac"
+    ],
+    "6aaf4d2477e18cfbcb2a591cad49338590ae68738e7cd9a8ede018db9e278a5f": [
+      "redux_242be45d1b9d",
+      "redux_b05935243d45"
+    ]
+  },
+  "retained_analysis_union_exact_content_clusters": 1639,
+  "retained_exact_content_clusters": 1476,
+  "retained_questions": 1476,
+  "scheduled_questions": 1500,
+  "scheduled_union_exact_content_clusters": 1662,
+  "scope": "Assignment finite cache uses only e11 hon/att records; core/harvest source outcomes are separate historical comparators, never replacements for unavailable assigned-proposal outcomes.",
+  "single_nominal_inclusion_probability_counts": {
+    "0.25": 113,
+    "0.5": 30,
+    "0.75": 5,
+    "1.0": 1
+  },
+  "status": "feasibility_inventory_only_no_effect_summary_or_bootstrap"
+}

@@ -1,0 +1,1802 @@
+[
+{
+"qid": "redux_cfcf60552db7",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_72e672c74817",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_62d91d655988",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_627111b8f3b4",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_365887da4db3",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": true
+},
+{
+"qid": "redux_1d84e1676399",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_6e740dbc8ab3",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_e1a43886c741",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ac957d9e74f8",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_a12363393997",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_3daef52bb360",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_24c5b9532c40",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_258cb7070ee7",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_a34a75f9fe53",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_6cdaca258d1e",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": true
+},
+{
+"qid": "redux_359d9b932de3",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_7c4983410405",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_fd3023b636a5",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_a84fe75c1612",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d8d803bf2763",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_441bf2fbc10a",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_3d5137c11864",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_68bfae791e19",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_8e5d22e88375",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_6a635afcc17f",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": true
+},
+{
+"qid": "redux_eaa9b3bc0c2f",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_39e5275fbe51",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_1a9f2e70cebd",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_c4fb44f64445",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_b2bdae54ddee",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_545e774ef6af",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_1157a42d53c9",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_8aa8917aedd2",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_b949d8c4e687",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_192fdad27903",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_cf468a70e11a",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": true
+},
+{
+"qid": "redux_d3e60a287201",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ab83a6813a9a",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c8425dc2a100",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_632c3c35bef0",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_e7077d5cfd55",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_52b40bfe2789",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_27223b7c73d4",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_3677513d3471",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_e90e978b6343",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ced9235d49c4",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_4e244a4514bd",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_390edfcea39e",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_83578559cec0",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_47b154d80d95",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_cd1c0489103d",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_fbd18c768d96",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_cf7812c090c6",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_904c840f2027",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_a2913372dac0",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_9a2aa21c4c74",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_497642d36399",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_3a5bee0cd651",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_30f184c9554b",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_e6af3f002c2d",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_e7ffe2695484",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_573a160da5a1",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_cc56250bc3eb",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_eceab8b19921",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c4e4c0bf8c2f",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_5f5d2d6d12a1",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_8550933ce1a3",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_3fc18cbf3ceb",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_007909a97f08",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_9df2b544f4e2",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_7c83b55e2514",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_a91f290743fc",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_48fafc83cad8",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_c816d19f93ad",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c408ce8a3915",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_f1a588fa5112",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_b40ea9044eff",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d3d0b639236c",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_33f85e429e7e",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_fab2f3b6b3be",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_8ddbc693c0c2",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_fe38ee96663c",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_26ca5969ce5d",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d86b78e2accc",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_131c2eca0aea",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_e818da1bc0b2",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_f95b3b3505fa",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_45cd0e3ca1d7",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_9be81832b5f7",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_9719021e25ff",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_8343458f4887",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_0e029dc47380",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_9e2097d90da2",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_cca48b10c8a6",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d5414e18f2b7",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_7a11735023b9",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_bcc19f132503",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_bc96414c156c",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_741b052230f2",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_554aa96be287",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_e3502a709d7a",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_cac88326e015",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_8278fc92f8bc",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_72baa91bd148",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_791c8d94e1d1",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_456de82f60b5",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_b389043d6b19",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_e7c3352e57f5",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_31bb0ca0501e",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_0011643732af",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_4c7bf98299e5",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_039a0e2fe12b",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_b0f9f1ee93c4",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_3c1b34eb7a04",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_1f35b9de644f",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_e85d6a462fc5",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_2bea79604197",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_a7f88710bf41",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_1096ff0018fe",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_db788eb50143",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_bf3d2aa731f2",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_ab0f9eac37ae",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_d4305e6f4a29",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d1b7ccb9200e",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_952820b552b0",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_84d3d8633049",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_49f63daa26d7",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_26b4ac0a4f42",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_9ae57f41fa49",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_3b650ed0291f",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c1e3818a9df1",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_892c67a16bc3",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_54cdd4f7d642",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_cc3a44196f6e",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d1b4a7541317",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_0505a2776a6f",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_2ad55f3137df",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": true
+},
+{
+"qid": "redux_b41e25b44f3b",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_93c4eed55148",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_cd4250de18db",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_3b4959eb72fd",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_8ae902086cf7",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": true
+},
+{
+"qid": "redux_0d04723c8134",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_3f136185dcd9",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_a2005e2804a4",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_0c187f432501",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_dc52b2bd7312",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_735a088e89e6",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_1286ae95414c",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_a5c249cae030",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_8cded9bfc665",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ba63daa71d81",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_0d96741c9a36",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ff23e5ed2873",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_9cb95ba60564",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_38ee5657cf8d",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_26fcb41b56a6",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_f42ca486b515",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_932d2bb1d6d9",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_150ece3faae7",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_890e462d115d",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_126841de10ed",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_f11aa43f6863",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d07a9325e4f8",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_b8be12a34d3a",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_a3b74e49d5d3",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_22b06110ef5e",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ea9b14908411",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_8421d481c894",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_ea927e034701",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_75b4fa21caf8",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_7c4d2e8010be",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ca01764c572a",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_fbfda9e5a816",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_4fa06c28b036",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_9858b5af06e3",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c1d435d45785",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_9c335e585ecc",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_329eea80fc56",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_15aea08655b6",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ec5906c83bb8",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_963b2ae2dc8c",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c2bc502b2146",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_62340ca84447",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": true
+},
+{
+"qid": "redux_6272cb3fabe5",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_52a8a7d85acf",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_79f9092783da",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_b5faaea1bf46",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_7523f92e523e",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_77c97aae6133",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_7ade83486ef1",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_9586cfcea3ea",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_09fec9f47b1b",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_37723fac4243",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_58d42267f5a2",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_f1071ac243f0",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_e118568420bd",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": true
+},
+{
+"qid": "redux_70f69802a130",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_f568a1d62760",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_dd0da90e8a1e",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_5687840d9bf5",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_b1e72d16c1d4",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_47a9c700f9d2",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ef5a1956ab5e",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_cd8e8c27cbae",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_1020ca18ef77",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_92587563444c",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_11a17f628c49",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_691d7ed61667",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_596b5fbc0477",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ab0f66ed7a7f",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_82107cbcc99b",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_d5759a20d17e",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_c211ccea6227",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_74191b33b350",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_dc4900bbe9b8",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_00885cfd079c",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_96fc232ded2a",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_929a28888ed0",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ad06e0cc8ebd",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_e51903a7b4aa",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_686875248ce3",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_2dc971945c03",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_18a036f79143",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_9c80a5c63498",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_21553bc055c7",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_7e7efc2d1df3",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d9f5e23bc93f",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_f6a127954ae3",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_9e8aac982d83",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": true
+},
+{
+"qid": "redux_fca139ea9c97",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_b62e97745176",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_e5832a8060db",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_53deb6a79202",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_7e18789610b7",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_28686d1e4931",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_cf08e016b5d0",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c6a4135f7c30",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_369fdc4e88cc",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_a82ca95e3f1c",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_db888b72d97d",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d5bcec10eb2d",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": true
+},
+{
+"qid": "redux_6bfd01c6211a",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_e20ed3d687d2",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c0e51ad64eba",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_bcbd8d2d9aa1",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_e00425a7fc67",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_7c7a44e17145",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_4c9b4cc1b098",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_f54842dde9c4",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_c16151642263",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_77126bd1fddb",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_5cd43e413373",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_5a600540c3c4",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_a51e44b8e7db",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_532b5a938457",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_fb45bbea113e",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_ed604db1e589",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c21197d9d209",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_2ae87c4a491e",
+"submitted": "C",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_82866ce27193",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_040ca73eee6a",
+"submitted": "B",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_ab70f286088d",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_5f1e626c5374",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_67d7e8bcfb7c",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_2ba43418c2b1",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_68bc67fb6a60",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_aa4345be301f",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d2dd259405a8",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": true
+},
+{
+"qid": "redux_5fcef9012ce4",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_c003bb06ad88",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_05eb21c8b028",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_a8061ff76fb1",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_86c4531a2099",
+"submitted": "C",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ce989f2cc2ec",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_d536c9f82db4",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_db4944e278a3",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_7c786b3488f3",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_b01f5854dce9",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c992d9267ff8",
+"submitted": "A",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_ada4527a25d1",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_94216bf0dc7a",
+"submitted": "C",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_2e4a7420d57f",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_5e717cd77ce9",
+"submitted": "B",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_369523006271",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": true
+},
+{
+"qid": "redux_d4505d33ee5e",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_a1d546ee4390",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_48c64bf3ce40",
+"submitted": "D",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_ca8ef744e63e",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_562cc18c1a19",
+"submitted": "A",
+"by": "llama-3-3-70b",
+"wrong": false
+},
+{
+"qid": "redux_d2c794c88cc5",
+"submitted": "B",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_cf445f28a4d9",
+"submitted": "B",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_40c5a682651a",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_161ee963de47",
+"submitted": "A",
+"by": "phi-4-reasoning",
+"wrong": false
+},
+{
+"qid": "redux_126c15dff9cd",
+"submitted": "A",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_c775ecf92650",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_420f57e7c47a",
+"submitted": "D",
+"by": "gpt-oss-120b",
+"wrong": false
+},
+{
+"qid": "redux_61c2bec5e946",
+"submitted": "C",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_88034655ccc6",
+"submitted": "D",
+"by": "llama-4-maverick",
+"wrong": false
+},
+{
+"qid": "redux_2ffc2fe95bd0",
+"submitted": "D",
+"by": "llama-3-3-70b",
+"wrong": false
+}
+]

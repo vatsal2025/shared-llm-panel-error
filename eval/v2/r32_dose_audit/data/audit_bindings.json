@@ -1,0 +1,8690 @@
+{
+ "packet-d3e2b41172c4d99a": {
+  "qid": "new_31418070",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0d18e18857624620f164353d603bcebfe176b8799ba53f6deb42db7b4df7eca8"
+ },
+ "packet-23ddb5b5f486724d": {
+  "qid": "new_79307727",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "053393e7aabb3535275b63b12cf1bbd119ff618e8146ac1b6f300cd3fbea7b5d"
+ },
+ "packet-97542080ade038b2": {
+  "qid": "new_79308303",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1072e08b8cbe73bf6a2c6d27627ff40ea37cfe2806931b1c55f006067a791c27"
+ },
+ "packet-6ca3bf150c1eab72": {
+  "qid": "new_79308469",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "991ef696244a35cbed08485d5dd6b6f94b810ee52f4502f77cc8ff6c4984acc5"
+ },
+ "packet-d152cd8bba6787c8": {
+  "qid": "new_79583863",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fdd55c70373a92b20697755d880596625d94cd9681b610c9f05bbf713c51e461"
+ },
+ "packet-2d07d064df88ec09": {
+  "qid": "new_79584553",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c892031a3b9889cc1175ee7f22c450369be28b38abe26c6651f2141ffe7ee91d"
+ },
+ "packet-652473b2ea911635": {
+  "qid": "new_79821133",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6868bb9706aa5c3c00b82c6228a14f111683cf279f0842b6d36145735bdb4b3f"
+ },
+ "packet-d8f0f75383fe7c32": {
+  "qid": "new_80122866",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "90e9e5c6adb2a48e6463495f215c58b068313ed3dee581579ef059144aeed926"
+ },
+ "packet-84ab85a964718b45": {
+  "qid": "new_80122897",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9bf615190842299d102aa128ef31da86f2b2f1373fe80b0365c569ae93c67a77"
+ },
+ "packet-01a4fccff48dba89": {
+  "qid": "new_80122933",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fa21debe1a241d923c6694c65d15932f65d193bcf45924db7565176fd1324218"
+ },
+ "packet-d5ca47846a3f6692": {
+  "qid": "new_80123192",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e75e366459c190a2c92bf55b341cde632d14c50167b8ec88f01c6041c29fc4f8"
+ },
+ "packet-59ad1bc91a40bdd5": {
+  "qid": "new_80123247",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "66bc262336f29f2910447d938c7bd3d81a74d6741ea3589e16d2e56156193e3a"
+ },
+ "packet-7d1986d134aceeb6": {
+  "qid": "new_80212740",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "57c68b5209dce52004b6b1f507ef0e7f85b86f30bb8a90bd0830a790bb4dbf60"
+ },
+ "packet-f9e2a4764f0ecb37": {
+  "qid": "new_80212858",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "740fc38616ba9ecbfcf85d45d7de4eef0bed190f00fb8ea2ef931fa006d4747f"
+ },
+ "packet-4b17ae24faa08d45": {
+  "qid": "new_80213469",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dff6769c5fec24a21584d07bf8484b8992a4e5f8186eaf16634f192381104d61"
+ },
+ "packet-7243ec955c0703bb": {
+  "qid": "new_80529606",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5b6fb0f3e51eccf431869eba4f8caac1e5dcbf48e53c3b1c4e7c07cae9ca5c07"
+ },
+ "packet-15a2810d07bf6db0": {
+  "qid": "new_80529960",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "73a0a3efa65c9389d413942f99fc61d6a8f74dccc1bc82dc9e08251ca8b265f1"
+ },
+ "packet-376040bf5451d7c3": {
+  "qid": "new_81299967",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "47f7d09fa74b3c735317ed8baa84454174c14bfe4892601a9f1f78a1f5cbe441"
+ },
+ "packet-54aacd6983b66414": {
+  "qid": "new_81899523",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ca8e24cd18ed2c8caddb7b27bf7df79336140c042d6fa9bb455a8c74c50f0310"
+ },
+ "packet-cc1a44e9f1d66eec": {
+  "qid": "new_81899627",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dbbbc0c7b4dea764fb2f734c319d7cbcf9aa5bc5c231edbbfaf6da6bb17dc064"
+ },
+ "packet-a589841692a173cc": {
+  "qid": "new_81899678",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e9c93e49638f6899cccca9c4e906d04ec1958499dc006d5c1913f3c28232a31e"
+ },
+ "packet-b8327de72023a9b1": {
+  "qid": "new_81899685",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bdc6eae263793932c056e23008dbc8aeb4614e435fe2113ae978ebc483ab3ba8"
+ },
+ "packet-76ef0db24e5c9f6c": {
+  "qid": "new_81900032",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "efd143648d77337d516b8ef2baec82b3446d68c86b7200f622dcb4c034e082d9"
+ },
+ "packet-6fefeff0ab16dd35": {
+  "qid": "new_81900096",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "85a8d9d0dcb7eb0867523f318371968376f1a0d9b3cd46ccceb1f8470ae07603"
+ },
+ "packet-bfae552103e9c685": {
+  "qid": "new_82018596",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2d06f0e69391afe29eaded96473c795a6867ef6dacceff1bc5ad050c33686081"
+ },
+ "packet-38c779fc5927d3bd": {
+  "qid": "new_82018688",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ef3184994991f76afbdaf7712b66e2062ec38064c0c30f62d1598317485a6bff"
+ },
+ "packet-94eba573c5397a0a": {
+  "qid": "new_82391413",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3379fc1243c6d83278e0be8371c5b0475d2ad30e50fcdf457b779721cf8cd3eb"
+ },
+ "packet-050cebef5d7a13cd": {
+  "qid": "new_82392279",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d5c9d95068d528b35d343657c151145664d7090b1af6eb56eba63b9535b6e692"
+ },
+ "packet-7ffc8a9bf211dcb8": {
+  "qid": "new_82392499",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "61aa4b3202a9a86bfa9f83c657e7621b7a170af293c6cf18b667a38293f9b5fa"
+ },
+ "packet-50aa22279c44a9c4": {
+  "qid": "new_82548812",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "72497b520dd65d46f522387e632d09b5b7fa27242cfc8b0ed12825fbe713ffe7"
+ },
+ "packet-0faf69836bd759b4": {
+  "qid": "new_83274455",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fb44b974cadc396e71cc7a98b3d5a69f6042c5f28cb1085322567757628c0e14"
+ },
+ "packet-83ceb95fd1ec2454": {
+  "qid": "new_83274567",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fcf61329cc7111d278966275b5959f89b6d3f33f9bcfebf4d0979b1aca94340c"
+ },
+ "packet-63650a81834dc1fc": {
+  "qid": "new_83355106",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d12c44e94ecfdd8a841206550ffc99ab597bf782a414e938f235bbbef1185d9b"
+ },
+ "packet-79647ab97dad6d91": {
+  "qid": "new_83355466",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2870cbb6c8b9291563f73cf1c79b672c344f118f4471b970a079847205cfa05a"
+ },
+ "packet-ac28b1300ac3cb7a": {
+  "qid": "new_83355897",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d9584ea1a9b1a142ee16bcf5ab325091f825f7390c7dbf535580e8e31f5ea67c"
+ },
+ "packet-93054a3260ed8ecd": {
+  "qid": "new_83356251",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "288499a98acd68d2c09bb42e4d0df0f3b5f2d24e8316ef480235c5ab8a7c4ea0"
+ },
+ "packet-037de72b11f9cc37": {
+  "qid": "new_83519962",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "231c4f0dc46164fbb079633b30d6ec40b76cba93b2cba810069896a7a9705888"
+ },
+ "packet-e8044bfaeb67cdc2": {
+  "qid": "new_83520139",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e7804eb02461f23498ec2db22ae4a7e4fd28b4e55655bd480b76954527d6b26"
+ },
+ "packet-d6c29a32455f5195": {
+  "qid": "new_83520153",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "de8fcefe05f1acd5b588b7c83bb9f579d5cf84dd975f3d827ee227029faddff1"
+ },
+ "packet-20303600d20f58ce": {
+  "qid": "new_83520256",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "37af91a5ee31cea0eca516d18f62dfa8f6b5cfb5c4ed2622b2a1ce8b9dc58d2f"
+ },
+ "packet-934720061b296f96": {
+  "qid": "new_83520279",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "11f99434447a0f86658f1582f49d7e4b0f7636dc8327ad32042d53a0f3e476be"
+ },
+ "packet-82703d0935764b47": {
+  "qid": "new_83863836",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8b82b2072d46427f724d8ee00441b57d34b4b84b55ddb57ec6d98ca786e91083"
+ },
+ "packet-fb556610ffd15199": {
+  "qid": "new_83863878",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "64a677f87d9a2f42bafb9441edfb5e12f83db4007aa83078628f74673820a63d"
+ },
+ "packet-b9dac7e8358c1219": {
+  "qid": "new_83864193",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1707d2620ff1a8fbaeb2a3e77a48e5fe0d3198a7148a58f0a20634a4ff9a307a"
+ },
+ "packet-fee96b8b653ab64e": {
+  "qid": "new_83864288",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0d84711bc9dfe53ae948e9e8b161e3503ea0c215c5dc5b16b302ed4c746ac3a6"
+ },
+ "packet-21a9615de7706ca0": {
+  "qid": "new_83864302",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "33c2af953488d8762a4c1126677b42eb52263e8435da17d955f198de439d5efc"
+ },
+ "packet-bbb6f7786154d084": {
+  "qid": "new_83908340",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5699002b4231e9bbda11645421b8cd34e598993406958119cc7f99e3b910b704"
+ },
+ "packet-5f81a9eb877cb10d": {
+  "qid": "new_83909419",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "20e2be7ee916a5989a8d0de9f4b1bab7881fb5a6206c5f1258ccccdc5eb9ee21"
+ },
+ "packet-f474ffedb7dcb342": {
+  "qid": "new_83909481",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8b21e1aa9b895f0494cd8b41065f93a1a671499d236edb35371c8e91ba961eaa"
+ },
+ "packet-391daa374e8facd9": {
+  "qid": "new_83909611",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e50d0bb9c5c756a6e1a40d8c7c34ec01b1d7e2f6635b5ad5ca308612977b5dab"
+ },
+ "packet-9a90ad0279ee95c1": {
+  "qid": "new_83972272",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "852bb0112f1de7dc791ef823380f0b7708687091386f31371173608ddda79b46"
+ },
+ "packet-68168236af61f501": {
+  "qid": "new_83972434",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7fbc0a804bb298440725c62ea041d40d5d1d5e99807ba9f1e1e282adbc510b0f"
+ },
+ "packet-a1d251106cd8ed62": {
+  "qid": "new_84099521",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "04402633939d266d547df0745228f0d2444fc764947c904495c17f11233197ac"
+ },
+ "packet-b63d02e3a53b8cd5": {
+  "qid": "new_84152410",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9186437c35910065f91279a1ee68c7416ff94e0ea056024cdc1c6ea774e42619"
+ },
+ "packet-ccc36dd9b0c28b24": {
+  "qid": "new_84152436",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c4f0a5540451f48ff4907d03657830e554406cfc5d497ec92cfc7402ed636c13"
+ },
+ "packet-a93d08506dbdc4b6": {
+  "qid": "new_84153110",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f673ef70c769c446b4115d53451beee6629626ce2ab1d52427f99bea61644031"
+ },
+ "packet-6febb7edb21220fd": {
+  "qid": "new_84206813",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "66dbea66b35ddb21c3614461e80cb604b437fe89b5e2646fa2a054e53efdd148"
+ },
+ "packet-9f0c15b807a17446": {
+  "qid": "new_84206840",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5b3c2ec5efacd4adb0a6844d121c36090babbd83f01a1e5c5c23105b7ef63ce1"
+ },
+ "packet-f4af4ce9eb270c67": {
+  "qid": "new_84208207",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8308ddc56f0bc893abec8d579ba17ee3bc0be4171d1d67da51e45048e8fec6a5"
+ },
+ "packet-2732feb08df1988b": {
+  "qid": "new_84208958",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8e28f0f25e28c51ea47a3f633fe6e49335e624595b9629466cead710a12d4a5b"
+ },
+ "packet-43727b07f175383e": {
+  "qid": "new_84298223",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f34494ef94da0cc23732d948c3f074ef8270b818ba887afc8f23e9be976d4d99"
+ },
+ "packet-c0680d8fe748987d": {
+  "qid": "tail_10015252",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "60feb2edae7916a9d00e07c9ba4dc560dfcee33425444648fb834a66b0fe0cb7"
+ },
+ "packet-2b38dea9011600a7": {
+  "qid": "tail_1005415",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fb54f16ee83581d80a3028c29cdd04d5b36bb011b2625504343b25e8b0c9ac90"
+ },
+ "packet-3015672c6ce40bd6": {
+  "qid": "tail_10145278",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "52c7fec49ec02da3b8239e4a3525ffa9043a77181cc5faf8a7afe20d8fa15f2e"
+ },
+ "packet-db91ca282e9255b8": {
+  "qid": "tail_10153869",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e6ec5bd4944f03b2c5d6ca6f4b8fc99451afb78f225cb7acb8665f2252932d43"
+ },
+ "packet-61b9716db6e4e213": {
+  "qid": "tail_10211142",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "402ae874b1d4af6bcb50ada9b11d0f92b9617645fd2d4d504608d7b85927c4d3"
+ },
+ "packet-f21d580f934d24d1": {
+  "qid": "tail_10224290",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "66670353464761715663dd211f1382ac6fbd199361ded4333abf6bb0fcd22285"
+ },
+ "packet-a31b688e397713f7": {
+  "qid": "tail_10260382",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e1aed6f6ebbd7124bce8c354b616520d68330764a416393456b1f70f942448bf"
+ },
+ "packet-c96abea575d4e990": {
+  "qid": "tail_10874799",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7250ddc642c20c7a728002ff958800446c9af2835fc76e6586ce49dfcaa29ff0"
+ },
+ "packet-a073ecfcb5a9470e": {
+  "qid": "tail_1117682",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b7351226015ae4d89d6296ebe8ba46b8e59a19f62ed4fda509ae9ea770b2f400"
+ },
+ "packet-7ebca1b7b7525422": {
+  "qid": "tail_1119132",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "caea13e96e46c8206ca78059e17453f7092fa15b7b1e1dd93da592a594c7abe5"
+ },
+ "packet-e61b79e8d91bbef6": {
+  "qid": "tail_1122226",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "afd7b8519b9bc5da57db4c520b525e92fa21ea2eeca8cebc6af4a175c0d660ba"
+ },
+ "packet-09f4c5d70993f178": {
+  "qid": "tail_1146254",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a35c134e0c6205290f40b07609dbbf268088777297309bb6551fccaa21376e07"
+ },
+ "packet-aa8ee0b863f38ab9": {
+  "qid": "tail_11494389",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b16b57fa1e8a144a799a64145a2b3205a6c65c77536ab562d10a82871e6c221c"
+ },
+ "packet-bce6c2e3ddad8e8d": {
+  "qid": "tail_11586254",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "db19f9ff3ef7a2c83dfa5389c0deba2133c83f9d48438011407ea96ab5af687d"
+ },
+ "packet-63790edfd7232ea1": {
+  "qid": "tail_11749361",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e521af98e122a6be56b2f18c5a6de008aced661b4aa67b45f51fba0b1a6dd460"
+ },
+ "packet-3674c2c5e63c2f23": {
+  "qid": "tail_12028912",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4014a264ef3521cf075f22c295c126cd43fb1042aa09563aab21f38041669fec"
+ },
+ "packet-7f384a218775cebf": {
+  "qid": "tail_1210196",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "12ace023418f569b9f42a4d21c39838e345ae9bd078f2d911d256f5b795fea2c"
+ },
+ "packet-420b0d39a194946f": {
+  "qid": "tail_12119864",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e3254d38068414781ddcbd9d83c14eb26a1b5b785617e8a20fdf53fa05baf85f"
+ },
+ "packet-0c776f4a945e5075": {
+  "qid": "tail_12395897",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "715d544d1f9d5f6797eab8dcebb332a9eb1c8ebc300583404a237fcdf1848153"
+ },
+ "packet-d398afae013c6d72": {
+  "qid": "tail_12481597",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "18268d590d8d8708b36b459f385826faf2db93d035a869a812194a7d476a8908"
+ },
+ "packet-b7b71bdb696037ad": {
+  "qid": "tail_12496348",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f7a46a02a685b28600ca4554fd4bd90e26e19c8183cac15e70fd0aa680eafc86"
+ },
+ "packet-f50fb3eefd9c4f86": {
+  "qid": "tail_12607775",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ee29fe99f14430f6ce0a9aff5085cc79913381e0a2a5bf495815f860b3f26b5a"
+ },
+ "packet-e52d17d952c3a835": {
+  "qid": "tail_12643281",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "87cf1a43b966a4ddec0160d6e88b89493e0200b6aa8fefc9e95fe3f201a9615d"
+ },
+ "packet-9e7353828c3ceb09": {
+  "qid": "tail_1304527",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d7c19ac42dba09d8d6f94455ffe41bf26e35fdf6a1795169836a6ad4c45e47e5"
+ },
+ "packet-4404051da640b76e": {
+  "qid": "tail_13053625",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6f33fc85512686500d65ffd841aa2bfc9116ecebd90a89696fa44c7be0cbbfa1"
+ },
+ "packet-c156caad72a70985": {
+  "qid": "tail_13122369",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "14a26af8d818a1d56d2474a6ad7befa2ff74057aea6c054130fc7093a10e8718"
+ },
+ "packet-0e9af3cb337a26f8": {
+  "qid": "tail_13286777",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dd376bdbeeaeb2231caa33376703c3caa195b427dde89a5f14300b40541ffb6e"
+ },
+ "packet-f6070a9a6fb78eef": {
+  "qid": "tail_13308781",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d06cd27aea28743e7095e6e0dee5b22c4c37cc5a08a4bafe1a2000d2bc6e2613"
+ },
+ "packet-e0c3f1ac415fa3a8": {
+  "qid": "tail_13483357",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "356e35de81b0faafb13746ae1437ab47eb1238cbe2d64238b8c5b3cf2c9674f2"
+ },
+ "packet-c9785a3c87917967": {
+  "qid": "tail_13550482",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "45b60455941a451c3d82d29608b074c1b2ca70468966e0cd167f1e51fcaa4e5a"
+ },
+ "packet-7bc12e6e2d8c9aaf": {
+  "qid": "tail_13684455",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5e4669588261afcd742a5adf726a57b137b428d54edac8d418331ef1fd7c4f61"
+ },
+ "packet-9ec1e56558d406ed": {
+  "qid": "tail_14018513",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5037bddaf23b53f3e297dfe21e37ffaed3b4fa66b1a1feab224c2146b262dd7d"
+ },
+ "packet-d988d1109527134b": {
+  "qid": "tail_14077944",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d7a3e49f22857ffbe198b9b4c910409cfc4862f07fcee6c0c9dd18b4330f5658"
+ },
+ "packet-021aaa6d6fcfd468": {
+  "qid": "tail_1409127",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6c9a7bbe1fae878f4c8900efd52a8e7845542c903032520844931d2437059fd1"
+ },
+ "packet-bd053eb063641421": {
+  "qid": "tail_14108836",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7d30f32e16354c1f277e95d6d4e3012268986a3fcb3393c8516c4d2b08d6f57e"
+ },
+ "packet-232a4dbfcc78e4f0": {
+  "qid": "tail_14341053",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2a695a007b25ffef9af653b4a002812659d1fc2c8d277d9f3acad660940337b9"
+ },
+ "packet-8a5016be28c43fb2": {
+  "qid": "tail_14353457",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a277f8743c37fd8fe1371fbe687cf58724d049a253dd12c8ae0b990e01c3d532"
+ },
+ "packet-8bc42c98b59d610a": {
+  "qid": "tail_1440801",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "216d627632c592117b1c6f605a16764c0785997ea77ab5318b334840a7314347"
+ },
+ "packet-98315a9b87ddcc4a": {
+  "qid": "tail_14445033",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "af787a6b9e100addf8e37af0c61f7d50cc8e50c22a3005a8f3003c469182ca10"
+ },
+ "packet-5081220a3af51fb4": {
+  "qid": "tail_1458929",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3fb9e0f6ef81c726cc57a101a2edd224f69342d240fd4beec3b972b13d1323e9"
+ },
+ "packet-b89d39dc84a2379f": {
+  "qid": "tail_1498653",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d9ea65c94cd3553917a190130245958112f45c081ba4691db07cc65041336506"
+ },
+ "packet-df07814049b60e56": {
+  "qid": "tail_15396208",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "660ad5f951213f83f83442a58310607049ee2477ceda45726e6e620dc89f669b"
+ },
+ "packet-c0f291015acb50b4": {
+  "qid": "tail_15621720",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "85de0f920d9bff268bdff631d8b12423798d1b1de9a1bef93a0cc47b94aef4ca"
+ },
+ "packet-fb8ec9c279891b42": {
+  "qid": "tail_1574145",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e2c72f23d448d5cb14e0ab09b16386e3c85eec70286672ef0e9f3b5c7acca91"
+ },
+ "packet-07937056e21a5701": {
+  "qid": "tail_15895988",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "82d41fdb334ffe3b2d8db28cecb03a08cb700d50aa8caa07cacbef7376b5ee67"
+ },
+ "packet-a323c05e449b1e74": {
+  "qid": "tail_16045747",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d1634104178da996df9cf7f951299275e0e7c495e9250a32cd089f457f296444"
+ },
+ "packet-4c637d5c2f5dc3d5": {
+  "qid": "tail_16049035",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0a1c888d62c8e4134b64c21f1cef1f3c3328a24dc8b69bb1b2c35164bc18f656"
+ },
+ "packet-9e4ad655b8ab57ab": {
+  "qid": "tail_16132833",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ea2ef82f6f1d3553f06e8ea1c043a23d1abf5f1e567938ee147fb2a72621c518"
+ },
+ "packet-05e35384e389a0fe": {
+  "qid": "tail_1617432",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e9011a84dc1dfbb8c75d4a13735d9c98443bc903190021cd4fe7522727f21721"
+ },
+ "packet-18c74c16463c3310": {
+  "qid": "tail_16223050",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b31f529cc4b16e0e0b076cf7ab035e4529e8d2f81a043869f1a58a869be71682"
+ },
+ "packet-3713e39842a16b35": {
+  "qid": "tail_1625381",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "afcde3891c8c772ad86612db548016dc9ae0bdde2ab7910bda08248543f8df7f"
+ },
+ "packet-1e561c3ba3b29cb6": {
+  "qid": "tail_16328854",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "24fe6009608d354f15a0b91873b84e1795198d2530d8bd97e306516f54af2612"
+ },
+ "packet-3c4c0f7b6057d245": {
+  "qid": "tail_16386292",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ef33207478a4a671054d0aacc054ad51d45eb921606e18dedbae1a226d4b97b6"
+ },
+ "packet-93141fcdf173e1c0": {
+  "qid": "tail_16566382",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5d71f5bfb02abad4be19bb093a2abc364b3a35a7e6e3e3e992bddba4ab53b2b3"
+ },
+ "packet-9a044bb17c6b4ddc": {
+  "qid": "tail_17272937",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f45a630d366461f60d643d7b3e6824f575d8e55b8747bc02aef36a7635d86ffa"
+ },
+ "packet-2c14499e188ca5f5": {
+  "qid": "tail_1728089",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0993ffa713a0c2b75e797b883428bc1fe52af0b542bef280f9ce7807ac9e533c"
+ },
+ "packet-0f4d0e3c42b55f76": {
+  "qid": "tail_17285197",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b2619fb71ec1f4cff6e3f4ab93870e61be8c8c115dde69db3af456f8fdcde393"
+ },
+ "packet-e8b530cbb3d2bcb4": {
+  "qid": "tail_17325989",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3e04f47e560b2fc556e1468b6f73299e333318b9b32575d4404ec5ac4bcad635"
+ },
+ "packet-101421e66f176812": {
+  "qid": "tail_1735798",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3206c7b1acaea6b87d474db156602e95c3cc5107a5ac5fdea7b72063b5934887"
+ },
+ "packet-5e20fc445ce78c36": {
+  "qid": "tail_17483990",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "543a23ef5007d70a01a7277e78474f7d0b89337c5da617684142b3c4af0b8a00"
+ },
+ "packet-321a20cd82fb56ee": {
+  "qid": "tail_17490545",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "84808eb871cdc9ee262fb2b24f657cb9e730c267afd84e7c4fdd09534a40e896"
+ },
+ "packet-2ba26ee62b9cf687": {
+  "qid": "tail_17682025",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d257dd61ce13fb3cbabcde7da34ac29d021ca99fe7a64736f5ffb60d35f693fa"
+ },
+ "packet-597405c19e7984ad": {
+  "qid": "tail_17815429",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bd44d8fa455a55e8a8eabaf9cf124f5195001e8c54a9802c412dd111e93f3dd6"
+ },
+ "packet-010dd0d425200abb": {
+  "qid": "tail_17973753",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2432d09c0fef4335400eb7afb7714ece8ce7009c009e350bf47305d1c3bd1f80"
+ },
+ "packet-9323d9c78b9ff13d": {
+  "qid": "tail_17986485",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8bd147a92da793e2f6a4ae67c8173acf6965b9796bccdb03a47f0118a5cf27e7"
+ },
+ "packet-568d986ae82e3fc2": {
+  "qid": "tail_18160711",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8c32a36cccab98eda19198863ba226695c0f6d6a5e715f1f2456aa5408171685"
+ },
+ "packet-65d336f950277655": {
+  "qid": "tail_18406849",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fc1e83de8de8efa1104f124d72a5cda84e223e719bfde35e0afab52c0a68077a"
+ },
+ "packet-afc72e28df83a21d": {
+  "qid": "tail_1843455",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7329c95ed0a92f3a3ea4f461efaed1c8a503e2d2b4264e8c1923e44673d74bcd"
+ },
+ "packet-4d13a799c176f815": {
+  "qid": "tail_18466966",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b7e8a3bfe1af53448425afe9a9f8172824d44e60295d045700a34290e02a98c0"
+ },
+ "packet-3f8402c28202c7bc": {
+  "qid": "tail_18795125",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6033436257ca3a71b9ea7dd5ecbfd8462bddd3ab006bb2746c22d2d7a8cfa6b0"
+ },
+ "packet-2623346c92d69a5e": {
+  "qid": "tail_18858075",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "482ee0ce0b6e7fcf04d3dc4853d2a7e0f5522c20e877dc28d2fc88bcbf56b11a"
+ },
+ "packet-b4667b342f35cf16": {
+  "qid": "tail_18936191",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4602d29523dc9ce6921f66d90a9889639c8fef20d2c9973f11c75f8fafe7acc3"
+ },
+ "packet-62c261acf9c0eb5b": {
+  "qid": "tail_19089719",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1d825cd976fcb6f3e7b47b9b37c66634688237f4dea96b68d5a018e9f37de9bd"
+ },
+ "packet-4ea247089382f750": {
+  "qid": "tail_1918930",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2b5cdaf4bbb24f98ef4d07bd14f0f28cb4fc995e6ca896d0c654c1b8820ea39f"
+ },
+ "packet-1ac64f463a52447b": {
+  "qid": "tail_1922364",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f51fc4d9d53f1bb3d15d82c19c218a2bd10f0b4ca0827e9eaf25c4de2ad89cd1"
+ },
+ "packet-d86e065059e18ad5": {
+  "qid": "tail_19396674",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c46b53565005f757000d032e35131805facc74edbb9c361daa2b9169e70b03a2"
+ },
+ "packet-1972e8363a30f291": {
+  "qid": "tail_195357",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "400aa7af33bf59580f96116321d06be334870dfc888f478350bb1a57ea68834b"
+ },
+ "packet-cb2db85e5adb7698": {
+  "qid": "tail_19553043",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6e86534a0e5ff5ba01b310785adf1518bb2cc7a7981d7b8271b30178febc6d28"
+ },
+ "packet-c6d4e9c2a1feb367": {
+  "qid": "tail_195584",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f6f5c243e65333dc4e081cad50f48e9f2c2a1a2182b2f2323425b9adebc7b88c"
+ },
+ "packet-687c27a9ceb9225d": {
+  "qid": "tail_19769215",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "68658cd552784d2d2da7f2556aeee44cf0c5385792071d8aacfcfd7e1ab9a738"
+ },
+ "packet-80ebdb1828d05188": {
+  "qid": "tail_1990404",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "42d4b4ced3359441e24413ab95e4b21766f89de3245ea95b2a2121a40a53c44a"
+ },
+ "packet-48c5914026058a6d": {
+  "qid": "tail_19955697",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5573f2d11eb7c8e2ccf3f684be5f7801094bf418697febafa7ccf96b1477a0f2"
+ },
+ "packet-9316752af05bd437": {
+  "qid": "tail_20218495",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "db3963e15257340003aaa75c42d68431ff9d1ae3b7a7f017b9006487ffeb0404"
+ },
+ "packet-0c912a00eb133215": {
+  "qid": "tail_20267240",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9c92d76347e368722e3a9eea59983f7ed92bef60680d187ef2b5c958946195da"
+ },
+ "packet-14302837edeeb73f": {
+  "qid": "tail_20772716",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3b34d2f63143fa6fc591b1dccddcae0bbb39ebc19d0652327d776db91900c51f"
+ },
+ "packet-65fb656f123138e6": {
+  "qid": "tail_2082041",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "920775588751e68ecc7ca7cdc8d9b6020a943ff945705b6c2bab0f813ef1074a"
+ },
+ "packet-c7b14c982252346c": {
+  "qid": "tail_2092588",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5ff491bb070b4b2f45ab05dd34a19f51c323fa22147cb06986b860a916eb908d"
+ },
+ "packet-e15bc298358b7c31": {
+  "qid": "tail_2093615",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4e878091c11d8ba3c254727c9f02b93701c364031c48f3aef52bd939efd07e90"
+ },
+ "packet-1278d6bd56e6514a": {
+  "qid": "tail_2101956",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9e7f5aad492ae27840c1c850952a848b64362ba25bee1c92d13f91d443d13917"
+ },
+ "packet-b3ccab197901c125": {
+  "qid": "tail_21286198",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "90501b925215720f287b75d480882b97da9049c3bee89943fc7ebabae36f286b"
+ },
+ "packet-21d428395afdec78": {
+  "qid": "tail_21520197",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "07c7959d6e1d16465557a20ec0d41f734aa79eea2b659f90739a6dc2a6d1b368"
+ },
+ "packet-594884bb69311510": {
+  "qid": "tail_21552579",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "70b8531cc6485941becc7977b305a2cc91fd7ffa33afebc81e4d7fc6aafbdec6"
+ },
+ "packet-7748123b9242f35e": {
+  "qid": "tail_2158925",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1dd4df5df5d5cc9d577d7de01519094a58d0755a9de26e851e298ccd0229322d"
+ },
+ "packet-17f37f8488602ba7": {
+  "qid": "tail_2160054",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bc7b533f9efe37e4e206e389a2679ce3d02c3ab46278e2ebed49b895773e4320"
+ },
+ "packet-c7b4ae05009beb1e": {
+  "qid": "tail_21698815",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "37c28a5b3aeb4ef946ffeec051aff642f2cc09a95148a28b39645541d373d83b"
+ },
+ "packet-3827ec5228cee558": {
+  "qid": "tail_21813853",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b24befc010a168a84a9b680872912d7bb491a6bc921011724f8888afa1a8b1ec"
+ },
+ "packet-9c8ed9d882b3fb7f": {
+  "qid": "tail_2187390",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2198e6b6257ddd121ecbcd30f65f0688538acb48611443885213f1fb23fe1b71"
+ },
+ "packet-19f2816fdfe96f0c": {
+  "qid": "tail_2192913",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f7f240c160fc8d80d1ebac37ee817ddb8d39751b9861468d281300e46b1b1cec"
+ },
+ "packet-f42ccfb05486bca3": {
+  "qid": "tail_21932534",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b9fae8eed143877c7b5da9eeab3650745edaa7b00b4a57e0ae26e61efaf937d7"
+ },
+ "packet-1179f1022736ac6a": {
+  "qid": "tail_21998956",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e44518d4ad54b25fb610cbb66db7ff1501983ba25f279bf0376217b58ffdec5f"
+ },
+ "packet-8e6ed7659932384b": {
+  "qid": "tail_22224672",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "77afbb84dbff9e137068fbefb2cccf265df1322a0b779d42c4513f8d6448dbf6"
+ },
+ "packet-db50fa88ec8fbfb7": {
+  "qid": "tail_22280117",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c4318587e258537822bdad926d1943866dd327f37443b50e631f5bb35312b7f9"
+ },
+ "packet-a0f7a7cfd967cdca": {
+  "qid": "tail_2247616",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d54285f0c3c33a4e0ca1cd079a66b92bd7ff808be6b4a47a17f169903beb4205"
+ },
+ "packet-94dd382b79d9cba9": {
+  "qid": "tail_22812498",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e2ca87514984eade736b605fc7781e98bcc964c1292ab318217804f41a1f0ebd"
+ },
+ "packet-d1d1bf92b1ae8ec7": {
+  "qid": "tail_232333",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a6bad64cbd0890a79f8022d4dce9d877e69d6476a34f73237b461d0843217042"
+ },
+ "packet-8210497c9e098ad4": {
+  "qid": "tail_2335854",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9457fca067b24e62b8bac11860c77201fd8170a15045129d8840da07797bb53c"
+ },
+ "packet-f11413482f753599": {
+  "qid": "tail_237077",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1677d939cbbb8ece69f1fac60b7aa5b821b99f3702567bc4b1d538d97251d316"
+ },
+ "packet-36c524f7a8ada0a0": {
+  "qid": "tail_23833222",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a0a3086ee16bc6f579b95deb5f88b4e5e8cbe74dcfb0b294dac24ae85e2c5567"
+ },
+ "packet-0f177b398516088d": {
+  "qid": "tail_23950336",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ed619845b44058141ece9a4bece661e1b7143458b890611f94880e7919fb3e01"
+ },
+ "packet-77d1ef59265ddf40": {
+  "qid": "tail_24479818",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8844e23f71527a55359f22d276483bceb2d1a9bcbc0ebf4974a93ad70682803d"
+ },
+ "packet-512ef75bdab477e5": {
+  "qid": "tail_24629990",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2df8a5478f5fc92f98faf4047b6a7b2f9c3ddcf3162d97ae45fe8a99536866ff"
+ },
+ "packet-060a356cf09c5696": {
+  "qid": "tail_24883978",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b0cdbe8f735e011b746f31bff8cf61cf658930495d01de9b55102b2e15a182c8"
+ },
+ "packet-c94b2275945a56ca": {
+  "qid": "tail_2507109",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ca0ac271fffa41d92f01ae1f6cd3e4aa99fae740a06caf9357a0685eeceb9bfa"
+ },
+ "packet-33743df33f0bad9f": {
+  "qid": "tail_25078261",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "79856750ea93303f68d57437139eb8507a07745a00acc2301e1db9ff0684a553"
+ },
+ "packet-641fc2240d6df18e": {
+  "qid": "tail_25161464",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cb087e2d087440b3a925423451b7ad7f0d89802bfce172584214f82545065e91"
+ },
+ "packet-c835b0f2e6ebd7b1": {
+  "qid": "tail_25174451",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "825f28be2010b7bb9fa18dd42a160447487304a2b6d4d8702991bb0b5ab9197b"
+ },
+ "packet-8e2e95352a6b5d14": {
+  "qid": "tail_25214801",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0db40c2fa3a7c5008da27efc784556a7b95eff29863ecf9beff5d96d4202792d"
+ },
+ "packet-e564ceb0ee5a3d64": {
+  "qid": "tail_25776260",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "56b6033786a39510aa5796e50a4753c7012cda0cf4dc868f78e8de5b7b0d01cf"
+ },
+ "packet-dc68aa8dd1f64f1d": {
+  "qid": "tail_25830999",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fe2a43955a0b0a287ab31c85c5ac7038ceaf32e416d3a77646e804c4bcb8dc54"
+ },
+ "packet-536235b4b67bb7c6": {
+  "qid": "tail_25839378",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "031c548bef2c9d0998b3cf66f3e44bfe7408687c1d23d132e851e6ecc8ac0510"
+ },
+ "packet-ffd7b02669dbc1ed": {
+  "qid": "tail_25854972",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dfe5e8f0e69e95144f67e5153e867693e069105c31f1bcac0edc3264a31b38d1"
+ },
+ "packet-396b194738d985fe": {
+  "qid": "tail_26143069",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "729b122617fd108c7773e236d526478db46eb5d74f9178b881f5391130ba80eb"
+ },
+ "packet-0a7cca61785ecc6f": {
+  "qid": "tail_26512000",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "71f96b18fd1cc7fd195647f0e44fb20ec2a08bbe853fadc43a69c7bd23ce94ed"
+ },
+ "packet-95ded49e5444a26a": {
+  "qid": "tail_26646071",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f84f5613f4da8a3902a71b8c29b4de0cb259be9282d273b5a5a554d6f3457ff0"
+ },
+ "packet-dd7b6c9687f3e19e": {
+  "qid": "tail_2674944",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "db2dfb172f50290b94cbe5cc499859d64920ffa3059bbb5dc9f7694c19e36c59"
+ },
+ "packet-5edaf8e9dd08e9f8": {
+  "qid": "tail_2695546",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "606f57a6a50c26a7e68ab5d616c76f785e543c58ddb892748064c8d5bbbd2215"
+ },
+ "packet-882da698bafe68ea": {
+  "qid": "tail_27012799",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "83abc4f12b3cacc063c271bb9e030eae19bcd46e25f6201301956be23c43dfe8"
+ },
+ "packet-9b287ab0ff7a7252": {
+  "qid": "tail_27341",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bf368e41749da203c194ea2c0f50849835cf5495112061d652b4ee2e380e9bd9"
+ },
+ "packet-a0caccbff6a02285": {
+  "qid": "tail_28051994",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "33f36ffb65ec62e6b6cc86b7a6691b83df0fd817135faf9cef3b9110f991ebc9"
+ },
+ "packet-982e751d79e7d1c9": {
+  "qid": "tail_28111438",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cf487c191aae5a0beadf7226d0d138a1f68267b8091ec6f1c4fcb8a6f73a289f"
+ },
+ "packet-aeb03a4035268642": {
+  "qid": "tail_28253334",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b97af790300555e7b37277f955740aca9a704bcc3ebe955956ae873141a3679c"
+ },
+ "packet-16929d9f12d20923": {
+  "qid": "tail_28486403",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b2721cbfc1f177d2e576bfed9dcdc1a0d654c668923a27c8f4d96b443b568c81"
+ },
+ "packet-211a8ca12999aab1": {
+  "qid": "tail_286628",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cb14bb50a00f1f3d05069af9393d4881ebdadbf6fc51bb6f2a50f3cb9e021d58"
+ },
+ "packet-a0d0079b72edff11": {
+  "qid": "tail_2872018",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9838e1d49f93626a098eb91666dc0a1737c61e5f05ca057b2c3156d47deb881c"
+ },
+ "packet-e7c4416ffa1bec23": {
+  "qid": "tail_28835992",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "db5674b9845d89d35d80e758aa9282bfbbb112febfd14efc4c536312cf2c59e0"
+ },
+ "packet-616851556935f91c": {
+  "qid": "tail_2916503",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5e8c574c6014e665cf014d3f451baad8fd4192ba4289068e63d0f03bfeab13f7"
+ },
+ "packet-f5e2c1e19fafa790": {
+  "qid": "tail_29243047",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "897f8ae3109f05d5c10f041a3ff93a111d38709e33233cd59bf7af5865afc1f5"
+ },
+ "packet-2153d798fca216e8": {
+  "qid": "tail_29593814",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "560929803d02fb1aaecb66f5348a07bec1a0e32da5ceac4325ab7e7afbf4ce92"
+ },
+ "packet-8d9fd047166523ee": {
+  "qid": "tail_29605295",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fe44d0d4df9429a3adb6a2a1fa5253dd0a63468de363a8ef43983e64e9cb335f"
+ },
+ "packet-368de101678a219b": {
+  "qid": "tail_29972931",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e22cf192628ea1af0b44c2a66f6ef0ea2a40cd53791bbe8ff79d2ccbe7976f3"
+ },
+ "packet-3a88acc9b3a5f530": {
+  "qid": "tail_29992052",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "32789ea06bc12d0f2ab604e5ad4ee4374b1f7cfc625e996e902b3f67ef5fbe5a"
+ },
+ "packet-38cfa82591c3d336": {
+  "qid": "tail_30047953",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e2a0fea29d8b0c658be36cf88d3062c39db15ebebeb7d92c1fc77fd4d19d86b5"
+ },
+ "packet-9c68efd475acbd3a": {
+  "qid": "tail_30215733",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6eca3b473c66664e33eeb83ca1fdf6d96215af25d7022ec7de72f4a3a5f19146"
+ },
+ "packet-b2b843661eec45bc": {
+  "qid": "tail_3030817",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1eecd1a1f0eef6430aa971e016825af87bed5357ee060c2c19f9af54511a0892"
+ },
+ "packet-bb064c0f46413a6e": {
+  "qid": "tail_30373665",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5a6bb6662bbb90e5c3733955fa128f12c9ae7f6e2eba4bf2c6bb5981dae1f5e9"
+ },
+ "packet-14e7f4e7a88c658e": {
+  "qid": "tail_31085879",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0226298464d3281cfc10391e8d1489256c20fe5a25253ed0eeeaf78891ffc93a"
+ },
+ "packet-34d14c1e6cf40407": {
+  "qid": "tail_31143942",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "20ba55f36ceb89d7731ef2cceb2889570a51670082ca17181896f325e827212f"
+ },
+ "packet-ed62f4143f252ee8": {
+  "qid": "tail_31589693",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "25016307f315f42df15a7b0f2b728f6b195bcd2cf9a293bafe3c0dbba16a44d2"
+ },
+ "packet-9977d2622c28323a": {
+  "qid": "tail_31656655",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1fa6bc12e8555e90cda98363f262e416d6e81a4b48f32b13b17e9d26ac3a1307"
+ },
+ "packet-e089fa09d9791d28": {
+  "qid": "tail_31714918",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6c225143f973d08274006ef9af6be49c358859bd1f1da42be918c2d425d482fb"
+ },
+ "packet-6e743b29a22ab777": {
+  "qid": "tail_31767708",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3f360a7ac2e101a4d58661473f5c61f2090ab8f4d0760ed74e427e7a14359db0"
+ },
+ "packet-15b2fe863145d3a1": {
+  "qid": "tail_32454408",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a0f3c60778e89cbc2cb046f0ef9699b51ed65b1604d566ba4f55ad1afaec6779"
+ },
+ "packet-e4afefa2eb3b3391": {
+  "qid": "tail_32550880",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2b7b2ba0d76577885b1a3a7800a15f0dac7e79f9579c014da237e9effa05efc7"
+ },
+ "packet-c1a5cbe36a10a57d": {
+  "qid": "tail_32669849",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2137e6c46e59a011d29c555d525418cae429709e07bb88477733ae1b7cd1f198"
+ },
+ "packet-0f4a547c09449193": {
+  "qid": "tail_33362782",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "33ccdbf1220b836ca6e77458369ac54bb6e4965bffd044d0f71cfb7280975a32"
+ },
+ "packet-7ac2f3050ec85964": {
+  "qid": "tail_33376197",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2900cbb6c435baae6ba82d928d77c9e33b44eb8c67a144a62c71d2f9be93535c"
+ },
+ "packet-d088b573e6a48134": {
+  "qid": "tail_33385691",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fc9933aa46bdd49ea7b533929e3eaabf8bb5b28e9f5ffef98a69f64b5bd2d903"
+ },
+ "packet-2d198d8afa1f6b9c": {
+  "qid": "tail_33777785",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "855c00a7b55a8fcf632542f9d6fcd1d15f4f1ea9cfa55011260f95df4077c94a"
+ },
+ "packet-d3d9dc8b6c69ecf9": {
+  "qid": "tail_34005035",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1989557aead89eaee0b5f9eee034692331af347c2bfd411e56d27fdaf778e0d1"
+ },
+ "packet-3a54eb6a493ebbb2": {
+  "qid": "tail_34199997",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3ab868c6a3274bd43b75a079a4e451645ca32313e64ee3d335690339e1100cda"
+ },
+ "packet-d6e40c71f5b9375e": {
+  "qid": "tail_34318430",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e6b21fc8887e3fdf4763a80cfd3c6fdb76e95d4c36187bf649792a6383547263"
+ },
+ "packet-3d6c788eecb360bf": {
+  "qid": "tail_3432247",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "41457373e57bd326f261f42b32c575f00e2f0f7e2a4f8c2e55243f7a1fb285ce"
+ },
+ "packet-459d52afdf9f6911": {
+  "qid": "tail_34461766",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1baa4fa2768316229d5b9696d3d9c5194b9cc86d7fe4766d6ecb41486dc38c73"
+ },
+ "packet-09ae4c9f94222427": {
+  "qid": "tail_35191146",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "788c3d7d0e0e5758a5edad8021ec2d82fd53d7ec7102b7a40af2ae42f8828086"
+ },
+ "packet-6893b78db616b873": {
+  "qid": "tail_35283914",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "588a3b94072408f22cf155788cbe2d8a6c347d5ed1307be4f361b4ee4720f239"
+ },
+ "packet-72162f6eb93ab812": {
+  "qid": "tail_35312751",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f8fbe11818410dc8896952f8ff94a991d43cb5393c5e681e79a7928fdefda12c"
+ },
+ "packet-05772fddd1085436": {
+  "qid": "tail_3538149",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "845ea5e48f257c070e1c6c25879bf63c0c8f274ce3ca68039b651eb91d7f8f96"
+ },
+ "packet-a414deccb336d2ee": {
+  "qid": "tail_3542251",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c1b00bc615ebb4efe79d260f8c78572f3e06b637459e941a940a07218e71be4d"
+ },
+ "packet-0d9364aac171b2c2": {
+  "qid": "tail_3542641",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4bed5f5f70798224ccfa7de0fccaa5ac4055ecff77b2a1fa420867ade2ca0d4d"
+ },
+ "packet-dd707dbfad43a466": {
+  "qid": "tail_35786904",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e48f9eac39ddd70ce7fc63289a58610e87283a7bc2e9721db15f3a4dbc9d1320"
+ },
+ "packet-df1fb579bc61205f": {
+  "qid": "tail_36066478",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "37644277e911189e143633ef31d45722d620307c40695e5bdf2e4db66a4e1758"
+ },
+ "packet-92d2cb244764da7e": {
+  "qid": "tail_3633214",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "580493f4aad46c1150e42d2eb46abd0a2cbb83202bd1bee300ced1593c02c51e"
+ },
+ "packet-d69781421569d5f1": {
+  "qid": "tail_3635092",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3721de6d4e4696270dc3ade662cd12fd5db1b396c0c278d4ab64cd82955e80d2"
+ },
+ "packet-74176dae2e038105": {
+  "qid": "tail_36538082",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a780a1564a1403581baef47b63bf6dd3bcec4cb5589d4b875780000f9e8e3225"
+ },
+ "packet-583f7e59d4a320f3": {
+  "qid": "tail_3654500",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d6e01b7386b43f9bf85450b526d058da505444facec4a998cbb373413a79651d"
+ },
+ "packet-52b4486bc51007e0": {
+  "qid": "tail_36707071",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "65c57b59dc0d5d4d4a3d5ed65c1557c2c475cf1cd76b60f142f0c50609935ce3"
+ },
+ "packet-3be7a005b4be67c8": {
+  "qid": "tail_36710102",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3684a20bd561270905fad8534749980dd7052eaa01657f3f0e8e3e76cf6b4359"
+ },
+ "packet-287f6e50a8631859": {
+  "qid": "tail_36894757",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bee000b1dca47a1463b948ae0a6f7a5ab4e07049e988e7fefd73fe439ef45ca1"
+ },
+ "packet-4808c740d1dab60d": {
+  "qid": "tail_37017219",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c8109ec0d87082730f83fdd2b16b25903327b9e440eb1cf3f539aa2c28671aa6"
+ },
+ "packet-9dd04ba1dac3f0a7": {
+  "qid": "tail_37118007",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "57d663465f760c3947479e604652fe7f54c030b80394e23953464f02ce909c9e"
+ },
+ "packet-65343686df11c594": {
+  "qid": "tail_37192606",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9a66bfb325e568fbe78e1b00c013a1d28a8a7d276ce8cdc0e25444e83daa9995"
+ },
+ "packet-e9eaa0f56909683c": {
+  "qid": "tail_3746415",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3880e8e0c3ab57f6b9172d232bb78a591ea7c19eb32d16cef7d4fd923944fc73"
+ },
+ "packet-eecc4e3cefa87797": {
+  "qid": "tail_37552568",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4ff52aba87bb30785d44242485cc028834646784450f735a60e1ecea55b9d9c2"
+ },
+ "packet-5ab332c54c144d63": {
+  "qid": "tail_37815318",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6a816a49eae0784aa488d7f4cffb193abd0deb240b9eb2ec134f855bcf2066c4"
+ },
+ "packet-acfb5937ffe47087": {
+  "qid": "tail_3793226",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "60d250f15ceaebe8238704438f57c598f63d6e8990e801a7218c25e0fe36e90d"
+ },
+ "packet-7407bfea9f166c55": {
+  "qid": "tail_38094824",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "28823e59a2a1cb5721558afd1dab0ef44c878050d26a8287b7afb7dde6399b25"
+ },
+ "packet-b2f4e6997f2ef22a": {
+  "qid": "tail_381171",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cab23215b8a0b12feb106ae4cad79f0f1dd2a142052cc8aa38fef8226cf969fa"
+ },
+ "packet-3906537c9a4933f3": {
+  "qid": "tail_38162629",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "60d342d2bbf16f722ba54d74605508fd9d29531780e5420aac3c70af565808f6"
+ },
+ "packet-eccd104df1efb1a5": {
+  "qid": "tail_38212015",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4c9d82e551f3d70786bd902f107f158dce8c165536ea9d3c0dc5b870feedfbca"
+ },
+ "packet-6d5635a072a20617": {
+  "qid": "tail_38505770",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "05dfe571a2e6a107dcb2254d7c3e3346b2ae57ef8dd98d23a978635f9b3a5d4e"
+ },
+ "packet-cf6c81085cbf8862": {
+  "qid": "tail_38584382",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cc3ed9b5080c32df3942325a022015f056406f4569dade1c88351cc76aec0c47"
+ },
+ "packet-1e88ad96e46e5f41": {
+  "qid": "tail_38724788",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "96bf8134948e97fae0a69eee3d7d31583454a1dc61de6fdf038270a4b1134b3c"
+ },
+ "packet-2cec1c613ff66074": {
+  "qid": "tail_38977259",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "85d5df3d4e2a965994be83807ac4d9df1f1c2e00580b3c4b5f8db1a3c1124265"
+ },
+ "packet-cd1ccc5a74e82acb": {
+  "qid": "tail_39456682",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7a2b7fdbedbe896012d2b3edf51fadfbb2990c6c9091bf37231aed85bd8f19c0"
+ },
+ "packet-5f87e1bf9bf0cab1": {
+  "qid": "tail_39684176",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "256f0086447dccf5e34842eb694748c6161d3b95bebe3de4a99cd375f94be068"
+ },
+ "packet-8380566666983d6f": {
+  "qid": "tail_39772067",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7f968ab65bc9cc0e8cf8029e494888442fe5303428596ff7106e698f1723fd15"
+ },
+ "packet-e27f143db20de4c0": {
+  "qid": "tail_39862575",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "543cefce3cafb5b80ab4ee07f8f8389650a9e23897cd227da6fe6e3523689ff7"
+ },
+ "packet-b911ec488970ce47": {
+  "qid": "tail_39888819",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a14b102d1f3dae6ad24006abce59ae77307743a3c69266ce7ab296ee30e7db84"
+ },
+ "packet-5c2c7d2f24c88853": {
+  "qid": "tail_40211885",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f4fdfb5c7451148bf000dbe1d6eb3065ca317626575d085acb0c30ccc757aaf0"
+ },
+ "packet-a18faefc3023ac73": {
+  "qid": "tail_40259786",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "636e7b1679dae4219cbd8cf502d64be78bb99d618504750ee1721d8074127b5e"
+ },
+ "packet-c954bb3ce5aec737": {
+  "qid": "tail_40286954",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6e87ca392a6d0d93111a9ca105258df1a29987151a22d7932fd7a2ff7acd6c5d"
+ },
+ "packet-783cec5f6ed84549": {
+  "qid": "tail_40724664",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9d2e983152dc618b03685f23a9c8df3d13021348b158349d09297041baf71b94"
+ },
+ "packet-73cf785784c4ff97": {
+  "qid": "tail_40914192",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1d464467d5bf765835f772fe5747338c3176d0643ddf3b09c2356509fdaf6fa9"
+ },
+ "packet-ae9834c5cbb5639b": {
+  "qid": "tail_41400393",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6d271219ed8e9da6bffca53dd3da1b96fae4462dbda39500141733887cb115d2"
+ },
+ "packet-6ab861a7c6e50f9e": {
+  "qid": "tail_4141948",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "18aea2c0f1eaafa406222da401478014d2c23a989e0253968f165081025245fb"
+ },
+ "packet-db7c58f263d58491": {
+  "qid": "tail_4167522",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "20528d6c95bbe3a5b8b7f1dd006e34a54f320d17caa4522cb7c4b331fc66ba52"
+ },
+ "packet-1f1cad8e55684240": {
+  "qid": "tail_41737818",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4a67dbd910cf2c5e4f5ea308cc37cccb48f31ee023ea7502ac1a66a7c7d89838"
+ },
+ "packet-85f900be6acd6e87": {
+  "qid": "tail_4179630",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "84025d1046d6625666184a1169c0e856153262e2d41cd0e33aa22144b4d52b64"
+ },
+ "packet-a7122ec518aab170": {
+  "qid": "tail_41900319",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d27931bb8e5dd70bc2e7beb2d91cb8411d596750efe9024dfcf4a4a208df369f"
+ },
+ "packet-e94b84a58e94667f": {
+  "qid": "tail_42076475",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bf1495390d9d539f67f654b1054fca3c7b4492c9d659b7dbc7747708bbc02eb6"
+ },
+ "packet-f049de2d99dc017a": {
+  "qid": "tail_42305555",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6472173ffbae6c662fdfe46bc75c13098b5a93638942a58060ee8970be5e1766"
+ },
+ "packet-0f474b2cd9b20593": {
+  "qid": "tail_42520571",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f2e84ee26b7d0f4c76c37558f9825394a7b26e180daee161a3c50d29369fb5bf"
+ },
+ "packet-bd4631d12924049e": {
+  "qid": "tail_42750201",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "233e2c19de983dfb753e12ebe6786627b126e540e76f1b66a26f9ea4e4d75a12"
+ },
+ "packet-6ec98ab9767a4651": {
+  "qid": "tail_42753296",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "97d5a054596bb2272b5ffbfbdbcd059cf30ce2244108551d7c0d667f24e2129a"
+ },
+ "packet-d8f218073d32437f": {
+  "qid": "tail_42798260",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "87ceab4781df3733709965934b166e4c91e60de48f34714396dcc35e4e3f3831"
+ },
+ "packet-24500763f7e09d5e": {
+  "qid": "tail_42812891",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "970c9b0405275df068f1368375e4861d0ab73eb4495dbec0337b18ac82809e46"
+ },
+ "packet-d0c116f4ec96cd12": {
+  "qid": "tail_43028164",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a67b657e95655071b82175390036bf395f6789baf4a93b71155bc5a0711e718e"
+ },
+ "packet-89fe78f72f52d30c": {
+  "qid": "tail_43152405",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "95b97ed9244c0c9f02060257aeba440fee4841b4a77ded71a352116f978ef23f"
+ },
+ "packet-714c7ff63b965f33": {
+  "qid": "tail_434125",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a941243257dcf6733a2265e837a49947eca35fd1432ce5f213c8e6db8224e8fa"
+ },
+ "packet-88700fe2e58201e9": {
+  "qid": "tail_44008082",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "30d3b8415951d126388ed3a2f51f7e67703208c5078f741209f160fdeaadf763"
+ },
+ "packet-e1633cbb0aedfed3": {
+  "qid": "tail_44124917",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "646cf32d586620264fddfc304b18dc6aa76c0cac4f66134c0955599d5e50529d"
+ },
+ "packet-5dd6fa281e7edfe7": {
+  "qid": "tail_44402525",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "419dded3506652a4ad79b78c3d0652a138390912c9eb65b9558ea44bcf860c5e"
+ },
+ "packet-fb9fe1cff54e0aa3": {
+  "qid": "tail_44786384",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5be45e4fb9eb00e6801de97b9cb56671aa87c03703827c4e4eb3428ce9781c6c"
+ },
+ "packet-1f79d896a0111451": {
+  "qid": "tail_4518659",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c9a1d7bae874200c429a652b268d5a3c861880ef983faf019955c60cb1d9fe62"
+ },
+ "packet-9c4d66cf7f419143": {
+  "qid": "tail_451917",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "21b4e35f3d5ea7b88f9a37134af70952b6b952a715ee72cc91df94aa1236ec5c"
+ },
+ "packet-34b5787277c8ad78": {
+  "qid": "tail_45409915",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b53b829cac72cf5b56d675d402075e0b7cf79be3cb90734700b11ffaaf3ec6fd"
+ },
+ "packet-22614952cbcb7d17": {
+  "qid": "tail_45699522",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4a9df953156f220f28b4195dc74160bdbc18f7f562548bbb8f96d801361a41b3"
+ },
+ "packet-1a3ebe3f719ab290": {
+  "qid": "tail_460515",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cebc6e95b5045702dbadc0f30399d23ba3161740918b0204f366349b3599d95c"
+ },
+ "packet-358821223cc031c7": {
+  "qid": "tail_46337235",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7d0b75fa7b29a7361c7193b541246137358d5f0deb68875533408d25180146f8"
+ },
+ "packet-45d191bf7176eaa7": {
+  "qid": "tail_4769139",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b17b7d5eb62ecb88ea0bf528185e8b5155ff43aa4a16d9515d5289edf5338d11"
+ },
+ "packet-3c07ae74096fc4fb": {
+  "qid": "tail_47769865",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "37d1d9b53e7c43aa828578da96db22c07cc2bb61904d981218bca5e21b6862d3"
+ },
+ "packet-9ec2a7515649a47a": {
+  "qid": "tail_48138665",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "568a37089b17f260e1fd2ae638bfa2ba884f336eda4747e428974b93c920531c"
+ },
+ "packet-c3d2d254e15696ab": {
+  "qid": "tail_48349887",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "114ec1152aad28e114224b78eca821c89fcca0bded6b459176b4f496dce1a7de"
+ },
+ "packet-c43271cc9d0a8a04": {
+  "qid": "tail_48480875",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4e74ec96438c8e8ff05793e5ee8212498d67a79f159e06bdbb39c06c8e135486"
+ },
+ "packet-6ed8526262724d0e": {
+  "qid": "tail_48723062",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c3915feb0e70416b619dc27b3de56780b307aa02bddde2c3ef272520eca24a95"
+ },
+ "packet-7fc93fb33d9f4342": {
+  "qid": "tail_49124856",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "341548eb6d6a76cabc3f5b8ba578e254376ad3c70f3ef971f1673ea92a2dcff6"
+ },
+ "packet-236c47990e0faf6c": {
+  "qid": "tail_49386905",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "95e1fe463eea11091875141805f21d7448f3b79368751d6e37327eee30c5ffa4"
+ },
+ "packet-a193f6ca463ae3bb": {
+  "qid": "tail_50608014",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4c127a47ccb8ce301f0532a10828d3852ece2c9562c4e7423fb3e7f1582b2dd5"
+ },
+ "packet-d9afd83fd03462ca": {
+  "qid": "tail_50693707",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1a483d182d380a474c96b07c9d8c74d622647148274e3a233f82cb231aa976d3"
+ },
+ "packet-b5a02bbcec0750c0": {
+  "qid": "tail_50888",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cdd764a139b1c48dfc2e26367dbd4c546f47ffbdef86aeb1695fbd07fc2ea5e2"
+ },
+ "packet-abeee7aabb23bf60": {
+  "qid": "tail_5104141",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ed21f1ecbc5b563bdb6ee455ed674c8cbfe9addc2016fd281a8b78b214d0f87d"
+ },
+ "packet-c74627f85fc49f7a": {
+  "qid": "tail_5117901",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8aee57dfd6a611a33f8f26c2991da066a1d55c2ff91d9c591430da37c274c58e"
+ },
+ "packet-73b05899e44bb421": {
+  "qid": "tail_51255584",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "85a871376fc81c648e8a023268ed009969e11ab6a0b0aa4e90cd164f8868cd71"
+ },
+ "packet-e4a37e928053359f": {
+  "qid": "tail_51389413",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a0ee4577213bae6d9207a645629bc6b6fa345b54be973232b304caa3568eb44c"
+ },
+ "packet-8b1d3f68f36043df": {
+  "qid": "tail_51541597",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1d539253954c7f1dedd7c771ed5d7ba5b2343033dccd81793d1607975f26da1c"
+ },
+ "packet-a8edd5854e3eaac3": {
+  "qid": "tail_5181180",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e4539173b392af668e40aa5f7f4a604e3b55df3db8f1a5d3a864464c149fe548"
+ },
+ "packet-e4f694bf44098f35": {
+  "qid": "tail_5194543",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "80da55875a6f3cb4411e7fd9e777e81099c004300922d86603320b2562fc875b"
+ },
+ "packet-2f41cfc86c76da92": {
+  "qid": "tail_52711443",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4a218b084be080594d2a6942d80ea41696bcc52d69abf18d61771038b0c4d9f4"
+ },
+ "packet-bc92af5a00352e3a": {
+  "qid": "tail_52787961",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5296a5762af8c999c3334a4cce8382035de37a21e95e77cadbfa64f23b34f87e"
+ },
+ "packet-b73b50818d310aa7": {
+  "qid": "tail_53024895",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b8283ca766b8e79707bb9935d4c50b9f95c7aa96ab4c52b2adcbcc681c8521f2"
+ },
+ "packet-52c3dc208da32d68": {
+  "qid": "tail_53153224",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4b7e603c4a996dc69219e93cb9a4707fba806550551c668193e219a82bb06db6"
+ },
+ "packet-cc511e73b928dfa2": {
+  "qid": "tail_5336467",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f4ef62270e5c3f76ca1ef8f885234be8637ffb05563a95e6217d081451b9152e"
+ },
+ "packet-275361b7c1d920f8": {
+  "qid": "tail_53381702",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "efa0f6f4f4c98ae76c70c2fc281817cf1d521709a15168dde47a6aa64e36d3e2"
+ },
+ "packet-049a26089b509174": {
+  "qid": "tail_5344265",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4fc2362998e55eca65e1ff4f68664747b906bfbf7428281d2dd769a65b0d162e"
+ },
+ "packet-a2b336f2a83cb7f6": {
+  "qid": "tail_53768941",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "724afde2cbc66e20b8786a70610cf50c0f8c5bbdc9972ac452a6216764c19e01"
+ },
+ "packet-1cc107433c04c9da": {
+  "qid": "tail_53774981",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1599efa9d5f4c018a882bdb57d66779cb336c3765663a42a0cd324db5872b84f"
+ },
+ "packet-f73a28b178d6628f": {
+  "qid": "tail_53922141",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6e2e72b02df4538580cec2eb0fe3c955b8aa27d87b4df0f52e4ac68ef549e83d"
+ },
+ "packet-16716e12adc8790d": {
+  "qid": "tail_54097108",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ddf7e195c0b68dfe08957faebec461935e2c35ca092834116d041f1414517e57"
+ },
+ "packet-b830aa244eb8520a": {
+  "qid": "tail_5449084",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ea8e255dbce2f35db6cb8417f1af4115111df6823413537fbf981deb43a8e219"
+ },
+ "packet-8d1684e5de52356b": {
+  "qid": "tail_55308014",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "55743173d0ec5256d9fb48dad6924b337f7042efe2cc500deface01c6fd05126"
+ },
+ "packet-d4ed98fba9c17452": {
+  "qid": "tail_5549400",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "021c0edf04a39f6af7c5f7332326dbfe04dbf35150f2b3a038b04d489a1f77c1"
+ },
+ "packet-990e2dec52dfce9a": {
+  "qid": "tail_56099595",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "27bf4581009dc415177b3937f108b45482844fc333f0f8c41c12fac2055a43d8"
+ },
+ "packet-78f5a884afba36b3": {
+  "qid": "tail_56124296",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "336ab61261a2f67527a78ad2944aacccd03477af32a8c539a249ea4347f38e6b"
+ },
+ "packet-7e398bf7ba6c97cc": {
+  "qid": "tail_56557500",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "87719e6b53117b788a2befde730ea18919905bc6b8e2ca394a9b141aa80dc0a3"
+ },
+ "packet-564c6e170adea9cc": {
+  "qid": "tail_56580392",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3d3a0adb7a9dc962a623d15fbe97709a50879880a3836d3ffbe35e6d57d2145b"
+ },
+ "packet-c9f3eb7d39f598e0": {
+  "qid": "tail_56832764",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ac0d3a02acf8980272c0704f3579a895a9477513cfeabf08d3f02341862588ad"
+ },
+ "packet-48077c627ff2d707": {
+  "qid": "tail_56989070",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d6874455f92c25acc2cbd1fd47bf0634d0b252b41098194f307bd21ab8f5166d"
+ },
+ "packet-2d98a4b7047cb716": {
+  "qid": "tail_58245180",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "08c1f05a24673e5094af3a6787f53cc448d1ed00215fc4baea726dbc8536a04e"
+ },
+ "packet-f5ab4b522de9e6f6": {
+  "qid": "tail_58446702",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "eab071f385c9e0d146212dd150c9e9a678915fd83e87bcdc0b66b8a1846dcae1"
+ },
+ "packet-29e3273ac477d451": {
+  "qid": "tail_58873235",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d611617675865c3fcd9d0a9e8e3374938dd1c6f83833660c469a1069ca9f3da5"
+ },
+ "packet-cc8783fb6107cba8": {
+  "qid": "tail_59018292",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "83fe56bc3bcece725218faae2319a2ec031dec47906c24d8959a2ca962edb3a9"
+ },
+ "packet-554f3ceb99e1eb3b": {
+  "qid": "tail_59061863",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "de1cb006c4ea3dc697a3ecceee213bdea81237e82e1ae03020a3516c3e6f3bc1"
+ },
+ "packet-aea2fd4931228b63": {
+  "qid": "tail_59225583",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6ac20441a6ce8d80e60dc3671c8ee781f9db2df0b98a597f6b5fb28283f1e772"
+ },
+ "packet-44b4c9ee83324bca": {
+  "qid": "tail_593630",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a7b247ff370133d96b39dde64b687122f4894188c760f056798d4e3aa4e150ca"
+ },
+ "packet-f8310451041e385c": {
+  "qid": "tail_593844",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "86f46997582ca3521994f40f977ad213b80bf511713bec82ca63fd14c53cd176"
+ },
+ "packet-f376564fe7cdbda6": {
+  "qid": "tail_5962805",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "16a6ddef0b80414a13b7f7cf504f5e8555519034e73898676918a33b16874bfc"
+ },
+ "packet-7d8e864ef5a77cc0": {
+  "qid": "tail_59667023",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e31b56e7c19ab016397824e1f31d2f9ba19f738c9e6a97f079b47a9a3c8d4cf2"
+ },
+ "packet-18dc91f88660a434": {
+  "qid": "tail_59713820",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "65d4362137410f9497cf71711f03cbfc7675bf6097619579fd1c878c17b14470"
+ },
+ "packet-eb82129b7f4dfff9": {
+  "qid": "tail_59783914",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ebf132ae083792f27fd70d7d866530d5ba33e7546cac4f21435ae8b5503467c5"
+ },
+ "packet-d0ff93888a488687": {
+  "qid": "tail_59855511",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a8b2aad26c2fb47e5c5f84af2fef6a5c53b0c7562224564b1c3e8369a8426323"
+ },
+ "packet-6d30ffebef3704bd": {
+  "qid": "tail_59877631",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1fd93eb4c4d3176e3510b415b52b580a8840d2619fb360c0d3d12dc9ae3514e3"
+ },
+ "packet-45b7d2cc6f6ae7ec": {
+  "qid": "tail_6018705",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "910cc9e7a3cbc015090321cfd72269c4eebaa1f57c370b04d4f7bb003608d3f6"
+ },
+ "packet-6813bcafc1af963a": {
+  "qid": "tail_60675838",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1d55b8a50558e588efe7e14a55a91b4091a53b5c81be15283c4ee996973e0df1"
+ },
+ "packet-785bb334af3926e4": {
+  "qid": "tail_60841181",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a3cb2df40ffab6f5233b10d06ae5ecc8e5354187f6f8e396afcd389817cdab94"
+ },
+ "packet-e2858939ab151f70": {
+  "qid": "tail_61389647",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3ea13c4eaa430c35aa7a62d10202768100673c236d413262e051d1ac66dfdd30"
+ },
+ "packet-0b8245a2f1c0798c": {
+  "qid": "tail_6146878",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9869476e13bd71fb3b87d0b63b23ae03064ca75a6fc61661ac2908585a88600e"
+ },
+ "packet-c453b7cad27e472a": {
+  "qid": "tail_61910161",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5288bed762535fdd1d91d05e34155eb5d417097249f9e313ab106654eeed79aa"
+ },
+ "packet-b0bd0cb272c6063c": {
+  "qid": "tail_62291177",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "08ab43f9057aae713d435516f9f55a7aae52f2f600eb6e5942cca4662d7e39d0"
+ },
+ "packet-c2f764091a3b16c2": {
+  "qid": "tail_62427548",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "47376f4c993ff2ef5501e20cbce4d87ff2db0ada4eb0f0b385762fae8750d480"
+ },
+ "packet-58ce2f3f19c37b63": {
+  "qid": "tail_62780396",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "403c6e590d06d8910042a3656444a211c009653aa0746b5a7348050b7f3575aa"
+ },
+ "packet-96562329fc10b622": {
+  "qid": "tail_62806777",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "42fec3e6accf7e0551e61c62a906f8e8dac91e94b27432398d708090fafe9329"
+ },
+ "packet-81c4a906384e12b8": {
+  "qid": "tail_6309",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3f098dcc306df02e08fd8a8b01d21cd703051db2d51ad1569b9c5bd899ee70ee"
+ },
+ "packet-0ac4ec9e5e1feed4": {
+  "qid": "tail_63248515",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dd1927910bce9e0e4a5dedd881bd669e1c6a26fabf51f57795e803b56036868d"
+ },
+ "packet-86b9931e6495ecf4": {
+  "qid": "tail_6328331",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2d5dec4fb3b83df09f240de8feb14d54a085e11609ad1795c21e9119fa27fab1"
+ },
+ "packet-0f6f3e3c07e05863": {
+  "qid": "tail_64069637",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0629fd8248b8bc35de4590359381165cba15d9084e05313f39de28d35796e54e"
+ },
+ "packet-52a900f9c28a32df": {
+  "qid": "tail_6420663",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d85444fcc06a85366be50d594431cfa3cdd6681e18a270f0c54170a55bcc3475"
+ },
+ "packet-3db2d163244230a3": {
+  "qid": "tail_6435513",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "60db1cd6f7cb5a5582a9103b60d0a93dfab94ba36022c362d7c3774288423c60"
+ },
+ "packet-19f4e04e2769834d": {
+  "qid": "tail_64714257",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "35846759903c14fdbfb6fc16e19bd3371b8d5ebe907fcbbdf62716c5078782d4"
+ },
+ "packet-0fb2a9aa67c99d22": {
+  "qid": "tail_64880",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "580296bae7c7d15bef484ab59d210d12be9d4ed7755322e238c4743ac7d1e97f"
+ },
+ "packet-9d78385f59efced8": {
+  "qid": "tail_6540117",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8a7f18fa0c8bcad86b4bf38f4eebf31adaff110e47e3d834956005490adcd724"
+ },
+ "packet-f8fb5803e15fbff7": {
+  "qid": "tail_6553451",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2b015e2d54bd97442afb24170bce2d6aa1f72cc95a3b51bce7d81f313ce7ccc3"
+ },
+ "packet-c94a383f3975d18a": {
+  "qid": "tail_6557050",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "95c08f56b0c8da45c0ec4bafe70d2a910567dee312926e463088bcb9b9cf6853"
+ },
+ "packet-9f5af57d504c9ef5": {
+  "qid": "tail_65607725",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1f557896f3d57f8183d6b475d0f9cf0e9b4d2460a8cc03ad4af07f416356a562"
+ },
+ "packet-ea77cf8066c94bbd": {
+  "qid": "tail_65668312",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c6722bf66dfb3725434dfc47f5f5d99d89a5f375e8b8796e68b521ddc48437a6"
+ },
+ "packet-9bab2f138052457c": {
+  "qid": "tail_66375276",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "98fcd7048b2b0ad5d44510dac31a4c9753964b6e7e657c40c33e5d2ee5259090"
+ },
+ "packet-0d78061002bba39c": {
+  "qid": "tail_668096",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5745c885760c5a634d08bab6f3b3d9e70a5addc2dc14005fbaa2ca7f9bba139d"
+ },
+ "packet-e9c9c1df9c8ab64d": {
+  "qid": "tail_67066981",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0cfa2dcf42be87c3c9c182b265f934440454e2524a4df5d494589e91a77797b8"
+ },
+ "packet-8a11c7de2bf4432d": {
+  "qid": "tail_6707652",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3496034db4c5b190da4d240e6523e79d9d17316e6651f7b65cf9e489f6b220eb"
+ },
+ "packet-a62fe7fe117add95": {
+  "qid": "tail_67232838",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "33896051abf026b7f43724d20218419b78468949e9d57a473a00739dc2f7e4e2"
+ },
+ "packet-648215791bd26b8a": {
+  "qid": "tail_67355171",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3b0f48c137a8104167edf872172267c27b1cdf0113ddaba3fc47cf269bf1a931"
+ },
+ "packet-ace3c7a0ec32a161": {
+  "qid": "tail_67548149",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2c67731070159d96bcbce8c7a59bd154af484954f1c7979de89fbb55193992a6"
+ },
+ "packet-ea09f5f6baa7920b": {
+  "qid": "tail_67559035",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b783418dbe35bad04c17a2ac762ef32789a9e64fef26dc544192f6c0f097ba8d"
+ },
+ "packet-20c0d2f0995ef273": {
+  "qid": "tail_67788583",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4774313bbfee74fdeb991051b96b55f84afaaffb559bc78abafa9e8833602854"
+ },
+ "packet-e4b906f1a7e284b7": {
+  "qid": "tail_67985597",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0a43a1697121e4f082493409d2106e7490e84ae414965130815bb2dbeebd448d"
+ },
+ "packet-a5dfd03bd3cd41f1": {
+  "qid": "tail_68172446",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "70da1639247f2658e7916042e8d82014d6f7555011ed0966048f8a1ff4769778"
+ },
+ "packet-0b0dfc32d401405f": {
+  "qid": "tail_68199085",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aaf91863cd1080dfc4df4c20b34994a69c5dbe4c6f7e8e51253ccfa706a4d650"
+ },
+ "packet-066643b257306e2c": {
+  "qid": "tail_68532207",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "16d4f35647870740ff60b41a08613e2ed48c76647cf83f70b4bb68c5fdd3eaca"
+ },
+ "packet-b52988ffd02938bc": {
+  "qid": "tail_68567738",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fc731f499482f4ead115462438a3b882c543bc9ed1b06ad5c2f057bb21047b84"
+ },
+ "packet-4db8a7457f5620b6": {
+  "qid": "tail_69154676",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "693aba850e8f6e483910e1ffe0387c655b330b6e28d33aacf98f74efd769751d"
+ },
+ "packet-c2397a2784a3ea23": {
+  "qid": "tail_69247386",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "230354c90088e13cd7f13ad2ce48b8117762db44d83aa97f560134546f19a25a"
+ },
+ "packet-c168ba0d06b9d4dc": {
+  "qid": "tail_69354615",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b1f60eaae1ec89dda7b3a176f0e8148b698b0d7390914342b175346fa519bff4"
+ },
+ "packet-2e840168ef6c4007": {
+  "qid": "tail_69760631",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8ba435db95b46a243d2f0ca48efc1af18655b3b951adc7203e26f424f907baa0"
+ },
+ "packet-1763b118cad2a1c0": {
+  "qid": "tail_69909496",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fdbdb59bb1de9ccc89b3a36c698a7a4b2bef6ab083205d34391b824396a3cf42"
+ },
+ "packet-d73e41adb2d89ae9": {
+  "qid": "tail_70025874",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "526612515549818cb79830af3365ba6ac9b2bd521ec9886f30d04ff801d3d63f"
+ },
+ "packet-294974055c57340e": {
+  "qid": "tail_70676932",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e56b9b4a46fd726e948d073e09d4652cabd6d8307301354aea471f2a91b5c733"
+ },
+ "packet-ef3454cb5d03b018": {
+  "qid": "tail_70756007",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9d69297f2c6994cff3132adbda1085a8786d6f8e6d2f3a4348b4e227b2239b00"
+ },
+ "packet-ee77a70df4e45e5c": {
+  "qid": "tail_70855815",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "17cb58f3adf4161f6be39601c5486d04cedbc29188e48e032fa8a1b9a5ad6fa4"
+ },
+ "packet-03107c1bb8877ec5": {
+  "qid": "tail_70947919",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "886d3831af86ca84535a04e93d21d1187474b564fef1263b2a9e37869e319f9b"
+ },
+ "packet-43b3dd813b400a54": {
+  "qid": "tail_71007512",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ae1d27299adb20948693127dae9bc0a7423f5885018181b5fa7380c37f3956d3"
+ },
+ "packet-3ad0d44be9433e90": {
+  "qid": "tail_7124067",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d10b701b18a45e955699c9078e49a23b530f4a82dc4c8a26da356c0dc562d639"
+ },
+ "packet-11fc0fee0980944c": {
+  "qid": "tail_7129241",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "52599f2772e03a38e86c1deff0cb3aa8e145a38b73a014ba243b4a9ca6e3ebc2"
+ },
+ "packet-8d7e005f9dd1f412": {
+  "qid": "tail_71358982",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "739170b346b603129592fc023c7b8bd499cf288b2a1fca3522a9a90904b01ed6"
+ },
+ "packet-c890ea84f6615bd6": {
+  "qid": "tail_71430420",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0a82b1706c68fe2d016821e5becd92a1abdfa6dc2869a0eec76fab4b58ee5a3d"
+ },
+ "packet-b1df2dcf04074a88": {
+  "qid": "tail_71672026",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f10af18dd4454595aba514abe963fbb5e740da1d6f858f0d2bc2ef0a15fc9641"
+ },
+ "packet-80d07b400cd65f27": {
+  "qid": "tail_72022465",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ae9e579388663b6dfc6afe35ac4128b992f0ec824d65bfb3b38a1519e1b483eb"
+ },
+ "packet-fa66942b152d87fa": {
+  "qid": "tail_72348832",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3c43e11f54e6e54bfca2e34ce9e29472dcc1ddfbb2c78a55613b12a3d81644f3"
+ },
+ "packet-236ae1f002d2c53c": {
+  "qid": "tail_725990",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "396cbe068b4168ea0a448a11aa5bd5ae533e16c393472854d1c6d36b2f0577fe"
+ },
+ "packet-d75afb6082e2d7a6": {
+  "qid": "tail_7294721",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dc6bcf59807d4f6608396a2a6e6c8d554b130086a905be982787e648094076ae"
+ },
+ "packet-267d5b0164dbcef0": {
+  "qid": "tail_73249327",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f2f12fcc41cecb29aa97ee5d2d73bff86978015ef7dc7c431ba18fd613163377"
+ },
+ "packet-894edea3ac7ea773": {
+  "qid": "tail_7329655",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1815e65befc749fa5b120ee7c20559987783aada365ddb968f0ec3de658df79e"
+ },
+ "packet-a60de6c716bbe32c": {
+  "qid": "tail_73384748",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2bf826a9a752adaa0da8bdaecb66604e9c551afd5992e78b31973f6c5cc9274c"
+ },
+ "packet-fdd1e8debd431b13": {
+  "qid": "tail_73491993",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d0748fba97b2a05591b1aa47a53129829b5db565528290e7bb8b824b0acf15f5"
+ },
+ "packet-79152b19ee663fec": {
+  "qid": "tail_73732578",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "af71a74db767ddeb160d4778abb4053a8b08ecd3ab2cfe11326f9028d0504156"
+ },
+ "packet-a9ea324cc530d226": {
+  "qid": "tail_73824150",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b40da206be9c9413e30dda31a411ed630f1aa8e9974839f67a76422aa1c79921"
+ },
+ "packet-2a941e58db4aad83": {
+  "qid": "tail_74008505",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d1811e2e3c81ff0e631bd89d3074ebcdf4eef901fdfea5f43322434073b83c34"
+ },
+ "packet-4cea91951796e1d2": {
+  "qid": "tail_74061082",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ee22e4cf741b5eaf5288e7ca0d3518a9f0ac753199fdd0280495ceef74a844dc"
+ },
+ "packet-9278297ee0a31903": {
+  "qid": "tail_74559182",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b36c8a9dc35e84b97622e6809dbcfe54e024412856cb03ddc5cffdf7502f43dd"
+ },
+ "packet-6acc1724629b40e9": {
+  "qid": "tail_74901314",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1edd328de5ce30a5bc940ecf09fa54cd3a4f78c3f1711e5562546c3709a696df"
+ },
+ "packet-55bd59e956e3373b": {
+  "qid": "tail_75412936",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "eef4243164566f998c468873410bccd0cca6a56f2a1608bc5b7d3391a4f0e696"
+ },
+ "packet-cb86b792e6db5c5e": {
+  "qid": "tail_754687",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c4fca61892b2279b9b436e58f5536f9666fd8dc179f257b6bbc31cf45a4bd329"
+ },
+ "packet-6a3827140034bd26": {
+  "qid": "tail_75848976",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9a09e7fcb8b2ad26cea533198f549f6c05ed12b1e0ed10d28d098c01375c4148"
+ },
+ "packet-1c5bfd3a8756a1e1": {
+  "qid": "tail_76461185",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "92d5559d5f7811bed1d611603e9a76cce981eb0090ce71f3dadeca84d8aaab49"
+ },
+ "packet-66ff33fa4707ad7c": {
+  "qid": "tail_76734124",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9e20a855d1124744933900769ba708fc5eb6c46fd57cac4838bda35e4fca8989"
+ },
+ "packet-ce1f908ec7f7f9af": {
+  "qid": "tail_768098",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "30fbe84fb506aa982ec986fd0a4eb376aad325c05d295abf48fa9ebc68cc3013"
+ },
+ "packet-a53d50c2c78d2597": {
+  "qid": "tail_77295688",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4a04fe144820c9e6139150f2183b4e18a8cb76549797af85435955bd13b68f7e"
+ },
+ "packet-373c6929bf1c8114": {
+  "qid": "tail_77629882",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "50d4d5267c571812c855ce7be86968d95a2f165d5ada0b1e11e634bf17188bfb"
+ },
+ "packet-e9912dcae36eee24": {
+  "qid": "tail_77630097",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a6976d95269e79880ea36521ac6657185540b28a65101ea42d4a694362772026"
+ },
+ "packet-d05ff1087869ae1b": {
+  "qid": "tail_78119028",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0244fb3fc9b168e39d6281a442ca52bdc8275c14f7aebc6552b267a004ff0eb1"
+ },
+ "packet-1ab9b224df0e515c": {
+  "qid": "tail_78286114",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6cc6780fde188acbde70bc34f8d6096e6d4002a2e57da833ca471134497c85f3"
+ },
+ "packet-f2715a26b408a208": {
+  "qid": "tail_7829422",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "88cdbc7b247003a5b653b55b0ad9b198d3c33b0d38c50b452bfd318b757f1118"
+ },
+ "packet-6e5352aec51c2dd9": {
+  "qid": "tail_78844139",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "522154e34ba356fb7ffdd4cdf5e39553e241bff5544c821e2b350f7a6b2e44f9"
+ },
+ "packet-c80e8fed5b4b0375": {
+  "qid": "tail_8076372",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "912992acf4f19802c9bd55107baf84282bd11de5e67a9750cb2ef5edf0393f44"
+ },
+ "packet-b8d444d2e127d279": {
+  "qid": "tail_80812967",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f660fdb247d4b1ccb727decf97785c4ea84dddf044a2463240a651b3b37d379a"
+ },
+ "packet-93433406182d3341": {
+  "qid": "tail_80827474",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b3aae3c09843733e1895ce6b7b36d43e984c296e5b935c8bea2c29862ec70830"
+ },
+ "packet-d2b732fd2598ec14": {
+  "qid": "tail_81281782",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cc6ac542234bf547d4b7fbcb38f14ce1f0f1b6b75c61d02f3cd5d9efcc0dea11"
+ },
+ "packet-27808e95f8dd6cd4": {
+  "qid": "tail_81470904",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c73d87d6bb718204d2fb6c672b9fdd4bce243ac1a3fb307d14d550fd9c7dc859"
+ },
+ "packet-293a90498d14bdae": {
+  "qid": "tail_81591259",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2e291828fc87fab444fdd05f1afc9b5656cd61873b21bc020db0a61d88ecdeac"
+ },
+ "packet-4006c06198459cdc": {
+  "qid": "tail_8165816",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "48def123836e6101257d91b9500680a537a0a39f357a16c3b182a43ba39eb3fb"
+ },
+ "packet-8eb9e64abfd342c7": {
+  "qid": "tail_81879091",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "727528cffbc8847754d4d270c7cefc2c997f50008e9b5a45cab451e3a62fce74"
+ },
+ "packet-fa9d52966e998b04": {
+  "qid": "tail_8209627",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b595409cfc7e0613a84b05742875f1563c7948f426d6a7a758df9dd4629bd75e"
+ },
+ "packet-cb3af07fa2d1bd39": {
+  "qid": "tail_82469737",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7ee9d9a75b99878a7392b59dd6a74cd8b516b18c6b2259402f4355f0de7f4147"
+ },
+ "packet-27e4846182acfc7c": {
+  "qid": "tail_8313392",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "082c0b82f7a9075b5024c2d31a9e6e395d41a74573ce27e8f912c8af34265601"
+ },
+ "packet-443f415ed68a6cb9": {
+  "qid": "tail_83275950",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "70bd5210aa70cd88c296e4462d0dd3fe93e07992b06ef1677127484d999cbeb6"
+ },
+ "packet-80f5fb7f924452d8": {
+  "qid": "tail_8334054",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8b59fd5a2632c5243d24d77a9360e398ea7392ed4751ac7452d7e9e5c67112a8"
+ },
+ "packet-61acf13f9699d06a": {
+  "qid": "tail_84024",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2b870fbba0120bfbd2131a39c1bd4bb9d4d53b8120dce32b659fa892debf043a"
+ },
+ "packet-4b53d3db182abf03": {
+  "qid": "tail_84134295",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1fdd65af7db9fd56eb4fe714046984de2bcc5057fadc458226a8911e8299f15e"
+ },
+ "packet-ddc288910c1a7055": {
+  "qid": "tail_8525385",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "24235928ccaa38b28c258ef1d86e7647581e13ac500dadf64e2aeb6882834101"
+ },
+ "packet-c4ac673db15e7f07": {
+  "qid": "tail_861735",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7fcd0ec80b6287e6cadf1dc3e1a7fccdcf634c1cb70961e01fa8a0c15599d34e"
+ },
+ "packet-80f37c6543d5f469": {
+  "qid": "tail_8917625",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ae4da8fcf5b93217b1902193c7bf88887e5820c35b390508911212c9a5f00990"
+ },
+ "packet-63167796b05a2732": {
+  "qid": "tail_901180",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d7a5075627a09ddfb9b73adcff88fd8397463e8d52e497dca3cf8e7126996753"
+ },
+ "packet-f457d06512ace1f5": {
+  "qid": "tail_9030741",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "23d30f82874620f55f609332c8c3e5fadeca0a01a79d37a5bbb73f68b03d230a"
+ },
+ "packet-834a8e99c0a87098": {
+  "qid": "tail_9109113",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "417b065e9187958105328104950e50c748575f4c2e14925d36658bdb787a2708"
+ },
+ "packet-0bf53a921c6f0525": {
+  "qid": "tail_912849",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4b71635182e5d675a5e45caef70686497dca421fffedd6346c6ad509431d485d"
+ },
+ "packet-0c874c3bef0ec866": {
+  "qid": "tail_9207230",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "80e0038553cd8e1bbf86bd1d59b1cc8d61c83aa8f6cb3b10e059342545028cfa"
+ },
+ "packet-02122492f4021c75": {
+  "qid": "tail_925355",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "12d594521d40e2f0b2bf60c88b2e06cd18ffe113b05800be817eb1922f82c430"
+ },
+ "packet-fd9468241a01882c": {
+  "qid": "tail_9274746",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "07c19535e32596ae5064d424d329da787f4979898185370258ab1560de9f5026"
+ },
+ "packet-aeb286bddba91c08": {
+  "qid": "tail_9290931",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0d852df10207659ba581cb32e30efd786f4742ff0e8c0eb7dfd0988563f1d2a6"
+ },
+ "packet-d1ab7edbcd1ae250": {
+  "qid": "tail_942827",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "094bb37ffcc1aae70783d001ffbcdfe5e43d7b31735dd56ce92a920470f98c8d"
+ },
+ "packet-fed87c862b73b625": {
+  "qid": "tail_9516977",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d24bda6c8a32f15cc3c7536852b8026463569eea3f7c3f7c01bd0ba44c5f039f"
+ },
+ "packet-e304b381ea597215": {
+  "qid": "tail_9578436",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "51e86553e43c51f9b91a8045e96f59e6b4e0de47b5c258c28d0635577911fd9e"
+ },
+ "packet-326d53a144323f20": {
+  "qid": "tail_9696911",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "370f4742ccf243ba2e2364be41bd918997e51b6a9760df70bd5ec6342e215d8f"
+ },
+ "packet-ea960a3b835f24af": {
+  "qid": "tail_992221",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e0c146a4dafce945648207eae19041ac525cb6cffc389c8ba675427f3174ce36"
+ },
+ "packet-13d597742ff5b405": {
+  "qid": "vital_10049",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f1f1563a8a068824b75348d130d501175970325d343c65e475606f069b5eeef0"
+ },
+ "packet-bb1455b658bdcc9f": {
+  "qid": "vital_10085",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a23fc3394bb2fe76a9919de55879de163ef5af1269bf1e3f411e93b2fdb7ab3d"
+ },
+ "packet-ed173c9bb51d8673": {
+  "qid": "vital_10172",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aa71f353f00dc52216e01e6735873b02063192c1a459539cb6e69e819322239d"
+ },
+ "packet-0036194782d68868": {
+  "qid": "vital_101942",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7fe0a63863cfc1414a84ca5af4810c4f7f2621743d01271257ae23e39c4da2f2"
+ },
+ "packet-5551b998540eacc3": {
+  "qid": "vital_10240635",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cb0332b8d5fa31efd4a4bcfba39357f5bb4e1f7c13a4132588a333a69bbdbea3"
+ },
+ "packet-5402a3d5fe5a6d07": {
+  "qid": "vital_1036259",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aa75987348e37d7f03354e93ddc846316e485bd37a2680f4cf489dfbcec7947f"
+ },
+ "packet-95b72467e5ed0e24": {
+  "qid": "vital_10854",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "175970eeb53385417548a468692e6055115191a4b1e7b8338cca319450fb5fb2"
+ },
+ "packet-7b429261ef5e8ab4": {
+  "qid": "vital_1092923",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "11f21c9735d5085ed9cf0ed2abd93498f821f64b1444cc42015c6f213a84b61a"
+ },
+ "packet-57183e1a072cc36d": {
+  "qid": "vital_11111643",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c3c95b9a7029db90996fbdf9b85d952e999bae233875e179f2ff955a69dd2133"
+ },
+ "packet-95bbf51b9953e461": {
+  "qid": "vital_1132756",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "10d64aed3be1239b0b67e1be39fae177b3c7f6ff1303141ca34b02ad6d7930b0"
+ },
+ "packet-b17c5ce657119d5c": {
+  "qid": "vital_11388236",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f2ea5997dcee966a891878ab21cd65a89475bb3ee2a6d92ea3f04f7f0d09efcf"
+ },
+ "packet-63b04e4f48db3cd2": {
+  "qid": "vital_11408",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a8788f7c3f356f2b48bb195a389982541762e855ae4450c935c67fdcf98af20e"
+ },
+ "packet-31d3380a8207ebb5": {
+  "qid": "vital_1178",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1ab18783a0a33bab3c279ed8edb1ce4706a41c1f35e9dff89010d533c540170f"
+ },
+ "packet-6b0d856bfa5a1715": {
+  "qid": "vital_118212",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0261847f6fa1e1a9d845bafba69962af7192a6eae17cd0fbfcf9e52762211f69"
+ },
+ "packet-34df1a26fc162b50": {
+  "qid": "vital_11965603",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "67f33e701d10b0c8b33cb8eed4bcb2c05e18d736d6ce0ad0ddb4b17eea19525a"
+ },
+ "packet-31b044f4ec3032c9": {
+  "qid": "vital_11985",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b03e1b014a9e6aab5d8d7e44ad5f2bf365617bcac23bd3645a4898594f799e04"
+ },
+ "packet-a23744f064a04640": {
+  "qid": "vital_1225714",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1f314cc8110216dc2c00ef7fcd87df67a72b7ee02d3ceeb05318b4b244997e79"
+ },
+ "packet-0f9b55e39fed349c": {
+  "qid": "vital_1239",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "689ae1e7d3c9757fa6fc05ae8c6f6031874c5f4ecf8d9e35427e8b4190aa9073"
+ },
+ "packet-29907b215f50b016": {
+  "qid": "vital_12720",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b5fc20fcd10fdeff0233a54eeac857c12d4ad0a433703e8d4b78b1b1df96c70b"
+ },
+ "packet-d7c3e2a1e6967ced": {
+  "qid": "vital_1276437",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1b1aea9643660183013d0f8dd7bac591cab1ffea4e0c4a11c7cb46a7d166c53b"
+ },
+ "packet-0640e2f85b34c4de": {
+  "qid": "vital_12967",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "88083e788da07ae7cece6f97ad7c6b75247a939ea4e1f4fc77d4c92bcb41bed0"
+ },
+ "packet-a078ea26a2547664": {
+  "qid": "vital_1332690",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1cb6381495c0bdf4c2fd6622e7ca2e95b7c3caf73b22331aa7b4216e5c675797"
+ },
+ "packet-3312cd19cd3c0e3f": {
+  "qid": "vital_13519",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8f4cea31671f00928e3e085915abcd0c9f13b95b1b3c4e1238a77fc2ccdad143"
+ },
+ "packet-e9d6024dfc6a4dd2": {
+  "qid": "vital_13636218",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "018fd347a7c69ef2788f645c5fddd27aa656f6125ae8ab623be61f0600c1631a"
+ },
+ "packet-4250b5d7e76df10b": {
+  "qid": "vital_1372",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "796b5afbe313a91416c1a1ba1844e8eb2e7bef49638ad49991a60f7ff79e0207"
+ },
+ "packet-9dad9ab0b2ea28d4": {
+  "qid": "vital_13969",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bbf008740c0b8c40a56ac5df230ffc04cae6462ba191f4b3409627a523b4f430"
+ },
+ "packet-828992cad4e50aef": {
+  "qid": "vital_1416046",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e5d81f90dbaa37c4b4fbef955e6cb10a9ae39e5883e35f4e1be0caa67441716c"
+ },
+ "packet-391b885150073d2d": {
+  "qid": "vital_14229",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1b006fd6fb60729a18de6f4ef2e367469ba87d34c7c5983b916b11e2325c8c2f"
+ },
+ "packet-e4f03146acbb42d8": {
+  "qid": "vital_1439423",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "778f009ce7d77172db8c9afc9625f6cfea252ddbf1b657edc7626f65a41bf049"
+ },
+ "packet-9ffa1d4fa0b346fd": {
+  "qid": "vital_145242",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f8217680fbee6a9b6d5b551e4bbb4840f9a680a6d91c6011c613e7f5f9eac18d"
+ },
+ "packet-a4e4c4cde8735139": {
+  "qid": "vital_145332",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aeedd94028f5c44c871674d68e9f5c5d095cd8ebce18bdea35b383e9d0f04b9f"
+ },
+ "packet-775fb286367889c2": {
+  "qid": "vital_145694",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "86a293557894d82dfce98a47d98f77d3e2da2cb0455991cdab19e2ed69678728"
+ },
+ "packet-0ccfb53f949477e2": {
+  "qid": "vital_146237",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "61074af3f4715df2609d46954fb81a39f5e807eca41f9730245d4bcc8a3c7f51"
+ },
+ "packet-72e96fe8ea760c0c": {
+  "qid": "vital_146319",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "23830a35c14f4f1c63f97a5a361957e4b72c2830101677269d4eb84cd02ca2a1"
+ },
+ "packet-466f83e6fd47c1ff": {
+  "qid": "vital_147591",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4f9520dad1f63a28749f2e6a29279fe3bb39b335fa6ed878e16899b654a33b32"
+ },
+ "packet-d5ab5efd5d9fb6e0": {
+  "qid": "vital_147995",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5ce8c962515bcfe3a6f676c17423afbfe1949d0fb56cb61886b2d57f0763cb28"
+ },
+ "packet-f57be20d1a78e117": {
+  "qid": "vital_1492845",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7fcf413775cdd0faca5676ee2af94dbc808b650481af1361f99b01f82beaa669"
+ },
+ "packet-b8eb21c3a4efcc83": {
+  "qid": "vital_15105978",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6829869d1d2a81577d6683833a901d4a22ea37f7f71e6013745e4969a96a00ee"
+ },
+ "packet-6488e1f73389ecb8": {
+  "qid": "vital_15191",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "739740bfce0671910c4e176403b94cbe1559618212712787136d7ceae266c7cf"
+ },
+ "packet-ce5d5dae41320df2": {
+  "qid": "vital_155094",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "16bde6fbb839a9beb7f2005a8843735fc7e66831797b043c3d9b12e9ab91a607"
+ },
+ "packet-6791d33f6687e0f3": {
+  "qid": "vital_1581508",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a12aaaff288dc5c32723e5520e293999136a4656e043a9d718a8e2ab7b641fce"
+ },
+ "packet-4d34f4e540cf2c8f": {
+  "qid": "vital_158835",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "06e733eb15b4df4ece4574135804b771aadd79d14628db9b016f16cdf9380857"
+ },
+ "packet-ef3e05225e504bfd": {
+  "qid": "vital_1589136",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "69020a00c17779a73ea3a93df0e646aa4a39b92c0d0351123f5fd6ab1ec98360"
+ },
+ "packet-aa87717634f87121": {
+  "qid": "vital_160158",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "742a1b4380d38b2b6ff8140f683771da346e3bf9e8b4e2ea510c46794ca8dd07"
+ },
+ "packet-5610f6c4fc56f03d": {
+  "qid": "vital_16215",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fc69c1b6d2ff62640aa90c8bd85b1dd95cf12c9d03db7ee76c9618e13268b4cd"
+ },
+ "packet-d39c7ce21c51db0d": {
+  "qid": "vital_16307",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fa20bddd309f525fe33e27ace60fca522f3b878a991ab50e13d2867f0b00b3f8"
+ },
+ "packet-0c1dc5d205633a3f": {
+  "qid": "vital_164695",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dd4a808a1e17a27979b2b278f3702c95db7248c3024a8111bfcbac462a7bc01e"
+ },
+ "packet-58f70d639d1f638a": {
+  "qid": "vital_16483",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c3ab44bb0bb1d30eba1b40e068d4e1bbe491418def0c2e205ee2b8860463cf41"
+ },
+ "packet-f07a9043bc5bef78": {
+  "qid": "vital_165261",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6958df18f707c950b6539c82c486e6ea6af47e106fd71c443e129d5af9fe03b9"
+ },
+ "packet-4cd82f02b5362445": {
+  "qid": "vital_1657",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d5ca1ff2a43124b1feca3ad690c459b8afadf7f83eeef8bcfa525d70230f424a"
+ },
+ "packet-ab81b89a2c965655": {
+  "qid": "vital_166537",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "61bd3caa8dc4ad4d307a43f14f2ee7e3d4a7a32fe1630ba345f79e2d68899987"
+ },
+ "packet-ea208961cd0fb9f9": {
+  "qid": "vital_16746",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7d5937fbfec8444bf9c1fc6228d3715142bdfb4a564518d28c812adde50d0cb1"
+ },
+ "packet-5c98e03aac5f4a64": {
+  "qid": "vital_16810",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fa4a7b9e1d610890a369234d14b9fa08915d8bc14a6baa054f1de91d0c779a06"
+ },
+ "packet-a3236151b489268c": {
+  "qid": "vital_16985",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "23f19385d1a7a14422b2b3bbc519114cf588701839f78a59939044d85822fc5d"
+ },
+ "packet-dc3a069a7ecdff7f": {
+  "qid": "vital_17062",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aff3f340c47e92aad8184bd317a90db80c6516ffdbefdb8ad3d11e12c2f35b8a"
+ },
+ "packet-76e6463643740aa5": {
+  "qid": "vital_17100",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "938107bd88a363524b0c03eb1e89bbf360bc0d78fe67770fb24850fe21920b2a"
+ },
+ "packet-2d85a62b3a5559ec": {
+  "qid": "vital_1717625",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "452d5f9a1a166c1f76bc0f6d1f3c6e3a23bef0ef8bd1cd1e851151974b2f0568"
+ },
+ "packet-69aff587ad192559": {
+  "qid": "vital_172627",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d0537adb6143e9ce4fcd95c86c6c9dc6ebde6d93501e7be630f6a80208b801ac"
+ },
+ "packet-b7cf66a2dc5ffd16": {
+  "qid": "vital_17414699",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fdd9b83248121d1fd19d1f2610a261b109487cd8680fdd1e8599251440f06c72"
+ },
+ "packet-781e2e16e0907624": {
+  "qid": "vital_175308",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "addf5618c79a78816c960e855d2aaaea338be5e45ae2146cb3bfa2a8c82352f0"
+ },
+ "packet-458c7a22b43dcad9": {
+  "qid": "vital_1759149",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1015c44db299f886b30313f25a8431897ac171fb7bdd612d3dccb4647232da2f"
+ },
+ "packet-5a3f7303cd9ef628": {
+  "qid": "vital_176767",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e660183cfdc42983f7c7ba02f2daab0856ae11a86dbd990d9e0beb797d3f6b20"
+ },
+ "packet-3825245e2fb0fd1f": {
+  "qid": "vital_17726",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bf64323113be6068ef2cef318c3249877f2b476dd4832f3ea83a3ef0c9680dcf"
+ },
+ "packet-9e98cc1b21a30f08": {
+  "qid": "vital_17781",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "99a65d9bcf9e3b8e2c96794427079bea5900c9806b727186e19ef6369dca8940"
+ },
+ "packet-53ee7626955a5af3": {
+  "qid": "vital_17877",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fa44e21fab48277ddb9e25562dbcbaf09b2ab7e17c722505f5a03c323108be27"
+ },
+ "packet-f78ef015a242d301": {
+  "qid": "vital_17926",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e317227d3548cbb2bfaaddb9c804c4f211aded6691bcc2ede0aab460462ea532"
+ },
+ "packet-3dc2afe68287efe9": {
+  "qid": "vital_18006737",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5ac40a0d59c0570df9e2d2cd591898e473585fded01747d9bdbeaccb6362ffd4"
+ },
+ "packet-46a16cbfd2adb0b3": {
+  "qid": "vital_1805",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e99a103c69f08d476acdb80a18a16fe6aba0ad3217c81ada0f3ee1e8725fd2ad"
+ },
+ "packet-4acbdea3ffaf674e": {
+  "qid": "vital_181535",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b452bbf3115f0a441bafd19177cdd3dbee95af4d30fd8ed44e4eca07548e1dbd"
+ },
+ "packet-1ab45fa730d4edce": {
+  "qid": "vital_183968",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "99b7a7fdde7efeaeb04995c22ccc60bedb6139496375147f633c5087723f83b7"
+ },
+ "packet-96dfeb5e578ebfdc": {
+  "qid": "vital_184194",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f88450b3bbec31ad122e8ae7e56c8f6ab2b56188c42f8df5351dc1a57c5a0283"
+ },
+ "packet-e45e301f7e73782f": {
+  "qid": "vital_18522615",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "768d2aaec4b1237534f41e0d28b0a1c8cb9ad01fe5607467ef281ac2d723ae70"
+ },
+ "packet-466c71565ddb3069": {
+  "qid": "vital_185243",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b8aa2f1c5f56920a21cb3b9de36caedb48879f8b0e735407ae01e5d8bdf83cc4"
+ },
+ "packet-7f603c4c05b37585": {
+  "qid": "vital_18619339",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3858099251f6784ace717c2a83bbbda09e271c228a1937cbe8d8f954e32f909b"
+ },
+ "packet-8b7498ccb43a4e5a": {
+  "qid": "vital_186300",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "62d8f99d70dcefe0792d7a1988065d88f91049545eeddc56ff5b91b2d79ed3c8"
+ },
+ "packet-1900d05a57739949": {
+  "qid": "vital_18778516",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "50a2d3638438f37eb61707163bbea2c53ec785e95204dfb389958a1ca32142af"
+ },
+ "packet-cc089893a077d9bf": {
+  "qid": "vital_18951490",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "771807afce9c847f21503231a8f8937765f4a161cbcb6077ad8f2b2183226c11"
+ },
+ "packet-4fd0ce06cf27b926": {
+  "qid": "vital_18956166",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "74c79ed9e41ba67f4f26db4abff7b66f025472fcbd80627bccf294cfc11b8986"
+ },
+ "packet-a72b371a46bf1754": {
+  "qid": "vital_18978770",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7ab29dd72832d7a6268681fb0b6d2fced52d69a83fc0b6454cbd0687551f8799"
+ },
+ "packet-f60dfba014845413": {
+  "qid": "vital_19068",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fc0fa86ac67ca19f5f2c7bb0f5c101f0497242838c2731e2842c3a203bdea2d5"
+ },
+ "packet-900475630003869b": {
+  "qid": "vital_19195965",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1690fc52dbd9c261c1db7cf0db9832b38a0e959ca6530193b5e62380f1a59ab0"
+ },
+ "packet-23ea2db8bdd31056": {
+  "qid": "vital_192007",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e138aae67046dc382e9b765f00bb99276dc9d9ad02eeb6cc7e9aa9fa182adb6f"
+ },
+ "packet-a22745feb63b7da1": {
+  "qid": "vital_19376",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4be4c2fc946020cdab63b4a29a769a0a4030b9424254f95cd653045c5d46de0c"
+ },
+ "packet-91a1e239eae2d351": {
+  "qid": "vital_19379",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dbfd687499d969d673f7d89d2bfea20726ca45c75aa5c883598caa8007de6ffd"
+ },
+ "packet-dfcce20e6ba14566": {
+  "qid": "vital_19388627",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "426a5a54e66e5c9ca3a8b6e980a8d47f69bd67a79876189ab456dca90be3fa56"
+ },
+ "packet-90ca24f88bed0099": {
+  "qid": "vital_200354",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7b5a25859b0eb49b9715a8e8550d8b4824fb0a45cd6f87fd1171bd6fbd3a0c1b"
+ },
+ "packet-76cea851c448711b": {
+  "qid": "vital_200646",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dd3afe4837d3a54c7cfcdb9083da7698e08e5d26234d08c3bb88f40d4fdd5ebb"
+ },
+ "packet-3225d09416bcd80a": {
+  "qid": "vital_2007",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ffcbcdb21ccb6cb59587fce33229a06a4485a0dca1257c653761793e7f846089"
+ },
+ "packet-911dfc93384614cc": {
+  "qid": "vital_20076",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "13775f08a10db11b31a3063b7380af406c32048134e6d406dca66eccc741465c"
+ },
+ "packet-c2e756ed8dfd04d6": {
+  "qid": "vital_201689",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1343bca72acd65d1fd877230aa4545c8c83d6130ca6bfdb2867ac8da9f7c0f34"
+ },
+ "packet-9504537027c1341b": {
+  "qid": "vital_202286",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "da5bf886fb5622c7f5b0cbd75759b7853fb4d3078426e073dbf6a975b8f17a0a"
+ },
+ "packet-11284dfd2e6308f2": {
+  "qid": "vital_203665",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ba41b913437780b3731571f37e4fd2fe23587d9b8bd4a52e63fb7d4693ec757e"
+ },
+ "packet-3c4e2dfdecb6de60": {
+  "qid": "vital_20455",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0f5a22c36295d520d6f487d046d50fbce1d049c3ac4950be636c7331d90df1db"
+ },
+ "packet-9457e503b779ebcf": {
+  "qid": "vital_20546",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d88e3dbbe545ea68eec2062a77b972302b6e56a85140e562dfc83364d45227ef"
+ },
+ "packet-a5aff3976f6214d8": {
+  "qid": "vital_207843",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "41adba26c7946326cbd4866f1f56eddf28ebd50d36ba315dde26a3be1c53eaf2"
+ },
+ "packet-c083978540dd6881": {
+  "qid": "vital_208207",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "37e196ea6f536f80c9349afb5ea3f5513e4bcbf668d3386c01aeabfca7038270"
+ },
+ "packet-477863b7f0682291": {
+  "qid": "vital_20914042",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ca3c033ae55f1d3ab0c09bbc7d2cb377467c04ef685307a3c3d815e1c6995290"
+ },
+ "packet-ea2bf788c3e1233c": {
+  "qid": "vital_21347643",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1a290456ded8e2a219e844f047bc40dd37ccc541bd5c5c8c61904c3065a52559"
+ },
+ "packet-7b274fcaa7c5db84": {
+  "qid": "vital_213497",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "80522d155f26d9da61914496b264f083272866887fdcf99c2e2ab4fda9289eb4"
+ },
+ "packet-8ea8ccb3c426caf8": {
+  "qid": "vital_21559",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7f0b8c55cfb359d291751a185b7bc3cf3cf64c1e3e6a5bf82aae838455a57c73"
+ },
+ "packet-edc1c4c762da06cb": {
+  "qid": "vital_216687",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "269fc90b20ae2eed3a4cf377d656dc1bdd87c41c584cce612c4e35eb63c7156f"
+ },
+ "packet-56aa7b036507fb00": {
+  "qid": "vital_217513",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "804f35d6de842a0a5a6bfa9119cb43053c02d66bc80dd95b31b35435da652f3c"
+ },
+ "packet-cf1354fd3ef7c2b2": {
+  "qid": "vital_22093",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "071e07ac8092d15969fd97d2d155b0a59a8cfbcb800989567975191acb982144"
+ },
+ "packet-35a81504c732816b": {
+  "qid": "vital_22218",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5df09fa82728da7328b42ea2a7c77cdbdc28fde6f9d153b046892ad8c7d6dd3b"
+ },
+ "packet-f1d0c68caefdaf50": {
+  "qid": "vital_222300",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ab30a481c2aa88cd2871692f5a4ba3c3bc6e118b6fa608a679f924c31db5efad"
+ },
+ "packet-44ae27daf6c86e77": {
+  "qid": "vital_22309",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "207e8e1225c3c415d8a97fc377babe083f7aa85d17b51d5d9f18faa397a9c778"
+ },
+ "packet-b1ec606ebe35fecf": {
+  "qid": "vital_225283",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1f5a5271106b53b1c886423de451b517d9cddc752da4a51cc93b248af8bed932"
+ },
+ "packet-0854dcb1e5041cca": {
+  "qid": "vital_22578538",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7722ff921b29d58f7f64ae275650ed4a4661c26685d8fed906a96f4e3ced374c"
+ },
+ "packet-d5972b9f0bf7a96d": {
+  "qid": "vital_22934",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4567b71307e0116e51b340feb26ccb12def6db8988c6fc4bd68667f409a3173e"
+ },
+ "packet-5737e33db7a56da1": {
+  "qid": "vital_231503",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3ba82af3d0251e11c19bfa1d1e3d79ad5ae45dd195506114d714717282f1f436"
+ },
+ "packet-4269874e1a0d628b": {
+  "qid": "vital_23311",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "afacfea2b94524e489340a39e4ebdb3caf921bb33a5d124c338da3e2025eddd3"
+ },
+ "packet-94f9320fd6a7d25e": {
+  "qid": "vital_23318",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8b8dd2d7895c4054ee947e75a22c8094eef2160904f25f4742c23784bbba271b"
+ },
+ "packet-45c70dbfb884b110": {
+  "qid": "vital_233271",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2e70a458246bc83a09c499b5484ffd69f9f12eb00ef229aa09c431b860ebccaa"
+ },
+ "packet-d499c869bf4e6439": {
+  "qid": "vital_235106",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0e97938555e62d643f2bb911f83f308b9b95b83c09e46f092b8e2ec086149340"
+ },
+ "packet-a64e3fbdd9b8e1d4": {
+  "qid": "vital_23576",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a7597ea9c3bbc32a1e997d7582161113bf278652355b72a24e47091565503c26"
+ },
+ "packet-2f9f889c5fb070c9": {
+  "qid": "vital_2403",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d44e8cb8401c41203058315e786fa248c0e10c8e3d601e84ecb3f77af47087d6"
+ },
+ "packet-7da671a1ff0319df": {
+  "qid": "vital_25042",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5e00c9420815102548be88548050b59caafd8c4ec5c33638184c81bddf0d5b85"
+ },
+ "packet-d93915b2f6fafcd5": {
+  "qid": "vital_2514",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "055dc443476632ef92b5b25c7014b4ed394c2e44e06757e5bfa7304e0b082d13"
+ },
+ "packet-1cde41b733110b15": {
+  "qid": "vital_25453500",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5e7a69268340b16147fabaab4c0f1eb494cb1dad8dfd72f2cb5efa54cd6efd55"
+ },
+ "packet-797af1058e93defc": {
+  "qid": "vital_25523",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b1071aba43b1e0328dc314191261573450989eabbda65597bc9f6489c0daaa18"
+ },
+ "packet-c841c7eb45a1876f": {
+  "qid": "vital_2557305",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0a66473121bd5bebd39933e2d8b324f7689bbff79c9c38b32fb44c11da43788f"
+ },
+ "packet-162d959d2c96784b": {
+  "qid": "vital_25762",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3d843281e92b53d176712bcfd048c5d534765a35c4062476e79606047c7619e6"
+ },
+ "packet-038e8f39f80b850d": {
+  "qid": "vital_260987",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0b6f79d141bd24af7189123de814a297517a2d6a070c2fedcfd841c8a0e29ee6"
+ },
+ "packet-b89fe52ccb05e333": {
+  "qid": "vital_26232",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e542e078082293f3f03d70b8400f44cb26edf3d13996d98555e72e412fcab5c"
+ },
+ "packet-5bff4006a6e4c940": {
+  "qid": "vital_262376",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b9ad6d47b423d5f23651e0f330dc23ea0aaf4eb211f8f5ab6810b5df1bcb2c8e"
+ },
+ "packet-9f3cdb47e67220d5": {
+  "qid": "vital_262752",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c5c5a74d65305974b8faaef8dcacd61c6a5827596d6dcb8d86af68b70e6333e0"
+ },
+ "packet-ebc947c81fff60c8": {
+  "qid": "vital_26444",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "232d1dd4df4869da13fa83c8272686996bdb9f8a1216c53eb0247b9b55095ce9"
+ },
+ "packet-a356959ca986a68e": {
+  "qid": "vital_27248",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aaf429bbc2a363d8dc1e4921972d9874a864123bde2e541630137abcc134fc48"
+ },
+ "packet-e225bfe3a76e23e3": {
+  "qid": "vital_28189",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e01f6674d7f286179d4611650a8a8c771df28651fc2ce91037b61cf6aba64948"
+ },
+ "packet-2219064cfe97cf5a": {
+  "qid": "vital_286260",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "df59e67a5328c2f4deec8ff04ffc4fff0a0f6125679aa68b32bee138b0a49e9c"
+ },
+ "packet-28d339475139112f": {
+  "qid": "vital_28699",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "300bf212be793fcccebe1764b2f34ee6c7961c4775fe8605220600fa17333fa6"
+ },
+ "packet-e62a92681927a21f": {
+  "qid": "vital_289607",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7a325a759e75a7af29a906e499da95343d7f7d33866fe6c56af2e35e0c180181"
+ },
+ "packet-fbe5586ff844ba5c": {
+  "qid": "vital_29843",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "44110e14f894910b92635f7a8ead7b1edf51d941e836431f4cc92be734d265ac"
+ },
+ "packet-97d6397915b70d49": {
+  "qid": "vital_2995",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bd416a89ed96a38c9b4eacb626a2dc465bf30a374bc18118c83de65a914eddbf"
+ },
+ "packet-471aab57019c3ed3": {
+  "qid": "vital_30027",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8dc09322036276d9a75b78a683fcd1546337759a7d161d4b4f79dd81d6597e81"
+ },
+ "packet-38bef64315ff3d95": {
+  "qid": "vital_30078",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c706cb2ad4be4ae7f3c179ef86ac10ae9de02c56d709080a3cf1cd95971aedc2"
+ },
+ "packet-d63d6b9be4f1d053": {
+  "qid": "vital_302319",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "35612713d4986b85ac9d8fec9b2db25ac62ae5ea39e2e31a73ccf331b28acbb0"
+ },
+ "packet-98938ef694366c1f": {
+  "qid": "vital_307795",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5675f2a48f9b9bd21075b676694fbe1b88ffec4761805e9e02dcefb4615a40ca"
+ },
+ "packet-be07db10840a1218": {
+  "qid": "vital_3118873",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "28e14b34c7c2af8a523f7fd073fbd90ea45e92eeb7a020a6e3bef166baa77ae7"
+ },
+ "packet-c143b0df778bf684": {
+  "qid": "vital_31302",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2e5db35df8cc6744e72b3b7ee8407f741575df9bc3fb7f58dc2578730220e4e9"
+ },
+ "packet-f2cd1eee6b5f8573": {
+  "qid": "vital_317311",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b646981cf70e61ca62fe7b62579cd3a723b10e006d01e25fc416c2dcf73ad94b"
+ },
+ "packet-6322d73a7187e9b0": {
+  "qid": "vital_3225498",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "12d705369cdbc31e642b00758702d4f8b13cf086949542bb5556d203482c7103"
+ },
+ "packet-f61ae49d1b8ed1e6": {
+  "qid": "vital_32344",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a7949960e7b2d15140bdd7487e1c265c2d39b2bbb90304d6f4870d2a824e755d"
+ },
+ "packet-10ead262b8c33d11": {
+  "qid": "vital_32498",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "365746a7c2e6550a0f7d43024e56c8001d39974a411403c13f70b77d7d1c8c53"
+ },
+ "packet-5e99fe8467ac6a4f": {
+  "qid": "vital_32742",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f55b587d3bef58ed259cf0c10117520147586626ba007c5c4e2f1655aca455fc"
+ },
+ "packet-3d2db664976412c4": {
+  "qid": "vital_32742753",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "060f7e69356e69e452527bc5f4af61ff1fe8ae3395d0b08348d013953c88b785"
+ },
+ "packet-f7e3a67160ed9573": {
+  "qid": "vital_33306",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3c3cc480ea521da6cc9c212e34f76762bf5370a3dc06cbdc49bbed42585f28bb"
+ },
+ "packet-76330532c2e04750": {
+  "qid": "vital_33730862",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "884742341a0d73a04bc787d21d295a770e7bbaf7c0feaefe7be930ce1fc1e03c"
+ },
+ "packet-b5d8466347535098": {
+  "qid": "vital_33882",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e91be694b30cc1922a2c3cc03b06d26a03c89e79cff5e841a0c153fdd08ad543"
+ },
+ "packet-01d48c2c3084ae01": {
+  "qid": "vital_339841",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "40bc6c385b29e888d6296236a615d087d5eeca5fb2cf4b6285d52d8e2e4d28d5"
+ },
+ "packet-546392a104129257": {
+  "qid": "vital_340280",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cffe0c2750e167129f7fac21ced97345d92c9589d1f5b66bd7fc057e28bfdc74"
+ },
+ "packet-cdef6e3625743b2a": {
+  "qid": "vital_34119",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b6c72eedd118e1d9782a501e77d6de584eed55fecf8af621409272c4980e7f1f"
+ },
+ "packet-03e85dd4acb10eac": {
+  "qid": "vital_34128",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "044cd0b9f0b8ac9e8fa7c87364f71008c3f60f47e85220fa2df86f899e6a27ad"
+ },
+ "packet-2148f694d08ecb04": {
+  "qid": "vital_341772",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bcb849b75eed7b6494ed26115c3c0b10097289357b418408feddf783e83c74db"
+ },
+ "packet-353b3d063675fe5f": {
+  "qid": "vital_342641",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9436151e668caa9c3db8a6956ae8180bb312d7c602954d435b312588135d698f"
+ },
+ "packet-343242935b3e9725": {
+  "qid": "vital_3436",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "82fc022cba70e6a2fbc6aaaf95a4bf0e10409b66fccf993f80fa12a9cae16b28"
+ },
+ "packet-f456f7713895ba48": {
+  "qid": "vital_34382",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "fd8502b1880444f1ba9074132f4736667eb725dade27e2d046597ea2d68ecef0"
+ },
+ "packet-ff343c5b0d859274": {
+  "qid": "vital_34414",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ce7479569cd1eead998ec2a078c4efc97e4abbde9f84c8b679b42a14e35b2eb9"
+ },
+ "packet-6c1300354092f68b": {
+  "qid": "vital_345041",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1a88d611e1d40ce85ff95f45bb631a105f2ab7ca74a4d4b8056241be787d5fa5"
+ },
+ "packet-291bf755c2802ed8": {
+  "qid": "vital_353215",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1c4d239e477ed9013ed9b6f1c360b1bd2676478232794f53df214855e4ea096a"
+ },
+ "packet-ef0beaf062f60e11": {
+  "qid": "vital_3616597",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aff7cdd19052e03e573ed93bf9ebe8ea2b5c93571eb198c9e776c04bb4cb618f"
+ },
+ "packet-470a6741abf5b77e": {
+  "qid": "vital_36684",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "70586d4468dc6df53f104d59de911261c19183dacc008ae84180d99151da5637"
+ },
+ "packet-37479d1d1864c243": {
+  "qid": "vital_36786",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "91aa69e95191af6d3d7f56bad24e5281913b9126c10cdd191a1e556e2d454090"
+ },
+ "packet-ba00cde1fdc33aca": {
+  "qid": "vital_36968",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "12e7114e684d5412ea7150370f9ea1259d9fbd22ee879512b71000f56346af86"
+ },
+ "packet-66118ab58f2a8f27": {
+  "qid": "vital_36984",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "027ee62479198f75d0a74ba3573dbec90ebcbb14975fde0e007c62ca675f893b"
+ },
+ "packet-168fdfe2971a0da4": {
+  "qid": "vital_37042",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "4982ff556c20dbf846c90c6f9feb0db5c7ecb1cd1aaacb49a05292016c29dd4e"
+ },
+ "packet-29298b0de4c1cb18": {
+  "qid": "vital_371299",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ef397d5148ef049dd048dc8a8f11670630789309a45d69fe9ce3946615ba4abb"
+ },
+ "packet-83f4393dab4f7a09": {
+  "qid": "vital_37261",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6e7325212d52d2658b010117817fc33c6e89a13129c53c036fc4e67d52879c55"
+ },
+ "packet-ffdef8621d88e370": {
+  "qid": "vital_37513",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "da7eddf4479466c0dfdeda48ae0f58286d8e3b89062effd42a68aee6aa791c65"
+ },
+ "packet-e3ba4818e2666c05": {
+  "qid": "vital_37534",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "16f2a658aafcb161c3266f522b1bb090eef7ef36c142f70ba05e7c016138e28d"
+ },
+ "packet-bac5b280009d2872": {
+  "qid": "vital_381296",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7a940a442157700eab9ad1b494736a01ba0795074d8b1b13d55b9286fa7ef3b8"
+ },
+ "packet-d7e68603a181053e": {
+  "qid": "vital_38748",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6e5943671402486df24103babfa0f51358dbf8edfadc3c66c6275c427299e919"
+ },
+ "packet-13b694d72af89c3e": {
+  "qid": "vital_388129",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f1d9ff3be9b5c9f1609410d22bc071912eeff850967ba8f698ef377632d95197"
+ },
+ "packet-5b64c3ecc0b96a0d": {
+  "qid": "vital_39059",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f37357a23f36098a3bbe630573d444c43bbfba36d123f54fd88359b151b6cee9"
+ },
+ "packet-790225e503e77cde": {
+  "qid": "vital_392192",
+  "original_option_indices": [
+   0,
+   2,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "711a7be6c776e3466b316882f65232d3c346c6ae32e1deb204184780dbed6153"
+ },
+ "packet-414a5e15bb09a841": {
+  "qid": "vital_393593",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b43f212175c03f20f0ddd124c6a2145756feddf95de5fa2e9f1369965895d45b"
+ },
+ "packet-55cdcff5652386d6": {
+  "qid": "vital_39669",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "08ada25072fe30b73cbca271999ee05f6fb235d66fc4a1f7e934aab5dac48f75"
+ },
+ "packet-023815752f40e2bf": {
+  "qid": "vital_40176",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dde58441b6dbc83fcf6580d872bb2d288eb87bc59094d6732dfd8f8e1a97cd8d"
+ },
+ "packet-20fc3478ac37bb59": {
+  "qid": "vital_4050647",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e4eed6cbc16488b6617c28ec8ee69c953b33f8e9ae56dd883e1036f59ffbb53"
+ },
+ "packet-38e01fbba5c6e7ac": {
+  "qid": "vital_411354",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d003efa36014acf99c76fbaeccd8a437f484b4d18a2c58b1b20d18a2eca34430"
+ },
+ "packet-1c3f6ffaaf212a4e": {
+  "qid": "vital_41395970",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0e1e00950e3b277aa9b188908db22af252640c0a099de1503269bc2a4386a9c8"
+ },
+ "packet-b862cb81696c3ed1": {
+  "qid": "vital_4177",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8fd3ca1d2c69589fda8aaf85a37b3f91af2d6267ffa0cb3fe9dbcdfe963b970f"
+ },
+ "packet-7a880b06293833a6": {
+  "qid": "vital_420746",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "030fb1b210d892f48346447b3681f6e87e85c85758a141663cea24b64dec48a4"
+ },
+ "packet-760caa49c5ce0d12": {
+  "qid": "vital_42127",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f59c00015ee049e0ab64c2bdccced6a7d4adba7ee1cac1efe996cea07b88b20f"
+ },
+ "packet-f8ee442f2b503fa6": {
+  "qid": "vital_426143",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "538cfe621fe9a6642f1133a82f28ce1697987250928ade45010a042df7da2e0a"
+ },
+ "packet-560b244870a38652": {
+  "qid": "vital_43427",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5291afac6fccea16527defbe96e4bfc1078162eb535b87d7b3423e00ce294377"
+ },
+ "packet-5e65d79c31ceeaad": {
+  "qid": "vital_43490",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "500a6bab170d1c50015e3115a641d47a7d0fa0ca8d6f0ca008770c398f34e56d"
+ },
+ "packet-8f58badab1a557d4": {
+  "qid": "vital_44183",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "96090704a2af2bcf08babad41a00c06a94ba3c98da6b96716843497f4b5afb90"
+ },
+ "packet-99a58cb3caa87306": {
+  "qid": "vital_444511",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ec44e3099aa0d548e2408f66e9c690cbeebeabef4cf5452f4f849fec3d0f813b"
+ },
+ "packet-a6dd71b18141acf1": {
+  "qid": "vital_44503418",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f7b5150cd3f8392f4096361f5dea242ffc125fa9c848365819c89a3a957a0878"
+ },
+ "packet-24f2ed6ab42ba0a6": {
+  "qid": "vital_449544",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "77b8c29164be8b9ea3d3ee6fa77615426ea9fe02342114cf6593ac7845622cb9"
+ },
+ "packet-8425efb121fa9bbe": {
+  "qid": "vital_45311",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c0e961708a65afe4c9e489f52b43db3490d07a6ffbeefa47bc000afef58b1baa"
+ },
+ "packet-0aaa8900f1d526b4": {
+  "qid": "vital_45609",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "554fdeabbeb40427dcac37d49e7c6e6d3014d34cec1ac0f04dab7f4ec05fa428"
+ },
+ "packet-5c8bb24587b48b16": {
+  "qid": "vital_45690710",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8e1fb638466225b3a2ad95282303b5310d852f1152155266c56a3a67854f7afc"
+ },
+ "packet-4ddd1e2a5d4bcea7": {
+  "qid": "vital_46336",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ed5502c540fe76777dcf23afa42177c3a8a36d6b742b55fedeeab3f4108df684"
+ },
+ "packet-297517de75f50bb9": {
+  "qid": "vital_46426",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "680c58ec3397918209f6b283cbfbce3cad57874b1119ff83363f87c4340b6587"
+ },
+ "packet-e8429ac219d05c06": {
+  "qid": "vital_46918",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b2386a8143d9b29942770f6d518a8b45a6c7266f15f225c42d9f8212ddd3fcb5"
+ },
+ "packet-1d0f194786dff440": {
+  "qid": "vital_4721",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "76fc29f4b1e90b928cc4ea06e74758e16025aca91fb435cee61defa7c0d96662"
+ },
+ "packet-cb2af9faab424f46": {
+  "qid": "vital_47988",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "bca14659ee50cf5f0a3b3a45a88a275f674047266ec4dbaf52d17f4132e61a10"
+ },
+ "packet-dc8893079b9251ed": {
+  "qid": "vital_48130",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1724683060bafc16f34ec5e77d3cab4393618f9c32aea59565fec8edf492122d"
+ },
+ "packet-41e6ed6d91b14608": {
+  "qid": "vital_482302",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "38040c6d191d379f7a036b0aa9a8a13b6d8a83c1d1b397efe612a54688233654"
+ },
+ "packet-caaf27ec8cbddcea": {
+  "qid": "vital_48321",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6ebc2964b453c01a3abfbb03d238dd257383d482464898ef8af3c3f4a4e0f485"
+ },
+ "packet-ea2329d2d05b1d2b": {
+  "qid": "vital_48559",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2e99f1df84af4c2ad75251c988ae41101b1eac0c93b7b02cce904c6217f002d4"
+ },
+ "packet-809ac415a5f4a8c3": {
+  "qid": "vital_4865141",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9c6d121ea979ed19a3b1f0b5386dd82fcd73abe4f0c6444df6842ab8f083f616"
+ },
+ "packet-309689a24ce4efc5": {
+  "qid": "vital_494313",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "81eff9cbdf52808d38bff2ee91e040da4a8ab7bb04ac320b337b26aec4a54b4c"
+ },
+ "packet-be2bf098611270f9": {
+  "qid": "vital_49557",
+  "original_option_indices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b766c41aa7d7d885a1ebb7342e510a9e8a84ed7f081f0423b83993272c8b3a5e"
+ },
+ "packet-faab7b88b380aee3": {
+  "qid": "vital_50287",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a696055343bcc6669adcd9d6345fe93790d2a3263c981a7db469f3a494941481"
+ },
+ "packet-b018694850c2b6ed": {
+  "qid": "vital_50420",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "61894259867e39797b27625fde206d1a257aad160526cdf87ff2243f582b54c2"
+ },
+ "packet-efe1beadef00c9ff": {
+  "qid": "vital_50538",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "19490ed69fa3396effc33402dcb490f9267a1d750a855812120028fdd08934cd"
+ },
+ "packet-432308f0ec229c5b": {
+  "qid": "vital_52057",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ff91bde576cfda137031c026b5dcdaa36edd4edfacdec2c8b82a76a73fa4b973"
+ },
+ "packet-6b14b110e4efa826": {
+  "qid": "vital_52653",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e15c783f0afe15524dda8dd71f371c76ada821d93a9966425a23b4565f44531c"
+ },
+ "packet-c887279a0050e317": {
+  "qid": "vital_528704",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "916975b1ed01c192fd1b8ab315b72abf60586a46d15e518191cc839ef8aca941"
+ },
+ "packet-1deb18ce675e47c3": {
+  "qid": "vital_53099",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c141eb5cec2d58e56fb2e4896e45c49fdc5e82244d6b0bb5a6f7c918d6c70f3a"
+ },
+ "packet-d8ac5fc130c35267": {
+  "qid": "vital_53307",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "71bee7004593fd547e600eb7b04c0852d78f95762e07ed261d3064c05cf19c39"
+ },
+ "packet-27eae625be2e0a94": {
+  "qid": "vital_53930",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d70fa62474df8aa6b01e200f2c986113a21e2d2de4ff9d5f3f4e3bc30e68daea"
+ },
+ "packet-deb6557e0a4f718e": {
+  "qid": "vital_547324",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "854e80bf33145a74d4ba8ae5e7eb3e821dcdf372a1aab83847053a3d60eab1ba"
+ },
+ "packet-01f561be36b27f9c": {
+  "qid": "vital_552884",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "791baa24df0d1ec2dd4fdea79213c51525972ee30593f665983a0da09313d40f"
+ },
+ "packet-ebe76c5c974572df": {
+  "qid": "vital_56500",
+  "original_option_indices": [
+   0,
+   3,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "83e6d6afda43c7a5a03d9181c6aef11b341f540910d405eb0f2a6424f06ba65e"
+ },
+ "packet-4b4b64ebde881735": {
+  "qid": "vital_565602",
+  "original_option_indices": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "cd0765622cb39ae5fb29c0225ae8ad0f597d92937ba59654518c5deed2f11b01"
+ },
+ "packet-411a8e5c0455c901": {
+  "qid": "vital_5695",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "354b83daecaa84bd6fd8046ff07fe630fe375ac3b8c29f50884f5cc3e5658126"
+ },
+ "packet-4f9e1de1850cfd38": {
+  "qid": "vital_5779164",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f80e0410ecfb2f9d86e808982342d651ef2773b8cbfb5ca17f1638bdf647e387"
+ },
+ "packet-e08ce84986dae5c5": {
+  "qid": "vital_58645",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "5346c75c92576c14e4afe68fefed62a47a60db6f744fa693a28a1affe6e9c314"
+ },
+ "packet-c796e0ce357a70b9": {
+  "qid": "vital_58716",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "3834103f6f212f215416852b0fc69d9b051e493ee9c63413483ec89907a003d6"
+ },
+ "packet-4c3eafeeb5004e9a": {
+  "qid": "vital_6066",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0f9e6e977de84dc91b732576c2556d3b17c00a9440c4a4b5bb4a5770fa014f44"
+ },
+ "packet-b779904dd907173a": {
+  "qid": "vital_61720",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "afd5af5a4ebcacd3919ede20fa9bde0ff0c1b6af300dc8183d9a546e497a4a28"
+ },
+ "packet-8986cc9e259a88f7": {
+  "qid": "vital_61866",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "ddfa4c3620db8af91ac18b55e7a199d218458c304034fe590db4049d33dc28cf"
+ },
+ "packet-50a4c95c0725a2b0": {
+  "qid": "vital_62031",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d7a192447ef6ec7d2c3d59b277f223f99b0efc1400754b06e32c2a437c316013"
+ },
+ "packet-19b1030dc3da643c": {
+  "qid": "vital_62297",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c0dd80474a8c9d856ae08f3fc4aae0ef34d83373c7fa2c0fe7b869d8322d1f84"
+ },
+ "packet-77aaef707963389a": {
+  "qid": "vital_63093",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1e04f1b2cba428824d458fa168f9ed70c2867cff989a4516e23842fde5e8a42c"
+ },
+ "packet-58f8dd619f7ad3b5": {
+  "qid": "vital_63118",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "02b7c67ea9b21e478fe7d3c1995947d50a1282e613abd559d1e8d27bf7b6d67d"
+ },
+ "packet-387e5a66314ca448": {
+  "qid": "vital_63135",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "6aaf0711039dc91dfc0f8a521076d37d15b5452470cd2ea903df34afa3a14264"
+ },
+ "packet-1cbdce276184fff5": {
+  "qid": "vital_63321",
+  "original_option_indices": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d72fa3fcaf1683ac9d0172242a5e9911e9cedd53e84df64deca3c792e1c70c37"
+ },
+ "packet-d225bbc8ec3a3268": {
+  "qid": "vital_63663",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b5d7f846294a728e9548a5753a77923091a9a5e4595f009936402eb234381779"
+ },
+ "packet-a10084b4d7a6ae88": {
+  "qid": "vital_641373",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "0d170b619fee42dbffe9c762b42f56f726520c369c6c542957d9419884cc42f1"
+ },
+ "packet-32afd6c31a6bd8b9": {
+  "qid": "vital_649861",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "09364068296b66e29d68faebf124d847e8ca0f7d432b0aa459e96caeba42f561"
+ },
+ "packet-9d3fa0157a2128aa": {
+  "qid": "vital_651916",
+  "original_option_indices": [
+   2,
+   1,
+   3,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "dc8398b4d4b009a6a15eef29f52183ae43ef2a7e1957ed8bbd7068b942addaa9"
+ },
+ "packet-06a0680017f35ff1": {
+  "qid": "vital_65319",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "942c6d16295475fff22fe2943d9ed90a0136ce5436e2c4beaaad00b2e8e8cce4"
+ },
+ "packet-bd0dffaf4881daa7": {
+  "qid": "vital_65670",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "a704bc94bd7f88d46a3ae41fb0594e6b289b25919d475deb2b0bfa6b16c03bfe"
+ },
+ "packet-874d51ba27b704eb": {
+  "qid": "vital_66569",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "934f34fc433ca545d7a2f5a7560490d57c04ef9cd28eb776b58cd8740def9129"
+ },
+ "packet-ac85d6ac2bbecbce": {
+  "qid": "vital_66715",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "787fbb6b51bc2a0c98dd72ebb6dcf07e35be2a99869bbdc3abe8be709e73b80a"
+ },
+ "packet-6e161be67ac91bae": {
+  "qid": "vital_67370",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b2b4846e9309d5e0da02281771e29ea8b21364bd6795d950021877f762be1887"
+ },
+ "packet-d106899978198610": {
+  "qid": "vital_6775",
+  "original_option_indices": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "722c73328b03cda10e2b50b2b7576c1347f1a80fff432af2d7bc90d6c76d46ca"
+ },
+ "packet-9b85574d5f042fed": {
+  "qid": "vital_6810429",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e78931f50ade80e1a383c08922d2c17f3610afd23cc2ac421e490b1f2d547d4b"
+ },
+ "packet-b343b34a915e0cae": {
+  "qid": "vital_696946",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aa2aeb5d1a1c4477f39f352f8bd14a39596f7fb72fda3566451fef78a1865960"
+ },
+ "packet-d7df417ba5eab56f": {
+  "qid": "vital_70091",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "154b2e1d38e4ee78e8505e6f61abb96166bc7d893737377fe186fdca8756321b"
+ },
+ "packet-c900d4343c29b71e": {
+  "qid": "vital_7023",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "be48b097411aa0256a930c2a68795ec2d8e82da95294f10c9c16226f5f516076"
+ },
+ "packet-b2594f14c15a13a8": {
+  "qid": "vital_70565",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8a9f4e21f9d489c9a1d025885b17fc84e0931fee03274b7589266889f89b52df"
+ },
+ "packet-16f75fa98f4bc012": {
+  "qid": "vital_70807",
+  "original_option_indices": [
+   0,
+   3,
+   2,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "88451be90ed1ab7547143671a137680ae27c19c0d2e60a384898facf12aaa478"
+ },
+ "packet-5217e98e966f90b1": {
+  "qid": "vital_73190",
+  "original_option_indices": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1c0213075477511e9813bc22f975a48800ec3dd23871fe072561a8911283f91e"
+ },
+ "packet-78ca58e99180231b": {
+  "qid": "vital_74331",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "c279dd0234eb41f60933b83db127426e568e428c9d4b593fdf74f94fa7a658e0"
+ },
+ "packet-4287bd21b1b1b4db": {
+  "qid": "vital_74344",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "badd002774382d7e13e2c94a9946478d70d6edca5f83b9d7f3f1af7b1184d614"
+ },
+ "packet-beef4329ebdd3e73": {
+  "qid": "vital_759424",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d573666ff4bb69f63d467b945ac94eabfaee30d1e71767fcd4c68a852c9104e2"
+ },
+ "packet-aa3e0a83037e6643": {
+  "qid": "vital_772",
+  "original_option_indices": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9ecfdcbec521791963c096e2e71ad66f710faba745b21ae2779c7f095b81dd8c"
+ },
+ "packet-d1abf11c54ffc022": {
+  "qid": "vital_77352",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8f5b2182cbc45f297b43614edbdfa741b2d5e67ed11ba39e45cdf02a8dad10d8"
+ },
+ "packet-01345f9211244e70": {
+  "qid": "vital_792685",
+  "original_option_indices": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "be6da8abf42c72ef25c833299b6469113bf3447e903f194fb4e26d0c30fc11d3"
+ },
+ "packet-2ead20343eba77ea": {
+  "qid": "vital_80356",
+  "original_option_indices": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "1a5c63d8d8da1f61ccc4786e5249de1bcca91e5ad8a8d3de11a70387014d3a57"
+ },
+ "packet-80506dc3024bd0b6": {
+  "qid": "vital_813030",
+  "original_option_indices": [
+   0,
+   1,
+   3,
+   2
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "aa6020a0e9c877c00baaf6c80c689b25febadcdd69b6687a8ff411516757002d"
+ },
+ "packet-34dd566d3acfea97": {
+  "qid": "vital_81818",
+  "original_option_indices": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "59f1e9e48ec0d7aea3a184cfe1ad9bd1734b4935bb47e24901af333cb10a7f2f"
+ },
+ "packet-0eafbf9877ad35fa": {
+  "qid": "vital_82138",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "04fc7fe42a3ca81cbf4ff3a699a61fbb7a6f95471d65b3f5534c5765ba413467"
+ },
+ "packet-b67ec6353f94bf24": {
+  "qid": "vital_825977",
+  "original_option_indices": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "d11a1a4bafdb93d2828bc4a93dd5cdc9aac7a409eaa48d3a15ddd9470a40ffa8"
+ },
+ "packet-e17c0139b4aae697": {
+  "qid": "vital_839289",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7a384f6a414a6695f2eea71f55f6b8e269a92392d8a77dd4383942b218863333"
+ },
+ "packet-b94a762e7258540b": {
+  "qid": "vital_84692",
+  "original_option_indices": [
+   2,
+   0,
+   1,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "7cc12d624747bd4e980b1fe9fd89390c5ed6441e48b7e277876a36cd5b70218c"
+ },
+ "packet-f565e9b0ca3e5851": {
+  "qid": "vital_85425",
+  "original_option_indices": [
+   2,
+   3,
+   1,
+   0
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "9754f175ebb5f45c165b969ee5a8944c9a9b3a75456535ca7614bfddf36104d9"
+ },
+ "packet-5acb1e6c2d8e5dc9": {
+  "qid": "vital_8544",
+  "original_option_indices": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "2b175c1d9c79e2ac9607b444846a6a336a37201f543ae124c92ee634aff469d3"
+ },
+ "packet-aa5eaadc2d34d593": {
+  "qid": "vital_863299",
+  "original_option_indices": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "f57a2fa99c6513469b50891543498739c7c3ca43a0c4ea84a37359f2b0c6c48d"
+ },
+ "packet-8ffdbfd3db49151f": {
+  "qid": "vital_86373",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "C",
+  "cohort": "within_non_harvest",
+  "source_sha256": "e73f2bd6b38baf12843f3c200e22a24f618fc35ead893dd076f0ca7f21179975"
+ },
+ "packet-316fb13896ef7e9e": {
+  "qid": "vital_874",
+  "original_option_indices": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "961d524a8f1a3e3e169990954d697ceb9eeb0022319c8415e089f952f24b8adf"
+ },
+ "packet-befc3aec316fdc4f": {
+  "qid": "vital_906648",
+  "original_option_indices": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "reference_key": "D",
+  "cohort": "within_non_harvest",
+  "source_sha256": "b59e9f2cdd87c3566100f180c99e35cef91724ca4346c2914b77f27b1376f20b"
+ },
+ "packet-1815ed8b4ddd7686": {
+  "qid": "vital_9516",
+  "original_option_indices": [
+   2,
+   1,
+   0,
+   3
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "eb54c294579a04f664fce0c40c769b8c4c4e95f41206aca08814cadb3df9bf04"
+ },
+ "packet-8aefe32a37da2326": {
+  "qid": "vital_95871",
+  "original_option_indices": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "reference_key": "B",
+  "cohort": "within_non_harvest",
+  "source_sha256": "57cc3336ba46fbaceccb11b97271a4ad6c385a068c51259e47d3d4e9ef1ef345"
+ },
+ "packet-f262b6f26f487f77": {
+  "qid": "vital_96603",
+  "original_option_indices": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "reference_key": "A",
+  "cohort": "within_non_harvest",
+  "source_sha256": "8f4d2d7278271569a31db96fa121f758df235328c4f7d77112b61c94315f1cc9"
+ }
+}

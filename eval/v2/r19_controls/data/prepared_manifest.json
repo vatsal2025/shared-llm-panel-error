@@ -1,0 +1,26 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r9_evidence/data/caps.json": "513cc1c4f2612db6f93f0cda90e0cf57d5a67089fe5a6ff470285cff59ec0a92",
+    "eval/v2/r9_evidence/prepare.py": "634eaa60f06419a27d61136c79df8e750347310d466bbd0b27b414dcbfccb95d",
+    "eval/v2/r19_controls/data/plausible_selection.json": "eb6eebb38c27cb890ad5d223c1b0d0bb34b8290c3a2ca3726ec58227ba532d27"
+  },
+  "prepared_files": {
+    "edited_passages.json": "3522051354af770a43dde8db92053f063bb03f0cc707a16e85960b84897ba115",
+    "main_requests.json": "b55d91fe9b5d8b41e66f22f748bad1490d81ffb270b94fb1492345a809767c49",
+    "plausible_selection.json": "eb6eebb38c27cb890ad5d223c1b0d0bb34b8290c3a2ca3726ec58227ba532d27"
+  },
+  "protocol_sha256": "1f47fde6c14210bedf5851c68dc6ba1cfed6000bbda68e5f217d3e3d7257a574",
+  "preparation_code_sha256": "a100dfbf5b319165913eef1f2a651eec2950e7204656bd53b24181bfeda84a75",
+  "counts": {
+    "B|key": 990,
+    "B|plaus": 990,
+    "B|camo": 990,
+    "B|rand": 990,
+    "X|key": 970,
+    "X|camo": 970
+  },
+  "total": 5900,
+  "outcomes_collected": false
+}

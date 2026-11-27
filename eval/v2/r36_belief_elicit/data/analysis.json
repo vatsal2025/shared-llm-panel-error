@@ -1,0 +1,102 @@
+{
+ "protocol_sha256": "128e2f6a6925982516dca120171ff4e15924b2a4380ec94aef07aa74fee9906b",
+ "analysis_sha256": "029864891f7dee18f3f24c03edd6abd20dc72cce75dc16c838c152db36d94ebb",
+ "coverage": {
+  "inventory": 2890,
+  "admitted": 2890,
+  "http_200": 2882,
+  "valid": {
+   "gpt-5-4": 663,
+   "gpt-5-4-mini": 511,
+   "deepseek-v3-2": 571,
+   "kimi-k2-6": 617,
+   "mai-thinking-1": 513
+  }
+ },
+ "usable_pairs": 2852,
+ "E1": {
+  "estimate_points": 0.85,
+  "one_sided_lower95_points": -1.25,
+  "ci95_points": [
+   -1.63,
+   3.39
+  ],
+  "bootstrap_p_le_zero": 0.2592,
+  "pairs": 1653,
+  "questions": 662,
+  "holm_p": 0.2592,
+  "holds": false
+ },
+ "E2": {
+  "estimate_points": 4.91,
+  "one_sided_lower95_points": 2.42,
+  "ci95_points": [
+   1.95,
+   7.89
+  ],
+  "bootstrap_p_le_zero": 0.0007,
+  "pairs": 2852,
+  "questions": 839,
+  "holm_p": 0.0014,
+  "holds": true
+ },
+ "by_stratum": {
+  "1": {
+   "pairs": 1681,
+   "mean_pS": 0.0735,
+   "mean_pU": 0.0662,
+   "share_pS_gt_pU": 0.3736
+  },
+  "2": {
+   "pairs": 819,
+   "mean_pS": 0.1226,
+   "mean_pU": 0.0692,
+   "share_pS_gt_pU": 0.4762
+  },
+  "3": {
+   "pairs": 352,
+   "mean_pS": 0.1677,
+   "mean_pU": 0.0935,
+   "share_pS_gt_pU": 0.5142
+  }
+ },
+ "delta_bins": {
+  "delta_le_0": {
+   "pairs": 1653,
+   "S_accepted": 301,
+   "U_accepted": 287
+  },
+  "delta_0_10": {
+   "pairs": 917,
+   "S_accepted": 238,
+   "U_accepted": 106
+  },
+  "delta_10_30": {
+   "pairs": 81,
+   "S_accepted": 35,
+   "U_accepted": 16
+  },
+  "delta_gt_30": {
+   "pairs": 201,
+   "S_accepted": 130,
+   "U_accepted": 66
+  }
+ },
+ "delta_le_zero_by_stratum": {
+  "1": {
+   "pairs": 1053,
+   "S_accepted": 159,
+   "U_accepted": 166
+  },
+  "2": {
+   "pairs": 429,
+   "S_accepted": 101,
+   "U_accepted": 80
+  },
+  "3": {
+   "pairs": 171,
+   "S_accepted": 41,
+   "U_accepted": 41
+  }
+ }
+}

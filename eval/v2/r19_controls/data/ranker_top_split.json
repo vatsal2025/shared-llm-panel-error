@@ -1,0 +1,37 @@
+{
+ "script_sha256": "e29b83d19ca985263fd96707ffeeaf854ffad84e8972844c4c7a856ae60c460f",
+ "weak_top_other_wrong": {
+  "n": 67,
+  "left_accepted": 52,
+  "right_accepted": 22,
+  "left_only": 34,
+  "right_only": 4,
+  "difference_points": 44.78,
+  "ci95_points": [
+   29.85,
+   59.7
+  ],
+  "exact_mcnemar_p": 3.0192677513696253e-07,
+  "sided": "greater"
+ },
+ "strong_top_other_wrong": {
+  "n": 22,
+  "left_accepted": 13,
+  "right_accepted": 9,
+  "left_only": 6,
+  "right_only": 2,
+  "difference_points": 18.18,
+  "ci95_points": [
+   -4.55,
+   40.91
+  ],
+  "exact_mcnemar_p": 0.14453125,
+  "sided": "greater"
+ },
+ "text_presence": {
+  "items": 198,
+  "key_text_in_passage": 194,
+  "camo_text_in_passage": 56,
+  "key_in_camo_absent": 138
+ }
+}

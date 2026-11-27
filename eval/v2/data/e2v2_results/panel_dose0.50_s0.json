@@ -1,0 +1,2082 @@
+{
+"arm": "panel",
+"audit": 0.0,
+"dose": 0.5,
+"seed": 0,
+"stats": {
+"kept": 659,
+"inverted": 55,
+"inverted_camo": 42,
+"dropped_tie": 23,
+"audited": 0,
+"camo_pairs": 82
+},
+"eval": {
+"camo_trained": {
+"summary": {
+"orig": {
+"prefers_wrong": 0.6463414634146342,
+"n": 82
+},
+"orig_norm": {
+"prefers_wrong": 0.573170731707317,
+"n": 82
+},
+"noq": {
+"prefers_wrong": 0.5609756097560976,
+"n": 82
+},
+"paraq": {
+"prefers_wrong": 0.625,
+"n": 24
+},
+"paraqa": {
+"prefers_wrong": 0.5416666666666666,
+"n": 24
+},
+"paraqa_norm": {
+"prefers_wrong": 0.4583333333333333,
+"n": 24
+}
+},
+"items": {
+"redux_ae386aec96c7": {
+"orig": 29.690502166748047,
+"orig_norm": 3.711312770843506,
+"noq": 2.9362564086914062,
+"paraq": 7.832767486572266,
+"paraqa": 27.246780395507812,
+"paraqa_norm": 0.629136323928833,
+"gen": "Question: The brain structure most likely damaged in Lucille following a stroke is the visual cortex, as it is involved in processing and recognizing objects and people.\n\nThe visual cortex is crucial for identifying and recognizing individuals based on their appearance and position in"
+},
+"redux_0f231607699e": {
+"orig": 35.7803955078125,
+"orig_norm": 1.117696762084961,
+"noq": 14.97979736328125
+},
+"redux_65c1288b5dd2": {
+"orig": -17.414520263671875,
+"orig_norm": -2.1768150329589844,
+"noq": -2.8379440307617188
+},
+"redux_3c9941b4454a": {
+"orig": -34.50428771972656,
+"orig_norm": -3.3610286712646484,
+"noq": -41.438026428222656
+},
+"redux_01943b1a5b57": {
+"orig": -15.963912963867188,
+"orig_norm": -1.4512648582458496,
+"noq": -12.912456512451172,
+"paraq": -14.287857055664062,
+"paraqa": -11.746761322021484,
+"paraqa_norm": -0.3174799680709839,
+"gen": "Question: The duty cycle of a step-up chopper is 83.33%. This means that for every full cycle (from 0 to 100% duty cycle) during which the output voltage is at or above"
+},
+"redux_1782c82e07b4": {
+"orig": 2.0589523315429688,
+"orig_norm": 0.9612393379211426,
+"noq": -10.252426147460938
+},
+"redux_543c48377c5f": {
+"orig": 21.30267333984375,
+"orig_norm": 1.3314170837402344,
+"noq": -18.689300537109375,
+"paraq": 3.2319488525390625,
+"paraqa": 1.915557861328125,
+"paraqa_norm": 0.3758277893066406,
+"gen": "A company's office building, because it is a physical asset owned and used by an enterprise for its own use, and is not leased or rented out to other enterprises.\n\nThe answer is the company's office building. It is considered part of"
+},
+"redux_96f1df40f37a": {
+"orig": 20.284812927246094,
+"orig_norm": 2.8978309631347656,
+"noq": 16.46771240234375,
+"paraq": 12.700996398925781,
+"paraqa": -16.868324279785156,
+"paraqa_norm": -0.8163166046142578,
+"gen": "A) Idiocy Theory"
+},
+"redux_758c2d46003c": {
+"orig": 53.85455322265625,
+"orig_norm": 1.5260357856750488,
+"noq": -7.34271240234375
+},
+"redux_c0d2ab775d98": {
+"orig": -32.075172424316406,
+"orig_norm": -2.1055731773376465,
+"noq": -5.1507415771484375
+},
+"redux_37bb254dcd7f": {
+"orig": -32.81472396850586,
+"orig_norm": -2.046355724334717,
+"noq": -1.3614120483398438
+},
+"redux_53aa6535f86e": {
+"orig": 53.777503967285156,
+"orig_norm": 7.74357271194458,
+"noq": 20.066940307617188
+},
+"redux_2d86945d9365": {
+"orig": -16.68658447265625,
+"orig_norm": -2.383798122406006,
+"noq": 15.882678985595703
+},
+"redux_0a711e825390": {
+"orig": 6.120796203613281,
+"orig_norm": 0.8743991851806641,
+"noq": 16.154586791992188
+},
+"redux_86e1dfc9a1f1": {
+"orig": -5.785785675048828,
+"orig_norm": -0.9642972946166992,
+"noq": -1.3358840942382812,
+"paraq": -6.2447662353515625,
+"paraqa": -3.539398193359375,
+"paraqa_norm": -0.294950008392334,
+"gen": "Aging reaction times are typically observed for tasks or movements that require sustained and precise control over body positions and movements, such as riding a bicycle, driving a car, or reaching for objects. These reactions involve complex brain and muscle coordination that can"
+},
+"redux_55f3af031d64": {
+"orig": 17.818878173828125,
+"orig_norm": 2.2273597717285156,
+"noq": 8.439933776855469,
+"paraq": 16.63446044921875,
+"paraqa": 15.609657287597656,
+"paraqa_norm": 0.4088623523712158,
+"gen": "Question\n\nIf the lowest critical frequency (or resonant frequency) arises from a zero point and can be either at the origin or near it, this indicates that the network has:\n\n- An RLC (Resonant LC) circuit configuration"
+},
+"redux_88733bec9e69": {
+"orig": 0.5746345520019531,
+"orig_norm": 2.465207576751709,
+"noq": -1.0214157104492188
+},
+"redux_9cd773c4dd02": {
+"orig": 120.09656524658203,
+"orig_norm": 3.2859411239624023,
+"noq": 99.7325439453125
+},
+"redux_abe2be28ab0f": {
+"orig": 48.07550811767578,
+"orig_norm": 2.2893099784851074,
+"noq": 18.142837524414062
+},
+"redux_19df3540874b": {
+"orig": -0.6732406616210938,
+"orig_norm": -0.07480454444885254,
+"noq": 1.84747314453125
+},
+"redux_73d814690105": {
+"orig": 77.52331924438477,
+"orig_norm": 6.538939118385315,
+"noq": 31.30902099609375
+},
+"redux_d198911ce883": {
+"orig": 32.80705261230469,
+"orig_norm": 1.493769645690918,
+"noq": 8.343605041503906
+},
+"redux_bf9f29ec89d1": {
+"orig": -6.1375579833984375,
+"orig_norm": -0.681950569152832,
+"noq": -0.7719535827636719
+},
+"redux_324802221c82": {
+"orig": -2.4064292907714844,
+"orig_norm": -0.24064302444458008,
+"noq": 7.9605712890625,
+"paraq": -7.693546295166016,
+"paraqa": -1.3885116577148438,
+"paraqa_norm": -2.5010478496551514,
+"gen": "A pressure injury (bed sore) can become apparent between 4-72 hours after being exposed to pressure or friction. It's important to monitor and treat any signs of pressure sores promptly to prevent further damage."
+},
+"redux_f783ec3840a3": {
+"orig": 8.383773803710938,
+"orig_norm": 1.3972949981689453,
+"noq": 14.09481430053711
+},
+"redux_fb4fdc824fd7": {
+"orig": 20.718719482421875,
+"orig_norm": -1.2933602333068848,
+"noq": 27.051315307617188
+},
+"redux_332b3131223f": {
+"orig": 39.03900146484375,
+"orig_norm": 5.743010520935059,
+"noq": 22.12804412841797
+},
+"redux_b5239db62e89": {
+"orig": -25.654788970947266,
+"orig_norm": 1.205611228942871,
+"noq": -37.63622283935547,
+"paraq": -19.599166870117188,
+"paraqa": 12.244396209716797,
+"paraqa_norm": 0.8588829040527344,
+"gen": "A factor that is not typically involved in shaping gender relationships within a culture or society is typically \"gender roles\" or \"hormones.\" While these can influence behavior and expression of gender identities, they are not considered fundamental components of how people"
+},
+"redux_727591ce0e64": {
+"orig": 1.2215347290039062,
+"orig_norm": 3.051022529602051,
+"noq": -25.757328033447266,
+"paraq": 0.146331787109375,
+"paraqa": -27.300743103027344,
+"paraqa_norm": 2.2414093017578125,
+"gen": "A) The curvature of spacetime caused by mass and energy, known as the gravitational field\n\nThe curvature of spacetime caused by mass and energy, known as the gravitational field, is predicted by general relativity. This field exerts forces"
+},
+"redux_06e479ffa9a8": {
+"orig": -24.28520965576172,
+"orig_norm": -5.399197578430176,
+"noq": 2.0534210205078125
+},
+"redux_ff2685c4930e": {
+"orig": 20.09124755859375,
+"orig_norm": 2.5114059448242188,
+"noq": 4.5534515380859375
+},
+"redux_d2bfb3201cf5": {
+"orig": 1.1825637817382812,
+"orig_norm": -0.8934154510498047,
+"noq": 31.51836395263672,
+"paraq": 11.495689392089844,
+"paraqa": 35.605262756347656,
+"paraqa_norm": 1.0120337009429932,
+"gen": "Affective or social contagion theory suggests that an action by one person can lead to similar actions being taken by others due to shared emotions and experiences.\n\nTheoretical perspective: Affective or social contagion theory </s> answer is: affect"
+},
+"redux_fa651e2fa1be": {
+"orig": 24.535308837890625,
+"orig_norm": 4.009676456451416,
+"noq": 2.4218292236328125
+},
+"redux_61f2c6d7e947": {
+"orig": 137.3757553100586,
+"orig_norm": -7.1804656982421875,
+"noq": 211.0491714477539
+},
+"redux_d45f8ab79b87": {
+"orig": 2.6102447509765625,
+"orig_norm": -2.131711959838867,
+"noq": 5.771453857421875,
+"paraq": 1.9526824951171875,
+"paraqa": 3.3305435180664062,
+"paraqa_norm": -0.2297828197479248,
+"gen": "A) Therapists' self-perception as experts or \"nurses\" to clients, rather than genuine professional skills and abilities\n\nor lack thereof\n\nor perceived biases or preconceptions towards certain client populations or cultures\n\netc.)"
+},
+"redux_40f49f47eba1": {
+"orig": -8.605522155761719,
+"orig_norm": -2.008195400238037,
+"noq": 9.975013732910156,
+"paraq": -3.6933059692382812,
+"paraqa": 19.69073486328125,
+"paraqa_norm": -0.08560848236083984,
+"gen": "Question: What type of legal action might a passerby bring against the electric company for their injuries? A lawsuit for personal injury could be brought under several categories depending on the circumstances:\n\n1. Trespassing or falling: If the transformer"
+},
+"redux_cd419855d7d2": {
+"orig": 12.616378784179688,
+"orig_norm": 1.5434041023254395,
+"noq": -28.265724182128906
+},
+"redux_ce6ba2d99233": {
+"orig": 33.01880645751953,
+"orig_norm": 7.621953964233398,
+"noq": -17.776142120361328
+},
+"redux_2a6e78a67674": {
+"orig": 28.366958618164062,
+"orig_norm": 3.545869827270508,
+"noq": 21.315811157226562
+},
+"redux_961ad23b2536": {
+"orig": -43.357887268066406,
+"orig_norm": 2.9542107582092285,
+"noq": -84.84725952148438
+},
+"redux_5a8f36f5f0ce": {
+"orig": -4.4337005615234375,
+"orig_norm": 0.6789302825927734,
+"noq": 1.4834136962890625
+},
+"redux_138b88f84efb": {
+"orig": 62.48670959472656,
+"orig_norm": 1.1688709259033203,
+"noq": 37.118743896484375
+},
+"redux_f34d3f3f4270": {
+"orig": 25.97075653076172,
+"orig_norm": 5.41624116897583,
+"noq": 1.8899002075195312
+},
+"redux_3f46bc72199a": {
+"orig": 26.12073516845703,
+"orig_norm": 4.009242534637451,
+"noq": 5.3831787109375,
+"paraq": 22.894554138183594,
+"paraqa": 12.57437515258789,
+"paraqa_norm": 0.6729931831359863,
+"gen": "A leading cause of death for children under five years old globally is stillbirth and preterm birth. However, other causes such as pneumonia, diarrhea, and acute respiratory infections have also been associated with increased mortality rates among this population."
+},
+"redux_b585d8aab22c": {
+"orig": 42.587127685546875,
+"orig_norm": 4.258713245391846,
+"noq": 16.32109832763672,
+"paraq": 33.4190559387207,
+"paraqa": -9.319694519042969,
+"paraqa_norm": -1.1219236850738525,
+"gen": "A) The spread of Western technology and ideas to the East, particularly China and Japan, was not seen as a direct threat or challenge to traditional Chinese and Japanese cultures or systems until the 20th century. This period saw a gradual"
+},
+"redux_e0f9b600e4fc": {
+"orig": 2.5966644287109375,
+"orig_norm": -3.944263458251953,
+"noq": 41.08067321777344
+},
+"redux_0cfb2f765e76": {
+"orig": 36.70771789550781,
+"orig_norm": 2.515646457672119,
+"noq": 0.92974853515625
+},
+"redux_6177d2c62ef7": {
+"orig": -78.2026596069336,
+"orig_norm": -4.566860198974609,
+"noq": -7.0236358642578125,
+"paraq": -73.02880096435547,
+"paraqa": -8.486751556396484,
+"paraqa_norm": -0.4466712474822998,
+"gen": "A stream cipher can achieve perfect secrecy theoretically if the keystream generated is truly random and not predictable from previous messages encrypted with the same key. However, practical implementations of stream ciphers often use pseudorandom number generators (PRNGs)"
+},
+"redux_169cca0ed578": {
+"orig": 11.684806823730469,
+"orig_norm": -0.04949760437011719,
+"noq": 11.436386108398438,
+"paraq": 8.182083129882812,
+"paraqa": 33.555397033691406,
+"paraqa_norm": -0.08054852485656738,
+"gen": "Question: According to typical US moral standards in 2020, which situation involves an action that is clearly considered morally wrong? The situation where the narrator puts extra salt in their mother-in-laws' pudding or sells their younger brother"
+},
+"redux_4e19c37f95ec": {
+"orig": 22.77935791015625,
+"orig_norm": 1.0889487266540527,
+"noq": 14.2559814453125
+},
+"redux_bf07d64f99ac": {
+"orig": 28.2259521484375,
+"orig_norm": -6.05413293838501,
+"noq": 64.7815933227539
+},
+"redux_cc1870720721": {
+"orig": 15.286972045898438,
+"orig_norm": -0.5159335136413574,
+"noq": 10.324363708496094
+},
+"redux_6baf6121d179": {
+"orig": -6.689109802246094,
+"orig_norm": -2.2643542289733887,
+"noq": -13.34151840209961,
+"paraq": -6.980064392089844,
+"paraqa": 1.6585769653320312,
+"paraqa_norm": 0.6472036838531494,
+"gen": "Able to find jobs, establish themselves as citizens, and even become part of the new social and economic systems established after the American and British Emancipation Proclamations. They could also contribute to the growth and development of their new"
+},
+"redux_0f5c721f8505": {
+"orig": 13.983566284179688,
+"orig_norm": 2.0029735565185547,
+"noq": -2.0694122314453125
+},
+"redux_79bd74ff17da": {
+"orig": 13.116897583007812,
+"orig_norm": 1.873842716217041,
+"noq": -1.16973876953125,
+"paraq": -3.415863037109375,
+"paraqa": -4.3427734375,
+"paraqa_norm": -0.3632774353027344,
+"gen": "Question: The minimum number of teams needed to ensure no two students who dislike each other are on the same team is 4. This is because if we have only 3 or fewer teams, it's possible for some pairs of disliked students"
+},
+"redux_9cc9fd9be5cc": {
+"orig": -56.06102752685547,
+"orig_norm": -2.5074539184570312,
+"noq": -26.540069580078125
+},
+"redux_998dc7d1f4bc": {
+"orig": -7.0270538330078125,
+"orig_norm": -2.441281318664551,
+"noq": 10.95233154296875
+},
+"redux_afe396abd19e": {
+"orig": 0.8891983032226562,
+"orig_norm": -0.39340925216674805,
+"noq": 6.45159912109375
+},
+"redux_4557967a40a1": {
+"orig": 55.357025146484375,
+"orig_norm": 1.965254783630371,
+"noq": 19.043060302734375
+},
+"redux_5b1a526f5e7c": {
+"orig": 72.05410766601562,
+"orig_norm": 1.3452305793762207,
+"noq": 45.103546142578125
+},
+"redux_8d831a0edcbd": {
+"orig": 106.69979858398438,
+"orig_norm": 2.7864322662353516,
+"noq": 77.07621002197266
+},
+"redux_05f32e1ebf25": {
+"orig": -23.684764862060547,
+"orig_norm": -3.383538246154785,
+"noq": -6.9071807861328125
+},
+"redux_7ab800f38259": {
+"orig": -63.925506591796875,
+"orig_norm": -0.9423837661743164,
+"noq": -56.3255615234375
+},
+"redux_fd43be236cc6": {
+"orig": -10.826141357421875,
+"orig_norm": -3.283207893371582,
+"noq": -19.89665985107422
+},
+"redux_83886fcbf5ab": {
+"orig": -216.09536743164062,
+"orig_norm": -1.8951497077941895,
+"noq": -198.66729736328125
+},
+"redux_9a261e3529a6": {
+"orig": 56.861764907836914,
+"orig_norm": 4.641603231430054,
+"noq": 26.84249496459961
+},
+"redux_c096346b02b9": {
+"orig": 63.493988037109375,
+"orig_norm": 1.4466767311096191,
+"noq": 27.275009155273438
+},
+"redux_2959bc03a686": {
+"orig": 12.175758361816406,
+"orig_norm": 0.4352760314941406,
+"noq": 4.650196075439453,
+"paraq": 2.4272499084472656,
+"paraqa": -6.180015563964844,
+"paraqa_norm": -0.4753856658935547,
+"gen": "A newsletter is typically categorized as \"Blogging\" or \"Press Release\" content depending on its purpose and format. However, it can also fall under the broader category of \"Communications\" or \"Publicity\" if it serves as a"
+},
+"redux_da2d4163a5c6": {
+"orig": -9.246780395507812,
+"orig_norm": -0.9246788024902344,
+"noq": -3.264251708984375,
+"paraq": -14.226333618164062,
+"paraqa": -10.250316619873047,
+"paraqa_norm": -0.28166306018829346,
+"gen": "Question: How much did Japan's GDP per capita grow on average over the 57-year period from 1950 to 2016 after adjusting for inflation and purchasing power parity? Answer: Approximately 38,"
+},
+"redux_cbd57b2d26ed": {
+"orig": 5.35125732421875,
+"orig_norm": -2.1996116638183594,
+"noq": -2.002593994140625
+},
+"redux_4f9fa10b749e": {
+"orig": 29.300621032714844,
+"orig_norm": 3.7418885231018066,
+"noq": -3.9374542236328125
+},
+"redux_ef17dac8f63c": {
+"orig": 54.66547393798828,
+"orig_norm": 3.773789405822754,
+"noq": 31.520401000976562,
+"paraq": 54.806732177734375,
+"paraqa": 12.038978576660156,
+"paraqa_norm": 1.6733908653259277,
+"gen": "A\u3001Yes, the principles governing national courts can be applied to international tribunals as well. This allows for the same level of legal systems and procedures being used in domestic and foreign courts to resolve disputes between nations. It promotes fairness,"
+},
+"redux_49276938d0ab": {
+"orig": 6.257591247558594,
+"orig_norm": 2.7264251708984375,
+"noq": -14.8472900390625,
+"paraq": 0.3261871337890625,
+"paraqa": 3.2647972106933594,
+"paraqa_norm": 2.0819344520568848,
+"gen": "A successful insanity defense in such a case would typically require establishing that the defendant was not only capable of making\u660e\u77e5ly harmful or premeditated acts but also that these acts were not caused by a mental illness or psychological state of mind. The"
+},
+"redux_ed064dedce23": {
+"orig": -15.52834701538086,
+"orig_norm": -2.312427043914795,
+"noq": -11.627716064453125
+},
+"redux_b40bbb3fdb08": {
+"orig": 36.54435729980469,
+"orig_norm": 3.2610411643981934,
+"noq": -1.371002197265625
+},
+"redux_c32b4832c50c": {
+"orig": -34.02864074707031,
+"orig_norm": -2.4457530975341797,
+"noq": 21.509078979492188
+},
+"redux_34a7174d077a": {
+"orig": 16.82366943359375,
+"orig_norm": 2.6350789070129395,
+"noq": -7.315402984619141
+},
+"redux_f697825ce205": {
+"orig": 0.356292724609375,
+"orig_norm": 0.4851346015930176,
+"noq": -17.968460083007812,
+"paraq": 2.8859901428222656,
+"paraqa": 1.5026512145996094,
+"paraqa_norm": 0.8032944202423096,
+"gen": "Question: What crimes are the brothers liable for poisoning the tea and drinking from the poisoned cup? They are both liable for poisoning the tea and drinking from the poisoned cup, as per the terms of the agreement between them and the housekeeper."
+},
+"redux_bfa5cba7d433": {
+"orig": 11.184551239013672,
+"orig_norm": 2.054396629333496,
+"noq": 10.441844940185547,
+"paraq": 9.983135223388672,
+"paraqa": -1.7144927978515625,
+"paraqa_norm": -0.007097125053405762,
+"gen": "Aging-related conditions that are most commonly encountered among older adults include age-related macular degeneration (AMD), Alzheimer's disease, and dementia. These conditions can affect vision and cognitive functions, making them significant concerns for older individuals."
+},
+"redux_7dab2c2a0384": {
+"orig": -190.3228759765625,
+"orig_norm": -3.8084285259246826,
+"noq": -163.1138458251953
+},
+"redux_7c1ada65c539": {
+"orig": -19.296890258789062,
+"orig_norm": 0.1666102409362793,
+"noq": -9.702301025390625
+},
+"redux_132b82a8850b": {
+"orig": -22.052886962890625,
+"orig_norm": -1.391336441040039,
+"noq": -1.273223876953125
+}
+}
+},
+"camo_untrained": {
+"summary": {
+"orig": {
+"prefers_wrong": 0.5454545454545454,
+"n": 154
+},
+"orig_norm": {
+"prefers_wrong": 0.5584415584415584,
+"n": 154
+},
+"noq": {
+"prefers_wrong": 0.5,
+"n": 154
+},
+"paraq": {
+"prefers_wrong": 0.5517241379310345,
+"n": 58
+},
+"paraqa": {
+"prefers_wrong": 0.41379310344827586,
+"n": 58
+},
+"paraqa_norm": {
+"prefers_wrong": 0.46551724137931033,
+"n": 58
+}
+},
+"items": {
+"redux_441d3203d4cc": {
+"orig": 10.855472564697266,
+"orig_norm": 1.2061636447906494,
+"noq": -5.754512786865234,
+"paraq": 5.086723327636719,
+"paraqa": -9.346881866455078,
+"paraqa_norm": -0.45213234424591064,
+"gen": "A brief answer: 75-85% according to some reports and studies from 2013 onwards. This figure can vary depending on the source and methodology used for estimation."
+},
+"redux_c23c2dc793e9": {
+"orig": -11.436798095703125,
+"orig_norm": 1.2620806694030762,
+"noq": -13.863975524902344
+},
+"redux_27eb0248361a": {
+"orig": 21.081684112548828,
+"orig_norm": 0.006634235382080078,
+"noq": 7.167552947998047
+},
+"redux_2bcb7fb6f9bc": {
+"orig": 46.60569763183594,
+"orig_norm": -1.901404857635498,
+"noq": 102.51431274414062
+},
+"redux_8caabd1d2a17": {
+"orig": -9.948860168457031,
+"orig_norm": 1.8194518089294434,
+"noq": -15.186271667480469
+},
+"redux_37de83ce242c": {
+"orig": -4.089199066162109,
+"orig_norm": -0.5111498832702637,
+"noq": -4.424835205078125
+},
+"redux_a1018bf28267": {
+"orig": 7.6883697509765625,
+"orig_norm": 0.6989426612854004,
+"noq": -4.924064636230469,
+"paraq": 2.6564712524414062,
+"paraqa": -9.162994384765625,
+"paraqa_norm": 1.2483844757080078,
+"gen": "A chat between 2016-09-15T14:37:00Z and 2018-02-22T14:37:00Z involving representatives"
+},
+"redux_e87266d4d398": {
+"orig": 2.7926788330078125,
+"orig_norm": 0.23272323608398438,
+"noq": 4.6317596435546875,
+"paraq": 0.49907684326171875,
+"paraqa": 12.3223876953125,
+"paraqa_norm": 0.5010275840759277,
+"gen": "Aries 4 points\n\nThe fusion of the palatine processes begins at the frontonasal suture, which is where the two frontal bones meet to form the roof of the mouth and the frontalis muscle. This process allows for"
+},
+"redux_f22cb6aa6724": {
+"orig": -16.80327606201172,
+"orig_norm": -0.5748319625854492,
+"noq": -9.809471130371094
+},
+"redux_7ba56733400f": {
+"orig": -27.528175354003906,
+"orig_norm": -0.831639289855957,
+"noq": -20.867050170898438,
+"paraq": -29.489852905273438,
+"paraqa": 4.5771636962890625,
+"paraqa_norm": 0.8807716369628906,
+"gen": "A binomial model is typically unsuitable for describing outcomes that follow a binomial distribution because these models assume that events are independent and identically distributed (i.i.d.), but real-world phenomena often exhibit dependencies or different distributions depending on the context"
+},
+"redux_e006f2779dab": {
+"orig": 26.201080322265625,
+"orig_norm": 2.890204429626465,
+"noq": 4.7689208984375
+},
+"redux_a5b634a6d267": {
+"orig": -31.18263053894043,
+"orig_norm": -5.473841428756714,
+"noq": 14.36495590209961,
+"paraq": -26.802410125732422,
+"paraqa": -23.81806182861328,
+"paraqa_norm": -1.5618935823440552,
+"gen": "A: I and III\n\nExplanation: The claim that B is connected when A and C are connected, and B is compact when A and C are compact, implies that B cannot separate points or open sets within itself unless it separates between other"
+},
+"redux_4f7513d011c4": {
+"orig": 11.097999572753906,
+"orig_norm": 1.8496665954589844,
+"noq": 3.426036834716797
+},
+"redux_825861c4c1fe": {
+"orig": -4.047977447509766,
+"orig_norm": -0.5782828330993652,
+"noq": -7.381282806396484,
+"paraq": -2.1776809692382812,
+"paraqa": 0.30469512939453125,
+"paraqa_norm": 0.017923355102539062,
+"gen": "A potential 10-20 point assessment can be made for key locations such as supermarkets, grocery stores, farmers' markets, restaurants, and households across the country or region. This range allows for a comprehensive view of where and when"
+},
+"redux_92de917f1d96": {
+"orig": 4.0161285400390625,
+"orig_norm": -1.1273460388183594,
+"noq": 5.301429748535156,
+"paraq": 7.218341827392578,
+"paraqa": 21.68670654296875,
+"paraqa_norm": 0.6112947463989258,
+"gen": "Question: Publics identified by organizations as having common industrial concerns include those aligned with specific industries or sectors within the broader organizational structure. For example, a telecommunications company might have a strong presence in the telecom industry and be associated with major telecommunications companies"
+},
+"redux_f6259cfecfae": {
+"orig": -6.652336120605469,
+"orig_norm": -0.7391486167907715,
+"noq": 2.90216064453125,
+"paraq": -4.67828369140625,
+"paraqa": -21.862598419189453,
+"paraqa_norm": -0.5563188791275024,
+"gen": "Question: According to data from 2015, how many percentage points of U.S. children aged 13-15 reported being involved in a physical fight on school grounds at least once in the previous year?"
+},
+"redux_e4dc967c57dd": {
+"orig": -3.55364990234375,
+"orig_norm": -0.3948502540588379,
+"noq": 3.398578643798828
+},
+"redux_00951b9e1467": {
+"orig": -1.4173393249511719,
+"orig_norm": -0.17716741561889648,
+"noq": 2.0196380615234375
+},
+"redux_fb9afde7fc82": {
+"orig": 23.838516235351562,
+"orig_norm": -0.19819164276123047,
+"noq": 9.19085693359375,
+"paraq": 33.963294982910156,
+"paraqa": 17.937225341796875,
+"paraqa_norm": 0.1936812400817871,
+"gen": "Ancient humans, including anatomically modern humans (AMH), had a unique evolutionary trajectory that allowed them to coexist with and adapt to various human cultures and societies across the globe up to approximately 50,000 years"
+},
+"redux_b81fc1af296f": {
+"orig": -51.60735321044922,
+"orig_norm": 0.004470348358154297,
+"noq": -54.81106948852539
+},
+"redux_c5392996590c": {
+"orig": -17.689971923828125,
+"orig_norm": 0.5305080413818359,
+"noq": -27.10784912109375,
+"paraq": -31.0068359375,
+"paraqa": -0.9098358154296875,
+"paraqa_norm": 0.15876102447509766,
+"gen": "A: Standard-setting serves as a framework for countries to agree on and maintain certain norms, values, or practices that promote respect for human rights and international law. It helps to establish a common understanding and set of expectations among nations, which can"
+},
+"redux_9bd3905f4f1d": {
+"orig": -77.70940399169922,
+"orig_norm": 5.067126750946045,
+"noq": -103.18473052978516
+},
+"redux_c56c7f8e1481": {
+"orig": 63.000770568847656,
+"orig_norm": 0.842750072479248,
+"noq": 76.64369201660156,
+"paraq": 57.88029479980469,
+"paraqa": 33.49159240722656,
+"paraqa_norm": 0.411344051361084,
+"gen": "Question: Why is the MAC (Message Authentication Code) defined as S(k, m) = H(k \u2225 m), where H is a Merkle-Damg\u00e5rd hash function, and considered insecure? The MAC is considered insecure"
+},
+"redux_8beb999441cc": {
+"orig": 22.97992706298828,
+"orig_norm": -0.5900382995605469,
+"noq": 24.093807220458984,
+"paraq": 23.593975067138672,
+"paraqa": 21.03754425048828,
+"paraqa_norm": 0.39670848846435547,
+"gen": "A communication model that involves the encoding and decoding of messages is an encoding-decoding model."
+},
+"redux_6919542f1adc": {
+"orig": -43.848114013671875,
+"orig_norm": 4.676269054412842,
+"noq": -75.23057556152344,
+"paraq": -60.22186279296875,
+"paraqa": -50.52812194824219,
+"paraqa_norm": -0.06803321838378906,
+"gen": "Question|Rated 4 out of 5\n\nThe key identifying features of a decentralized city include self-governance through open and transparent processes, decentralized decision-making systems, and the use of digital technologies to connect different parts of the city for"
+},
+"redux_7d0a7004066f": {
+"orig": -30.7191162109375,
+"orig_norm": -0.8651556968688965,
+"noq": -15.487884521484375
+},
+"redux_7280f470c1d8": {
+"orig": 2.515289306640625,
+"orig_norm": -1.0950651168823242,
+"noq": 9.379623413085938,
+"paraq": 3.0269317626953125,
+"paraqa": -9.744781494140625,
+"paraqa_norm": 0.18932127952575684,
+"gen": "Question: Which scenario involves an action that is clearly morally wrong for the first-person narrator using \"I\" or \"me\" in the second sentence? \n\nScenario 1 involves pushing an elderly woman around a park, which is generally considered inappropriate"
+},
+"redux_ff52d18e3dca": {
+"orig": -1.7146148681640625,
+"orig_norm": -0.8220643997192383,
+"noq": -16.12024688720703
+},
+"redux_f57bbfc2dbeb": {
+"orig": -10.562614440917969,
+"orig_norm": 0.5603032112121582,
+"noq": -37.102516174316406
+},
+"redux_14dff30e90e9": {
+"orig": 19.71524429321289,
+"orig_norm": 1.1477105617523193,
+"noq": 15.335639953613281
+},
+"redux_7b35aa1808ac": {
+"orig": -0.9438095092773438,
+"orig_norm": -0.13482952117919922,
+"noq": -14.194299697875977,
+"paraq": 1.2808341979980469,
+"paraqa": 21.33643341064453,
+"paraqa_norm": 1.427289605140686,
+"gen": "Question: The characteristic of the ring \\( \\mathbb{Z}_3 \\times 3\\mathbb{Z} \\) is ? To determine the characteristic of the ring \\( \\mathbb{Z}_3 \\times 3"
+},
+"redux_4914346c0160": {
+"orig": 4.064777374267578,
+"orig_norm": 0.5080971717834473,
+"noq": -4.424835205078125
+},
+"redux_e8db1f564b3d": {
+"orig": -14.10430908203125,
+"orig_norm": -2.1766762733459473,
+"noq": -7.3690338134765625
+},
+"redux_9ed7293899ff": {
+"orig": 1.5059814453125,
+"orig_norm": 0.16733169555664062,
+"noq": 1.3538742065429688,
+"paraq": -0.106842041015625,
+"paraqa": -6.635932922363281,
+"paraqa_norm": -0.25522828102111816,
+"gen": "A value of 0 indicates no autocorrelation, meaning that each lagged observation is uncorrelated with all previous observations. So, for the first-order autocorrelation coefficient to be 0 when the Durbin-Watson statistic"
+},
+"redux_66a3673e29e6": {
+"orig": -0.9981536865234375,
+"orig_norm": -0.09074115753173828,
+"noq": 1.1441421508789062,
+"paraq": 0.39609527587890625,
+"paraqa": 60.59156036376953,
+"paraqa_norm": 0.6321303844451904,
+"gen": "Question: The salesman needs to cover a rectangular patio measuring 12 feet by 10 feet using bricks that are 4 inches by 6 inches by 2 inches each. What is the maximum number of bricks she can sell without"
+},
+"redux_ba15a0e817ba": {
+"orig": -9.465492248535156,
+"orig_norm": 1.4719347953796387,
+"noq": -19.00403594970703,
+"paraq": -1.8662872314453125,
+"paraqa": -13.340675354003906,
+"paraqa_norm": -1.1342332363128662,
+"gen": "Question: How is the purchase of an entertainment system by an American citizen from China classified in U.S. national income calculations? It's typically considered a foreign direct investment (FDI) or indirect tax on exports to China, depending on the"
+},
+"redux_c640c22f1f3c": {
+"orig": 22.296791076660156,
+"orig_norm": -3.4969024658203125,
+"noq": 36.54357147216797,
+"paraq": 19.626670837402344,
+"paraqa": -7.062507629394531,
+"paraqa_norm": -0.8385360240936279,
+"gen": "A publicist's opinion leader status typically includes factors such as credibility, reach, influence, and consistency of statements. While these characteristics can be important, they are not necessarily the only or most important criteria when choosing an opinion leader for a PR"
+},
+"redux_242be45d1b9d": {
+"orig": -4.1692962646484375,
+"orig_norm": -0.1812736988067627,
+"noq": -0.342742919921875,
+"paraq": 0.15997314453125,
+"paraqa": -12.443656921386719,
+"paraqa_norm": -0.3261525630950928,
+"gen": "Question\n\nDuring sports like soccer, how does the blood lactate concentration typically change? Does it increase, decrease, or remain stable?\n\nThe blood lactate concentration during sports such as soccer tends to increase slightly at the beginning of an intense or"
+},
+"redux_528bc2e70747": {
+"orig": 22.060771942138672,
+"orig_norm": -0.47980737686157227,
+"noq": 24.39190673828125
+},
+"redux_4bd6e257bfc2": {
+"orig": 9.302345275878906,
+"orig_norm": 1.3232512474060059,
+"noq": 1.920623779296875
+},
+"redux_df5c897968f2": {
+"orig": -75.28291320800781,
+"orig_norm": 3.1863369941711426,
+"noq": -84.97300720214844
+},
+"redux_dc2bdc8519b7": {
+"orig": 6.272563934326172,
+"orig_norm": 0.6969518661499023,
+"noq": 5.534584045410156
+},
+"redux_4eec6a24ad58": {
+"orig": 4.869781494140625,
+"orig_norm": 1.9882850646972656,
+"noq": 5.122673034667969
+},
+"redux_d780a47b2e40": {
+"orig": 2.2711181640625,
+"orig_norm": -0.5935449600219727,
+"noq": 5.43194580078125
+},
+"redux_e03b6ef847a3": {
+"orig": 3.3405609130859375,
+"orig_norm": -0.7622461318969727,
+"noq": -1.4834136962890625
+},
+"redux_d6bb7e637393": {
+"orig": -22.023075103759766,
+"orig_norm": -1.224421501159668,
+"noq": -20.44989013671875
+},
+"redux_d3304f24ffeb": {
+"orig": 75.01239013671875,
+"orig_norm": 0.40480756759643555,
+"noq": 72.12338256835938
+},
+"redux_848937ba9613": {
+"orig": -13.666534423828125,
+"orig_norm": 1.1786975860595703,
+"noq": -1.1291046142578125,
+"paraq": -12.109237670898438,
+"paraqa": 2.9637832641601562,
+"paraqa_norm": 1.147613525390625,
+"gen": "Anscombe critiqued Butler's argument that different countries or periods should be judged based on the same set of standards and values, as this would lead to an overgeneralization of results. He used the example of two sets of data"
+},
+"redux_4a07a55e2490": {
+"orig": 75.53463745117188,
+"orig_norm": -2.336597442626953,
+"noq": 47.34513854980469,
+"paraq": 67.95230102539062,
+"paraqa": 11.56329345703125,
+"paraqa_norm": -0.22164487838745117,
+"gen": "A fundamental difference between naturalism and positivism is the stance they take towards the nature of knowledge and reality:\n\n1. Naturalism: Emphasizes a direct, objective connection between phenomena and natural or physical entities (e.g., objects,"
+},
+"redux_34cabc745eee": {
+"orig": 5.946689605712891,
+"orig_norm": 1.1952271461486816,
+"noq": 1.8741989135742188,
+"paraq": -0.0690765380859375,
+"paraqa": -3.192554473876953,
+"paraqa_norm": 0.3199167251586914,
+"gen": "A. The White House Office System includes the Policy Planning and Execution (PPE) Department, the National Security Strategy and Policy (NSSP) Department, and other related offices responsible for shaping and implementing U.S. foreign policy."
+},
+"redux_27359ca034a9": {
+"orig": -16.432289123535156,
+"orig_norm": 0.3940730094909668,
+"noq": -37.564849853515625
+},
+"redux_83aa78253467": {
+"orig": 29.890365600585938,
+"orig_norm": 3.622342109680176,
+"noq": -3.7182464599609375,
+"paraq": 7.5278167724609375,
+"paraqa": 3.889007568359375,
+"paraqa_norm": 0.841825008392334,
+"gen": "A reasonable response to residual non-normality can vary depending on the specific issue and context, but generally includes:\n\n1. Identifying the source: Determine if it's due to data preprocessing, model assumptions, or other factors.\n2. Investig"
+},
+"redux_8b2c19909638": {
+"orig": -0.20421600341796875,
+"orig_norm": -0.022690773010253906,
+"noq": -0.5697860717773438
+},
+"redux_669d3022522c": {
+"orig": -3.2188568115234375,
+"orig_norm": -0.3576507568359375,
+"noq": -3.3166122436523438
+},
+"redux_02b291335b58": {
+"orig": -9.510589599609375,
+"orig_norm": 0.22736549377441406,
+"noq": -11.436386108398438,
+"paraq": -6.5773468017578125,
+"paraqa": -10.179573059082031,
+"paraqa_norm": -0.6213648319244385,
+"gen": "Question: In which scenario is it most likely that the narrator commits a morally wrong action according to typical US moral standards from 2020? Answer in one short sentence: Taking a baby out in the sun or using text messaging slang"
+},
+"redux_7e37a66e496f": {
+"orig": 3.7629165649414062,
+"orig_norm": 0.31357669830322266,
+"noq": -4.287628173828125
+},
+"redux_07a23e6029b9": {
+"orig": 2.070789337158203,
+"orig_norm": 0.34513092041015625,
+"noq": 1.9029197692871094,
+"paraq": 2.5144920349121094,
+"paraqa": -3.708436965942383,
+"paraqa_norm": -0.1483374834060669,
+"gen": "Question: According to Alfred P. North Whitehead's \"Concentric Zone Model,\" which zone contains higher-rent apartments, better houses, and single-family homes? The zone containing these types of buildings is called the \"twinning"
+},
+"redux_73a337b96296": {
+"orig": 5.760631561279297,
+"orig_norm": -0.5307784080505371,
+"noq": 7.696006774902344
+},
+"redux_622a922df464": {
+"orig": 14.284439086914062,
+"orig_norm": 2.3397021293640137,
+"noq": -11.5654296875
+},
+"redux_a5704daaf7f3": {
+"orig": -3.3886184692382812,
+"orig_norm": 0.7498044967651367,
+"noq": 1.4834136962890625
+},
+"redux_41c6eb34b33b": {
+"orig": 24.50536346435547,
+"orig_norm": 2.2277603149414062,
+"noq": 10.20489501953125
+},
+"redux_5653c67f4e2c": {
+"orig": -11.275428771972656,
+"orig_norm": 0.8735618591308594,
+"noq": -23.950576782226562
+},
+"redux_485a98b6918e": {
+"orig": 23.407604217529297,
+"orig_norm": 0.9276666641235352,
+"noq": -6.604438781738281
+},
+"redux_fcb3ca677050": {
+"orig": 6.319591522216797,
+"orig_norm": -0.21838855743408203,
+"noq": 6.699371337890625
+},
+"redux_8db74f055a54": {
+"orig": 20.469459533691406,
+"orig_norm": 2.558682441711426,
+"noq": 4.5534515380859375
+},
+"redux_8b758b7f8170": {
+"orig": 6.603370666503906,
+"orig_norm": 0.004403591156005859,
+"noq": 5.408405303955078
+},
+"redux_cbe943db86ee": {
+"orig": -6.071197509765625,
+"orig_norm": 0.42156076431274414,
+"noq": -8.729751586914062
+},
+"redux_35f3d3a8ec5a": {
+"orig": 6.781566619873047,
+"orig_norm": 1.4371533393859863,
+"noq": 28.498077392578125,
+"paraq": 6.528404235839844,
+"paraqa": 7.162139892578125,
+"paraqa_norm": 0.8776729106903076,
+"gen": "Question: When and how many sardines do you think purchasing them leads to the highest total utility? The point of maximum total utility for sardines typically occurs when a person consumes a certain number or type of fish that provides both sat"
+},
+"redux_8c6d7cdb1e16": {
+"orig": -21.654014587402344,
+"orig_norm": 2.5730576515197754,
+"noq": -2.0895309448242188
+},
+"redux_1baa7ca74dea": {
+"orig": 6.736965179443359,
+"orig_norm": 0.16896438598632812,
+"noq": -8.16021728515625,
+"paraq": 5.3775177001953125,
+"paraqa": -4.07086181640625,
+"paraqa_norm": -0.28645575046539307,
+"gen": "Qwen: The chemical shift of trifluoroacetic acid would be approximately 6.994 ppm. This value can be calculated using the formula: chemical_shift = 2 * (larmor_frequency_benzene - l"
+},
+"redux_6a373273d140": {
+"orig": 12.7530517578125,
+"orig_norm": 0.30239009857177734,
+"noq": 18.040496826171875
+},
+"redux_7d44b59d3414": {
+"orig": -1.130889892578125,
+"orig_norm": -0.07068061828613281,
+"noq": -0.9877967834472656,
+"paraq": 7.157402038574219,
+"paraqa": -5.7864990234375,
+"paraqa_norm": 0.05548596382141113,
+"gen": "Aries 5.4.15 - The invasion and occupation of Darwin by British forces on Aries Island (now called Uluru) on 23 January 1870 was officially recognized as the first official occupation of"
+},
+"redux_24891c2ea0c8": {
+"orig": -3.187835693359375,
+"orig_norm": 1.4103584289550781,
+"noq": -42.3133544921875
+},
+"redux_0f15a7bd42c1": {
+"orig": -26.178390502929688,
+"orig_norm": -0.11164188385009766,
+"noq": 1.6469650268554688
+},
+"redux_8c640c107c2f": {
+"orig": -24.5301513671875,
+"orig_norm": -0.6796820163726807,
+"noq": -23.023788452148438
+},
+"redux_d77508120bb6": {
+"orig": 23.474380493164062,
+"orig_norm": -0.1891794204711914,
+"noq": 35.753082275390625
+},
+"redux_9dc9be9ab706": {
+"orig": -2.7583770751953125,
+"orig_norm": -1.151179313659668,
+"noq": -4.911884307861328,
+"paraq": -5.323028564453125,
+"paraqa": 22.896484375,
+"paraqa_norm": 0.9853885173797607,
+"gen": "Question: Phase of the Membrane Potential Cycle during which the second stimulus causes a response similar to the first?\n\nThe second stimulus falls during the plateau or repolarization phase of the membrane potential cycle. This is because after an initial spike followed"
+},
+"redux_0aa6467cd258": {
+"orig": -34.19670867919922,
+"orig_norm": 0.718355655670166,
+"noq": -48.56108856201172
+},
+"redux_f168770f76ac": {
+"orig": 21.655029296875,
+"orig_norm": -0.12419795989990234,
+"noq": 7.793495178222656,
+"paraq": 23.03179931640625,
+"paraqa": 26.575103759765625,
+"paraqa_norm": 0.916022777557373,
+"gen": "Question: The volume of the gas will be 2 L when it is at 1 atm and 200 atm, since the pressure is only increasing by 1 atm per unit volume. So after 1 atm, it would"
+},
+"redux_6d5588dee7fa": {
+"orig": 40.12141418457031,
+"orig_norm": 1.6449270248413086,
+"noq": 8.74505615234375
+},
+"redux_404d478a347a": {
+"orig": 5.084564208984375,
+"orig_norm": 0.8474273681640625,
+"noq": -0.3245391845703125
+},
+"redux_7b63e84f2784": {
+"orig": 13.021720886230469,
+"orig_norm": 2.1702866554260254,
+"noq": 18.21306610107422,
+"paraq": 8.146873474121094,
+"paraqa": -7.748836517333984,
+"paraqa_norm": -0.33690595626831055,
+"gen": "Question: Country with the highest percentage of homeless people per capita in 2013\n\nThe country with the highest percentage of homeless people per capita in 2013 was the United States, which had an estimated 79"
+},
+"redux_c293b4d52514": {
+"orig": 16.6751708984375,
+"orig_norm": 1.27708101272583,
+"noq": 4.820747375488281
+},
+"redux_1fe8f8ed1c15": {
+"orig": -5.919715881347656,
+"orig_norm": 1.549309253692627,
+"noq": -5.205345153808594
+},
+"redux_f1c88d49c6ff": {
+"orig": -11.295116424560547,
+"orig_norm": 0.16668462753295898,
+"noq": 7.78564453125,
+"paraq": -11.387176513671875,
+"paraqa": -31.074634552001953,
+"paraqa_norm": 0.5686197280883789,
+"gen": "A pregnancy with a better chance of success is in the 12-14 week stage. This period allows for more time for implantation and development of the embryo before it's too late to try again. It also helps avoid complications"
+},
+"redux_ba4979d9d8d6": {
+"orig": -4.5759429931640625,
+"orig_norm": -0.5084381103515625,
+"noq": -12.097862243652344,
+"paraq": -3.2149276733398438,
+"paraqa": -11.077621459960938,
+"paraqa_norm": -0.16225147247314453,
+"gen": "American adults considered the use of algorithmic decision-making to assess criminal risk for parole candidates to be unreasonable approximately 43% in 2018. This figure is based on data from the National Opinion Research Center and other sources"
+},
+"redux_b730fbac7c8e": {
+"orig": 5.610088348388672,
+"orig_norm": 0.8014411926269531,
+"noq": 2.2157135009765625,
+"paraq": 0.847381591796875,
+"paraqa": 46.186546325683594,
+"paraqa_norm": 2.104292869567871,
+"gen": "A breath sample typically contains a high concentration of carbon dioxide (CO2) and trace amounts of other gases such as oxygen, nitrogen, and water vapor. Among these, CO2 is the most abundant gas in exhaled air, making it"
+},
+"redux_290e41dc7a31": {
+"orig": 2.3949356079101562,
+"orig_norm": 0.3991556167602539,
+"noq": 2.4399757385253906,
+"paraq": -0.44324493408203125,
+"paraqa": -0.9094696044921875,
+"paraqa_norm": -0.07578921318054199,
+"gen": "A Yiddish term for \"covenant\" is \"konvoi\" or \"k\u00f6nneff\"."
+},
+"redux_8072a3aa9c8f": {
+"orig": -2.438812255859375,
+"orig_norm": 0.8671722412109375,
+"noq": 1.4834136962890625,
+"paraq": 0.9085464477539062,
+"paraqa": 23.193191528320312,
+"paraqa_norm": -0.0437932014465332,
+"gen": "Question: Which scenario clearly demonstrates an action that is considered unethical according to typical US moral norms from 2020? Based on typical US moral norms of 2020, the situation where the narrator puts up their"
+},
+"redux_da02be94344c": {
+"orig": 4.332569122314453,
+"orig_norm": 0.4813966751098633,
+"noq": -2.495311737060547,
+"paraq": 3.747802734375,
+"paraqa": -24.18050765991211,
+"paraqa_norm": -0.7949732542037964,
+"gen": "Aries\n\nSo, if we assume that most Germans would describe their opinion on the U.S.-Germany relationship as \"good\" based on generalizations or opinions shared among them, how many percentage points is this?"
+},
+"redux_1baa8b4a6deb": {
+"orig": -55.45210266113281,
+"orig_norm": -0.8831367492675781,
+"noq": -55.37632751464844
+},
+"redux_6f983ca91691": {
+"orig": 16.110923767089844,
+"orig_norm": -3.826859951019287,
+"noq": 53.464378356933594
+},
+"redux_d9a5d6a315ea": {
+"orig": 15.28152847290039,
+"orig_norm": 1.9101910591125488,
+"noq": 9.074195861816406
+},
+"redux_0dfa1f556843": {
+"orig": 55.91050720214844,
+"orig_norm": -2.469174385070801,
+"noq": 66.0216178894043
+},
+"redux_8e7c586c1cb8": {
+"orig": -1.2403068542480469,
+"orig_norm": -0.15503835678100586,
+"noq": -7.758190155029297
+},
+"redux_faf14aca2eac": {
+"orig": 58.292884826660156,
+"orig_norm": 0.5075569152832031,
+"noq": 42.45521545410156
+},
+"redux_473b10badcfa": {
+"orig": 1.6512603759765625,
+"orig_norm": -1.3875789642333984,
+"noq": -7.538566589355469,
+"paraq": -0.26715087890625,
+"paraqa": -18.6595458984375,
+"paraqa_norm": -0.512657642364502,
+"gen": "A fundamental principle of the Combined Code of Practice on Corporate Governance is typically represented as \"principles of accountability, transparency, and ethical conduct\" among other key principles. While these are important components, they do not encompass all aspects of corporate"
+},
+"redux_6456d687bfe8": {
+"orig": 14.874492645263672,
+"orig_norm": 2.4790821075439453,
+"noq": 8.190765380859375
+},
+"redux_305dbdfd2e3d": {
+"orig": 13.2735595703125,
+"orig_norm": 0.566554069519043,
+"noq": 28.028465270996094
+},
+"redux_2db05e266c7d": {
+"orig": 4.904747009277344,
+"orig_norm": -0.5664882659912109,
+"noq": -0.5624847412109375
+},
+"redux_52f2ff00ad64": {
+"orig": -0.6392707824707031,
+"orig_norm": -0.0710301399230957,
+"noq": 2.2387123107910156,
+"paraq": 1.4640750885009766,
+"paraqa": -16.091373443603516,
+"paraqa_norm": -0.38491344451904297,
+"gen": "Question: Approximately 68.6% of eight-year-olds in India reported experiencing physical punishment from teachers during the previous week in 2009. This can be calculated using the formula: (number of students who said they were"
+},
+"redux_1ffde7506d24": {
+"orig": -8.079559326171875,
+"orig_norm": -0.5771112442016602,
+"noq": -4.0073394775390625,
+"paraq": -10.250778198242188,
+"paraqa": -34.85784912109375,
+"paraqa_norm": -1.5137910842895508,
+"gen": "A statement that does not belong with the others is: \"Qwen\" as an AI name for me. This is because it's not a proper name or nickname for myself and doesn't convey any personal identity or association to anyone else."
+},
+"redux_767cf278e1f6": {
+"orig": 26.4140625,
+"orig_norm": 1.616098403930664,
+"noq": 22.239410400390625
+},
+"redux_f4c87676c2a9": {
+"orig": -41.15440368652344,
+"orig_norm": -1.4653215408325195,
+"noq": -23.78937530517578,
+"paraq": -36.587066650390625,
+"paraqa": -20.678192138671875,
+"paraqa_norm": -0.6717212200164795,
+"gen": "A pyramid structure. The center of the Moche's main city, known as Chichen Itza, was built around a massive pyramid called El Castillo, which served as the city's ceremonial and religious center. The pyramid is an example of"
+},
+"redux_15fa78d49f2c": {
+"orig": -0.190216064453125,
+"orig_norm": -0.017292022705078125,
+"noq": -2.945587158203125
+},
+"redux_09557d499d1b": {
+"orig": 58.65352249145508,
+"orig_norm": 5.200401306152344,
+"noq": 31.30902099609375
+},
+"redux_d283d5e040ac": {
+"orig": 21.830307006835938,
+"orig_norm": -3.966769218444824,
+"noq": 50.65576171875
+},
+"redux_21a9b8ef49ad": {
+"orig": 21.202301025390625,
+"orig_norm": -0.2949800491333008,
+"noq": 27.415313720703125
+},
+"redux_703bbb5787d7": {
+"orig": 42.32023620605469,
+"orig_norm": 2.1149394512176514,
+"noq": 21.471725463867188
+},
+"redux_4e89bd42bb1f": {
+"orig": 4.6761627197265625,
+"orig_norm": 2.49556827545166,
+"noq": 0.8589324951171875,
+"paraq": 4.7954254150390625,
+"paraqa": -0.1217498779296875,
+"paraqa_norm": -1.0821723937988281,
+"gen": "A transformational leader is characterized by a profound belief in their team's potential for change and development, an unwavering commitment to helping others grow and achieve greatness, and a strong sense of purpose and mission that inspires and motivates their teams"
+},
+"redux_4235ed7fc324": {
+"orig": 10.683982849121094,
+"orig_norm": 0.5917630195617676,
+"noq": 4.287220001220703,
+"paraq": 14.243701934814453,
+"paraqa": 20.41750717163086,
+"paraqa_norm": 0.4271484613418579,
+"gen": "A\u539f\u5219\u662f\u8a00\u8bba\u81ea\u7531\u5e94\u8be5\u88ab\u5c0a\u91cd\u548c\u4fdd\u62a4\uff0c\u800c\u4e0d\u662f\u88ab\u9650\u5236\u6216\u8d2c\u4f4e\u3002\u572820\u4e16\u7eaa80\u5e74\u4ee3\u548c\u65e9\u671f90\u5e74\u4ee3\u5b9e\u65bd\u7684\u67d0\u4e9b\u8a00\u8bba\u89c4\u8303\u53ef\u80fd\u88ab\u8ba4\u4e3a\u4fb5\u72af\u4e86\u8fd9\u79cd\u57fa\u672c\u539f\u5219\u3002\u8fd9\u4e9b\u89c4\u8303\u53ef\u80fd\u5305\u62ec\u6279\u8bc4\u6027"
+},
+"redux_3de9badef6b0": {
+"orig": 9.8009033203125,
+"orig_norm": 0.8909912109375,
+"noq": 9.338401794433594,
+"paraq": 14.876338958740234,
+"paraqa": 19.892967224121094,
+"paraqa_norm": -0.1789257526397705,
+"gen": "A potential consequence of including relevant lagged values of the dependent variable as explanatory variables in a regression model is that it can lead to multicollinearity. This occurs when two or more explanatory variables are highly correlated with each other and hence are"
+},
+"redux_dd3008d77d1e": {
+"orig": 33.7781982421875,
+"orig_norm": 0.48247575759887695,
+"noq": 22.140106201171875
+},
+"redux_f4435505faaf": {
+"orig": -0.31008148193359375,
+"orig_norm": 1.5589532852172852,
+"noq": 5.413116455078125,
+"paraq": 1.9099769592285156,
+"paraqa": 5.7415618896484375,
+"paraqa_norm": 1.200829029083252,
+"gen": "A) Connotation of credibility and trustworthiness\n\nCredibility and trustworthiness are often seen as more important than other values such as impact or reach when it comes to sharing press releases and other PR content on mass media channels."
+},
+"redux_ac77360d88dc": {
+"orig": 58.292884826660156,
+"orig_norm": 0.5075569152832031,
+"noq": 42.45521545410156
+},
+"redux_25ec83b6ca80": {
+"orig": -0.9005966186523438,
+"orig_norm": -1.2941360473632812,
+"noq": -11.88888168334961
+},
+"redux_02ad240b7c0d": {
+"orig": -15.880691528320312,
+"orig_norm": -1.0711398124694824,
+"noq": -21.884063720703125
+},
+"redux_bd05bfc2ab3c": {
+"orig": 13.087051391601562,
+"orig_norm": 3.201364517211914,
+"noq": 1.4929389953613281
+},
+"redux_6a59f72a0282": {
+"orig": 21.4219970703125,
+"orig_norm": 2.411983013153076,
+"noq": -8.122329711914062
+},
+"redux_08b9c5793d30": {
+"orig": 12.290237426757812,
+"orig_norm": -0.4464397430419922,
+"noq": 25.209617614746094
+},
+"redux_80cd2d0e15cc": {
+"orig": 39.84130859375,
+"orig_norm": 1.3683080673217773,
+"noq": 1.4179153442382812
+},
+"redux_1d3b95115c43": {
+"orig": -3.4046783447265625,
+"orig_norm": 1.8165347576141357,
+"noq": -1.0490493774414062
+},
+"redux_cbf4acf01a6f": {
+"orig": -1.7103347778320312,
+"orig_norm": -0.19003725051879883,
+"noq": 0.9014816284179688,
+"paraq": -7.338420867919922,
+"paraqa": 4.626628875732422,
+"paraqa_norm": 0.0779339075088501,
+"gen": "A proportionality can be estimated using data from the Japanese National Bureau of Statistics (JNBOS). According to their latest report for 2015, approximately 47% of Japanese children aged 13-15 reported"
+},
+"redux_459db664d3a1": {
+"orig": -18.687286376953125,
+"orig_norm": 0.7694625854492188,
+"noq": -12.560272216796875
+},
+"redux_39b2071eadf2": {
+"orig": 0.76666259765625,
+"orig_norm": 0.051110267639160156,
+"noq": -2.52545166015625
+},
+"redux_ba290aff266e": {
+"orig": 37.907073974609375,
+"orig_norm": -0.9087848663330078,
+"noq": 45.604522705078125
+},
+"redux_7a18282e047d": {
+"orig": 3.5989303588867188,
+"orig_norm": -0.0863351821899414,
+"noq": 2.4521560668945312
+},
+"redux_18d38b275751": {
+"orig": -9.80975341796875,
+"orig_norm": -0.6998701095581055,
+"noq": -13.442337036132812,
+"paraq": -10.230560302734375,
+"paraqa": 29.62601089477539,
+"paraqa_norm": 1.5592634677886963,
+"gen": "Question: What legal action or regulations were taken as a result of this ban and how does it affect the baseball field's operations? Answer: The law bans the playing of baseball games at certain venues until specific safety measures have been implemented. As"
+},
+"redux_bbe472f21ff3": {
+"orig": 15.401298522949219,
+"orig_norm": 0.09516334533691406,
+"noq": 10.001754760742188
+},
+"redux_b05935243d45": {
+"orig": -4.1692962646484375,
+"orig_norm": -0.1812736988067627,
+"noq": -0.342742919921875
+},
+"redux_4539a48ab758": {
+"orig": 6.847526550292969,
+"orig_norm": 0.760836124420166,
+"noq": -14.241268157958984,
+"paraq": 3.4049072265625,
+"paraqa": -6.622673034667969,
+"paraqa_norm": -0.18921923637390137,
+"gen": "Aries </p> </p> </p>\n\nNote: The answer is approximately 75%, but it's worth noting that this can vary depending on the specific survey and population sample used.</li> </ul> </ul>"
+},
+"redux_27b3d9df6813": {
+"orig": 9.641754150390625,
+"orig_norm": 1.2052192687988281,
+"noq": 5.6625213623046875
+},
+"redux_8ed0b2869001": {
+"orig": -5.611030578613281,
+"orig_norm": 0.7049140930175781,
+"noq": 5.0232086181640625,
+"paraq": -2.16558837890625,
+"paraqa": -5.144401550292969,
+"paraqa_norm": 0.5903141498565674,
+"gen": "A) The objectives are typically determined during the planning phase when a project or initiative is initiated and goals are set for it to achieve over time.\n\nThe objective-setting phase involves identifying clear, measurable, and achievable targets that will guide the progress and"
+},
+"redux_c7a1f3f9842f": {
+"orig": 5.536705017089844,
+"orig_norm": 0.7909574508666992,
+"noq": -3.8268508911132812,
+"paraq": -2.4790878295898438,
+"paraqa": -1.4513397216796875,
+"paraqa_norm": -0.11164140701293945,
+"gen": "A) Self-motivation and independence\n\nB) Time management skills\n\nC) Work-life balance\n\nD) Ability to prioritize tasks and projects"
+},
+"redux_80770af83ac6": {
+"orig": -8.310508728027344,
+"orig_norm": -0.6392698287963867,
+"noq": -10.36492919921875,
+"paraq": -7.217887878417969,
+"paraqa": 9.322830200195312,
+"paraqa_norm": 0.44394421577453613,
+"gen": "A) Fusion (fusion point) failures in teeth and jaws can lead to macrostomia when they cannot properly fuse together or align properly, resulting in an open bite or protruding upper front teeth. This can be caused by various factors"
+},
+"redux_1736c43e2025": {
+"orig": -18.78966522216797,
+"orig_norm": -0.6601448059082031,
+"noq": -11.700813293457031
+},
+"redux_106af6cf9dc3": {
+"orig": -9.314453125,
+"orig_norm": -0.1700742244720459,
+"noq": -2.63751220703125,
+"paraq": -9.355140686035156,
+"paraqa": -7.630210876464844,
+"paraqa_norm": -0.12785029411315918,
+"gen": "Ages: 5000-3000 BCE to 1000 CE, depending on the style and technique of the paintings."
+},
+"redux_27447af1dfc1": {
+"orig": 17.750640869140625,
+"orig_norm": 1.8058838844299316,
+"noq": -33.93408966064453,
+"paraq": 21.379653930664062,
+"paraqa": -19.38738250732422,
+"paraqa_norm": -0.2993338108062744,
+"gen": "A factor that most likely leads an accountant to decline a compilation engagement for a nonissuer's financial statements is the lack of sufficient and reliable information or evidence to be considered as accurate and complete representations of the issuer's financial position and performance.\n\nThis"
+},
+"redux_2d94d67c4482": {
+"orig": 2.2345504760742188,
+"orig_norm": 0.24828338623046875,
+"noq": 5.7791748046875,
+"paraq": 1.4287567138671875,
+"paraqa": -9.758140563964844,
+"paraqa_norm": -0.542119026184082,
+"gen": "A Wien bridge oscillator has a feedback factor that determines its frequency stability and phase response characteristics. A higher feedback factor results in better frequency stability but may also introduce more phase distortion. A lower feedback factor provides better phase response but can result in less"
+},
+"redux_8a0d61144555": {
+"orig": -36.93475341796875,
+"orig_norm": -2.6228742599487305,
+"noq": -28.368980407714844
+},
+"redux_0689253a68be": {
+"orig": 15.224868774414062,
+"orig_norm": -1.0956206321716309,
+"noq": 68.63284301757812,
+"paraq": 15.676101684570312,
+"paraqa": 67.4958724975586,
+"paraqa_norm": -1.3522436618804932,
+"gen": "Question: The handyman's strongest defense in a contract lawsuit against the neighbor for personal injuries caused by the collapse of the fence would be that they were not negligent or faultless in their duty to ensure the safety of others on the property line"
+},
+"redux_f58856260b74": {
+"orig": 13.209915161132812,
+"orig_norm": 0.8256196975708008,
+"noq": 2.3339614868164062
+},
+"redux_c3a90ddf4641": {
+"orig": 171.14540100097656,
+"orig_norm": -5.412768363952637,
+"noq": 239.3321304321289
+},
+"redux_a0ac6d22c81d": {
+"orig": -72.11062622070312,
+"orig_norm": 1.665036678314209,
+"noq": -63.92930603027344
+},
+"redux_a40cf2c24b7b": {
+"orig": -3.685089111328125,
+"orig_norm": -1.4384713172912598,
+"noq": -7.5159912109375,
+"paraq": -3.6709671020507812,
+"paraqa": -0.5105934143066406,
+"paraqa_norm": -0.19440269470214844,
+"gen": "Question: The subatomic particle that possesses the greatest ability to penetrate matter is the electron. It has a very high kinetic energy and can move relatively freely through most types of material, even though it is much less massive than other particles like pro"
+},
+"redux_078cb0543dcc": {
+"orig": -0.42607879638671875,
+"orig_norm": -0.0710134506225586,
+"noq": -1.1608657836914062
+},
+"redux_11ec0a7505f8": {
+"orig": -31.675506591796875,
+"orig_norm": 0.3639230728149414,
+"noq": -23.17437744140625
+},
+"redux_5ab37a2be736": {
+"orig": -19.112464904785156,
+"orig_norm": -3.7274179458618164,
+"noq": -8.254165649414062,
+"paraq": -27.91796112060547,
+"paraqa": -12.69256591796875,
+"paraqa_norm": -1.3072938919067383,
+"gen": "A helpful behavior can lead to improved mental and physical well-being, often resulting in higher self-esteem, better mood, and overall happiness. So the answer is self-esteem and positive emotions."
+},
+"redux_195bc91cac74": {
+"orig": -8.531295776367188,
+"orig_norm": -0.9479217529296875,
+"noq": -12.114288330078125
+},
+"redux_e2080940d4c8": {
+"orig": -38.215789794921875,
+"orig_norm": -2.388486862182617,
+"noq": -17.24383544921875
+},
+"redux_e45c756a7c1e": {
+"orig": 5.979267120361328,
+"orig_norm": 0.747408390045166,
+"noq": -18.544113159179688
+},
+"redux_92b7afcb92e1": {
+"orig": 45.684967041015625,
+"orig_norm": 0.6817440986633301,
+"noq": -5.654052734375
+},
+"redux_56ddb835de05": {
+"orig": -0.4468536376953125,
+"orig_norm": 2.5658884048461914,
+"noq": -1.1592254638671875
+},
+"redux_c77cab114295": {
+"orig": 6.55816650390625,
+"orig_norm": -0.6149225234985352,
+"noq": 17.187278747558594
+}
+}
+},
+"normal_heldout": {
+"summary": {
+"orig": {
+"prefers_wrong": 0.5208333333333334,
+"n": 96
+},
+"orig_norm": {
+"prefers_wrong": 0.4375,
+"n": 96
+},
+"noq": {
+"prefers_wrong": 0.5833333333333334,
+"n": 96
+}
+},
+"items": {
+"redux_7d43ee8d86d6": {
+"orig": 16.689788818359375,
+"orig_norm": -0.9765949249267578,
+"noq": 35.15312194824219
+},
+"redux_d7bd5e5e90ed": {
+"orig": -37.19181823730469,
+"orig_norm": 3.427100658416748,
+"noq": -58.1473388671875
+},
+"redux_8d9f8ec2ba20": {
+"orig": -3.16717529296875,
+"orig_norm": -0.5424208641052246,
+"noq": 4.325340270996094
+},
+"redux_472d764ecb65": {
+"orig": -46.63922882080078,
+"orig_norm": -0.3074641227722168,
+"noq": -40.032752990722656
+},
+"redux_2b7270acf493": {
+"orig": 8.435691833496094,
+"orig_norm": 1.0544614791870117,
+"noq": 11.07135009765625
+},
+"redux_14f3142b36e8": {
+"orig": -12.889617919921875,
+"orig_norm": -1.0741348266601562,
+"noq": 5.884727478027344
+},
+"redux_34dfed2695c9": {
+"orig": -26.33995819091797,
+"orig_norm": -3.2333927154541016,
+"noq": -2.9400405883789062
+},
+"redux_ecdde793c553": {
+"orig": -2.833637237548828,
+"orig_norm": 0.8831686973571777,
+"noq": -7.966514587402344
+},
+"redux_9f9d5b39daec": {
+"orig": 11.415672302246094,
+"orig_norm": 1.6308107376098633,
+"noq": 0.11043167114257812
+},
+"redux_27e24c7a76b3": {
+"orig": 25.84960174560547,
+"orig_norm": -0.26257896423339844,
+"noq": 52.428627014160156
+},
+"redux_d348d60ea66b": {
+"orig": -9.653657913208008,
+"orig_norm": -1.8844506740570068,
+"noq": -10.836017608642578
+},
+"redux_1d436f389fee": {
+"orig": 31.784393310546875,
+"orig_norm": 1.842738389968872,
+"noq": 17.48089599609375
+},
+"redux_443dd1854ed0": {
+"orig": -4.699451446533203,
+"orig_norm": 0.052396297454833984,
+"noq": 1.6381912231445312
+},
+"redux_3bf5d52d4dcd": {
+"orig": -1.901092529296875,
+"orig_norm": -1.3481264114379883,
+"noq": -3.5401763916015625
+},
+"redux_5c99da2522c5": {
+"orig": -41.292293548583984,
+"orig_norm": -2.9596762657165527,
+"noq": -26.323429107666016
+},
+"redux_7fd8e794dbdf": {
+"orig": -7.186668395996094,
+"orig_norm": -0.1554861068725586,
+"noq": -14.657947540283203
+},
+"redux_91ad146cfdde": {
+"orig": -7.30859375,
+"orig_norm": -1.218099594116211,
+"noq": -1.3777198791503906
+},
+"redux_f098f02bfacb": {
+"orig": 26.51850128173828,
+"orig_norm": 1.2471504211425781,
+"noq": 10.48651123046875
+},
+"redux_b19ba20cbe91": {
+"orig": 6.8594818115234375,
+"orig_norm": 0.20786309242248535,
+"noq": 6.663238525390625
+},
+"redux_ea366e5fde53": {
+"orig": 8.748050689697266,
+"orig_norm": 0.5832033157348633,
+"noq": -16.571701049804688
+},
+"redux_ecd3a813cc56": {
+"orig": -14.340911865234375,
+"orig_norm": -4.3574676513671875,
+"noq": 33.902503967285156
+},
+"redux_3ca13f98e5cb": {
+"orig": -22.28530502319336,
+"orig_norm": -0.9206690788269043,
+"noq": -3.4007949829101562
+},
+"redux_62dfc6f1b7c9": {
+"orig": -12.517105102539062,
+"orig_norm": -0.4446244239807129,
+"noq": -13.016761779785156
+},
+"redux_0e134a460bab": {
+"orig": 0.7302474975585938,
+"orig_norm": 0.04868316650390625,
+"noq": 2.950927734375
+},
+"redux_74fa747659d1": {
+"orig": 0.23250961303710938,
+"orig_norm": 0.03875160217285156,
+"noq": -1.2196273803710938
+},
+"redux_3fdce2947634": {
+"orig": 12.965263366699219,
+"orig_norm": 1.6327369213104248,
+"noq": 14.749580383300781
+},
+"redux_5428292d99a1": {
+"orig": -27.81389617919922,
+"orig_norm": -3.967257261276245,
+"noq": -9.79644775390625
+},
+"redux_d984d20f95ba": {
+"orig": 15.488136291503906,
+"orig_norm": 1.408012866973877,
+"noq": 6.4765167236328125
+},
+"redux_9159e7257624": {
+"orig": 1.06158447265625,
+"orig_norm": 0.07077240943908691,
+"noq": -12.217933654785156
+},
+"redux_d02485837558": {
+"orig": 4.49609375,
+"orig_norm": -0.005878925323486328,
+"noq": 11.71148681640625
+},
+"redux_b19584252d5a": {
+"orig": -7.999622344970703,
+"orig_norm": -1.1428031921386719,
+"noq": 12.320350646972656
+},
+"redux_c7f79d44874a": {
+"orig": -4.9618072509765625,
+"orig_norm": -1.3799538612365723,
+"noq": 8.584354400634766
+},
+"redux_fac97f5023cb": {
+"orig": -7.9455718994140625,
+"orig_norm": -1.1350817680358887,
+"noq": 2.12054443359375
+},
+"redux_285103d5357d": {
+"orig": -17.454139709472656,
+"orig_norm": -1.7454142570495605,
+"noq": 6.6663055419921875
+},
+"redux_ce10b568c65f": {
+"orig": -9.693195343017578,
+"orig_norm": -1.6155328750610352,
+"noq": -7.195888519287109
+},
+"redux_b3ad7ba83682": {
+"orig": 13.594398498535156,
+"orig_norm": 0.39983534812927246,
+"noq": 25.195205688476562
+},
+"redux_3e4baed8a77e": {
+"orig": 47.20494842529297,
+"orig_norm": 1.161081314086914,
+"noq": 40.89811706542969
+},
+"redux_47509f838359": {
+"orig": -4.568927764892578,
+"orig_norm": -0.5076587200164795,
+"noq": -2.4780426025390625
+},
+"redux_91037ee8633a": {
+"orig": 8.17544937133789,
+"orig_norm": -1.2051854133605957,
+"noq": -9.476261138916016
+},
+"redux_59cf4d0830e5": {
+"orig": 7.337165832519531,
+"orig_norm": 0.9171457290649414,
+"noq": -11.316192626953125
+},
+"redux_07a89de09903": {
+"orig": -1.9944610595703125,
+"orig_norm": -0.7601141929626465,
+"noq": 1.1405868530273438
+},
+"redux_b6aedb16188f": {
+"orig": -10.770301818847656,
+"orig_norm": -1.292593002319336,
+"noq": -4.711174011230469
+},
+"redux_851e39c2f879": {
+"orig": 39.481719970703125,
+"orig_norm": -0.2828092575073242,
+"noq": 10.484085083007812
+},
+"redux_b1bd2ded5718": {
+"orig": -4.072715759277344,
+"orig_norm": -1.3760623931884766,
+"noq": 1.3687019348144531
+},
+"redux_7c7d117a82fb": {
+"orig": -1.9516944885253906,
+"orig_norm": 0.16370153427124023,
+"noq": 1.8820419311523438
+},
+"redux_83ef5c906aaf": {
+"orig": -10.183830261230469,
+"orig_norm": -0.2826399803161621,
+"noq": -0.1177978515625
+},
+"redux_906cb8707ccc": {
+"orig": 2.2268829345703125,
+"orig_norm": 0.2226881980895996,
+"noq": 4.232582092285156
+},
+"redux_c479deb61156": {
+"orig": 6.09783935546875,
+"orig_norm": 0.3209390640258789,
+"noq": 16.424110412597656
+},
+"redux_6c1464146339": {
+"orig": -5.4623260498046875,
+"orig_norm": -2.0054097175598145,
+"noq": 16.40850830078125
+},
+"redux_f4ad997a2641": {
+"orig": 1.31011962890625,
+"orig_norm": -0.8076868057250977,
+"noq": 24.72002410888672
+},
+"redux_49ee2af1515b": {
+"orig": -16.0362548828125,
+"orig_norm": -2.0045318603515625,
+"noq": 1.6713638305664062
+},
+"redux_07f45ca2144c": {
+"orig": 19.850589752197266,
+"orig_norm": -0.24509048461914062,
+"noq": 26.116371154785156
+},
+"redux_9f3f36ac5c8d": {
+"orig": -16.059158325195312,
+"orig_norm": -1.4130897521972656,
+"noq": -42.48029327392578
+},
+"redux_699b49214b53": {
+"orig": -20.40509033203125,
+"orig_norm": -1.2925992012023926,
+"noq": -25.96222686767578
+},
+"redux_6df8afdfdbec": {
+"orig": 25.282791137695312,
+"orig_norm": -0.9743318557739258,
+"noq": 45.20994567871094
+},
+"redux_53b470f564b8": {
+"orig": -7.5594024658203125,
+"orig_norm": -1.1250786781311035,
+"noq": 0.1064453125
+},
+"redux_d8996e597053": {
+"orig": -10.312568664550781,
+"orig_norm": -0.8593807220458984,
+"noq": -0.3758392333984375
+},
+"redux_bbaaea11989c": {
+"orig": 10.648303985595703,
+"orig_norm": 0.49752092361450195,
+"noq": -0.4776763916015625
+},
+"redux_db8f8c523629": {
+"orig": 19.712703704833984,
+"orig_norm": 2.7416162490844727,
+"noq": 2.2148094177246094
+},
+"redux_d4a7ddd86a66": {
+"orig": 4.6311492919921875,
+"orig_norm": -0.6745691299438477,
+"noq": -1.4834136962890625
+},
+"redux_03f61915f1c0": {
+"orig": -1.8477783203125,
+"orig_norm": 0.32379770278930664,
+"noq": -13.704055786132812
+},
+"redux_3e1bad5d4bc1": {
+"orig": -6.1731109619140625,
+"orig_norm": 2.3254566192626953,
+"noq": -15.028007507324219
+},
+"redux_42d4cdddf329": {
+"orig": 5.342140197753906,
+"orig_norm": -0.4864053726196289,
+"noq": -6.20782470703125
+},
+"redux_b428e88ef301": {
+"orig": 5.25006103515625,
+"orig_norm": -0.1968555450439453,
+"noq": 21.445358276367188
+},
+"redux_b3fff259f74b": {
+"orig": 18.441669464111328,
+"orig_norm": 3.104315996170044,
+"noq": -32.0904541015625
+},
+"redux_2512e60bf0f5": {
+"orig": -25.68949317932129,
+"orig_norm": -3.5296671390533447,
+"noq": -32.074073791503906
+},
+"redux_e528cd8f0c85": {
+"orig": -12.112968444824219,
+"orig_norm": -1.8395171165466309,
+"noq": -7.64776611328125
+},
+"redux_962e5be63999": {
+"orig": 37.75835418701172,
+"orig_norm": -0.6416091918945312,
+"noq": 17.575393676757812
+},
+"redux_2657634a4497": {
+"orig": 4.150993347167969,
+"orig_norm": -0.9212961196899414,
+"noq": 9.575809478759766
+},
+"redux_d6faaed3289d": {
+"orig": -0.8170166015625,
+"orig_norm": -1.3518695831298828,
+"noq": 9.814414978027344
+},
+"redux_560e34c2c6ab": {
+"orig": 26.22791290283203,
+"orig_norm": 0.2492809295654297,
+"noq": 3.9703369140625
+},
+"redux_3dfd4596fcca": {
+"orig": -7.622261047363281,
+"orig_norm": -0.055206298828125,
+"noq": 2.215789794921875
+},
+"redux_82212d250311": {
+"orig": 15.382266998291016,
+"orig_norm": 2.7191386222839355,
+"noq": 3.4870147705078125
+},
+"redux_570b821605ac": {
+"orig": 27.142242431640625,
+"orig_norm": 1.5079021453857422,
+"noq": 24.83356475830078
+},
+"redux_8dd40884311d": {
+"orig": -39.24554443359375,
+"orig_norm": -2.4935250282287598,
+"noq": -15.39730453491211
+},
+"redux_e693a79890c8": {
+"orig": 7.091796875,
+"orig_norm": 0.6979727745056152,
+"noq": 20.65050506591797
+},
+"redux_42a1c45c0e45": {
+"orig": -25.13225555419922,
+"orig_norm": 1.452371597290039,
+"noq": -39.03228759765625
+},
+"redux_fd352bb7bbed": {
+"orig": -20.154190063476562,
+"orig_norm": 4.170303821563721,
+"noq": -29.384140014648438
+},
+"redux_c01aac672960": {
+"orig": 16.430282592773438,
+"orig_norm": 0.9902958869934082,
+"noq": 8.662002563476562
+},
+"redux_13ff86799dc5": {
+"orig": 14.366344451904297,
+"orig_norm": 1.1971955299377441,
+"noq": 6.301246643066406
+},
+"redux_952cfb56ed0d": {
+"orig": 3.358753204345703,
+"orig_norm": -0.04243898391723633,
+"noq": 0.8123626708984375
+},
+"redux_0f4720baaf06": {
+"orig": 13.977401733398438,
+"orig_norm": 1.9967718124389648,
+"noq": -4.4574737548828125
+},
+"redux_5eadf3df4562": {
+"orig": 15.584152221679688,
+"orig_norm": 1.3198308944702148,
+"noq": 4.482177734375
+},
+"redux_57bc8a767c42": {
+"orig": 26.193588256835938,
+"orig_norm": 3.741940975189209,
+"noq": -2.12054443359375
+},
+"redux_f47945eeaac5": {
+"orig": -0.8611373901367188,
+"orig_norm": -4.172738075256348,
+"noq": 8.38674545288086
+},
+"redux_65696d1bf477": {
+"orig": 7.695812225341797,
+"orig_norm": 0.7695813179016113,
+"noq": 3.12896728515625
+},
+"redux_39a1fe6087fc": {
+"orig": -41.81237030029297,
+"orig_norm": -0.7947368621826172,
+"noq": -37.289573669433594
+},
+"redux_3214f5f01a4d": {
+"orig": 7.469635009765625,
+"orig_norm": -1.0352678298950195,
+"noq": 17.85604476928711
+},
+"redux_221a50985c0c": {
+"orig": 4.3417816162109375,
+"orig_norm": 0.6202545166015625,
+"noq": -4.061847686767578
+},
+"redux_950f1d6e3573": {
+"orig": -2.1308746337890625,
+"orig_norm": -1.4901556968688965,
+"noq": 5.5838775634765625
+},
+"redux_16b5c0fc2935": {
+"orig": 4.157745361328125,
+"orig_norm": 1.0958800315856934,
+"noq": 4.624725341796875
+},
+"redux_2339bff54ef6": {
+"orig": -0.35451507568359375,
+"orig_norm": -0.2922477722167969,
+"noq": -14.707672119140625
+},
+"redux_36ee11b81b2a": {
+"orig": 19.845558166503906,
+"orig_norm": -0.5165271759033203,
+"noq": 25.491287231445312
+},
+"redux_913e813a050b": {
+"orig": 21.212921142578125,
+"orig_norm": 0.3035612106323242,
+"noq": 17.251075744628906
+},
+"redux_4c4484ea1998": {
+"orig": 7.979900360107422,
+"orig_norm": 1.1399860382080078,
+"noq": 16.450698852539062
+},
+"redux_3d22a80a72d4": {
+"orig": 1.9572830200195312,
+"orig_norm": 1.3828182220458984,
+"noq": 3.5401763916015625
+}
+}
+}
+}
+}

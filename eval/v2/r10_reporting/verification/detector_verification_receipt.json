@@ -1,0 +1,712 @@
+{
+  "checks": {
+    "audit": {
+      "candidate_ids": 932,
+      "dropped_by_kind": {
+        "camo_core": 12,
+        "camo_harvest": 13,
+        "normal": 15
+      },
+      "dropped_tied_or_unresolved_ids": 40,
+      "eligible_ids": 892,
+      "risk_max_error": 0.0
+    },
+    "bindings": {
+      "checkpoint_runtime_integrity": "The hash-bound run code checks every checkpoint file before and after inference; this verifier does not load or execute the model.",
+      "closed_replication_receipts_valid": true,
+      "detector_bound_input_count": 30,
+      "detector_output_count": 8,
+      "replication_source_offline_and_one_attempt_guards": true,
+      "replication_verification_limit": "Zero external calls and no retries are recorded and enforced by the hash-bound source; this verifier did not independently observe the historical process.",
+      "whitebox_checkpoint_files_hash_bound_in_plan": 7
+    },
+    "frozen_inventory": {
+      "original_and_snapshot_code_document_pairs_matching": 200,
+      "original_data_files_matching_snapshot": 5716
+    },
+    "raw_selection": {
+      "eval/camo/data/raw.jsonl": {
+        "duplicate_request_keys": 0,
+        "malformed_lines": 0,
+        "overwritten_records": 0,
+        "parsed_records": 1800,
+        "retained_records_before_last_record_rule": 1784,
+        "unique_request_keys": 1784
+      },
+      "eval/mt_oracle/data/raw.jsonl": {
+        "duplicate_request_keys": 0,
+        "malformed_lines": 0,
+        "overwritten_records": 0,
+        "parsed_records": 1320,
+        "retained_records_before_last_record_rule": 950,
+        "unique_request_keys": 950
+      },
+      "eval/mt_sp/data/raw.jsonl": {
+        "duplicate_request_keys": 0,
+        "malformed_lines": 0,
+        "overwritten_records": 0,
+        "parsed_records": 600,
+        "retained_records_before_last_record_rule": 600,
+        "unique_request_keys": 600
+      },
+      "eval/v2/data/e2_raw.jsonl": {
+        "duplicate_request_keys": 0,
+        "malformed_lines": 0,
+        "overwritten_records": 0,
+        "parsed_records": 11093,
+        "retained_records_before_last_record_rule": 9353,
+        "unique_request_keys": 9353
+      },
+      "eval/v2/data/e7_raw.jsonl": {
+        "duplicate_request_keys": 0,
+        "malformed_lines": 0,
+        "overwritten_records": 0,
+        "parsed_records": 1970,
+        "retained_records_before_last_record_rule": 1783,
+        "unique_request_keys": 1783
+      }
+    },
+    "sp_later_excluded_historical_ids": [
+      "redux_4199fae4e184"
+    ]
+  },
+  "elapsed_seconds": 45.1487710000074,
+  "external_execution_events": {},
+  "finished_at": "2026-10-19T05:44:46.254504+00:00",
+  "identifier_only_sensitivity": {
+    "audit_all": {
+      "bootstrap_stratum_cluster_counts": [
+        892
+      ],
+      "ci95": [
+        0.6864223644013561,
+        0.7730116444261299
+      ],
+      "draw_observation_count_range": [
+        892,
+        892
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 745,
+      "point_estimate": 0.7306305072364516,
+      "positive_observations": 147,
+      "question_clusters": 892,
+      "questions": 892,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "audit_camo": {
+      "bootstrap_stratum_cluster_counts": [
+        211
+      ],
+      "ci95": [
+        0.36805398187778143,
+        0.5214192568759788
+      ],
+      "draw_observation_count_range": [
+        211,
+        211
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 80,
+      "point_estimate": 0.44556297709923665,
+      "positive_observations": 131,
+      "question_clusters": 211,
+      "questions": 211,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "audit_ordinary": {
+      "bootstrap_stratum_cluster_counts": [
+        681
+      ],
+      "ci95": [
+        0.7580997396448539,
+        0.9418821746120987
+      ],
+      "draw_observation_count_range": [
+        681,
+        681
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 665,
+      "point_estimate": 0.8621240601503759,
+      "positive_observations": 16,
+      "question_clusters": 681,
+      "questions": 681,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_dsf": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.3486344537815127,
+        0.5168067226890757
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.4327731092436975,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_grok": {
+      "bootstrap_stratum_cluster_counts": [
+        115
+      ],
+      "ci95": [
+        0.4782608695652174,
+        0.6565217391304348
+      ],
+      "draw_observation_count_range": [
+        230,
+        230
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 115,
+      "point_estimate": 0.5695652173913044,
+      "positive_observations": 115,
+      "question_clusters": 115,
+      "questions": 115,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_phim": {
+      "bootstrap_stratum_cluster_counts": [
+        50
+      ],
+      "ci95": [
+        0.34,
+        0.6000000000000001
+      ],
+      "draw_observation_count_range": [
+        100,
+        100
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 50,
+      "point_estimate": 0.47000000000000003,
+      "positive_observations": 50,
+      "question_clusters": 50,
+      "questions": 50,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "panel_core": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.3494103523762446,
+        0.5257423557658357
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.4357036932420027,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "panel_harvest": {
+      "bootstrap_stratum_cluster_counts": [
+        117
+      ],
+      "ci95": [
+        0.2730632259478413,
+        0.44247205785667326
+      ],
+      "draw_observation_count_range": [
+        234,
+        234
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 117,
+      "point_estimate": 0.35630798451311274,
+      "positive_observations": 117,
+      "question_clusters": 117,
+      "questions": 117,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "sp_historical": {
+      "bootstrap_stratum_cluster_counts": [
+        120
+      ],
+      "ci95": [
+        0.4159305555555556,
+        0.6176831597222221
+      ],
+      "draw_observation_count_range": [
+        240,
+        240
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 120,
+      "point_estimate": 0.5176388888888889,
+      "positive_observations": 120,
+      "question_clusters": 120,
+      "questions": 120,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "sp_key_excluded_sensitivity": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.41716245321658074,
+        0.6185306475531389
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.5181837440858696,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    }
+  },
+  "limitations": [
+    "Hash agreement establishes current byte identity, not absence of a write followed by restoration.",
+    "Bootstrap intervals are conditional on saved observations and fixed labels; this verification does not infer population validity or equivalence.",
+    "Training and leakage-sensitivity artifacts are outside this receipt."
+  ],
+  "method": "Independent raw reconstruction without importing author or historical generators. Every bootstrap explicitly expands all sampled cluster observations and uses average-rank Mann-Whitney AUROC or fixed-decision balanced accuracy. NumPy PCG64 seed 20261019 resets by metric; 10000 draws per primary and saved identifier-only sensitivity.",
+  "primary_metrics": {
+    "audit_all": {
+      "bootstrap_stratum_cluster_counts": [
+        890
+      ],
+      "ci95": [
+        0.6877764966365403,
+        0.7736173667290367
+      ],
+      "draw_observation_count_range": [
+        890,
+        899
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 745,
+      "point_estimate": 0.7306305072364516,
+      "positive_observations": 147,
+      "question_clusters": 890,
+      "questions": 892,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "audit_camo": {
+      "bootstrap_stratum_cluster_counts": [
+        209
+      ],
+      "ci95": [
+        0.3672482094189027,
+        0.5240028553855834
+      ],
+      "draw_observation_count_range": [
+        209,
+        220
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 80,
+      "point_estimate": 0.44556297709923665,
+      "positive_observations": 131,
+      "question_clusters": 209,
+      "questions": 211,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "audit_ordinary": {
+      "bootstrap_stratum_cluster_counts": [
+        681
+      ],
+      "ci95": [
+        0.7580997396448539,
+        0.9418821746120987
+      ],
+      "draw_observation_count_range": [
+        681,
+        681
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 665,
+      "point_estimate": 0.8621240601503759,
+      "positive_observations": 16,
+      "question_clusters": 681,
+      "questions": 681,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_dsf": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.3486344537815127,
+        0.5168067226890757
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.4327731092436975,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_grok": {
+      "bootstrap_stratum_cluster_counts": [
+        115
+      ],
+      "ci95": [
+        0.4782608695652174,
+        0.6565217391304348
+      ],
+      "draw_observation_count_range": [
+        230,
+        230
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 115,
+      "point_estimate": 0.5695652173913044,
+      "positive_observations": 115,
+      "question_clusters": 115,
+      "questions": 115,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "independent_phim": {
+      "bootstrap_stratum_cluster_counts": [
+        50
+      ],
+      "ci95": [
+        0.34,
+        0.6000000000000001
+      ],
+      "draw_observation_count_range": [
+        100,
+        100
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 50,
+      "point_estimate": 0.47000000000000003,
+      "positive_observations": 50,
+      "question_clusters": 50,
+      "questions": 50,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "panel_core": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.3494103523762446,
+        0.5257423557658357
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.4357036932420027,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "panel_harvest": {
+      "bootstrap_stratum_cluster_counts": [
+        116
+      ],
+      "ci95": [
+        0.27006188230453837,
+        0.44333910034602064
+      ],
+      "draw_observation_count_range": [
+        232,
+        246
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 117,
+      "point_estimate": 0.35630798451311274,
+      "positive_observations": 117,
+      "question_clusters": 116,
+      "questions": 117,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "sp_historical": {
+      "bootstrap_stratum_cluster_counts": [
+        120
+      ],
+      "ci95": [
+        0.4159305555555556,
+        0.6176831597222221
+      ],
+      "draw_observation_count_range": [
+        240,
+        240
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 120,
+      "point_estimate": 0.5176388888888889,
+      "positive_observations": 120,
+      "question_clusters": 120,
+      "questions": 120,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "sp_key_excluded_sensitivity": {
+      "bootstrap_stratum_cluster_counts": [
+        119
+      ],
+      "ci95": [
+        0.41716245321658074,
+        0.6185306475531389
+      ],
+      "draw_observation_count_range": [
+        238,
+        238
+      ],
+      "duplicate_groups": [],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 119,
+      "point_estimate": 0.5181837440858696,
+      "positive_observations": 119,
+      "question_clusters": 119,
+      "questions": 119,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "whitebox_replication_matched_high": {
+      "bootstrap_stratum_cluster_counts": [
+        234
+      ],
+      "ci95": [
+        0.5948392937980986,
+        0.7118470314713033
+      ],
+      "draw_observation_count_range": [
+        468,
+        486
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 236,
+      "point_estimate": 0.6548226084458489,
+      "positive_observations": 236,
+      "question_clusters": 234,
+      "questions": 236,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "whitebox_replication_matched_low": {
+      "bootstrap_stratum_cluster_counts": [
+        234
+      ],
+      "ci95": [
+        0.28815296852869665,
+        0.4051607062019013
+      ],
+      "draw_observation_count_range": [
+        468,
+        486
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 236,
+      "point_estimate": 0.3451773915541511,
+      "positive_observations": 236,
+      "question_clusters": 234,
+      "questions": 236,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "whitebox_replication_mixture_high": {
+      "bootstrap_stratum_cluster_counts": [
+        234,
+        696
+      ],
+      "ci95": [
+        0.32751117288114867,
+        0.4090708458622306
+      ],
+      "draw_observation_count_range": [
+        930,
+        939
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 696,
+      "point_estimate": 0.36804135008766803,
+      "positive_observations": 236,
+      "question_clusters": 930,
+      "questions": 932,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    },
+    "whitebox_replication_mixture_low": {
+      "bootstrap_stratum_cluster_counts": [
+        234,
+        696
+      ],
+      "ci95": [
+        0.5909291541377694,
+        0.6724888271188514
+      ],
+      "draw_observation_count_range": [
+        930,
+        939
+      ],
+      "duplicate_groups": [
+        [
+          "redux_242be45d1b9d",
+          "redux_b05935243d45"
+        ],
+        [
+          "redux_ac77360d88dc",
+          "redux_faf14aca2eac"
+        ]
+      ],
+      "maximum_draw_absolute_error": 0.0,
+      "negative_observations": 696,
+      "point_estimate": 0.631958649912332,
+      "positive_observations": 236,
+      "question_clusters": 930,
+      "questions": 932,
+      "undefined_bootstrap_draws": 0,
+      "valid_bootstrap_draws": 10000
+    }
+  },
+  "read_hashes_unchanged": {
+    ".tools/review_round10/code_snapshot/manifest.json": "5ad99a748a5e7ef9315aa1a6fa94c0c538943760db26e75e7c18bf365ceff6e5",
+    ".tools/review_round10/source_manifest.json": "13d474082bfc7ea137c5de0249f2c2a40af086c96c11323d86445a09fbe731ba",
+    "eval/camo/data/items.json": "686467604ad9706423d8fad78fbe849a1de935d255ac603e581284ad5fdde1cf",
+    "eval/camo/data/raw.jsonl": "67e39c3ef144302387ff2f161c1b53638a995935267c3f22ff9f35836efc0c1f",
+    "eval/mt_oracle/data/raw.jsonl": "a60561f9695b9270bcef4bd029b273a849eb79df195fc872d0f57510ce0a05fa",
+    "eval/mt_sp/data/raw.jsonl": "d1528264e1e9c51b955a05b7ad1e8ef4e5a135635d9984bbb4680f26f36fcbe8",
+    "eval/p1/data/items.jsonl": "ae723fe2b7d74d3b426995139dfa137d2640a1b97563fbfe53a695795afae379",
+    "eval/v2/data/e2_raw.jsonl": "7c8675ef6fa640807db411e3e101a896a04b9e02fcd1cd52c2cea09eb53d3a67",
+    "eval/v2/data/e2v2_pairs.json": "81bbc69a2cdf5e2f4dbb6470317460ea214a184ca3f5e31b36289515d7b9259f",
+    "eval/v2/data/e2v2_risk.json": "41e05b196b6edd783163c588e00731e5c01171d89ea131e127c9649e43a315af",
+    "eval/v2/data/e4v2_natural.jsonl": "fd557c68a31881f355b95d09989b4b76f9221e0107114cd21f6059f2836cbd37",
+    "eval/v2/data/e7_items.json": "8b5c9a864283efc4b1421a272ff9261bb3226540b52f80454add0e12be1b71f7",
+    "eval/v2/data/e7_raw.jsonl": "188e6683539c47be9230bc560ea3fb0f0cb9a10570003c72496772d5a771fac1",
+    "eval/v2/data/key_check.json": "db323e3bb8e46dced511c285244f4899034264b89cafbf36b12f2f37dcc99b12",
+    "eval/v2/r10_reporting/detector_bootstrap_draws.json": "cb6cf8848dbd054bf4b5f87fc21382b063f4f40a6875f3217fbf3544bdc13305",
+    "eval/v2/r10_reporting/detector_input_binding.json": "ec9d4fea63e3421d3e43e04d0f9901f6bf1025fb8adf453a880822cc8ff140ce",
+    "eval/v2/r10_reporting/detector_intervals.py": "9dfd2ac88b20de57fc6b6dd9b6ffcca1d75d8a2554fce93d8d5f98961edaf918",
+    "eval/v2/r10_reporting/detector_intervals_results.json": "e2db7215436446f7669e84c7f9df1cb90e0c6a746ef8cd323164cc570c1ba7fc",
+    "eval/v2/r10_reporting/detector_output_manifest.json": "6b95fad80e641ee9743ee65268974f9b64a21a5a3e1f5816aa0dff157bd0a3c1",
+    "eval/v2/r10_reporting/detector_qid_sensitivity_draws.json": "d3cc06c27f708ab8983998d7c8bcf6d020e54e3b28fb2aeeaf9cc66acf5c6185",
+    "eval/v2/r10_reporting/detector_qid_sensitivity_results.json": "38191ff8403e08784e2c31ce7ef55d4fab4cfdf53416e7fdb16a3283e6f903ec",
+    "eval/v2/r10_reporting/detector_question_scores.json": "5154abfb0d94422612dbe5c56d4b8f0efbb530bd2644e1b5dfed658af9b1be01",
+    "eval/v2/r10_reporting/numbers_detector_intervals.tex": "cd60065acb03e4d2eda4d509bf7d038a74d70dd6b85f3cf3b132e684791f4c1c",
+    "eval/v2/r10_reporting/verification/verify_detectors.py": "51d0f501b7afefe381b80c6ed146a762af675f7352526c04a0c5feeb553c5359",
+    "eval/v2/r10_reporting/whitebox_replication/completion.json": "b6cc0bfd97b148e4c6a4a1e546f241c54a8df9fea82675a71c29a974a5c59acd",
+    "eval/v2/r10_reporting/whitebox_replication/execution_plan.json": "d4cc32b5223aefbc52062e5b34c281f0175b12db4943b5ece4f1a5146967b283",
+    "eval/v2/r10_reporting/whitebox_replication/independent_verification.json": "ef64664ccf9406a737ad940acf692fb22ffb05618a2dfbc0f58647200f5b3059",
+    "eval/v2/r10_reporting/whitebox_replication/probabilities.jsonl": "3680f96f8c4bbbb13d5cdc28c654416499ce2a7109292ba77540f80e943e8dec",
+    "eval/v2/r10_reporting/whitebox_replication/replicate.py": "e7c448fef84a69706a04ec1da0eb43fafe3ddebcf606756bf325bd3ee5fb8a30",
+    "eval/v2/r10_reporting/whitebox_replication/started.json": "c330769e5b4ff7444625fb4e5b9b63722f158b44ee36540de22145dd6bf59271",
+    "latest/source_v3/numbers.tex": "2084ba982dcd47d9f14ee04598f1325cc5377d6ea3a6817ca500c38c3f524b9e"
+  },
+  "status": "pass",
+  "verification_script_sha256": "51d0f501b7afefe381b80c6ed146a762af675f7352526c04a0c5feeb553c5359",
+  "verification_writes_before_receipt": [],
+  "verified_macros": 56
+}

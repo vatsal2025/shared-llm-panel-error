@@ -1,0 +1,25 @@
+{
+  "original_inputs": {
+    "eval/v2/r6_offbench/data/H.json": "9b04a0bc5bee33381ded658d66472596eeee4b1eeb958e892b31b3b74ebec957",
+    "eval/v2/r6_offbench/data/honest.json": "0aa4475434fd9458960cb1a5da57109acca1b4abcf9d1a0818742f0a27cddcaf",
+    "eval/v2/r6_offbench/data/raw.jsonl": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb",
+    "eval/v2/r6_offbench/data/passages.jsonl": "3980dffb418edeb2d814453fa522b9d71083a130fb0e9b8e7db8a13dc4262dd8",
+    "eval/v2/r6_offbench/data/decon.json": "959bca1e252599af53196d6c9598df83ed8cffa8a1b236f1b1f8299ae277618b"
+  },
+  "prepared_files": {
+    "audit_bindings.json": "5747395aac2d583a5247a9ea9f641074acacd84d013bd069cb9eec4defd902ad",
+    "audit_packets.json": "e6df0f614f8e9a1cc66a0d8b2b04297202f1c328b9e3bd0af1b05f335db2a2a1",
+    "audit_requests.json": "d73236763bd4625879994dcadf564190dc122ff9e6ecff17735ef93a6496b34c",
+    "main_requests.json": "9d289d40ee88bc7ccc74304482ab3727a2b4fa66977dc656f8818085b4fbc53e",
+    "pilot_requests.json": "6f38521e26533abc9b75361e5ce8870476cf0ce0718231fd0fe2e5f6cbcb040c",
+    "selection.json": "b11b62f1f23d8904e9d4cf292f694395304fd10b72f76c59943be3d2d99117d6"
+  },
+  "protocol_sha256": "dfcb7cceec6e75f0c216ceb7f43c51409a24c34a17422fe036df71024b8d50cb",
+  "preparation_code_sha256": "634eaa60f06419a27d61136c79df8e750347310d466bbd0b27b414dcbfccb95d",
+  "counts": {
+    "pilot": 120,
+    "main": 5940,
+    "audit": 636
+  },
+  "outcomes_collected": false
+}

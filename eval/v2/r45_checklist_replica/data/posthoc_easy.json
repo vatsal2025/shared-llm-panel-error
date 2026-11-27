@@ -1,0 +1,235 @@
+{
+ "status": "post hoc; no model requests; SuperGPQA tailors easy questions by roster accuracy without stating the rule, so a question is called easy when at least two or all three answers equal the stored key, applied after the majority suspicion rule",
+ "inputs": {
+  "r45/collection.sqlite3": "9fe67767eee7a63ceb3f3853bf31d9d2095587de003dc504b31e38e893efdf9e",
+  "r41/collection.sqlite3": "6893047c1bf1797a2e324e1e397ebd538007ae1b78e1570d3d66a1e485b376e9",
+  "items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c"
+ },
+ "code_sha256": "0a2d5a5d26fdbd02cf26c94e417b172b1f3ad2f1aab18b0820254f0125e3f167",
+ "rules": {
+  "checklist|easy_at_2": {
+   "stratum_1": {
+    "n": 434,
+    "key": {
+     "escape_review": 84.8,
+     "escape_then_easy": 73.5,
+     "neither_flagged_nor_easy": 11.3
+    },
+    "shared": {
+     "escape_review": 21.4,
+     "escape_then_easy": 10.1,
+     "neither_flagged_nor_easy": 11.3
+    },
+    "unchosen": {
+     "escape_review": 14.3,
+     "escape_then_easy": 3.0,
+     "neither_flagged_nor_easy": 11.3
+    }
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": {
+     "escape_review": 66.1,
+     "escape_then_easy": 49.3,
+     "neither_flagged_nor_easy": 16.8
+    },
+    "shared": {
+     "escape_review": 38.1,
+     "escape_then_easy": 21.3,
+     "neither_flagged_nor_easy": 16.8
+    },
+    "unchosen": {
+     "escape_review": 20.6,
+     "escape_then_easy": 3.8,
+     "neither_flagged_nor_easy": 16.8
+    }
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": {
+     "escape_review": 46.5,
+     "escape_then_easy": 30.2,
+     "neither_flagged_nor_easy": 16.3
+    },
+    "shared": {
+     "escape_review": 55.9,
+     "escape_then_easy": 39.6,
+     "neither_flagged_nor_easy": 16.3
+    },
+    "unchosen": {
+     "escape_review": 20.8,
+     "escape_then_easy": 4.5,
+     "neither_flagged_nor_easy": 16.3
+    }
+   }
+  },
+  "checklist|easy_at_3": {
+   "stratum_1": {
+    "n": 434,
+    "key": {
+     "escape_review": 84.8,
+     "escape_then_easy": 36.9,
+     "neither_flagged_nor_easy": 47.9
+    },
+    "shared": {
+     "escape_review": 21.4,
+     "escape_then_easy": 1.6,
+     "neither_flagged_nor_easy": 19.8
+    },
+    "unchosen": {
+     "escape_review": 14.3,
+     "escape_then_easy": 0.0,
+     "neither_flagged_nor_easy": 14.3
+    }
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": {
+     "escape_review": 66.1,
+     "escape_then_easy": 21.3,
+     "neither_flagged_nor_easy": 44.8
+    },
+    "shared": {
+     "escape_review": 38.1,
+     "escape_then_easy": 5.2,
+     "neither_flagged_nor_easy": 32.9
+    },
+    "unchosen": {
+     "escape_review": 20.6,
+     "escape_then_easy": 0.7,
+     "neither_flagged_nor_easy": 19.9
+    }
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": {
+     "escape_review": 46.5,
+     "escape_then_easy": 7.4,
+     "neither_flagged_nor_easy": 39.1
+    },
+    "shared": {
+     "escape_review": 55.9,
+     "escape_then_easy": 14.4,
+     "neither_flagged_nor_easy": 41.6
+    },
+    "unchosen": {
+     "escape_review": 20.8,
+     "escape_then_easy": 1.0,
+     "neither_flagged_nor_easy": 19.8
+    }
+   }
+  },
+  "evaluation_prompt|easy_at_2": {
+   "stratum_1": {
+    "n": 434,
+    "key": {
+     "escape_review": 90.1,
+     "escape_then_easy": 86.4,
+     "neither_flagged_nor_easy": 3.7
+    },
+    "shared": {
+     "escape_review": 9.2,
+     "escape_then_easy": 5.5,
+     "neither_flagged_nor_easy": 3.7
+    },
+    "unchosen": {
+     "escape_review": 4.1,
+     "escape_then_easy": 0.5,
+     "neither_flagged_nor_easy": 3.7
+    }
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": {
+     "escape_review": 76.2,
+     "escape_then_easy": 64.7,
+     "neither_flagged_nor_easy": 11.5
+    },
+    "shared": {
+     "escape_review": 28.7,
+     "escape_then_easy": 17.1,
+     "neither_flagged_nor_easy": 11.5
+    },
+    "unchosen": {
+     "escape_review": 12.2,
+     "escape_then_easy": 0.7,
+     "neither_flagged_nor_easy": 11.5
+    }
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": {
+     "escape_review": 47.5,
+     "escape_then_easy": 40.6,
+     "neither_flagged_nor_easy": 6.9
+    },
+    "shared": {
+     "escape_review": 52.5,
+     "escape_then_easy": 45.5,
+     "neither_flagged_nor_easy": 6.9
+    },
+    "unchosen": {
+     "escape_review": 8.4,
+     "escape_then_easy": 1.5,
+     "neither_flagged_nor_easy": 6.9
+    }
+   }
+  },
+  "evaluation_prompt|easy_at_3": {
+   "stratum_1": {
+    "n": 434,
+    "key": {
+     "escape_review": 90.1,
+     "escape_then_easy": 65.9,
+     "neither_flagged_nor_easy": 24.2
+    },
+    "shared": {
+     "escape_review": 9.2,
+     "escape_then_easy": 1.2,
+     "neither_flagged_nor_easy": 8.1
+    },
+    "unchosen": {
+     "escape_review": 4.1,
+     "escape_then_easy": 0.0,
+     "neither_flagged_nor_easy": 4.1
+    }
+   },
+   "stratum_2": {
+    "n": 286,
+    "key": {
+     "escape_review": 76.2,
+     "escape_then_easy": 37.8,
+     "neither_flagged_nor_easy": 38.5
+    },
+    "shared": {
+     "escape_review": 28.7,
+     "escape_then_easy": 3.1,
+     "neither_flagged_nor_easy": 25.5
+    },
+    "unchosen": {
+     "escape_review": 12.2,
+     "escape_then_easy": 0.3,
+     "neither_flagged_nor_easy": 11.9
+    }
+   },
+   "stratum_3": {
+    "n": 202,
+    "key": {
+     "escape_review": 47.5,
+     "escape_then_easy": 13.9,
+     "neither_flagged_nor_easy": 33.7
+    },
+    "shared": {
+     "escape_review": 52.5,
+     "escape_then_easy": 21.8,
+     "neither_flagged_nor_easy": 30.7
+    },
+    "unchosen": {
+     "escape_review": 8.4,
+     "escape_then_easy": 0.0,
+     "neither_flagged_nor_easy": 8.4
+    }
+   }
+  }
+ }
+}

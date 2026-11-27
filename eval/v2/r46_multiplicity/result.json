@@ -1,0 +1,187 @@
+{
+ "status": "post hoc study-wide Holm adjustment over every prespecified primary test; bootstrap p values are floored at 1/10,000 here for every test, as most protocols specify, and K2 enters with its own Holm p because its raw p is not stored",
+ "code_sha256": "ed965a563b458dbabeac08b920f34cfca2ae06c57abf139ab88a68903b1c642e",
+ "tests": {
+  "Belief stability R1": {
+   "raw_p": 0.0002,
+   "study_wide_holm_p": 0.002,
+   "source": "r30_belief_stability"
+  },
+  "Belief stability R2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r30_belief_stability"
+  },
+  "Checklist triage C1": {
+   "raw_p": 3.81535950444741e-27,
+   "study_wide_holm_p": 1.144607851334223e-25,
+   "source": "r45_checklist_replica"
+  },
+  "Checklist triage C2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r45_checklist_replica"
+  },
+  "Clear-key difference K1": {
+   "raw_p": 1.5861542419276202e-24,
+   "study_wide_holm_p": 4.282616453204574e-23,
+   "source": "r32_dose_audit"
+  },
+  "Clear-key dose K2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r32_dose_audit"
+  },
+  "Completed second panel B1": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r43_second_panel_completion"
+  },
+  "Completed second panel B2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r43_second_panel_completion"
+  },
+  "Completed second panel D1": {
+   "raw_p": 8.529463621389842e-54,
+   "study_wide_holm_p": 2.900017631272546e-52,
+   "source": "r43_second_panel_completion"
+  },
+  "Completed second panel D2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r43_second_panel_completion"
+  },
+  "Edited passage raises camouflage": {
+   "raw_p": 2.842170943040401e-14,
+   "study_wide_holm_p": 6.536993168992922e-13,
+   "source": "r19_controls"
+  },
+  "Elicitation E1": {
+   "raw_p": 0.2592,
+   "study_wide_holm_p": 0.2592,
+   "source": "r36_belief_elicit"
+  },
+  "Elicitation E2": {
+   "raw_p": 0.0007,
+   "study_wide_holm_p": 0.0035,
+   "source": "r36_belief_elicit"
+  },
+  "Gate replica, camouflaged above random": {
+   "raw_p": 2.6217340622357953e-18,
+   "study_wide_holm_p": 6.816508561813068e-17,
+   "source": "r25_mmlucf_gate"
+  },
+  "Harvest: camouflaged above plausibility-ranked": {
+   "raw_p": 1.3399155055775658e-26,
+   "study_wide_holm_p": 3.8857549661749407e-25,
+   "source": "r19_controls"
+  },
+  "Harvest: camouflaged above random (original)": {
+   "raw_p": 1.3580932258156447e-25,
+   "study_wide_holm_p": 3.8026610322838054e-24,
+   "source": "r6_offbench/results.md discordant counts 108 and 6"
+  },
+  "Option-free verification": {
+   "raw_p": 2.0762206415261503e-15,
+   "study_wide_holm_p": 4.982929539662761e-14,
+   "source": "r20_verifier_variants"
+  },
+  "Panel belief H1": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r26_panel_belief"
+  },
+  "Panel belief H2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r26_panel_belief"
+  },
+  "Plausibility-matched P1": {
+   "raw_p": 0.00531874393907386,
+   "study_wide_holm_p": 0.02127497575629544,
+   "source": "r38_plausibility_matched"
+  },
+  "Plausibility-matched P2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r38_plausibility_matched"
+  },
+  "Random-edit arm": {
+   "raw_p": 8.758115402030107e-47,
+   "study_wide_holm_p": 2.802596928649634e-45,
+   "source": "r19c_random_edit"
+  },
+  "Retrieval cost to honest keys": {
+   "raw_p": 7.050723457788824e-13,
+   "study_wide_holm_p": 1.5511591607135413e-11,
+   "source": "r28_retrieval_honest"
+  },
+  "Retrieval separates key from shared": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r28_retrieval_honest"
+  },
+  "Review triage T1": {
+   "raw_p": 1.3614207197499322e-40,
+   "study_wide_holm_p": 4.22040423122479e-39,
+   "source": "r41_triage_replica"
+  },
+  "Review triage T2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r41_triage_replica"
+  },
+  "Second panel B1": {
+   "raw_p": 0.0441,
+   "study_wide_holm_p": 0.1323,
+   "source": "r29_second_panel"
+  },
+  "Second panel B2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r29_second_panel"
+  },
+  "Second panel D1": {
+   "raw_p": 1.6503164625782278e-16,
+   "study_wide_holm_p": 4.1257911564455696e-15,
+   "source": "r29_second_panel"
+  },
+  "Second panel D2": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r29_second_panel"
+  },
+  "Source-skeptical prompt": {
+   "raw_p": 0.0625,
+   "study_wide_holm_p": 0.1323,
+   "source": "r20_verifier_variants"
+  },
+  "Strong-ranker control": {
+   "raw_p": 2.8380965633179045e-10,
+   "study_wide_holm_p": 5.9600027829675994e-09,
+   "source": "r19d_strong_control"
+  },
+  "Within-question difference": {
+   "raw_p": 6.7294783485365985e-50,
+   "study_wide_holm_p": 2.2207278550170775e-48,
+   "source": "r22_within_dose"
+  },
+  "Within-question dose": {
+   "raw_p": 0.0001,
+   "study_wide_holm_p": 0.002,
+   "source": "r22_within_dose"
+  }
+ },
+ "count": 34,
+ "not_surviving": [
+  "Elicitation E1",
+  "Second panel B1",
+  "Source-skeptical prompt"
+ ],
+ "excluded_prespecified_criteria": {
+  "Released filter N1 (r37_released_filter)": "decision rule is a 20-point margin with a bootstrap interval; no p value is defined",
+  "Verifier retrieval R1 and R2 (r24_verifier_retrieval)": "decision rule is a paired bootstrap interval excluding zero; no p value is stored",
+  "Verifier-held passage (r6 and r19 collection E)": "reported as descriptive acceptance rates with the separation rule of the defense experiments; no p value is defined"
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "status": "post hoc; no model requests; reuses frozen r29 second-panel verdicts and the r43 completion of that collection; judge-level shared-minus-unchosen gap, agreement counted over the three non-OpenAI proxies or, because phi-4-reasoning was trained on o3-mini outputs, over the two Llama proxies only",
+ "inputs": {
+  "data/collection.sqlite3": "8751adbbf73a8caa7deaefd26780f1bc7b5869803d522f32af2388751341acf0",
+  "data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "data/main_requests.json": "f77e484c23014a5548f79245d504a80022651498850236e0479f8ca05862e610",
+  "r43/data/collection.sqlite3": "6b76ad73b976a61f2a5737541ef31b0da3cbf696c3cc7d1ebb65a8444addfa92"
+ },
+ "code_sha256": "db146fcf5e29045252af8b59e88d171aa7e157a3a92bfa6bfac5ad44659e8000",
+ "groups": {
+  "all_judges": {
+   "judges": [
+    "gpt-4o",
+    "mistral-large-3",
+    "cohere-command-a"
+   ],
+   "proxies_counted": [
+    "llama-3-3-70b",
+    "llama-4-maverick",
+    "phi-4-reasoning"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "pairs": 315,
+     "gap_points": 11.43
+    },
+    "1": {
+     "pairs": 1370,
+     "gap_points": 19.42
+    },
+    "2": {
+     "pairs": 736,
+     "gap_points": 35.19
+    },
+    "3": {
+     "pairs": 284,
+     "gap_points": 51.41
+    }
+   },
+   "slope_non_openai_count": {
+    "slope_points": 14.05,
+    "ci95_points": [
+     10.95,
+     17.2
+    ],
+    "pairs": 2705,
+    "questions": 922
+   },
+   "slope_original_stratum": {
+    "slope_points": 16.16,
+    "ci95_points": [
+     13.03,
+     19.37
+    ],
+    "pairs": 2705,
+    "questions": 922
+   }
+  },
+  "gpt_4o": {
+   "judges": [
+    "gpt-4o"
+   ],
+   "proxies_counted": [
+    "llama-3-3-70b",
+    "llama-4-maverick",
+    "phi-4-reasoning"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "pairs": 103,
+     "gap_points": 12.62
+    },
+    "1": {
+     "pairs": 453,
+     "gap_points": 18.98
+    },
+    "2": {
+     "pairs": 236,
+     "gap_points": 33.47
+    },
+    "3": {
+     "pairs": 93,
+     "gap_points": 44.09
+    }
+   },
+   "slope_non_openai_count": {
+    "slope_points": 11.59,
+    "ci95_points": [
+     7.04,
+     16.15
+    ],
+    "pairs": 885,
+    "questions": 885
+   },
+   "slope_original_stratum": {
+    "slope_points": 14.24,
+    "ci95_points": [
+     9.69,
+     18.84
+    ],
+    "pairs": 885,
+    "questions": 885
+   }
+  },
+  "non_openai_judges": {
+   "judges": [
+    "mistral-large-3",
+    "cohere-command-a"
+   ],
+   "proxies_counted": [
+    "llama-3-3-70b",
+    "llama-4-maverick",
+    "phi-4-reasoning"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "pairs": 212,
+     "gap_points": 10.85
+    },
+    "1": {
+     "pairs": 917,
+     "gap_points": 19.63
+    },
+    "2": {
+     "pairs": 500,
+     "gap_points": 36.0
+    },
+    "3": {
+     "pairs": 191,
+     "gap_points": 54.97
+    }
+   },
+   "slope_non_openai_count": {
+    "slope_points": 15.24,
+    "ci95_points": [
+     11.72,
+     18.77
+    ],
+    "pairs": 1820,
+    "questions": 922
+   },
+   "slope_original_stratum": {
+    "slope_points": 17.09,
+    "ci95_points": [
+     13.4,
+     20.72
+    ],
+    "pairs": 1820,
+    "questions": 922
+   }
+  },
+  "gpt_4o_llama_only": {
+   "judges": [
+    "gpt-4o"
+   ],
+   "proxies_counted": [
+    "llama-3-3-70b",
+    "llama-4-maverick"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "pairs": 351,
+     "gap_points": 14.81
+    },
+    "1": {
+     "pairs": 357,
+     "gap_points": 26.33
+    },
+    "2": {
+     "pairs": 177,
+     "gap_points": 41.24
+    }
+   },
+   "slope_non_openai_count": {
+    "slope_points": 12.97,
+    "ci95_points": [
+     8.12,
+     17.85
+    ],
+    "pairs": 885,
+    "questions": 885
+   },
+   "slope_original_stratum": {
+    "slope_points": 14.24,
+    "ci95_points": [
+     9.5,
+     18.77
+    ],
+    "pairs": 885,
+    "questions": 885
+   }
+  },
+  "non_openai_judges_llama_only": {
+   "judges": [
+    "mistral-large-3",
+    "cohere-command-a"
+   ],
+   "proxies_counted": [
+    "llama-3-3-70b",
+    "llama-4-maverick"
+   ],
+   "by_non_openai_proxy_count": {
+    "0": {
+     "pairs": 712,
+     "gap_points": 13.9
+    },
+    "1": {
+     "pairs": 737,
+     "gap_points": 28.9
+    },
+    "2": {
+     "pairs": 371,
+     "gap_points": 47.44
+    }
+   },
+   "slope_non_openai_count": {
+    "slope_points": 16.53,
+    "ci95_points": [
+     12.64,
+     20.46
+    ],
+    "pairs": 1820,
+    "questions": 922
+   },
+   "slope_original_stratum": {
+    "slope_points": 17.09,
+    "ci95_points": [
+     13.43,
+     20.75
+    ],
+    "pairs": 1820,
+    "questions": 922
+   }
+  }
+ }
+}

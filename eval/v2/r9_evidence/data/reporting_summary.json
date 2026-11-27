@@ -1,0 +1,52 @@
+{
+  "audit_counts": {
+    "harvest": {
+      "N": 198,
+      "BothComplete": 196,
+      "BothQuotesValid": 146,
+      "BothNoAmbiguity": 62,
+      "Supported": 47,
+      "Strict": 13,
+      "AllOptionAgreement": 61,
+      "OptionAgreement": 445
+    },
+    "honest": {
+      "N": 120,
+      "BothComplete": 119,
+      "BothQuotesValid": 85,
+      "BothNoAmbiguity": 50,
+      "Supported": 35,
+      "Strict": 0,
+      "AllOptionAgreement": 40,
+      "OptionAgreement": 285
+    }
+  },
+  "numerical_macro_count": 251,
+  "supplementary_posthoc_exact_marginal_intervals": {
+    "B_camo": [
+      0.6015738366176685,
+      0.7366277881405491
+    ],
+    "B_key": [
+      0.5600196581857395,
+      0.6986100362399084
+    ],
+    "B_rand": [
+      0.17539219922452182,
+      0.2974530899935218
+    ],
+    "E_camo": [
+      0.0,
+      0.018458225536783644
+    ],
+    "E_key": [
+      0.981541774463216,
+      1.0
+    ],
+    "E_rand": [
+      0.0,
+      0.018458225536783644
+    ]
+  },
+  "interval_scope": "Separate 95% marginal Clopper-Pearson intervals under iid Bernoulli selected-item model; not paired-gap intervals, source-truth validation, or a sampling guarantee"
+}

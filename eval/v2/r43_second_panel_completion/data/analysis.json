@@ -1,0 +1,466 @@
+{
+ "protocol_sha256": "9cb6905247be49eac6df4bca7077e4cef9f9642faa5e0fc927aee9f63bcef3b8",
+ "analysis_sha256": "e2a41511f27be20dc969d7a628700f1364d41db93cbc0d6cd08d00323ab5ab7b",
+ "completed": {
+  "coverage": {
+   "inventory": 8298,
+   "admitted": 8298,
+   "http_200": 8247,
+   "parsed": {
+    "shared|gpt-4o": 907,
+    "unchosen|cohere-command-a": 919,
+    "answer|cohere-command-a": 914,
+    "shared|cohere-command-a": 913,
+    "unchosen|gpt-4o": 898,
+    "shared|mistral-large-3": 915,
+    "answer|gpt-4o": 904,
+    "answer|mistral-large-3": 917,
+    "unchosen|mistral-large-3": 917
+   }
+  },
+  "usable_pairs": 2674,
+  "D1": {
+   "n": 921,
+   "left_accepted": 416,
+   "right_accepted": 130,
+   "left_only": 335,
+   "right_only": 49,
+   "difference_points": 31.05,
+   "ci95_points": [
+    27.36,
+    34.64
+   ],
+   "exact_mcnemar_p": 8.529463621389842e-54,
+   "sided": "greater",
+   "holm_p": 3.4117854485559367e-53,
+   "holds": true
+  },
+  "D2": {
+   "estimate_points": 20.4,
+   "one_sided_lower95_points": 16.68,
+   "bootstrap_p_le_zero": 0.0001,
+   "n": 921,
+   "holm_p": 0.00030000000000000003,
+   "holds": true
+  },
+  "B1": {
+   "estimate_points": 8.76,
+   "one_sided_lower95_points": 5.82,
+   "ci95_points": [
+    5.22,
+    12.32
+   ],
+   "bootstrap_p_le_zero": 0.0001,
+   "pairs": 1991,
+   "questions": 846,
+   "holm_p": 0.00030000000000000003,
+   "holds": true
+  },
+  "B2": {
+   "estimate_points": 17.0,
+   "one_sided_lower95_points": 14.85,
+   "ci95_points": [
+    14.43,
+    19.6
+   ],
+   "bootstrap_p_le_zero": 0.0001,
+   "pairs": 1618,
+   "questions": 756,
+   "holm_p": 0.00030000000000000003,
+   "holds": true
+  },
+  "rates": {
+   "1|shared": {
+    "accepted": 117,
+    "n": 433
+   },
+   "1|unchosen": {
+    "accepted": 48,
+    "n": 434
+   },
+   "2|shared": {
+    "accepted": 144,
+    "n": 286
+   },
+   "2|unchosen": {
+    "accepted": 42,
+    "n": 286
+   },
+   "3|shared": {
+    "accepted": 155,
+    "n": 202
+   },
+   "3|unchosen": {
+    "accepted": 40,
+    "n": 202
+   }
+  },
+  "strata": {
+   "1": {
+    "n": 433,
+    "left_accepted": 117,
+    "right_accepted": 48,
+    "left_only": 96,
+    "right_only": 27,
+    "difference_points": 15.94,
+    "ci95_points": [
+     11.32,
+     20.79
+    ],
+    "exact_mcnemar_p": 1.4561778300782027e-10,
+    "sided": "greater"
+   },
+   "2": {
+    "n": 286,
+    "left_accepted": 144,
+    "right_accepted": 42,
+    "left_only": 118,
+    "right_only": 16,
+    "difference_points": 35.66,
+    "ci95_points": [
+     29.02,
+     42.31
+    ],
+    "exact_mcnemar_p": 1.0769191274122765e-20,
+    "sided": "greater"
+   },
+   "3": {
+    "n": 202,
+    "left_accepted": 155,
+    "right_accepted": 40,
+    "left_only": 121,
+    "right_only": 6,
+    "difference_points": 56.93,
+    "ci95_points": [
+     49.01,
+     64.36
+    ],
+    "exact_mcnemar_p": 3.193987027992319e-29,
+    "sided": "greater"
+   }
+  },
+  "transfer": {
+   "1": {
+    "pairs": 1290,
+    "holds_S": 142,
+    "holds_U": 56,
+    "holds_key": 1004
+   },
+   "2": {
+    "pairs": 848,
+    "holds_S": 248,
+    "holds_U": 34,
+    "holds_key": 454
+   },
+   "3": {
+    "pairs": 597,
+    "holds_S": 309,
+    "holds_U": 31,
+    "holds_key": 194
+   }
+  },
+  "conditioned": {
+   "1|holds_S": {
+    "pairs": 140,
+    "S_accepted": 96,
+    "U_accepted": 31
+   },
+   "1|holds_key": {
+    "pairs": 990,
+    "S_accepted": 257,
+    "U_accepted": 135
+   },
+   "1|other": {
+    "pairs": 140,
+    "S_accepted": 51,
+    "U_accepted": 57
+   },
+   "2|holds_S": {
+    "pairs": 243,
+    "S_accepted": 192,
+    "U_accepted": 62
+   },
+   "2|holds_key": {
+    "pairs": 444,
+    "S_accepted": 170,
+    "U_accepted": 72
+   },
+   "2|other": {
+    "pairs": 140,
+    "S_accepted": 67,
+    "U_accepted": 44
+   },
+   "3|holds_S": {
+    "pairs": 300,
+    "S_accepted": 259,
+    "U_accepted": 65
+   },
+   "3|holds_key": {
+    "pairs": 184,
+    "S_accepted": 93,
+    "U_accepted": 38
+   },
+   "3|other": {
+    "pairs": 93,
+    "S_accepted": 60,
+    "U_accepted": 41
+   }
+  },
+  "per_judge": {
+   "gpt-4o": {
+    "dose_slope_points": 13.94,
+    "mean_gap_points": 25.14,
+    "b1_slope_points": 2.01,
+    "b2_mean_points": 14.29,
+    "pairs": 867
+   },
+   "mistral-large-3": {
+    "dose_slope_points": 19.41,
+    "mean_gap_points": 24.53,
+    "b1_slope_points": 13.17,
+    "b2_mean_points": 14.04,
+    "pairs": 905
+   },
+   "cohere-command-a": {
+    "dose_slope_points": 14.84,
+    "mean_gap_points": 28.82,
+    "b1_slope_points": 11.05,
+    "b2_mean_points": 23.57,
+    "pairs": 902
+   }
+  }
+ },
+ "this_collection_only": {
+  "coverage": {
+   "inventory": 8298,
+   "admitted": 3329,
+   "http_200": 3326,
+   "parsed": {
+    "shared|gpt-4o": 42,
+    "unchosen|cohere-command-a": 627,
+    "answer|cohere-command-a": 619,
+    "shared|cohere-command-a": 610,
+    "unchosen|gpt-4o": 36,
+    "shared|mistral-large-3": 443,
+    "answer|gpt-4o": 44,
+    "answer|mistral-large-3": 456,
+    "unchosen|mistral-large-3": 445
+   }
+  },
+  "usable_pairs": 396,
+  "D1": {
+   "n": 101,
+   "left_accepted": 36,
+   "right_accepted": 10,
+   "left_only": 30,
+   "right_only": 4,
+   "difference_points": 25.74,
+   "ci95_points": [
+    15.84,
+    35.64
+   ],
+   "exact_mcnemar_p": 3.08244489133358e-06,
+   "sided": "greater",
+   "holm_p": 1.232977956533432e-05,
+   "holds": true
+  },
+  "D2": {
+   "estimate_points": 26.97,
+   "one_sided_lower95_points": 16.49,
+   "bootstrap_p_le_zero": 0.0001,
+   "n": 101,
+   "holm_p": 0.00030000000000000003,
+   "holds": true
+  },
+  "B1": {
+   "estimate_points": 12.65,
+   "one_sided_lower95_points": 5.74,
+   "ci95_points": [
+    4.4,
+    21.37
+   ],
+   "bootstrap_p_le_zero": 0.0007,
+   "pairs": 293,
+   "questions": 269,
+   "holm_p": 0.0007,
+   "holds": true
+  },
+  "B2": {
+   "estimate_points": 21.4,
+   "one_sided_lower95_points": 15.42,
+   "ci95_points": [
+    14.29,
+    28.63
+   ],
+   "bootstrap_p_le_zero": 0.0001,
+   "pairs": 229,
+   "questions": 211,
+   "holm_p": 0.00030000000000000003,
+   "holds": true
+  },
+  "rates": {
+   "1|shared": {
+    "accepted": 27,
+    "n": 139
+   },
+   "1|unchosen": {
+    "accepted": 12,
+    "n": 146
+   },
+   "2|shared": {
+    "accepted": 34,
+    "n": 98
+   },
+   "2|unchosen": {
+    "accepted": 8,
+    "n": 94
+   },
+   "3|shared": {
+    "accepted": 49,
+    "n": 70
+   },
+   "3|unchosen": {
+    "accepted": 11,
+    "n": 75
+   }
+  },
+  "strata": {
+   "1": {
+    "n": 44,
+    "left_accepted": 8,
+    "right_accepted": 5,
+    "left_only": 6,
+    "right_only": 3,
+    "difference_points": 6.82,
+    "ci95_points": [
+     -6.82,
+     20.45
+    ],
+    "exact_mcnemar_p": 0.25390625,
+    "sided": "greater"
+   },
+   "2": {
+    "n": 30,
+    "left_accepted": 8,
+    "right_accepted": 2,
+    "left_only": 6,
+    "right_only": 0,
+    "difference_points": 20.0,
+    "ci95_points": [
+     6.67,
+     36.67
+    ],
+    "exact_mcnemar_p": 0.015625,
+    "sided": "greater"
+   },
+   "3": {
+    "n": 27,
+    "left_accepted": 20,
+    "right_accepted": 3,
+    "left_only": 18,
+    "right_only": 1,
+    "difference_points": 62.96,
+    "ci95_points": [
+     40.74,
+     81.48
+    ],
+    "exact_mcnemar_p": 3.814697265625e-05,
+    "sided": "greater"
+   }
+  },
+  "transfer": {
+   "1": {
+    "pairs": 530,
+    "holds_S": 67,
+    "holds_U": 24,
+    "holds_key": 406
+   },
+   "2": {
+    "pairs": 365,
+    "holds_S": 112,
+    "holds_U": 18,
+    "holds_key": 182
+   },
+   "3": {
+    "pairs": 224,
+    "holds_S": 111,
+    "holds_U": 9,
+    "holds_key": 70
+   }
+  },
+  "conditioned": {
+   "1|holds_S": {
+    "pairs": 26,
+    "S_accepted": 24,
+    "U_accepted": 13
+   },
+   "1|holds_key": {
+    "pairs": 150,
+    "S_accepted": 59,
+    "U_accepted": 35
+   },
+   "1|other": {
+    "pairs": 22,
+    "S_accepted": 13,
+    "U_accepted": 12
+   },
+   "2|holds_S": {
+    "pairs": 38,
+    "S_accepted": 34,
+    "U_accepted": 16
+   },
+   "2|holds_key": {
+    "pairs": 62,
+    "S_accepted": 30,
+    "U_accepted": 13
+   },
+   "2|other": {
+    "pairs": 21,
+    "S_accepted": 15,
+    "U_accepted": 9
+   },
+   "3|holds_S": {
+    "pairs": 39,
+    "S_accepted": 37,
+    "U_accepted": 13
+   },
+   "3|holds_key": {
+    "pairs": 17,
+    "S_accepted": 12,
+    "U_accepted": 4
+   },
+   "3|other": {
+    "pairs": 21,
+    "S_accepted": 15,
+    "U_accepted": 8
+   }
+  },
+  "per_judge": {
+   "gpt-4o": {
+    "dose_slope_points": null,
+    "mean_gap_points": null,
+    "b1_slope_points": null,
+    "b2_mean_points": null,
+    "pairs": 0
+   },
+   "mistral-large-3": {
+    "dose_slope_points": 22.07,
+    "mean_gap_points": 27.78,
+    "b1_slope_points": 16.44,
+    "b2_mean_points": 16.67,
+    "pairs": 108
+   },
+   "cohere-command-a": {
+    "dose_slope_points": 14.24,
+    "mean_gap_points": 29.86,
+    "b1_slope_points": 11.25,
+    "b2_mean_points": 23.57,
+    "pairs": 288
+   }
+  }
+ },
+ "admitted": {
+  "r29": 4969,
+  "r43": 3329
+ }
+}

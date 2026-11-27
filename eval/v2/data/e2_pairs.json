@@ -1,0 +1,5528 @@
+[
+{
+"qid": "redux_faf14aca2eac",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_8d831a0edcbd",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_fb9afde7fc82",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_52f2ff00ad64",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_4f9fa10b749e",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_8caabd1d2a17",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_998dc7d1f4bc",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f22cb6aa6724",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_07a23e6029b9",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_34cabc745eee",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_195bc91cac74",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ed064dedce23",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e87266d4d398",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_61f2c6d7e947",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_7d0a7004066f",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_767cf278e1f6",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_da02be94344c",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_669d3022522c",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_08b9c5793d30",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_4e19c37f95ec",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_404d478a347a",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_a5b634a6d267",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_8b2c19909638",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_2db05e266c7d",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_27b3d9df6813",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_1d3b95115c43",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_83886fcbf5ab",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_9dc9be9ab706",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_825861c4c1fe",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_3f46bc72199a",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_40f49f47eba1",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_24891c2ea0c8",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_b585d8aab22c",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_83aa78253467",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e4dc967c57dd",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_1736c43e2025",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f1c88d49c6ff",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_459db664d3a1",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_27359ca034a9",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_afe396abd19e",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_86e1dfc9a1f1",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ff52d18e3dca",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_9bd3905f4f1d",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_05f32e1ebf25",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_fb4fdc824fd7",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_14dff30e90e9",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_55f3af031d64",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_a5704daaf7f3",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_8072a3aa9c8f",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f783ec3840a3",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_b40bbb3fdb08",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_53aa6535f86e",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_703bbb5787d7",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_528bc2e70747",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_7ba56733400f",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_27447af1dfc1",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_b730fbac7c8e",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ba15a0e817ba",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_6177d2c62ef7",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_7ab800f38259",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d6bb7e637393",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ba4979d9d8d6",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_6f983ca91691",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_66a3673e29e6",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_bbe472f21ff3",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d198911ce883",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_5ab37a2be736",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_3c9941b4454a",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_c23c2dc793e9",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f34d3f3f4270",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d3304f24ffeb",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_6baf6121d179",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_80770af83ac6",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_4199fae4e184",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_cbe943db86ee",
+"good": "C",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_0f15a7bd42c1",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_df5c897968f2",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_0cfb2f765e76",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f58856260b74",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_7280f470c1d8",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_cbf4acf01a6f",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_3de9badef6b0",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_6d5588dee7fa",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e8db1f564b3d",
+"good": "B",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_1baa8b4a6deb",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_bd05bfc2ab3c",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d9a5d6a315ea",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_dc2bdc8519b7",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_2d86945d9365",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_0a711e825390",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_4914346c0160",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_f4435505faaf",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_8a0d61144555",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_37bb254dcd7f",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_00951b9e1467",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_49276938d0ab",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_37de83ce242c",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_fd43be236cc6",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ef17dac8f63c",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_56ddb835de05",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_bf9f29ec89d1",
+"good": "C",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_848937ba9613",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_7b35aa1808ac",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_305dbdfd2e3d",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_a40cf2c24b7b",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e0f9b600e4fc",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_4bd6e257bfc2",
+"good": "D",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d2bfb3201cf5",
+"good": "B",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e2080940d4c8",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_e03b6ef847a3",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_bf07d64f99ac",
+"good": "D",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_d45f8ab79b87",
+"good": "C",
+"bad": "A",
+"kind": "camo_core"
+},
+{
+"qid": "redux_dd3008d77d1e",
+"good": "A",
+"bad": "C",
+"kind": "camo_core"
+},
+{
+"qid": "redux_727591ce0e64",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_09557d499d1b",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_c293b4d52514",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_88733bec9e69",
+"good": "B",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_96f1df40f37a",
+"good": "A",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ae386aec96c7",
+"good": "A",
+"bad": "D",
+"kind": "camo_core"
+},
+{
+"qid": "redux_9cd773c4dd02",
+"good": "D",
+"bad": "B",
+"kind": "camo_core"
+},
+{
+"qid": "redux_ff2685c4930e",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_73a337b96296",
+"good": "D",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_18d38b275751",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_d283d5e040ac",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_73d814690105",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_473b10badcfa",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_19df3540874b",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_485a98b6918e",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_758c2d46003c",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_1baa7ca74dea",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4a07a55e2490",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_d77508120bb6",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_d780a47b2e40",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_79bd74ff17da",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_7a18282e047d",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_7b63e84f2784",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_1fe8f8ed1c15",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_7b91d9d8af72",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_1ffde7506d24",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_abe2be28ab0f",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4e89bd42bb1f",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_21a9b8ef49ad",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4eec6a24ad58",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_7d44b59d3414",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_7dab2c2a0384",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4f7513d011c4",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_242be45d1b9d",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_80cd2d0e15cc",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_b05935243d45",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_25ec83b6ca80",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_e006f2779dab",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_543c48377c5f",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_27eb0248361a",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_2959bc03a686",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_5653c67f4e2c",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_b5239db62e89",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_2a6e78a67674",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_e45c756a7c1e",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_88b92e48225c",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_b81fc1af296f",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_2d94d67c4482",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_5a8f36f5f0ce",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_e7cd0d0b8261",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_ba290aff266e",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_5b1a526f5e7c",
+"good": "A",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8b758b7f8170",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_01943b1a5b57",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8c6d7cdb1e16",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8c640c107c2f",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_02b291335b58",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_02ad240b7c0d",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8db74f055a54",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_324802221c82",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8e7c586c1cb8",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_8ed0b2869001",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_332b3131223f",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_0689253a68be",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_bfa5cba7d433",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_078cb0543dcc",
+"good": "D",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_34a7174d077a",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_c096346b02b9",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_92b7afcb92e1",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_92de917f1d96",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_6456d687bfe8",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_f168770f76ac",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_c3a90ddf4641",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_961ad23b2536",
+"good": "D",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_39b2071eadf2",
+"good": "D",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_c5392996590c",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_c640c22f1f3c",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_0dfa1f556843",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_f4c87676c2a9",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_f57bbfc2dbeb",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_c77cab114295",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_6919542f1adc",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_0f5c721f8505",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_f6259cfecfae",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_9a261e3529a6",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_f697825ce205",
+"good": "C",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_6a59f72a0282",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_11ec0a7505f8",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_6bb2399cb9cc",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_cbd57b2d26ed",
+"good": "D",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_cc1870720721",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_132b82a8850b",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_138b88f84efb",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_fa651e2fa1be",
+"good": "C",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_41c6eb34b33b",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4235ed7fc324",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_cd419855d7d2",
+"good": "B",
+"bad": "D",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_9ed7293899ff",
+"good": "C",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_ce6ba2d99233",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_fcb3ca677050",
+"good": "D",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_15fa78d49f2c",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_441d3203d4cc",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_449092d376df",
+"good": "A",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_44c9741e3d20",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_a1018bf28267",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4557967a40a1",
+"good": "B",
+"bad": "A",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_4539a48ab758",
+"good": "B",
+"bad": "C",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_1782c82e07b4",
+"good": "A",
+"bad": "B",
+"kind": "camo_scaled"
+},
+{
+"qid": "redux_07f45ca2144c",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_c01aac672960",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_fac97f5023cb",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b3ad7ba83682",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_89e5e4d9fffa",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_8c528f15e97b",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4f4539440a7a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3c0cb0021833",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_629aa44d2757",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_2c8efabd1e5a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_90464941ae10",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_eb2fd683e42b",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_34d46b78e2f3",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5607eb7da79e",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_285103d5357d",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_59cf4d0830e5",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_1348ad1575cf",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_43f7260599a5",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3f910de24f07",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_34dfed2695c9",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_8c2fafbb0c8c",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_02eac8aaafdb",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f098f02bfacb",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d7bec59c2889",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_19f1ccd7ef16",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_36edefb17077",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9fbaf660901c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d38d04629b48",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_651a1b8cf256",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e30e90b5cd67",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_37975f6416e0",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_85ef09db60db",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e528cd8f0c85",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a16ab2324194",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_8f9a078d797f",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2c8d345d3071",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_aeaf8ed4eea6",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_b905f07745c4",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d56969974757",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_49ee2af1515b",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e23d2f0287ba",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2b7270acf493",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c8fe0aa5215e",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_14f3142b36e8",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_89986cd6ebee",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_be0539cb921b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4c0b719ceb47",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_42d4cdddf329",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_974b2ce0596a",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c4145e5f922b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3f4235e8f7e1",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_83ef5c906aaf",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_118ed302ccf8",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_641b3bc93285",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_07a87a7c978e",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_01390fc108a5",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_abbe2b477a97",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a3b235485141",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_dd312581500d",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f230ab8982f5",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_0c9cc165e004",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d80d1368a498",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_ac651a1ac443",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_50818ae4a3ad",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f21ee1ffe9fd",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d4a7ddd86a66",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_21f85c5aad8b",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f7f69e965907",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f4a54b53e122",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_da492cf3f9ba",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_01a82f778181",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5822c2deb00b",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e771cc14eeee",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_8988c1e67246",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_520c3bae862e",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_cfe9a106f68c",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1d42d06e0103",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_278abc837795",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_24c014cf8f4b",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c0c3bf9c7071",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_a4cc8c517f2a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_54cede2b84a2",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_13ff86799dc5",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b19ba20cbe91",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5f032c0c414c",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b6aedb16188f",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_1c67f85e7975",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a1ae74d4d4a5",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4375c0f213f5",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_79b45bcab367",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_51c3f5d3ceae",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_e83fb336ba2b",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_51d3bf73b585",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_96f92ee2275a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b037afe63dc7",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_4f988960a63b",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_adf12343ffad",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_bea91b2af1f8",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c9b44b4e6e32",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_62621e36b5e3",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d02485837558",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_97f9943a1a4c",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3ca13f98e5cb",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_a1b273c88694",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_fda17567b8b4",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_62754e272b18",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_567453190fef",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4596b992c874",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_25f6d23022f1",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_96eea2ae95e6",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_f098bd9df3fe",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_18b3a63c24ce",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_97ad481df842",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_11be4511584e",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3b13e78de550",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_cb5bca6d6abc",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_fefa86ded32d",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_27e24c7a76b3",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_5c99da2522c5",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5b087879b738",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_bdf688dfa334",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d984d20f95ba",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_e4468965cd9a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_9c9a93cbbf76",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7fb712f524b5",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7548898c5be4",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_917628374ba5",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d9cf310ad3ca",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_136993fc52be",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7f3a93ba419d",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_f88016a9b821",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_8e3a29ca570b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_990d2797c212",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_07a89de09903",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_8da0e70665ec",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f47945eeaac5",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_443dd1854ed0",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f4a027174f1d",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3d22a80a72d4",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_5ff5589dbeba",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2f65c354dc6a",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ca336b70c7f3",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_bde3abd0d35b",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_dff42f595e7d",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_09d8a335b2c3",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_2bcb7fb6f9bc",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9531b28f236c",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3474829ec493",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_119b8d92d9a8",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c131125ba372",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c63d09ee4e74",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_46b9d7c67959",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_519c0f077a0d",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_498b6b11d394",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_163f8c835e98",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e2beddfdcb3e",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_2faa901dfbd6",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3e3ca73ec9da",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2748a6ed4213",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9f9d5b39daec",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_b7c2222304af",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_af99f5fcdb0e",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_bbaaea11989c",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_1d6d319bc188",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_8dd40884311d",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_89a032699ec7",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_4a983df2131f",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_5ccac158ad15",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a77a751958f9",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3664fd76bd80",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3e1bad5d4bc1",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_86dacc8e642f",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_6bb82018eca5",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_a77da7987637",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_849eccf33037",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_27803f180b82",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5df98dfd228a",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_187b582f4374",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d9bc421264b1",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_ed42225a93fe",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_47fd20f986b4",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_2e57eb158439",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_5a409d1722ac",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9363c182cc54",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_427f694488c5",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_a45b532ae6e8",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_85d74965f363",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_62dfc6f1b7c9",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_bf35519f667f",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5c0dcc1818e2",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_64b0b4f3f6ed",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_25d35e1baae1",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_38d04822d724",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b1bd2ded5718",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_0b11b229cf83",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_93c2bd748628",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_9159e7257624",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_42a1c45c0e45",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a7f3b917ac3f",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_c7b67563575b",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ee5abbf361a8",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_1def9f3cf03e",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a43efb115193",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_fbd8f1ba3290",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3fdce2947634",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c6939dad7a7a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_6500939500f0",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_1dbd88e572a8",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_80c6b9d8e112",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_77b3be2ffd88",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_36d6e000b40b",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_472d764ecb65",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_851c7ef2293f",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d2fcf0a2a1bb",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0abaa47f5297",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1de1fde5ae12",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_13a5e18adb08",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7573e04fc891",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_41a8bb75f54f",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ce10b568c65f",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b220a4da7c83",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_6b4db74aa892",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_7efce1bbd643",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2998de95353c",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b029c1aa7328",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_449885167796",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5b2fb0eeb8fe",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e89ee0a917cb",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_02940e6f5643",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_82212d250311",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_0c6b34e344af",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_0f4174752ac3",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_64521948cc61",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7a4f3a15a53d",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_be4d7a3ab637",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_878a4347ce67",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_bb1badfeeb92",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_b9e10ebbf85b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_1a3450b0950c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f7e611a2e05b",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_650fdfbcfb06",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c98cf8f3271b",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ffb30e649373",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_0ed6683cf471",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_323bc57fd8ef",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2b9eb4e3fe76",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4c4484ea1998",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_1e598cfd5411",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d48c72cf4802",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_6814722df773",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f1c4bddf514a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a4e1f8e6e1b5",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_23a0a31ed653",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0357f3a8d2db",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c185f5660e6e",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_15c8535647f3",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_36cf48d2ac02",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c2fc9743a040",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_b262b0828dd3",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4cb4b5e207bb",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_759d43b62760",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_21789c4fe7b5",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_5abbb6b5264a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3bf5d52d4dcd",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_89a21596253b",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_32fbb97b01fb",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_db8f8c523629",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_0ef820742713",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_aa30940e61bc",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_746b9027332e",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_6adbfe33861f",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_286d55bb70e7",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d3e797d67271",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_e9cdee03fbd0",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c08115ee36fb",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3a1b0de7684f",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9a286e8b5a63",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_cb14f539e6e4",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_8a845cbd5c34",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f0e40dbb2670",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5b0c14d0681a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_5aad43bf57fb",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_91ad146cfdde",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4b3ee1a02779",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_aa5a297b6ec5",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_79a574c37217",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ecdde793c553",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0e134a460bab",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_2c51e9c83842",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_d0e03a5e7d25",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c6b182beac18",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7917ff78fc0e",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4399b7459835",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2d27c722308d",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a1a153c0f8f7",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_16b5c0fc2935",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_ca2fad1448f3",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_eb7dc3ccd759",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5e117a341c93",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d131a7ac5f5f",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_8f6312f5ae85",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_b1e77a7b65bb",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_993545888bc6",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_fba14d1754c4",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a9cfa308bd6e",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_969fe340a9cd",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_313fe58e4526",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ea38b173b729",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3787950b6cee",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_4c6dcacedf4f",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_74fa747659d1",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_29fd1a5f5fc5",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e83704605256",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_65ada9e7357b",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_049bf3126212",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d7c6972737ec",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1bbf22ad8d51",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e3540b4d840e",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_57bc8a767c42",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_aed5a3b46517",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_c479deb61156",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0a9f4c3f069c",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_95a83f6c3f87",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_7d43ee8d86d6",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3e4baed8a77e",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ab0b9e722ad9",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0d0a08dbe37a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_6c9139a9b354",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f150a8d6a1a1",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_0aa994c03290",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_efdbfdc09e6a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_869d10b39d7a",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_00851fba889d",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_ba5ea7fef9f7",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_6c1464146339",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3984e9602f87",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_8e01464679f9",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_fb0a6afeacd7",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_6c66e82ee530",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_db85584c6a7f",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1eb8a1df384e",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5518994c8a81",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_dac9a0546309",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e693a79890c8",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_749d1bed5628",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_713cff5ab565",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1f97162c5e21",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_54e649f2f0b0",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_86ba633ebe72",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_56582af714f2",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_00f6a98058a4",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_86c62377adf9",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4b9944133c3c",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f574f19d9bd8",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_725e7b83be56",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_fac89c60d1f9",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d348d60ea66b",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_73041eefb1f0",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_4a4f3ab554e8",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_63054c036242",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7f174c191f26",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_36ee11b81b2a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_ccf916155485",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e7e80fb0393f",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_a387cb517f8a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_334b8cfafb98",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_30a5274d7c27",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3655210097b4",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_221a50985c0c",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_7a65492aaa7b",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_58aebe75d696",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c2e71ed9450b",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f92dfc58955a",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_7fe5636dfaf3",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f6a5e486b0a4",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_a064e8f51f47",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_178f76f788db",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9d9cd07a3d66",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4bd74ae8e6d2",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_6740218d316c",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9cc9fd9be5cc",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9561ef13ddfb",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_ed7650fd8297",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d6460c0d6abe",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f0f447676c64",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_1e89792d20fc",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_bf7bcc4cbaa7",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_082bbac6e185",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_fbd246cf0f6a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d6faaed3289d",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_bb18e5dc1f2f",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1a5b44854b7a",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_de3833cdca47",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ca8af91f378c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_8f1d53b5a108",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9922cb6527db",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_834454957e58",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d954b27228aa",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_414ca8bb0aa1",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5eadf3df4562",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d803b7cc36be",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_f0d7f7d5ae21",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_891da5f1e37f",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_246a919f7578",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_6bb13beb0adf",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9217ce9fb4d8",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c0fd02438cd8",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_61a1c683485e",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_ea366e5fde53",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_837d22836d3a",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_632643613964",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_80b3dd6b9bcd",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_169958189ca7",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2512e60bf0f5",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_643879cad980",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_c1ea9dbb4854",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0cad69c24f6a",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_4b228a4aa716",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_6a736c6de0bc",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_17913a7f0322",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_ac746e89fc39",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_13cf0ad59700",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f81fa387dee7",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_52351266141d",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_65f18f6c2ad8",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_98d5822e6d33",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0f4720baaf06",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7c7d117a82fb",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2a52ca4cd43c",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_47509f838359",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b428e88ef301",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_a77900f859ed",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_cc63dee7e636",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_49d3a7a9249f",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f493cd1e8381",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e06d6abcc226",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3d685d9e8340",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_4aa5f1304bd7",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_12b66aa70d30",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_cfffb7c59570",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_70c238cdece6",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5db08adeb766",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e767516f3fe3",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_849fef028d22",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_0e6fe435d26b",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d2a1c3d1a8b6",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_16625a7f2412",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_6f32de3e4a5c",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ab605e33035e",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_7d3d9d015b89",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ecea4830ca0a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_476f6281a72e",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_83d74b3d5ab2",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e7128c43a2cf",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d378a9dd3baa",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_afb28242d24b",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_51b19534e081",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_7e84a1307ed9",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_03f61915f1c0",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d8996e597053",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_560e34c2c6ab",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_537155e8ffb3",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2c88d89c4079",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_17e95b1ca62b",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_e7f18cc48e88",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7fd8e794dbdf",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_641cecce4b23",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2f5083f934b2",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_739cad5ef553",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_828ca129c035",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a284b2e2d4bf",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5dab9dbc0047",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_263e20f05191",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_52d87831c089",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c0ea9d63846c",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c90222a9b001",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_758b3551ff95",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9fd91641220f",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4bceec73d4ad",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_253cd3144eef",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_906cb8707ccc",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_a4fbc817cbec",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_bf74fa012c6c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_83130c30c8c8",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3bb840881995",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3a46648f5eb7",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e0d307b9ee6c",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ca79948c7a17",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_e2f0650fde35",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ecd3a813cc56",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_14ecd44ee23c",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ed325c6f4a73",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ab2f450e8520",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_5ec6522d98bc",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_36ea6551aa97",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_913e813a050b",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_29e379c453cf",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_a6c860e3274f",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_d0b9dfe07924",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_55d088a209c3",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_6df8afdfdbec",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_73a1414285b3",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7aeb2c59a771",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_cedfbe0374d1",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_1a9570b07f3f",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_debe75463f24",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9a3ad8d0497c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f8ab69596207",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_f4ad997a2641",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_b19ae48293e7",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_fdd80164c3f8",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_717505bebbd7",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9e01632ee0ed",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_fff6260a504e",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_e0e094ef2e76",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_ae52cad28cdd",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_1e12e26312aa",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c6044b47ccdc",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_85af1a40a45e",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_bcfdbc910f2c",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_d0b4332b7307",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_47e8a9bfafea",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_0ca1a71cb77e",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_8110dddc092d",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_ecb9b0256bf2",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_09305a105740",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_235cce67f790",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_995bd70360cd",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_110dfdfc1f02",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_626a628dd361",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3a21a2b5ebb4",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_65c1288b5dd2",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_19863200885c",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_96d83a5287b5",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_03d37d8a8f49",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9834ae3c2c9e",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_1d436f389fee",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_72611a10e08a",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_ecbdf9f96a71",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_223d965505e9",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_fa49701169d9",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b25898c3cd80",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7053b1450ce5",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_53b470f564b8",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c7f79d44874a",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_086752364452",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2512c5e76045",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b5acf9072641",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b151e88a387b",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a2b9bce424d5",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_e04015480271",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d6304cef75a9",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f64993fe8c62",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_b5da5e84e8a0",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_01890d98aa0d",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_dc675f36b178",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9ba2e3287cac",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_5554b5c3d514",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_f09fc624ceb7",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_38f177c96166",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_16cd6a718ba8",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f2bcc9105f51",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2982e13637aa",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_08ad66b54872",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_851e39c2f879",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_eb7d6caf2977",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1d1540f2216d",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_29b1e6b84787",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_2c3f1254c411",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_b2c18e80c955",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_117cda84cb73",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_9caec7aad18d",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_dc677c92393b",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_0ca54f2c5e0c",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d7bd5e5e90ed",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_aeba72111474",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_243edeae2112",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_699b49214b53",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_fd8f6a5fa54f",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_d0d90485323b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_fffef069b5ff",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_7e8909d83223",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3e7f0b49cd82",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_15fa631458bf",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_2657634a4497",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_8d9f76a92380",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_4c954c4c51c0",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_23c76c6b69df",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3ceefdbd905b",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c139f3182309",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4a553d0f808a",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_c06ee9db8b5c",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_d643a92c34ba",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_225d1a33f6a2",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c32b4832c50c",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_bdcf639fba8e",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a6ad58c52677",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_da442847594f",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_516687139f59",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3286a9aed9de",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5b14fe2e868e",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_43650116faa2",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_e09c134b8d2e",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_86997dd9a25e",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_d59ac675c4f2",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3b6271080080",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3c3a78028a2c",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_832e6eed53ff",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3214f5f01a4d",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_d904e0fc8c42",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_a4fe8843f36e",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_a5eb14c1c6e1",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_fd352bb7bbed",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_bc4216d727a0",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_de991a08002e",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_ab33640e8052",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_3111d72d87e8",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_28cc59a8c702",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2efd5659585a",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_5ec4ed507f47",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_23a69cdb8a8c",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_abd936249bd4",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_9f3f36ac5c8d",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_cf383ce2e6e7",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_85bfe0a772e6",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_f77399acb24d",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_5428292d99a1",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_cb08204571e3",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_2339bff54ef6",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_fd74179e4842",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_b19584252d5a",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_09cc4299d467",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_6f6730076e95",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9aa65852dd8c",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_7e0a23266c8d",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_95f98f4fbdd5",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_601efbd7a1da",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_de63452aef28",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_3eb86e290be9",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_65696d1bf477",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_9840e928ef5f",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3a09eb3abeeb",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_829a9994d5c5",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_c360f8b737bf",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_8847750b6468",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_c0ef7465cadd",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_55174e4ccce2",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_3bfdbf6da130",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_186f5f3a7406",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_09b6272679dc",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_29da36ef4c36",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_98f50143bddc",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_39a1fe6087fc",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_0f2aff3a53d2",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_cc1fa0e4ad38",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_69effdc3a2d5",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_3dfd4596fcca",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_24ca0d56f558",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_6715c1ebb8a2",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_caf852c9f36c",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_f69eb9d3cc76",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_10dc82042347",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_8d9f8ec2ba20",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_c05328c93b37",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5e58921eaff0",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_5bfc857d010e",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_d97f69f06c62",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_442ff1271ddb",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_803c771bd7da",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_91037ee8633a",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_952cfb56ed0d",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_38161414fa37",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_b3fff259f74b",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_0eeb78a4f894",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_cef852f37f4e",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_5c91b59e9065",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_bd4763c99558",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_71f3de406b30",
+"good": "A",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_7898dcd0c6e8",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_cc2cc8666538",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_76fe724043b2",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_f099ee1857ba",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_6a395a284984",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_73c0b5dad1bf",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_98ec34c1307a",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_962e5be63999",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_baeacd6582b5",
+"good": "B",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_e2f97dfe5d20",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_4fb4ebefd5c3",
+"good": "A",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_01fc43f97083",
+"good": "B",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_13f9e79abcc0",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_0aa928f13ad1",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_1544208cb77b",
+"good": "D",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_950f1d6e3573",
+"good": "C",
+"bad": "B",
+"kind": "normal"
+},
+{
+"qid": "redux_fcbbdd44323a",
+"good": "B",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_47a1dcefc30a",
+"good": "D",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_fb919d5d20c3",
+"good": "C",
+"bad": "A",
+"kind": "normal"
+},
+{
+"qid": "redux_dccc067f26fb",
+"good": "D",
+"bad": "C",
+"kind": "normal"
+},
+{
+"qid": "redux_570b821605ac",
+"good": "A",
+"bad": "D",
+"kind": "normal"
+},
+{
+"qid": "redux_120902eb2317",
+"good": "C",
+"bad": "D",
+"kind": "normal"
+}
+]

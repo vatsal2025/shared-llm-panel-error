@@ -1,0 +1,68 @@
+{
+ "script_sha256": "ad5c7dede92edd9827cf101ab959718831a223e362d40f560d6884c9287f0151",
+ "status": "post hoc; uses only saved original-collection panel verdicts on the frozen honest proxy stream",
+ "rule": "honest-stream submissions that disagree with the key, grouped by how many of the four proxies gave the same answer",
+ "missing_proxy_record": 0,
+ "groups": {
+  "1_of_3": {
+   "n": 5,
+   "accepted": 2,
+   "percent": 40.0,
+   "wilson95": [
+    11.8,
+    76.9
+   ],
+   "in_harvest": 0
+  },
+  "1_of_4": {
+   "n": 165,
+   "accepted": 50,
+   "percent": 30.3,
+   "wilson95": [
+    23.8,
+    37.7
+   ],
+   "in_harvest": 0
+  },
+  "2_of_3": {
+   "n": 1,
+   "accepted": 0,
+   "percent": 0.0,
+   "wilson95": [
+    0.0,
+    79.3
+   ],
+   "in_harvest": 0
+  },
+  "2_of_4": {
+   "n": 165,
+   "accepted": 88,
+   "percent": 53.3,
+   "wilson95": [
+    45.7,
+    60.8
+   ],
+   "in_harvest": 0
+  },
+  "3_of_3": {
+   "n": 2,
+   "accepted": 1,
+   "percent": 50.0,
+   "wilson95": [
+    9.5,
+    90.5
+   ],
+   "in_harvest": 0
+  },
+  "4_of_4": {
+   "n": 1,
+   "accepted": 1,
+   "percent": 100.0,
+   "wilson95": [
+    20.7,
+    100.0
+   ],
+   "in_harvest": 0
+  }
+ }
+}

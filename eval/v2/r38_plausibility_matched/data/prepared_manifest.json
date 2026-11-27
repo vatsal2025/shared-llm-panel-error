@@ -1,0 +1,14 @@
+{
+ "original_inputs": {
+  "eval/v2/r26_panel_belief/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c",
+  "eval/v2/r22_within_dose/data/collection.sqlite3": "6d22b134b9cce1a2256437b80230144fc5c237739d6c6cfef13da04ff0d2939a",
+  "eval/v2/r22_within_dose/data/main_requests.json": "1a900b777fb2ac1bc7936a3aade4f363ac5b80f1afc496b007b0ca595c6d652a"
+ },
+ "requests_sha256": "36b009c1e47c04da1b77af7411eef0b8145d6124ed31d990581c0fe377675e30",
+ "protocol_sha256": "1e2739b2c0ed2d734c30ce12b9e9ee698905a3db9a531048e8fe687100cdbe1e",
+ "preparation_code_sha256": "a2380f96c2fcc1cba1178662a3a1a5009bcb0f5ace1cd54ffbcb7811aadf3f9d",
+ "analysis_code_sha256": "cf94e9423b3e5ad02d1ec0e12bda8eca271693c137001ee13820460f6137ff96",
+ "collector_code_sha256": "f83e57c98ec4fec97c4691c0f599d7e5839b6883d06f99531e1582e03042ff3d",
+ "requests": 1844,
+ "outcomes_collected": false
+}

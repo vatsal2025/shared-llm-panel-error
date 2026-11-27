@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-10-19T02:24:41.780556+00:00",
+  "completion_type": "normal_completion",
+  "process_exit_code": 0,
+  "exit_confirmation": "Root observed session 30896 exit code 0; independent read-only CIM found no continue_run.py process.",
+  "process_exit_time_utc": null,
+  "process_exit_time_limit": "The process exit timestamp was not recorded; the last panel completion timestamp below establishes collection completed before the deadline.",
+  "forced_stop": false,
+  "panel_recovery_used": false,
+  "automatic_restart_used": false,
+  "stage_anchor_utc": "2026-10-18T22:28:58.476369+00:00",
+  "stage_deadline_utc": "2026-10-18T23:28:58.476369+00:00",
+  "first_panel_record_utc": "2026-10-18T22:29:01+00:00",
+  "last_panel_record_utc": "2026-10-18T23:26:45+00:00",
+  "collection_elapsed_seconds_from_anchor": 3466.5236310958862,
+  "collection_within_3600_second_limit": true,
+  "timing_limit": "Raw timestamps record completions, not admission or HTTP starts; the stage anchor conservatively precedes launch.",
+  "panel_records": 10695,
+  "expected_unique_panel_keys": 10695,
+  "recorded_unique_panel_keys": 10695,
+  "completion_limit": "Every expected request has a recorded terminal result; this does not mean every response contains a parsed verdict or usable token usage.",
+  "raw_sha256": "ec8238fe1c8c4df679e9759b186f042abdc4dcb74c8141789129d23f07352bfb"
+}

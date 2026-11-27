@@ -1,0 +1,37 @@
+{
+  "version": "executed_v1",
+  "captured_at_utc": "2026-10-19T04:11:06.984949+00:00",
+  "purpose": "Preserve the exact executed code and pre-transition provenance before a constructor resource-lifecycle correction",
+  "files": {
+    "engine.py": {
+      "original_path": "eval/v2/r9_ingestion/engine.py",
+      "sha256": "26d91ef72f9053588071c05404563c589e7c20b5a46667fc351a8e56892b2ce0",
+      "bytes": 6962
+    },
+    "prepare.py": {
+      "original_path": "eval/v2/r9_ingestion/prepare.py",
+      "sha256": "8f856221dfb9aa0d29932b51faf995a37c40d712583d6a9b409b2471ddae9b63",
+      "bytes": 7860
+    },
+    "run.py": {
+      "original_path": "eval/v2/r9_ingestion/run.py",
+      "sha256": "68429db6dec02bafa080c21cd5bc3a12d3e25a90ff38171b560a91ffddcd9910",
+      "bytes": 10513
+    },
+    "test_engine.py": {
+      "original_path": "eval/v2/r9_ingestion/test_engine.py",
+      "sha256": "07c9352ad812ec89bff0333dbc8e29e5490e43133acc05ff2d68ca6b5bae1504",
+      "bytes": 5112
+    },
+    "execution_binding.json": {
+      "original_path": "eval/v2/r9_ingestion/data/execution_binding.json",
+      "sha256": "89953d229b2b47722024d933dfc489c79a880e0f4336f4d636cd0f6cd2fb5380",
+      "bytes": 382
+    },
+    "final_manifest.json": {
+      "original_path": "eval/v2/r9_ingestion/data/final_manifest.json",
+      "sha256": "27d64e7b948cb35fe87ee2e35a9052578d2212b12ca851c4db9991b6626747b8",
+      "bytes": 78202
+    }
+  }
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "ARTIFACT_ROOT\eval\ftx\law.py", line 299, in <module>
+    main()
+    ~~~~^^
+  File "ARTIFACT_ROOT\eval\ftx\law.py", line 287, in main
+    res["law"] = validate_law(V, items, models, base, out)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "ARTIFACT_ROOT\eval\ftx\law.py", line 160, in validate_law
+    subs = list(itertools.combinations(voters, size))
+MemoryError

@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-10-19T04:42:38.362246+00:00",
+  "source_of_check": "Prepared files, metadata, and opaque whole-record hashes only; no scientific outcomes inspected",
+  "stage_code_bindings_valid": true,
+  "original_main_and_pilot_rows_unchanged": true,
+  "closed_request_rows_sha256": "281a85cce535ebbc72183151cc61223f7186123ebf9b49f958ae19b8516a657f",
+  "closed_request_count": 6060,
+  "original_config_caps_and_stage_deadlines_unchanged": true,
+  "source_audit_rules_sha256": "dea15d1f1ba6ad27425da6977f07a225ecc0fdc5963b050f73121bd0ca959942",
+  "preaudit_binding_sha256": "c6bf5b17998f591600682da82dbfb0a6cfb0841b87ffb339f15f0bd557e4571b",
+  "audit_first_admission": null,
+  "amendment_precedes_any_observed_audit_admission": true,
+  "original_collector_sha256": "5220bd19fa32f894953edf0a97af851e79a6a501e159fcda0f5b3727d53d9906",
+  "repaired_collector_sha256": "8d370898f81e7f028baf750a60089b4d9281ecb741f32bcfed141d7f574246b5"
+}

@@ -1,0 +1,20 @@
+{
+  "stage": "main",
+  "started_at": 1792383284.372855,
+  "deadline": 1792386884.372855,
+  "finished_at": 1792384837.5946662,
+  "inventory": 5940,
+  "attempted": 5940,
+  "not_admitted": 0,
+  "http_200": 5936,
+  "assumed_committed_usd_all_stages": 41.1639849,
+  "stop_all": null,
+  "model_failure_counts": {
+    "gpt-5-4": 0,
+    "gpt-5-4-mini": 0,
+    "deepseek-v3-2": 0,
+    "kimi-k2-6": 0,
+    "mai-thinking-1": 0
+  },
+  "automatic_restart": false
+}

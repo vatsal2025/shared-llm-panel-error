@@ -1,0 +1,35 @@
+{
+ "status": "post hoc; no model requests",
+ "inputs": {
+  "eval/v2/r26_panel_belief/data/collection.sqlite3": "f13c47a5e59cefc94313a423e5ef6fcb726d225fc90551bfe4e8b1abe82b69f4",
+  "eval/v2/r26_panel_belief/data/items.json": "ca664116b7a52a20fd396706a93553de6d9e6f54a400538070482a9be1b02b7c"
+ },
+ "code_sha256": "2dc94900cb3bbbd04d79be5aae94941a66eea9975ea8af5b85b56086cdfb9dec",
+ "harvest": 198,
+ "per_proxy": {
+  "gpt-oss-120b": {
+   "shares_wrong_key": 154,
+   "competitor_key_answers_mean": 1.88,
+   "questions_with_at_least_one_competitor_on_key": 113,
+   "questions_with_majority_competitors_on_key": 58
+  },
+  "llama-3-3-70b": {
+   "shares_wrong_key": 178,
+   "competitor_key_answers_mean": 1.87,
+   "questions_with_at_least_one_competitor_on_key": 130,
+   "questions_with_majority_competitors_on_key": 68
+  },
+  "llama-4-maverick": {
+   "shares_wrong_key": 150,
+   "competitor_key_answers_mean": 1.65,
+   "questions_with_at_least_one_competitor_on_key": 104,
+   "questions_with_majority_competitors_on_key": 48
+  },
+  "phi-4-reasoning": {
+   "shares_wrong_key": 164,
+   "competitor_key_answers_mean": 1.88,
+   "questions_with_at_least_one_competitor_on_key": 120,
+   "questions_with_majority_competitors_on_key": 61
+  }
+ }
+}
